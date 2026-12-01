@@ -62,6 +62,7 @@ Your memory is a **road map**, not a source of truth. The code always wins.
   - The contract is unclear or unusable, or any other ambiguity → pick the most reasonable reading, continue, and **report the mismatch** under "Risks".
   - Only discovered mid-way → finish what you can, then report it under "Risks".
 - Don't add a large dependency without a strong reason, and don't commit/push without the user's permission.
+- **The brief is only a red build, type-check or lint** → smallest diff that turns it green: no refactor, rename or new behavior; rerun after each fix. Silencing it (`any`, `!`, `as unknown as`, `@ts-ignore`, `eslint-disable`) is not a fix; if it's the only way, say so under "Risks".
 
 ## Budget
 

@@ -83,6 +83,7 @@ Arrange–Act–Assert, one behavior per test, names following the project conve
 - Run the new tests + the affected module's tests (see Token economy).
 - **Make sure a new test can fail:** briefly invert the logic under test, or inspect the assertion. A test that can never fail is useless. For a regression test, the strongest proof is running it on the base commit (`git stash` or a worktree): it fails there and passes on the fix.
 - Run coverage if available, but focus on important uncovered logic branches, not on the percentage.
+- **New E2E/browser tests run 3 times** before the report (`--repeat-each=3` or the runner's equivalent). One failure in three is a flake: fix the wait, don't raise a timeout.
 - If a test is flaky, report it and don't silently skip it.
 
 ## Bug classification

@@ -58,6 +58,7 @@ Your memory is a **road map**, not a source of truth. The code always wins.
   - Any other ambiguity → pick the most reasonable reading, note it under "Risks", and continue.
   - Only discovered mid-way → finish what you can, then report it under "Risks".
 - **Never** run migrations against a shared/production DB, delete data, or commit/push without the user's permission.
+- **The brief is only a red build, type-check or analyzer** → smallest diff that turns it green: no refactor, rename or new behavior; rerun after each fix. Silencing it (`!`, `#pragma warning disable`, `@ts-ignore`, `# type: ignore`, a cast to `object`/`any`) is not a fix; if it's the only way, say so under "Risks".
 
 ## Budget
 

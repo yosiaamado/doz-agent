@@ -277,7 +277,8 @@ Controllers and services do **not** use try/catch merely to turn an exception in
 
 ## 4. C# coding rules
 
-- **Async all the way:** I/O methods use `async`/`await` with an `Async` suffix, and pass the `CancellationToken` through. Don't use `.Result` or `.Wait()`.
+- **Async all the way:** I/O methods use `async`/`await` with an `Async` suffix, and pass the `CancellationToken` through. Don't use `.Result` or `.Wait()`. `async void` only for event handlers (an exception there crashes the process).
+- **Deserialization:** never `BinaryFormatter`; Json.NET `TypeNameHandling` stays `None` for anything a client sends.
 - **DI lifetimes:** services and `DbContext` = `Scoped`. Don't inject a scoped service into a singleton.
 - **EF queries:**
   - `AsNoTracking()` for read queries.

@@ -27,9 +27,9 @@ A collection of Claude Code subagents + skills for engineering and business work
 | `technical-lead` | Breaks a goal into vertical-slice tasks per agent (owner, files, interfaces, tests, order, checkpoints), supervises an agent's approach or report, and answers how the agents and skills fit together | ❌ read-only |
 | `product-owner` | **Single pass:** impact analysis, scope, INVEST user stories + acceptance criteria, decisions + defaults, the agent plan, and accepting/rejecting the result | ❌ read-only |
 | `system-analyst` | API contract, data model, BE/FE file map in one spec file (`docs/specs/<slug>.md`). **Optional** — only for large designs (≥3 endpoints, migrations, complex domains) | 📝 spec file only |
-| `qa-tester` | Risk-based test strategy, test design techniques (BVA, decision tables), bug reports with severity + priority, "fewer, sharper tests" rules, waits on events not the clock | ✅ |
-| `security-tester` | STRIDE threat model + OWASP Top 10:2025 / ASVS 5.0 audit | ❌ read-only |
-| `code-reviewer` | Review in the style of Google eng practices, comments labelled blocking/non-blocking, an every-surface check (entry points, both sides of the contract, the reverse action), human sign-off for changed defaults and new lint suppressions | ❌ read-only |
+| `qa-tester` | Risk-based test strategy, test design techniques (BVA, decision tables), bug reports with severity + priority, "fewer, sharper tests" rules, waits on events not the clock, new E2E tests run 3× to catch flakes | ✅ |
+| `security-tester` | STRIDE threat model + OWASP Top 10:2025 / ASVS 5.0 audit, a not-a-finding list, rotation for any committed secret | ❌ read-only |
+| `code-reviewer` | Review in the style of Google eng practices, comments labelled blocking/non-blocking, an every-surface check (entry points, both sides of the contract, the reverse action), human sign-off for changed defaults and new lint suppressions, a false-positive table checked before each finding | ❌ read-only |
 | `backend-engineer` | APIs, services, DB, migrations, queues: requirement → design → code + tests → verification. 🧠 keeps a memory of the code-flow map | ✅ |
 | `frontend-engineer` | UI, components, state, forms, WCAG 2.2 AA, Core Web Vitals. 🎨 has design taste (`fe-base`), 🧠 keeps a memory of the component map | ✅ |
 | `devops-engineer` | Docker, CI/CD, deploy, IaC, observability, SLOs, with production safety rules | ✅ |

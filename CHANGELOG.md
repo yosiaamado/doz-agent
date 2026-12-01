@@ -9,6 +9,17 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.15.0] - 2026-12-01
+
+Source: a user request to upgrade the agents from affaan-m/ecc ("Everything Claude Code", MIT, commit `4adeee6`, read 2026-12-01). ECC ships 72 agents; most restate rules doz-agent already has in sharper form (OWASP table, test-design techniques, N+1, `.Result`/`.Wait()`, FK indexes, short transactions). Kept only what doz-agent lacked: the false-positive list and proof bar from ECC's `code-reviewer` (ECC calls manufactured findings the main failure of LLM reviewers), the not-a-finding list and secret rotation from `security-reviewer`, `silent-failure-hunter`'s hiding fallbacks, `build-error-resolver`'s minimal-diff mode as one rule per engineer, `e2e-runner`'s repeat runs, and two C# traps from `csharp-reviewer`. Not taken: new agents (each adds resident description context; language reviewers duplicate `backend-patterns`/`frontend-patterns`), the "Prompt Defense Baseline" block on every agent, "MUST BE USED / PROACTIVELY" descriptions, an 80% coverage target. Ideas restated in original wording. No before/after run: additive rules, no tuned sentence reworded. Agent bodies grow by 2,529 characters; budget raised to 105,375.
+
+- `agents/code-reviewer.md`: `blocking` names why existing guards miss it; repeated problem = one finding; hiding fallbacks and `forEach(async …)` under correctness; new step 4, a false-positive recognition table.
+- `agents/security-tester.md`: not-a-finding list (`.env.example`, marked test credentials, publishable keys, MD5 for checksums, non-security `Math.random()`); committed secret → rotate; A08 names unsafe deserializers and XXE.
+- `agents/backend-engineer.md`, `agents/frontend-engineer.md`: a build-only brief gets the smallest diff, and suppression isn't a fix.
+- `agents/qa-tester.md`: new E2E/browser tests run 3 times; a flake is fixed at the wait, not the timeout.
+- `skills/engineering/backend-patterns/references/dotnet.md`: `async void` only for event handlers; no `BinaryFormatter`, `TypeNameHandling` stays `None`.
+- `README.md`, `plugin.json` (3.15.0), `tests/context_budget.json`.
+
 ## [3.14.0] - 2026-11-16
 
 Source: a user request to install microsoft/playwright-cli (Apache-2.0) and wire it in. `frontend-engineer` was told to check the UI "in the browser" but subagents have no browser tool, so that check rarely happened; playwright-cli runs through Bash, which every engineer and tester already has, and returns an accessibility snapshot with refs instead of a page dump. Pinned to `@playwright/cli@0.1.24` and run via `npx`, so a new account needs only Node.js (already required by the code graph). Smoke-tested on this Windows machine: open, snapshot (heading, labelled textbox and button with refs), resize to 360 px, screenshot and close all worked, no separate browser download, no browser process left. The traps in the new reference come from that run: `file://` is blocked, artifacts land in `.playwright-cli/`, a missing favicon reads as a console error, `close-all`/`kill-all` would end other sessions. No session-start check added: a missing browser surfaces on `open` and the agent reports `blocked: env`. Agent bodies grow by 350 characters; budget raised to 102,846.
