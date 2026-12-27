@@ -4,14 +4,18 @@ environment that `siapkan --pasang` creates.
 
   cerita.py siapkan [--pasang]           what is missing on this machine / install it
   cerita.py kit                          every kit part and its one-line summary
+  cerita.py baca    NASKAH               the script as text, for people
   cerita.py cek     NASKAH               mistakes in a scene file
   cerita.py suara   NASKAH               voices, then the real length of every line
   cerita.py contoh  NASKAH [--waktu 1,2] one contact sheet per scene + overlap warnings
   cerita.py render  NASKAH               finished mp4; only scenes that changed are redrawn
+  cerita.py periksa NASKAH               quality control of that mp4: measurements, transcript, sheets
+  cerita.py mirip   NASKAH               how close this script is to your earlier videos
+  cerita.py riset   KATA... [--hari 365] YouTube videos far above their channel's usual views
 
-Options for the last four: --format 16:9|9:16  --adegan id,id  --layanan piper|rekaman|...
-  --tanpa-suara (contoh only)  --setuju-bayar (only after the user agreed to the amount)
-Everything is written next to the scene file: suara/, contoh/<format>/, hasil/.
+Options for cek, suara, contoh, render, periksa: --format 16:9|9:16  --adegan id,id  --layanan piper|rekaman|...
+  --tanpa-suara (contoh only)  --tanpa-transkrip (periksa only)  --setuju-bayar (only after the user agreed to the amount)
+Everything is written next to the scene file: suara/, contoh/<format>/, hasil/, qc/<format>/.
 """
 import argparse
 import os
@@ -81,6 +85,48 @@ def _jadwal(d, jadwal):
     print(f"  total {jadwal[-1][2] + jadwal[-1][1]['durasi']:.2f}s")
 
 
+def _baca(path):
+    from engine import naskah
+    d, t = naskah.baca(path), 0.
+    print(f"# {d['judul']}")
+    for ad in d["adegan"]:
+        lama = naskah.jadwal_adegan(ad, {b["id"]: naskah.taksir(b) for b in ad["naskah"]})["durasi"]
+        print(f"\n[{ad['id']}] {ad['latar']['nama']}, about {t:.0f}-{t + lama:.0f} s" + (f". {ad['catatan']}" if ad.get("catatan") else ""))
+        t += lama
+        for b in ad["naskah"]:
+            print(f"  {b['id']} {str(b['siapa']).upper()} ({b.get('emosi', 'NO EMOTION')}): {b['kata']}"
+                  + ("" if naskah.bersuara(b) else "  [bubble only]"))
+    print(f"\nabout {t:.0f} s; the voices decide the real length")
+    return 0
+
+
+def _mp4(d, folder):
+    nama = re.sub(r"[^\w-]+", "_", d["judul"]).strip("_") or "video"
+    return os.path.join(folder, "hasil", f"{nama}_{d['format'].replace(':', 'x')}.mp4")
+
+
+def _periksa(a, d, jadwal, bunyi, folder):
+    from engine import qc
+    video = _mp4(d, folder)
+    if not os.path.exists(video):
+        sys.exit(f"nothing to check: {video} is missing")
+    lapor, p = qc.periksa(video, d, jadwal, bunyi, folder, not a.tanpa_transkrip)
+    print(f"{video}\n{lapor['ukuran']}")
+    for m in lapor["masalah"]:
+        print(f"FAIL {m['jenis']:7} {m['adegan']:16} {m['apa']}")
+    print(f"{len(lapor['masalah'])} problems, {len(lapor['baris'])} voiced lines checked")
+    for k, v in lapor["ganti_varian"].items():
+        print(f"look: {k} appears as " + "; ".join(f"{x} in {', '.join(y)}" for x, y in v.items()))
+    for b in lapor["baris"]:
+        if .8 <= b.get("cocok", 1) < .98:
+            print(f"listen: {b['adegan']}.{b['baris']} written \"{b['naskah']}\", heard \"{b['terdengar']}\"")
+    for k in lapor["periksa_fakta"]:
+        print(f"fact: {k}")
+    print("sheets:", *lapor["lembar"], sep="\n  ")
+    print(f"report: {p}")
+    return 1 if lapor["masalah"] else 0
+
+
 def _jalan(a):
     from engine import naskah, render, suara
     d, kit, folder, pilih = _buka(a)
@@ -88,6 +134,10 @@ def _jalan(a):
         print(f"ok: {len(d['adegan'])} scenes. Lengths below are estimates until `suara` runs.")
         _jadwal(d, render.susun(d))
         return 0
+    if a.perintah == "periksa":
+        kurang = [r for r in suara.rencana(d, kit, folder, a.layanan) if not os.path.exists(r["berkas"])]
+        if kurang:
+            sys.exit(f"{len(kurang)} lines changed since the last render: render first, then check")
     bunyi = None if a.tanpa_suara else suara.buat(d, kit, folder, a.layanan, a.setuju_bayar)
     jadwal = render.susun(d, bunyi)
     if a.perintah == "suara":
@@ -101,6 +151,8 @@ def _jalan(a):
             for m in masalah:
                 print(f"  ! {m}")
         return 0
+    if a.perintah == "periksa":
+        return _periksa(a, d, jadwal, bunyi, folder)
     from engine import campur
     keluar = os.path.join(folder, "hasil", cap)
     klip = render.klip(d, jadwal, bunyi, folder, keluar, pilih, a.ulang)
@@ -110,8 +162,7 @@ def _jalan(a):
         return 1
     wav = os.path.join(keluar, "suara.wav")
     campur.buat(d, jadwal, bunyi, folder, wav)
-    nama = re.sub(r"[^\w-]+", "_", d["judul"]).strip("_") or "video"
-    tujuan = os.path.join(folder, "hasil", f"{nama}_{cap}.mp4")
+    tujuan = _mp4(d, folder)
     render.gabung(klip, wav, tujuan)
     render.bersihkan(keluar, klip)
     print(tujuan)
@@ -123,7 +174,7 @@ def main():
     s = p.add_subparsers(dest="perintah", required=True)
     s.add_parser("siapkan").add_argument("--pasang", action="store_true")
     s.add_parser("kit").add_argument("folder", nargs="?")
-    for nama in ("cek", "suara", "contoh", "render"):
+    for nama in ("cek", "suara", "contoh", "render", "periksa"):
         q = s.add_parser(nama)
         q.add_argument("naskah")
         q.add_argument("--format", choices=("16:9", "9:16"))
@@ -131,19 +182,33 @@ def main():
         q.add_argument("--layanan")
         q.add_argument("--waktu")
         q.add_argument("--tanpa-suara", action="store_true")
+        q.add_argument("--tanpa-transkrip", action="store_true")
         q.add_argument("--setuju-bayar", action="store_true")
         q.add_argument("--ulang", action="store_true", help="redraw even when nothing changed")
+    s.add_parser("mirip").add_argument("naskah")
+    s.add_parser("baca").add_argument("naskah")
+    q = s.add_parser("riset")
+    q.add_argument("kata", nargs="+", help="each argument is one search, 100 of the 10,000 free daily units")
+    q.add_argument("--hari", type=int, default=365)
     a = p.parse_args()
     if a.perintah == "siapkan":
         return _siapkan(a)
     if a.perintah == "kit":
         return _kit(a)
+    if a.perintah == "riset":
+        from engine import riset
+        return riset.jalankan(a.kata, a.hari)
     if getattr(a, "tanpa_suara", False) and a.perintah not in ("contoh", "cek"):
         p.error("--tanpa-suara is for stills only")
     _pindah_venv()
     from engine.layanan import SuaraGagal
     from engine.naskah import NaskahSalah
     try:
+        if a.perintah == "mirip":
+            from engine import arsip
+            return arsip.banding(a.naskah)
+        if a.perintah == "baca":
+            return _baca(a.naskah)
         return _jalan(a)
     except (NaskahSalah, SuaraGagal) as e:
         print(e, file=sys.stderr)

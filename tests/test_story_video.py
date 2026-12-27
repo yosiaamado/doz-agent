@@ -116,6 +116,63 @@ class NaskahTest(unittest.TestCase):
                         self.assertEqual(tabrakan(p.kotak, b.W, b.H), [])
 
 
+class RisetTest(unittest.TestCase):
+    def test_outliers_are_measured_against_the_channels_own_median(self):
+        from unittest import mock
+        from engine import riset
+
+        def video(id_, n, kanal="K"):
+            return {"id": id_, "snippet": {"title": id_, "channelId": kanal, "channelTitle": kanal, "publishedAt": "2026-10-01T00:00:00Z"},
+                    "statistics": {"viewCount": str(n)}, "contentDetails": {"duration": "PT1M5S"}}
+        semua = {"hit": video("hit", 9000), "sepi": video("sepi", 50, "L"), **{f"v{i}": video(f"v{i}", 100 * i) for i in range(1, 6)}}
+
+        def minta(apa, **p):
+            if apa == "search":
+                return {"items": [{"id": {"videoId": x}} for x in ("sepi", "hit")]}
+            if apa == "videos":
+                return {"items": [semua[x] for x in p["id"].split(",") if x]}
+            if apa == "channels":
+                return {"items": [{"id": k, "statistics": {}, "contentDetails": {"relatedPlaylists": {"uploads": k}}} for k in "KL"]}
+            isi = ["hit", "v1", "v2", "v3", "v4", "v5"] if p["playlistId"] == "K" else ["sepi"]
+            return {"items": [{"contentDetails": {"videoId": x}} for x in isi]}
+        with mock.patch.object(riset, "_minta", minta):
+            a, b = riset.cari("x")
+        self.assertEqual((a["judul"], a["kanal_median"], a["kali"], a["detik"]), ("hit", 300, 30.0, 65))
+        self.assertIsNone(b["kali"])  # one upload is nothing to compare with
+
+    def test_no_key_means_no_numbers(self):
+        from unittest import mock
+        from engine import riset
+        with mock.patch.dict(os.environ), self.assertRaisesRegex(riset.RisetGagal, riset.KUNCI):
+            os.environ.pop(riset.KUNCI, None)
+            riset.cari("x")
+
+
+@unittest.skipUnless(ADA, "story-video packages are not installed")
+class QcTest(unittest.TestCase):
+    def test_numbers_and_punctuation_do_not_count_as_differences(self):
+        from engine.qc import mirip, polos, terbilang
+        for n, kata in ((11, "sebelas"), (17, "tujuh belas"), (105, "seratus lima"), (1_250_000, "satu juta dua ratus lima puluh ribu"),
+                        (2008, "dua ribu delapan")):
+            self.assertEqual(terbilang(n), kata)
+        self.assertEqual(polos("Rp30.000, lunas!"), "tiga puluh ribu rupiah lunas")
+        self.assertEqual(mirip("Juli, dua ribu delapan.", "Juli 2008"), 1)
+        self.assertLess(mirip("Lalu kamu ke dapur.", "Harga emas naik."), .8)
+
+    def test_a_late_or_missing_voice_is_measured(self):
+        import numpy as np
+        from engine.efek import SR
+        from engine.qc import cari_suara
+        rng = np.random.default_rng(1)
+        klip, campur = rng.normal(0, .1, SR), rng.normal(0, .02, 5 * SR)
+        campur[int(2.3 * SR):int(2.3 * SR) + SR] += klip
+        telat, jelas = cari_suara(campur, klip, 2)
+        self.assertAlmostEqual(telat, .3, places=3)
+        self.assertGreater(jelas, .9)
+        self.assertLess(cari_suara(campur, klip, .7)[1], .3)
+        self.assertLess(cari_suara(campur, klip, 4.8)[1], .3)  # runs past the end of the sound
+
+
 @unittest.skipUnless(ADA, "story-video packages are not installed")
 class SuaraTest(unittest.TestCase):
     def test_a_paid_service_is_refused_without_consent(self):

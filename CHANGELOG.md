@@ -9,6 +9,19 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.17.0] - 2026-12-27
+
+Source: stage 2 of the story-video request: three agents and the workflow around the 3.16.0 engine. The one who writes never judges, and the two who judge never write. Two stops belong to the user: the choice of idea and the approval of the script. Checked with headless runs, one each: `script-critic` on a deliberately bad script returned `Request changes` and named every planted fault (greeting, lecture, dream ending, bookish dialogue, comment-begging); `video-qc` on a video with planted faults found all of them (wrong anniversary, laughing mother in a crying line, floating wok, adult and child mixed), plus one not planted; on the good sample video it returned `Ready to hand over` with only minor notes, but took 44 turns, so it now opens all sheets in one message and `maxTurns` is 50 (that change is not measured). `cerita.py periksa` was tried on damaged copies of a good mp4: muted line, black picture, low volume, sound 0.3 s late and an outdated scene were all reported. Not tested yet: `story-director`, and the YouTube search against the live API (no key). Descriptions grow by 1,477 characters and agent bodies by 10,798 for three new agents and one skill; budget raised to 15,575 and 116,173.
+
+- `agents/story-director.md`, `agents/script-critic.md`, `agents/video-qc.md` (new).
+- `skills/media/story-video/SKILL.md` (new): nine steps, who does each, what a brief contains, when to ask.
+- `skills/media/story-video/naskah.md`, `qc.md`, `riset/panduan.md` (new): writing guide, QC checklist, research method and result log.
+- `skills/media/story-video/engine/qc.py` (new), `cerita.py periksa`: size, length, loudness, black, frozen or silent stretches, every voice line found in the finished sound with its delay and clarity, offline transcript (Whisper small), text overlaps, picture against the scene file, one sheet per scene.
+- `skills/media/story-video/engine/riset.py` (new), `cerita.py riset`: views against the channel's own median, from the YouTube Data API; nothing estimated.
+- `skills/media/story-video/engine/arsip.py` (new), `cerita.py mirip` and `baca`: what a script shares with earlier ones; the script as plain text.
+- `skills/media/story-video/engine/siapkan.py`: installs the speech recogniser (640 MB download, checksum pinned). `engine/kit.py`: only drawing code invalidates rendered scenes. `engine/render.py`: readable labels on stills.
+- `tests/test_story_video.py`: research maths, transcript comparison, voice finder. `tests/context_budget.json`, `README.md`, `marketplace.json`, `plugin.json` (3.17.0).
+
 ## [3.16.0] - 2026-12-27
 
 Source: a user request for 2D animated Indonesian story videos ("Bagaimana jika kamu..."), built from their 66-second sample (`lib.py`, `scenes.py`, `audio.py`, `render.py`). First of three stages: the kit, the engine and the scene format. There is no `SKILL.md` and no agent yet, so nothing new loads into a session. Proof: the sample is now one YAML file, `contoh/satu_hari_di_2008.yaml`; with the sample's own timing its scenes match the original frames side by side, except the calendar, whose weekdays are now calculated (1 July 2026 is a Wednesday; the sample drew a Tuesday). ElevenLabs and Gemini are written from their official docs and tested against recorded response shapes only: no key was available and no paid call was made. Windows support (font loading, pycairo) is untested.

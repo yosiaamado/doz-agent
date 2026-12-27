@@ -9,6 +9,8 @@ import sys
 
 SKILL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RUMAH = os.path.abspath(os.path.expanduser(os.environ.get("STORY_VIDEO_HOME", "~/.story-video")))
+MENGGAMBAR = ("ekspresi.py", "gambar.py", "kamera.py", "kit.py", "naskah.py", "panggung.py", "pustaka_cairo.py", "rangka.py",
+              "render.py", "waktu.py")
 JENIS = ("karakter", "property", "latar", "move")
 if SKILL not in sys.path:
     sys.path.insert(0, SKILL)
@@ -51,7 +53,7 @@ class Kit:
         h = hashlib.sha256()
         berkas = [p for j in JENIS for p in self.daftar(j).values()]
         mesin = os.path.join(SKILL, "engine")
-        berkas += [os.path.join(mesin, f) for f in os.listdir(mesin) if f.endswith(".py")]
+        berkas += [os.path.join(mesin, f) for f in MENGGAMBAR]
         for p in sorted(berkas):
             with open(p, "rb") as f:
                 h.update(p.encode() + f.read())

@@ -35,6 +35,13 @@ def _titik_contoh(ad, j):
     return sorted(t | {round(j["durasi"] * .97, 2)} | (set() if t else {round(j["durasi"] * .4, 2)}))
 
 
+def label(a, s):
+    """Scene and second in the corner of a still."""
+    (w, h), _ = cv2.getTextSize(s, cv2.FONT_HERSHEY_SIMPLEX, .6, 1)
+    cv2.rectangle(a, (0, 0), (w + 14, h + 14), (0, 0, 0), -1)
+    cv2.putText(a, s, (7, h + 7), cv2.FONT_HERSHEY_SIMPLEX, .6, (255, 255, 255), 1, cv2.LINE_AA)
+
+
 def _contoh(tugas):
     ad, j, format_, folder_video, mulut, tujuan, waktu = tugas
     b = Bingkai(format_)
@@ -43,8 +50,7 @@ def _contoh(tugas):
     for t in waktu or _titik_contoh(ad, j):
         a = p.bingkai(min(j["n"] - 1, int(t * FPS)))[..., :3].copy()
         a = cv2.resize(a, (960, 540) if format_ == "16:9" else (450, 800), interpolation=cv2.INTER_AREA)
-        cv2.putText(a, f"{ad['id']} {t:.2f}s", (12, 28), cv2.FONT_HERSHEY_SIMPLEX, .7, (0, 0, 0), 4)
-        cv2.putText(a, f"{ad['id']} {t:.2f}s", (12, 28), cv2.FONT_HERSHEY_SIMPLEX, .7, (255, 255, 255), 1)
+        label(a, f"{ad['id']} {t:.2f}s")
         gambar.append(a)
     for n in range(0, j["n"], 6):  # overlaps are checked five times a second, not only in the stills
         p.bingkai(n)

@@ -34,6 +34,9 @@ A collection of Claude Code subagents + skills for engineering and business work
 | `frontend-engineer` | UI, components, state, forms, WCAG 2.2 AA, Core Web Vitals. 🎨 has design taste (`fe-base`), 🧠 keeps a memory of the component map | ✅ |
 | `devops-engineer` | Docker, CI/CD, deploy, IaC, observability, SLOs, with production safety rules | ✅ |
 | `demo-video` | Narrated, cursor-driven demo videos and retina stills of a web app (pinned build, mocked requests) or a public URL, one scene at a time with a review stop; all local, voice included | ✅ demo workspace only |
+| `story-director` | Animated Indonesian story videos: outlier research, three ideas, script, voices, scenes, render, handover. Stops for the user's pick and approval | ✅ `~/.story-video/` only |
+| `script-critic` | Judges a story script as a viewer would: where they leave, clichés, lines nobody says, likeness to earlier or other videos. Never writes a line | ❌ read-only |
+| `video-qc` | Checks the finished story video: measurements, transcript, every scene's frames, facts, and what nobody could check. Never repairs | ❌ read-only |
 
 **Leadership**
 
@@ -91,6 +94,7 @@ Renamed in 3.0.0 (old names no longer load): `ui-design-taste` → `fe-base`, `a
 | `fe-dashboard` | design | Dashboards that feel premium: persistent shell (floating rail or sliding pill nav), bento grid with one hero card, spotlight-bar/spline/gauge/ring chart patterns, first-load choreography (shell → surfaces → blur-in text → count-up → chart draw), route change, circular dark-mode reveal, live-data tweening, traps, and Motion recipes in `references/`. Loaded by `frontend-engineer` for dashboard and analytics screens |
 | `fe-scroll` | design | Scroll-driven, cinematic landing pages: brief + feeling curve with one peak, page grammars, fingerprint gate against earlier builds, a device per beat, dimensional layered heroes, the bundled scroll engine, scrub-ready encoding, and screenshot verification at every scroll position. Loaded by `frontend-engineer` for experience-style marketing pages |
 | `demo-video` | media | The filming engine and workflow behind the `demo-video` agent: Playwright recorder, camera/cursor actor, local Kokoro voice, stitching, troubleshooting |
+| `story-video` | media | One topic to an Indonesian 2D story video from a single data file: workflow with two approval stops, writing guide, research method, QC checklist, a kit of characters, places, properties and moves, and an engine for voices, music and rendering in 16:9 and 9:16 |
 | `trading-analysis` | markets | The trader's routine behind `trading-analyst`: scope defaults, macro/politics/geopolitics factors with an IDX sector map, catalyst search, sentiment rubric (direction × materiality × surprise × source tier), priced-in table, plan recipe, journal loop, and `scripts/price_check.py` (MA/RSI/ATR/RS/beta plus correlation to macro proxies, from Yahoo daily data, stdlib only). Tested price/macro/news sources and IDX lot/tick rules in dated references |
 | `company-roles` | business | The shared advisor method (position first, evidence labels, hand-offs, report template) and a sourced playbook per role in `references/`: what a senior owns, first questions, decision frameworks, benchmarks, Indonesian rules, traps |
 | `archive` | important | Proposes a cleanup of `company/` (wrong folder, closed or old items to `company/_archive/`, duplicates, names), applies it after approval. `/doz-agent:archive` |
@@ -110,7 +114,7 @@ doz-agent/
 ├── tests/                       # structure, cross-reference and token-audit tests: python3 -m unittest discover -s tests
 └── plugins/
     ├── .claude-plugin/plugin.json
-    ├── agents/                  # 20 subagents (flat files, no subfolders)
+    ├── agents/                  # 23 subagents (flat files, no subfolders)
     ├── workflows/               # stored workflows (.md): a graph of nodes + edges, read by run-workflow
     ├── actions/                 # stored shell commands for action nodes (tests, checking changes)
     ├── hooks/                   # company-sync (repo sync), company-guard (asks before deleting or moving in company/)
@@ -120,7 +124,7 @@ doz-agent/
         ├── business/            # company-roles (role playbooks)
         ├── product/             # product-ownership, business-thinking
         ├── design/              # fe-base, fe-native-feel, fe-dashboard, fe-scroll
-        ├── media/               # demo-video; story-video (kit and engine, no skill or agents yet)
+        ├── media/               # demo-video, story-video
         ├── markets/             # trading-analysis
         ├── thinking/            # analytical-thinking
         └── consultant/          # rab-kontraktor-advisor, finance-accounting (domain skills per product/client)
