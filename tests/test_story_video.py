@@ -193,14 +193,32 @@ class ArsipTest(unittest.TestCase):
     def test_episodes_of_a_series_are_compared_with_each_other(self):
         from engine import arsip
         with tempfile.TemporaryDirectory() as d:
-            for nama, berkas in (("01-a", "naskah.yaml"), ("02-b", "naskah.yaml"), ("02-b", os.path.join("versi", "1.yaml"))):
+            for nama, berkas in (("01-a", "naskah.yaml"), ("02-b", "naskah.yaml")):
                 p = os.path.join(d, "seri [1]", "episode", nama, berkas)
                 os.makedirs(os.path.dirname(p), exist_ok=True)
                 with open(p, "w", encoding="utf-8") as f:
                     f.write(f"judul: {nama}\nadegan: [{{latar: x, naskah: [{{narasi: Halo, emosi: datar}}]}}]\n")
             kini = os.path.join(d, "seri [1]", "episode", "02-b", "naskah.yaml")
             judul = [x["judul"] for p, x in arsip._lama(kini) if p.startswith(d)]
-        self.assertEqual(judul, ["01-a"])  # neither itself nor its own drafts
+        self.assertEqual(judul, ["01-a"])
+
+    def test_script_md_is_written_and_a_difference_is_noticed(self):
+        import contextlib
+        from engine import cerita
+        with tempfile.TemporaryDirectory() as d:
+            p, s = os.path.join(d, "naskah.yaml"), os.path.join(d, "script.md")
+            with open(p, "w", encoding="utf-8") as f:
+                f.write("judul: Uji\nadegan: [{id: a, latar: x, catatan: Malam., naskah: [{dialog: Halo, oleh: dito, emosi: datar}]}]\n")
+            self.assertFalse(cerita._script_beda(p))  # no script.md yet
+            with contextlib.redirect_stdout(io.StringIO()):
+                cerita._simpan(p)
+            with open(s, encoding="utf-8") as f:
+                isi = f.read()
+            self.assertIn("- `b1` **DITO** (datar): Halo", isi)
+            self.assertFalse(cerita._script_beda(p))
+            with open(s, "w", encoding="utf-8") as f:
+                f.write(isi.replace("Halo", "Hai"))
+            self.assertTrue(cerita._script_beda(p))
 
 
 @unittest.skipUnless(ADA, "story-video packages are not installed")

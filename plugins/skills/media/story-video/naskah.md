@@ -4,7 +4,7 @@ For whoever writes (`story-director`) and whoever judges (`script-critic`). The 
 
 About 14 characters a second, so 60 seconds is roughly 700 characters including pauses. Check with `cerita.py baca`.
 
-**`selera.md`** in the kit folder, when it exists, holds rules this user accepted from their own revisions. They win over this guide where the two differ. An episode of a series: `serial.md` §1 first.
+An episode of a series: `serial.md` §1 first. Rules under "Gaya" in its `timeline.md` win over this guide where the two differ.
 
 ## 1. Find the story before the sentences
 
@@ -101,4 +101,5 @@ Every checkable claim (year, price, law, statistic) has a source in a `catatan`,
 - Cover the first line. Would you stay for the second?
 - Does each scene change something? Delete one that doesn't.
 - `cerita.py mirip`: no shared phrases, a different opening, structure and ending?
-- Every rule in `selera.md` that fits this script: kept? In a series, does anything contradict `kanon.md`?
+- In a series: every rule under "Gaya" that fits kept, and nothing against "Sudah terjadi"?
+- `cerita.py baca naskah.yaml --simpan`: is `script.md` the latest text?

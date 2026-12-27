@@ -4,7 +4,7 @@ environment that `siapkan --pasang` creates.
 
   cerita.py siapkan [--pasang]           what is missing on this machine / install it
   cerita.py kit                          every kit part and its one-line summary
-  cerita.py baca    NASKAH               the script as text, for people
+  cerita.py baca    NASKAH [--simpan]    the script as text, for people; --simpan writes script.md beside it
   cerita.py cek     NASKAH               mistakes in a scene file
   cerita.py suara   NASKAH               voices, then the real length of every line
   cerita.py contoh  NASKAH [--waktu 1,2] one contact sheet per scene + overlap warnings
@@ -89,6 +89,43 @@ def _jadwal(d, jadwal):
     print(f"  total {jadwal[-1][2] + jadwal[-1][1]['durasi']:.2f}s")
 
 
+def _script(d):
+    """The script as Markdown: what the user reads and revises."""
+    from engine import naskah
+    t, isi = 0., []
+    for ad in d["adegan"]:
+        lama = naskah.jadwal_adegan(ad, {b["id"]: naskah.taksir(b) for b in ad["naskah"]})["durasi"]
+        isi += [f"## {ad['id']} · {ad['latar']['nama']} · {t:.0f}-{t + lama:.0f} dtk", ""]
+        if ad.get("catatan"):
+            isi += [f"*{str(ad['catatan']).strip()}*", ""]
+        t += lama
+        isi += [f"- `{b['id']}` **{str(b['siapa']).replace('_', ' ').upper()}** ({b.get('emosi', '?')}): {b['kata']}"
+                + ("" if naskah.bersuara(b) else " [balon saja]") for b in ad["naskah"]] + [""]
+    return "\n".join([f"# {d['judul']}", "", f"Perkiraan panjang: {t:.0f} detik.", ""] + isi)
+
+
+def _tempat_script(path):
+    return os.path.join(os.path.dirname(os.path.abspath(path)), "script.md")
+
+
+def _simpan(path):
+    from engine import naskah
+    with open(_tempat_script(path), "w", encoding="utf-8", newline="\n") as f:
+        f.write(_script(naskah.baca(path)))
+    print(_tempat_script(path))
+    return 0
+
+
+def _script_beda(path):
+    """True when script.md exists but no longer says what the scene file says."""
+    from engine import naskah
+    p = _tempat_script(path)
+    if not os.path.exists(p):
+        return False
+    with open(p, encoding="utf-8") as f:
+        return f.read().strip() != _script(naskah.baca(path)).strip()
+
+
 def _baca(path):
     from engine import naskah
     d, t = naskah.baca(path), 0.
@@ -137,6 +174,8 @@ def _jalan(a):
     if a.perintah == "cek":
         print(f"ok: {len(d['adegan'])} scenes. Lengths below are estimates until `suara` runs.")
         _jadwal(d, render.susun(d))
+        if _script_beda(a.naskah):
+            print("script.md differs from this file: carry over what the user edited there, then `baca --simpan`")
         return 0
     if a.perintah == "periksa":
         kurang = [r for r in suara.rencana(d, kit, folder, a.layanan) if not os.path.exists(r["berkas"])]
@@ -190,7 +229,9 @@ def main():
         q.add_argument("--setuju-bayar", action="store_true")
         q.add_argument("--ulang", action="store_true", help="redraw even when nothing changed")
     s.add_parser("mirip").add_argument("naskah")
-    s.add_parser("baca").add_argument("naskah")
+    q = s.add_parser("baca")
+    q.add_argument("naskah")
+    q.add_argument("--simpan", action="store_true", help="write script.md next to the scene file")
     q = s.add_parser("riset")
     q.add_argument("kata", nargs="+", help="each argument is one search, 100 of the 10,000 free daily units")
     q.add_argument("--hari", type=int, default=365)
@@ -212,7 +253,7 @@ def main():
             from engine import arsip
             return arsip.banding(a.naskah)
         if a.perintah == "baca":
-            return _baca(a.naskah)
+            return _simpan(a.naskah) if a.simpan else _baca(a.naskah)
         return _jalan(a)
     except (NaskahSalah, SuaraGagal) as e:
         print(e, file=sys.stderr)

@@ -9,6 +9,17 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.20.0] - 2026-12-27
+
+Source: the user's own layout for a story: the kit and `timeline.md` in its root, one folder per episode with `script.md`, always the latest text, and `revise.md`, all their revisions, whose only purpose is recommending upgrades of the agent. The next episode must not need `revise.md`. Replaces the layout of 3.19.0, which no episode had used: `alur.md`, `kanon.md`, `selera.md`, `revisi.md` and `versi/`.
+
+- `skills/media/story-video/serial.md`: rewritten for that layout; accepted rules and what approved episodes have fixed are two sections at the end of `timeline.md`; every earlier `revise.md` stays closed while writing; step 5b recommends upgrades for the agent (with the file and section) or for this story.
+- `skills/media/story-video/engine/cerita.py`: `baca --simpan` writes `script.md` from the scene file; `cek` says when the two differ.
+- `skills/media/story-video/SKILL.md`, `naskah.md`, `agents/story-director.md`: follow it; the critic's text is unchanged.
+- `tests/test_story_video.py`: `script.md` is written, and a hand edit is noticed.
+- Checked headless on a made-up series. Step 5b, 3 samples: the remark made twice became a recommendation for `naskah.md` §4, the one against an older rule replaced it, the one-word fix stayed out, nothing was applied, the timeline was updated. A user remark reached `script.md`, the scene file and its `revise.md` entry (1 sample). Writing the next episode: 1 of 2 samples printed the whole episode folder, `revise.md` included, before reaching the rule in `serial.md`; with the rule in the body of `story-director`, 0 of 4 did.
+- `README.md`, `plugin.json` (3.20.0), `tests/context_budget.json` (agent bodies 116,993: that rule).
+
 ## [3.19.0] - 2026-12-27
 
 Source: the user, planning a 30-episode series: after they approve a script, the agents should turn their revisions into suggested improvements, so later scripts come closer to what they have in mind, and the story must stay consistent from the first episode to the last one made; the timeline may change along the way. Until now the user's revisions were kept nowhere, and `mirip` did not see episodes stored outside `~/.story-video/video/`.

@@ -34,7 +34,7 @@ A collection of Claude Code subagents + skills for engineering and business work
 | `frontend-engineer` | UI, components, state, forms, WCAG 2.2 AA, Core Web Vitals. 🎨 has design taste (`fe-base`), 🧠 keeps a memory of the component map | ✅ |
 | `devops-engineer` | Docker, CI/CD, deploy, IaC, observability, SLOs, with production safety rules | ✅ |
 | `demo-video` | Narrated, cursor-driven demo videos and retina stills of a web app (pinned build, mocked requests) or a public URL, one scene at a time with a review stop; all local, voice included | ✅ demo workspace only |
-| `story-director` | Animated Indonesian story videos: outlier research, three ideas, script, voices, scenes, render, handover. Stops for the user's pick and approval, then proposes rules from the user's revisions and keeps a series' canon and plan up to date | ✅ `~/.story-video/`, the series folder and the kit only |
+| `story-director` | Animated Indonesian story videos: outlier research, three ideas, script, voices, scenes, render, handover. Stops for the user's pick and approval, then recommends agent upgrades from the user's revisions and keeps a series' timeline up to date | ✅ `~/.story-video/`, the story folder and the kit only |
 | `script-critic` | Judges a story script as a viewer would: where they leave, clichés, lines nobody says, likeness to earlier or other videos. Never writes a line | ❌ read-only |
 | `video-qc` | Checks the finished story video: measurements, transcript, every scene's frames, facts, and what nobody could check. Never repairs | ❌ read-only |
 

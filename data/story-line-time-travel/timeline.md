@@ -1,4 +1,4 @@
-# Alur 30 episode: "Empat Puluh Baris" (judul sementara)
+# Timeline 30 episode: "Empat Puluh Baris" (judul sementara)
 
 Rencana seri, belum naskah. Sumber: [riset.md](riset.md). Semua tokoh karangan, nama perusahaan plesetan.
 
@@ -152,3 +152,11 @@ Rencana seri, belum naskah. Sumber: [riset.md](riset.md). Semua tokoh karangan, 
 2. Dompet digitalnya bernama Sangu. GoJag, Syopi, TikTuk untuk draf; cek merek sebelum tayang.
 3. Laras tidak lompat dan tidak memaafkan.
 4. Pandemi dan utang tetap ada, tanpa adegan kematian atau saran keuangan.
+
+## 8. Gaya
+
+Aturan dari revisi yang sudah disetujui. Belum ada.
+
+## 9. Sudah terjadi
+
+Yang sudah pasti di episode yang disetujui. Belum ada.

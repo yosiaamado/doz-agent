@@ -31,7 +31,17 @@ Atau bilang ke Claude: "bikin video cerita, kit-nya di `data/story-line-time-tra
 
 \* disalin dari kit awal plugin (3.17.0). Tiap part punya `.md` berisi pilihan dan posisinya.
 
-Ceritanya ada di `alur.md` (rencana 30 episode) dan `riset.md` (sumber). Setelah episode pertama disetujui, muncul juga `episode/`, `kanon.md` (yang sudah pasti di cerita) dan `selera.md` (aturan dari revisi yang kamu setujui).
+## Susunan folder
+
+```
+kit_karakter/ kit_latar/ kit_property/ kit_move/
+timeline.md          rencana 30 episode, gaya yang disetujui, dan yang sudah terjadi di cerita
+riset.md             sumber fakta
+episode/NN-judul/    dibuat saat episodenya mulai ditulis
+  script.md          naskah versi terbaru
+  revise.md          semua revisi kamu, bahan rekomendasi upgrade agent
+  naskah.yaml        naskah yang sama untuk mesin gambar
+```
 
 `pamer/naskah.yaml` memajang part-part itu. Itu bukan episode dan bukan naskah.
 
