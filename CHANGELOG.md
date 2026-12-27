@@ -9,6 +9,15 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.21.0] - 2026-12-27
+
+Source: the user wants the finished mp4 in the episode's own folder.
+
+- `skills/media/story-video/engine/cerita.py`: the finished mp4 is written next to the scene file; `hasil/` keeps only the clips and the mixed sound.
+- `skills/media/story-video/SKILL.md`, `serial.md`: the new place, and committing an mp4 once, after QC.
+- `tests/test_story_video.py`: the path. No agent run, at the user's request.
+- `plugin.json` (3.21.0).
+
 ## [3.20.0] - 2026-12-27
 
 Source: the user's own layout for a story: the kit and `timeline.md` in its root, one folder per episode with `script.md`, always the latest text, and `revise.md`, all their revisions, whose only purpose is recommending upgrades of the agent. The next episode must not need `revise.md`. Replaces the layout of 3.19.0, which no episode had used: `alur.md`, `kanon.md`, `selera.md`, `revisi.md` and `versi/`.

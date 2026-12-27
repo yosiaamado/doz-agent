@@ -15,7 +15,7 @@ environment that `siapkan --pasang` creates.
 
 Options for cek, suara, contoh, render, periksa: --format 16:9|9:16  --adegan id,id  --layanan piper|rekaman|...
   --tanpa-suara (contoh only)  --tanpa-transkrip (periksa only)  --setuju-bayar (only after the user agreed to the amount)
-Everything is written next to the scene file: suara/, contoh/<format>/, hasil/, qc/<format>/.
+Everything is written next to the scene file: the finished mp4, and suara/, contoh/<format>/, hasil/ (clips), qc/<format>/.
 """
 import argparse
 import os
@@ -143,7 +143,7 @@ def _baca(path):
 
 def _mp4(d, folder):
     nama = re.sub(r"[^\w-]+", "_", d["judul"]).strip("_") or "video"
-    return os.path.join(folder, "hasil", f"{nama}_{d['format'].replace(':', 'x')}.mp4")
+    return os.path.join(folder, f"{nama}_{d['format'].replace(':', 'x')}.mp4")
 
 
 def _periksa(a, d, jadwal, bunyi, folder):

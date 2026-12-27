@@ -12,7 +12,7 @@ A video is one data file, `naskah.yaml`; the engine draws it. **`$SV`** below me
 ```
 ~/.story-video/
   riset/            research notes, performa.yaml (how published videos did)
-  video/<slug>/     naskah.yaml, suara/, contoh/, hasil/, qc/, serah.md
+  video/<slug>/     naskah.yaml, script.md, revise.md, the finished mp4, serah.md, suara/, contoh/, hasil/ (clips), qc/
   kit_*/            the kit, unless it lives elsewhere
 ```
 

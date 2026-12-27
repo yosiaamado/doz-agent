@@ -12,7 +12,10 @@ Read this before writing, revising or judging an episode of a series, and in ste
     script.md          the script as the user reads it, always the latest text
     revise.md          every revision the user asked for
     naskah.yaml        the same script as the engine reads it
+    <title>_9x16.mp4   the finished video, one per format
 ```
+
+When the story folder is in git, commit an mp4 once, after QC passed: every version stays in the history, and GitHub refuses files over 100 MB. `suara/`, `contoh/`, `hasil/` and `qc/` are remade by the engine and stay out.
 
 A single video has `script.md` and `revise.md` in its video folder too.
 

@@ -210,6 +210,7 @@ class ArsipTest(unittest.TestCase):
             with open(p, "w", encoding="utf-8") as f:
                 f.write("judul: Uji\nadegan: [{id: a, latar: x, catatan: Malam., naskah: [{dialog: Halo, oleh: dito, emosi: datar}]}]\n")
             self.assertFalse(cerita._script_beda(p))  # no script.md yet
+            self.assertEqual(cerita._mp4({"judul": "Lantai 19", "format": "9:16"}, d), os.path.join(d, "Lantai_19_9x16.mp4"))
             with contextlib.redirect_stdout(io.StringIO()):
                 cerita._simpan(p)
             with open(s, encoding="utf-8") as f:
