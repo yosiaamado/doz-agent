@@ -1,0 +1,38 @@
+from engine.gambar import *
+
+KULIT = "#E3A877"
+
+
+def _hijab(utama, gelap):
+    def rambut(c, belakang):
+        if belakang:
+            el(c, 0, 0, 104, 102, utama)
+            poly(c, [(-96, 30), (96, 30), (112, 168), (0, 196), (-112, 168)], utama)
+            line(c, [(-40, 90), (0, 150), (40, 90)], gelap, 6, .6)
+            return
+        # the scarf first, then her face on top of it: also covers the ears and the beard shadow
+        el(c, 0, -4, 108, 106, utama)
+        poly(c, [(-104, 20), (104, 20), (108, 128), (30, 172), (-60, 160), (-110, 120)], utama)
+        poly(c, [(-70, 74), (96, 60), (106, 126), (30, 170)], gelap, .55)
+        el(c, 0, 6, 80, 82, gelap)
+        el(c, 0, 10, 77, 78, KULIT)
+    return rambut
+
+
+def kancing(c, belakang):
+    if not belakang:
+        for i in range(5):
+            el(c, 0, 118 + i * 44, 6, 6, "#FFF3DB")
+
+
+def blazer(c, belakang):
+    if not belakang:
+        poly(c, [(-34, 0), (34, 0), (20, 380), (-20, 380)], "#FFF3DB")
+
+
+_D = dict(kulit=KULIT, bayang="#C98A5B", w=74, T=300, kaki=100, dewasa=True, gaun=True, bulu_mata=True)
+VARIAN = {
+    "kampus": dict(_D, baju="#F0B94F", baju2="#D69E38", celana="#5A4668", rambut=_hijab("#7D5A9B", "#66477F"), motif=kancing),
+    "kantor": dict(_D, baju="#4A5C8C", baju2="#3C4B75", celana="#2B3450", rambut=_hijab("#E58A7B", "#CB6F61"), motif=blazer),
+}
+SUARA = {"piper": dict(nada=5, tempo=1.04), "gemini": dict(voice="Leda")}

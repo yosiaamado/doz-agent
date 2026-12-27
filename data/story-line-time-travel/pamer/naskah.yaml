@@ -1,0 +1,165 @@
+# Bukan episode: hanya memajang semua part kit supaya gampang dilihat dan dicek.
+judul: Pamer Kit
+format: "16:9"
+suara: {layanan: piper}
+adegan:
+  - id: arga_semua
+    latar: kantor_startup
+    durasi: 2
+    isi:
+      - {karakter: arga, id: tua, varian: tua, posisi: [330, 760], skala: 1.15, ekspresi: ngantuk}
+      - {karakter: arga, id: wisuda, varian: wisuda, posisi: [760, 880], skala: 1.0, ekspresi: senang}
+      - {karakter: arga, id: lulusan, varian: lulusan, posisi: [1190, 760], skala: 1.15, ekspresi: senyum}
+      - {karakter: arga, id: bos, varian: bos, posisi: [1620, 760], skala: 1.15, gerak: mikir}
+  - id: pemeran
+    latar: jalan_kota
+    durasi: 2
+    isi:
+      - {karakter: dito, posisi: [250, 780], skala: 1.1, ekspresi: tawa}
+      - {karakter: sari, posisi: [600, 860], skala: 1.05, ekspresi: senyum}
+      - {karakter: sari, id: sari2, varian: kantor, posisi: [930, 860], skala: 1.05, ekspresi: curiga}
+      - {karakter: pak_wira, posisi: [1290, 780], skala: 1.1}
+      - {karakter: bang_jaka, posisi: [1680, 780], skala: 1.1, ekspresi: senang}
+  - id: belakang
+    latar: {nama: jalan_kota, waktu: sore, tahun: 2025, reklame: "KERJA\nLEBIH KERAS"}
+    durasi: 2
+    isi:
+      - {karakter: arga, posisi: [250, 780], skala: 1.1, hadap: belakang}
+      - {karakter: dito, posisi: [600, 780], skala: 1.1, hadap: belakang}
+      - {karakter: sari, posisi: [950, 860], skala: 1.05, hadap: belakang}
+      - {karakter: pak_wira, posisi: [1300, 780], skala: 1.1, hadap: belakang}
+      - {karakter: bang_jaka, posisi: [1650, 780], skala: 1.1, hadap: belakang}
+  - id: lembur
+    latar: kantor_2025
+    awal: 0.5
+    akhir: 0.5
+    naskah: [{narasi: "Contoh teks narasi di sini.", emosi: datar}]
+    isi:
+      - {karakter: arga, varian: tua, posisi: [960, 880], skala: 1.5, kaki: tidak, ekspresi: ngantuk, gerak: ngetik}
+      - {properti: meja, posisi: [960, 830], lebar: 1100, warna: "#6B7284"}
+      - {properti: laptop, posisi: [960, 834]}
+      - {properti: kopi, jenis: mug, posisi: [640, 834]}
+      - {properti: arloji, posisi: [1330, 790], skala: 0.28, putar: 1.57}
+  - id: jam
+    latar: kantor_2025
+    durasi: 3
+    kamera: {zoom: {0: 1.0, akhir: 1.2}}
+    isi:
+      - {properti: arloji, posisi: [960, 540], skala: 1.7, putaran: {0: 0, akhir: [-6, lurus]}, nyala: {0: 0, akhir: 1}, tahun: {0: "2025", 1.5: "2015"}}
+  - id: lompat
+    latar: lorong_waktu
+    durasi: 3
+    kamera: {zoom: {0: 1.0, akhir: 1.5}}
+    isi:
+      - {properti: portal, posisi: [960, 540], buka: {0: 0, 0.6: [1, memantul]}}
+      - {karakter: arga, varian: tua, posisi: [500, 700], skala: 1.0, ekspresi: kaget, gerak: {nama: tersedot, mulai: 0.6, lama: 2.2}}
+  - id: bangun
+    latar: {nama: kamar_kos}
+    durasi: 2
+    isi:
+      - {karakter: arga, posisi: [960, 800], skala: 1.2, ekspresi: kaget, gerak: cubit_pipi}
+      - {properti: ponsel, posisi: [1440, 680], skala: 1.2}
+      - {properti: ponsel, id: ponsel_baru, tahun: 2025, posisi: [1620, 680], skala: 1.2}
+  - id: kos_malam
+    latar: {nama: kamar_kos, waktu: malam}
+    durasi: 2
+    isi:
+      - {karakter: arga, posisi: [1150, 860], skala: 1.3, kaki: tidak, gerak: mikir}
+      - {properti: gelembung_pikir, posisi: [1620, 250], titik: kiri, isi: [{properti: ponsel, tahun: 2025, layar: peta}]}
+      - {properti: buku_catatan, posisi: [480, 530], jadi: {0: 0, 1.6: [1, lurus]}, coret: 0.25}
+  - id: wisuda
+    latar: aula_wisuda
+    durasi: 2
+    isi:
+      - {karakter: arga, varian: wisuda, posisi: [960, 960], skala: 1.25, kaki: tidak, ekspresi: tawa, gerak: sorak}
+      - {properti: topi_wisuda, posisi: [420, 400], putar: -0.4}
+      - {properti: topi_wisuda, id: topi2, posisi: [1520, 470], putar: 0.5}
+      - {properti: ijazah, posisi: [1560, 780], skala: 0.8}
+      - {properti: konfeti, posisi: [960, 0]}
+  - id: lamaran
+    latar: kamar_kos
+    durasi: 2
+    isi:
+      - {properti: surat, posisi: [560, 540], putar: -0.12}
+      - {properti: surat, id: surat2, posisi: [960, 540], putar: 0.05, capnya: {0.5: 0, 0.8: 1}}
+      - {properti: surat, id: surat3, posisi: [1360, 540], putar: 0.14, judul: KONTRAK, cap: SAH}
+  - id: warkop
+    latar: warkop
+    awal: 0.4
+    akhir: 0.6
+    naskah: [{dialog: "Lu tau dari mana?", oleh: dito, emosi: penasaran}]
+    isi:
+      - {properti: kopi, posisi: [820, 702]}
+      - {properti: kopi, id: kopi2, posisi: [1080, 702]}
+      - {karakter: arga, posisi: [640, 930], skala: 1.35, lirik: [0.8, 0], ekspresi: ragu, gerak: main_ponsel}
+      - {properti: ponsel, nempel: arga.tangan_kiri, skala: 0.7}
+      - {karakter: dito, posisi: [1270, 930], skala: 1.35, hadap: kiri, lirik: [0.8, 0], ekspresi: curiga}
+  - id: ojek
+    latar: {nama: jalan_kota, waktu: malam, reklame: "Ojek dari HP?"}
+    durasi: 2
+    isi:
+      - {properti: bayangan, posisi: [900, 1000], lebar: 270}
+      - {karakter: bang_jaka, varian: biasa, posisi: [420, 790], skala: 1.1, gerak: cerita}
+      - {properti: motor, posisi: {0: [820, 930], akhir: [1000, 930]}, skala: 1.3, jalan: 1}
+  - id: garasi
+    latar: garasi
+    durasi: 2
+    isi:
+      - {properti: papan_tulis, posisi: [1330, 430], teks: "RENCANA\n1. Ojek dari HP\n2. Toko online\n3. Video pendek", jadi: {0: 0, 1.5: [1, lurus]}}
+      - {karakter: arga, posisi: [700, 780], skala: 1.2, ekspresi: senang, gerak: {nama: tunjuk, tinggi: -40}}
+      - {karakter: sari, posisi: [330, 880], skala: 1.1, lirik: [0.8, 0], gerak: angguk}
+  - id: garasi_terbuka
+    latar: {nama: garasi, terbuka: ya}
+    durasi: 2
+    isi:
+      - {karakter: dito, posisi: [960, 880], skala: 1.4, kaki: tidak, gerak: {nama: ngetik, laju: 1.8}}
+      - {properti: meja, posisi: [960, 830]}
+      - {properti: laptop, posisi: [960, 834]}
+      - {properti: uang, posisi: [650, 834], jumlah: {0: 1, akhir: 7}}
+  - id: rapat
+    latar: {nama: ruang_rapat, layar: "10 TAHUN LAGI"}
+    durasi: 2
+    isi:
+      - {karakter: pak_wira, posisi: [560, 900], skala: 1.35, kaki: tidak, lirik: [0.8, 0], ekspresi: curiga}
+      - {karakter: arga, varian: bos, posisi: [1380, 900], skala: 1.35, kaki: tidak, hadap: kiri, lirik: [0.8, 0]}
+      - {properti: meja, posisi: [960, 850], lebar: 1500, warna: "#5A3F33"}
+  - id: tumbuh
+    latar: {nama: kantor_startup, warna: "#3FA6A0"}
+    durasi: 2
+    isi:
+      - {properti: grafik, posisi: [960, 640], judul: Pengguna, jadi: {0: 0, 1.5: 1}}
+      - {karakter: sari, varian: kantor, posisi: [330, 870], skala: 1.1, gerak: tunjuk}
+  - id: peluncuran
+    latar: panggung_peluncuran
+    durasi: 2
+    isi:
+      - {properti: logo, posisi: [960, 280], skala: 1.4, nama: JalanKita, warna2: "#D9432F", warna: "#FFF9EC", lapis: 1}
+      - {karakter: arga, varian: bos, posisi: [560, 640], skala: 0.95, lapis: 1, gerak: sorak, ekspresi: tawa}
+      - {properti: konfeti, posisi: [960, 0]}
+  - id: logo_semua
+    latar: ruang_rapat
+    durasi: 2
+    isi:
+      - {properti: logo, id: l1, bentuk: roda, posisi: [330, 300]}
+      - {properti: logo, id: l2, bentuk: tas, warna: "#3FA6A0", posisi: [750, 300]}
+      - {properti: logo, id: l3, bentuk: pesawat, warna: "#3F7FBF", posisi: [1170, 300]}
+      - {properti: logo, id: l4, bentuk: putar, warna: "#B8405E", posisi: [1590, 300]}
+      - {properti: logo, id: l5, bentuk: chat, warna: "#57A96C", posisi: [330, 690]}
+      - {properti: logo, id: l6, bentuk: otak, warna: "#2B3450", posisi: [750, 690]}
+      - {properti: logo, id: l7, bentuk: dompet, warna: "#7D5A9B", posisi: [1170, 690]}
+      - {properti: logo, id: l8, bentuk: makan, warna: "#D9432F", nama: Lapar, posisi: [1590, 690]}
+  - id: koran
+    latar: garasi
+    durasi: 2
+    isi:
+      - {properti: koran, posisi: [520, 540], isi: [{properti: logo, skala: 0.85}]}
+      - {properti: angka, posisi: [1330, 330], ke: 1000000, jadi: {0: 0, 1.5: 1}, keterangan: pengguna}
+      - {properti: laptop, id: d1, sisi: depan, posisi: [1080, 760], skala: 0.9, layar: kode}
+      - {properti: laptop, id: d2, sisi: depan, posisi: [1560, 760], skala: 0.9, layar: error}
+  - id: rumah
+    latar: gang_kampung
+    durasi: 2
+    isi:
+      - {karakter: ibu, varian: berdiri, posisi: [620, 1000], skala: 1.1, ekspresi: haru, lirik: [0.8, 0]}
+      - {karakter: arga, posisi: [1000, 850], skala: 1.1, hadap: kiri, lirik: [0.8, 0], ekspresi: haru}
+      - {properti: kalender, posisi: [1560, 480], skala: 0.8, dari: 2025, ke: 2015, balik: {0: 0, 1.5: [1, lurus]}, lingkar: {1.5: 0, "+0.3": 1}}

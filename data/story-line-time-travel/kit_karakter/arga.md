@@ -1,0 +1,17 @@
+# arga
+
+The lead: an IT worker from 2025 who wakes up in 2015, just graduated, with ten years of memory.
+
+- **Personality:** clever, impatient, talks himself into things. Knows what will succeed, not how hard it is to build.
+- **Age:** 32 in 2025 (`tua`), 22 in 2015 (the others). The side-swept fringe stays the same, so viewers read one person.
+- **Speaks:** "gue/lu" with friends, "aku" with Ibu, stiff "saya" with investors. Lets slip things that don't exist yet, then covers it up.
+- **Voice:** piper is higher when young, lower for `tua`. For a real cast: one actor, lighter when young, tired in 2025.
+
+| varian | Look | T |
+|---|---|---|
+| `lulusan` (default) | green hoodie with `<>`, jeans | 212 |
+| `wisuda` | black gown and cap | 330 |
+| `bos` | navy blazer: the company has grown | 212 |
+| `tua` | office shirt, lanyard, grey temples, tired eyes | 212 |
+
+The gown is long: place the hip of `wisuda` as usual, its feet end at about the same height.
