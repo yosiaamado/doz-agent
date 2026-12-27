@@ -1,11 +1,11 @@
 ---
 name: story-video
-description: Use when the user wants an animated story video in Indonesian from a topic or idea, "Bagaimana jika kamu..." or "what if" stories, a 2D narrated cartoon with dialogue for YouTube, Shorts or Reels, or wants such a script judged, a scene redone, or a finished one checked ("bikin video cerita", "video animasi"). Don't use for filming a web app (demo-video).
+description: Use when the user wants an animated story video in Indonesian from any topic (fiction, true story, history, comedy, horror, "what if", folk tale), a 2D narrated cartoon with dialogue for YouTube, Shorts or Reels, or wants such a script judged, a scene redone, or a finished one checked ("bikin video cerita", "video animasi"). Don't use for filming a web app (demo-video).
 ---
 
 # Story Video
 
-One topic becomes one Indonesian story video: flat 2D animation, a narrator who talks to "kamu", characters who talk to each other, music, effects, text. Success is a viewer who stays and comments, not a file that renders.
+One topic, of any kind, becomes one Indonesian story video: flat 2D animation, characters who talk to each other, usually a narrator, music, effects, text. The topic decides the kind of story, who tells it, the cast and the mood (`naskah.md` §1); nothing carries over from the last video by default. Success is a viewer who stays and comments, not a file that renders.
 
 A video is one data file, `naskah.yaml`; the engine draws it. **`$SV`** below means this skill's folder; run the engine as `python3 $SV/engine/cerita.py <command>` (`--help` lists them). Work lives outside the plugin, in **`~/.story-video/`** (`$STORY_VIDEO_HOME` overrides it):
 
@@ -56,7 +56,7 @@ Entering halfway is fine: a script the user already has starts at step 4, "ganti
 | Anything that costs money, each time | Which kit parts, and drawing new ones |
 | Installing packages and models | Order and number of scenes |
 | Length and format, if the topic leaves it open (default 60 s, 16:9) | Wording, within the approved script |
-| A real person, a brand, or a sensitive claim in the story | Re-rendering a scene that failed QC |
+| The kind of story, only when the topic allows two that would be very different videos; a real person, a brand, or a sensitive claim in it | Re-rendering a scene that failed QC |
 
 Put everything foreseeable into one question.
 
@@ -78,4 +78,4 @@ Put everything foreseeable into one question.
 | `kit_*/*.md` | all of them, before composing scenes (step 7); `cerita.py kit` lists them, with their folders |
 | `suara.md` | step 6: services, prices, licences |
 | `qc.md` | step 8 |
-| `contoh/satu_hari_di_2008.yaml` | once, to see a finished scene file. Its story is used up, and it needs the user's original kit to render |
+| `contoh/satu_hari_di_2008.yaml` | once, to see a finished scene file. It shows the format, not the kind of story to tell, and it needs the user's original kit to render |

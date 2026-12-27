@@ -1,6 +1,6 @@
 # Scene file format
 
-One video is one YAML (or JSON) file. The engine reads it and renders; a video never needs code of its own. A complete example is `contoh/satu_hari_di_2008.yaml`. Check a file with `cerita.py cek`: it lists every mistake at once.
+One video is one YAML (or JSON) file. The engine reads it and renders; a video never needs code of its own. A complete example is `contoh/satu_hari_di_2008.yaml`; the names in the examples here (raka, doni, ibu) come from one kit, and yours may have others. Check a file with `cerita.py cek`: it lists every mistake at once.
 
 World coordinates are **1920x1080 in both formats**, x to the right, y down, whatever the output is. `ya` and `tidak` are true and false. Quote anything with a colon (`"16:9"`, `"22:47"`).
 

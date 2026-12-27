@@ -9,6 +9,16 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.18.1] - 2026-12-27
+
+Source: the user: the agents must be general, not built around one idea. The text leaned on the first request ("Bagaimana jika kamu...") and on its debt test topic: in the first `story-director` run the ideas used openings close to the examples in `naskah.md`, whose debt lines matched the topic.
+
+- `skills/media/story-video/naskah.md`: a table of kinds of story with what holds viewers in each; narrator as a choice (kamu, dia, aku, none); endings by kind; examples from other topics, marked not for reuse; rules for true stories.
+- `skills/media/story-video/SKILL.md`, `format.md`, `qc.md`, `riset/panduan.md`: any topic; searches fit the kind of story; the three ideas may differ in kind.
+- `agents/story-director.md`, `agents/script-critic.md`: the topic decides the form; scripts are judged by the kind of story they want to be.
+- Checked with one headless `story-director` run each on a horror and a history topic: six ideas in different kinds, narrators and structures, none using "bagaimana jika". No run on the old text for comparison.
+- `README.md`, `plugin.json` (3.18.1), `tests/context_budget.json` (descriptions 15591, agent bodies 116,368).
+
 ## [3.18.0] - 2026-12-27
 
 Source: a user decision: the story-video kit does not belong in this repo, only the skill does, plus a hook that finds the kit. The kit is the user's own artwork and grows with every video, so it now lives outside the plugin and survives plugin updates. Get the 45 starting parts back from history with `git archive 024c5f8:plugins/skills/media/story-video kit_karakter kit_latar kit_property kit_move | tar x -C ~/.story-video`. Agent bodies stay within budget.

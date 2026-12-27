@@ -9,8 +9,10 @@ Read `~/.story-video/riset/performa.yaml` and earlier notes in that folder. What
 ## 2. Measure
 
 ```
-python3 $SV/engine/cerita.py riset "bagaimana jika kamu" "andai kamu" "<the topic in the viewer's words>"
+python3 $SV/engine/cerita.py riset "<the topic in the viewer's words>" "<this kind of story>" "<the two together>"
 ```
+
+Search the way a viewer of this kind of story would: "cerita horor kos", "sejarah kota tua animasi", "kisah nyata nelayan". Not every topic is a "bagaimana jika".
 
 It needs `YOUTUBE_API_KEY` (a free YouTube Data API key). For each video it prints the views, the median views of the channel's latest uploads, and `kali`, the first divided by the second. It saves everything with links and the time it was read.
 
@@ -52,9 +54,9 @@ Data never contains a "probably". Guesses never contain a number without a link.
 
 ## 5. Three ideas
 
-Each idea contains: (1) a working title, (2) the angle: who, what changes, what it is really about, (3) the first sentence, (4) the turn and the ending question, (5) why it may work: the data behind it, and the guess, kept apart, (6) how it differs from the user's earlier videos and from the outliers.
+Each idea contains: (1) a working title, (2) the kind of story, who tells it, and the angle: who, what changes, what it is really about, (3) the first sentence, (4) the turn and the ending question, (5) why it may work: the data behind it, and the guess, kept apart, (6) how it differs from the user's earlier videos and from the outliers.
 
-The three differ in **story**, not in wording: another person at the centre, another emotion, another structure. Recommend one and say why.
+The three differ in **story**, not in wording: another person at the centre, another emotion, another structure. When the topic leaves it open, also another kind of story (`naskah.md` §1). Recommend one and say why.
 
 ## Logging results
 

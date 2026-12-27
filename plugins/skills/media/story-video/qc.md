@@ -40,7 +40,7 @@ Something looks odd in a sheet: look at more moments before you report it, `ceri
 
 ## 3. Picture against words
 
-Read `cerita.py baca` next to the sheets. Does each picture show what the line says, at the moment it is said? Is something visible that the story hasn't reached yet, or that contradicts it: a smartphone in 2008, a sunset at breakfast?
+Read `cerita.py baca` next to the sheets. Does each picture show what the line says, at the moment it is said? Is something visible that the story hasn't reached yet, or that contradicts it: a smartphone in 1998, a sunset at breakfast?
 
 ## 4. Facts
 

@@ -6,13 +6,29 @@ About 14 characters a second, so 60 seconds is roughly 700 characters including 
 
 ## 1. Find the story before the sentences
 
-Write these five down first, in the file's top comment:
+**First the kind of story**, from what the topic asks for:
 
-- **Kamu siapa:** one concrete person in one concrete moment. "Kamu, tanggal 24, saldo tinggal tiga puluh ribu", not "semua orang yang punya utang".
-- **Yang berubah:** the "what if", and the rule it follows.
-- **Yang dikira:** what you would expect to feel or do.
+| Kind | What keeps people watching | Watch out for |
+|---|---|---|
+| "What if" | the rule of the changed world, followed to its end | listing consequences instead of living through one |
+| Daily drama | a small thing two people want and don't say | a lesson at the end |
+| Comedy | someone who is serious about something silly, and it gets worse | characters who laugh at their own jokes |
+| Horror, mystery | what is not shown yet | explaining it; noise instead of dread |
+| True story, history, biography | a choice someone had to make without knowing the outcome | a list of dates; invented quotes; every fact needs a source |
+| Folk tale, fable | a rule that gets broken | retelling the version everybody knows |
+| Explaining something | one person who needs to understand it now | a lecture with pictures |
+
+A brief that names the kind wins. Mixing two is fine; one leads.
+
+**Then who tells it:** a narrator who speaks to the viewer ("kamu"), about someone ("dia"), as the main character ("aku"), or no narrator at all, only dialogue. "Kamu" suits stories the viewer could step into; it is a choice, not the house style.
+
+**Then these five**, in the file's top comment:
+
+- **Siapa:** one concrete person in one concrete moment. "Penjaga palang kereta, malam terakhir sebelum pensiun", not "orang-orang kecil".
+- **Yang berubah:** what happens to them, and the rule it follows.
+- **Yang dikira:** what they, or the viewer, expect.
 - **Yang ternyata:** the turn. It must come from the situation, and it must not be the first thing everyone thinks of.
-- **Yang tersisa:** the one question left at the end.
+- **Yang tersisa:** the one question or image left at the end.
 
 If the turn can be guessed from the title, look for another one.
 
@@ -24,9 +40,13 @@ Run `cerita.py mirip` against the earlier videos. Different shapes: straight thr
 
 The first sentence already contains the strange thing, or something wrong that has to be explained. No greeting, no channel name, no "pernah nggak sih kamu membayangkan", no explaining what the video will do.
 
-- Weak: "Halo semuanya, kali ini kita akan membahas utang."
-- Weak: "Pernahkah kamu membayangkan hidup tanpa utang?"
-- Works: "Jam enam pagi, HP kamu bunyi. Bukan penagih."
+- Weak: "Halo semuanya, kali ini kita akan membahas ..."
+- Weak: "Pernahkah kamu membayangkan ...?"
+- Works, "what if": "Pagi ini semua cermin di rumahmu telat dua detik."
+- Works, true story: "Dia punya waktu sebelas menit, dan kuncinya salah."
+- Works, comedy: "Pak RT menang lomba tujuh belasan. Lawannya ayam."
+
+These show the size of a first sentence. Don't reuse them.
 
 Every following 10 to 15 seconds opens a new small question before closing the last one.
 
@@ -35,18 +55,18 @@ Every following 10 to 15 seconds opens a new small question before closing the l
 - Read it aloud. If you need a breath in the middle, it is two sentences. Most lines have 3 to 9 words.
 - "nggak", "udah", "kayak", "banget", "lah", "kok", "sih" where a person would use them. Not in every line.
 - `jeda` after what has to land: 0.6 to 1.2 seconds.
-- One idea per line. Show it or say it, not both: when the picture shows Ibu crying, the narrator does not say so.
+- One idea per line. Show it or say it, not both: when the picture shows someone crying, the narrator does not say so.
 - Numbers and brand names as they are spoken: `ucap: tiga puluh ribu`.
 
 | Written language | Spoken |
 |---|---|
-| Kamu merasa sangat bahagia karena utangmu telah lunas. | Kamu buka aplikasinya. Nol. Kamu tutup. Buka lagi. Masih nol. |
+| Dia merasa sangat gugup menjelang wawancara tersebut. | Dia ngecek kancing bajunya. Lagi. Yang ketiga kalinya. |
 | Namun, tidak lama kemudian, sebuah masalah muncul. | Terus, ada yang ngetuk pintu. |
-| Ibumu memberikan nasihat yang bijak. | "Udah makan, Nak?" |
+| Ibunya memberikan nasihat yang bijak. | "Udah makan, Nak?" |
 
 ## 5. Dialogue
 
-At least a third of the lines belong to characters, voiced, not only bubbles. Two people in a scene want different things. They answer past each other, interrupt, change the subject. Nobody explains the story to someone who already knows it. Each character sounds like their `.md`: cover the names and it is still clear who speaks.
+At least a third of the lines belong to characters, voiced, not only bubbles. A true story with one person in it may have less, never invented quotes instead. Two people in a scene want different things. They answer past each other, interrupt, change the subject. Nobody explains the story to someone who already knows it. Each character sounds like their `.md`: cover the names and it is still clear who speaks.
 
 The story carries the point. No character states the lesson, and neither does the narrator.
 
@@ -56,19 +76,22 @@ One `emosi` per line, chosen for how it is said, not for what it is about: sad n
 
 ## 7. The ending
 
-End on one question that a viewer can answer about their own life in one sentence, and that has no right answer. Not "gimana menurut kalian?", not "tulis di kolom komentar ya".
+The last line gives people something to say in the comments. Which kind depends on the story:
 
-- "Kalau besok lunas, siapa yang pertama kamu telepon?"
+- a question about their own life, answerable in one sentence, with no right answer (drama, "what if");
+- something left open that people will argue about (mystery, horror);
+- a choice they would have made differently (true story, history);
+- a last turn worth quoting (comedy).
 
-Stop there. No summary after the question.
+Not "gimana menurut kalian?", not "tulis di kolom komentar ya". Stop there, with no summary after it.
 
 ## 8. Worn out
 
-Waking up and it was all a dream · "tanpa kamu sadari" · "dan di situlah kamu sadar bahwa..." · "uang bukan segalanya" · the wise old man with the answer · a rich man who is secretly unhappy · rain when someone is sad · a list of facts dressed up as a story · "ternyata selama ini..." as the only turn. Use one only to break it.
+Waking up and it was all a dream · "tanpa kamu sadari" · "dan di situlah kamu sadar bahwa..." · "uang bukan segalanya" · the wise old man with the answer · a rich man who is secretly unhappy · rain when someone is sad · a list of facts dressed up as a story · a ghost that turns out to be the dead friend · "ternyata selama ini..." as the only turn. Use one only to break it.
 
 ## 9. Facts and people
 
-Every checkable claim (year, price, law, statistic) has a source in a `catatan`, or is not in the script. No real person says or does something they did not. Debt, death, illness and religion: no advice stated as fact, no mocking the person it happened to.
+Every checkable claim (year, price, law, statistic) has a source in a `catatan`, or is not in the script. No real person says or does something they did not. In a true story, say in a `catatan` which scenes are reconstructed; the description says so too. Debt, death, illness and religion: no advice stated as fact, no mocking the person it happened to.
 
 ## 10. Before handing it over
 
