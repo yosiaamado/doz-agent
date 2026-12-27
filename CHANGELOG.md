@@ -9,6 +9,18 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.16.0] - 2026-12-27
+
+Source: a user request for 2D animated Indonesian story videos ("Bagaimana jika kamu..."), built from their 66-second sample (`lib.py`, `scenes.py`, `audio.py`, `render.py`). First of three stages: the kit, the engine and the scene format. There is no `SKILL.md` and no agent yet, so nothing new loads into a session. Proof: the sample is now one YAML file, `contoh/satu_hari_di_2008.yaml`; with the sample's own timing its scenes match the original frames side by side, except the calendar, whose weekdays are now calculated (1 July 2026 is a Wednesday; the sample drew a Tuesday). ElevenLabs and Gemini are written from their official docs and tested against recorded response shapes only: no key was available and no paid call was made. Windows support (font loading, pycairo) is untested.
+
+- `skills/media/story-video/engine/` (new): drawing, camera, character rig, cues tied to the voice, scene-file checks, voices with a per-line cache, synthesised music and effects, mixing to -14 LUFS, per-scene cached rendering in 16:9 and 9:16. `cerita.py` is the command line.
+- `skills/media/story-video/engine/layanan/` (new): piper, elevenlabs, gemini and the user's own recordings behind one interface. Paid services refuse to run without `--setuju-bayar`; keys come from environment variables only.
+- `skills/media/story-video/kit_karakter/`, `kit_latar/`, `kit_property/`, `kit_move/` (new): 4 characters, 7 backgrounds, 25 properties, 9 moves, each a `.py` and a `.md`.
+- `skills/media/story-video/format.md`, `suara.md` (new): the scene file; voice services with Indonesian support, limits, prices and licences, dated and sourced. The Piper voice was trained on non-commercial recordings.
+- `skills/media/story-video/engine/font/` (new): Poppins, SIL Open Font License included.
+- `tests/test_story_video.py` (new): kit parts have both files, cues, scene checks, the sample in both formats, the paid-service guard. Drawing tests skip when the packages are absent.
+- `README.md`, `plugin.json` (3.16.0).
+
 ## [3.15.0] - 2026-12-01
 
 Source: a user request to upgrade the agents from affaan-m/ecc ("Everything Claude Code", MIT, commit `4adeee6`, read 2026-12-01). ECC ships 72 agents; most restate rules doz-agent already has in sharper form (OWASP table, test-design techniques, N+1, `.Result`/`.Wait()`, FK indexes, short transactions). Kept only what doz-agent lacked: the false-positive list and proof bar from ECC's `code-reviewer` (ECC calls manufactured findings the main failure of LLM reviewers), the not-a-finding list and secret rotation from `security-reviewer`, `silent-failure-hunter`'s hiding fallbacks, `build-error-resolver`'s minimal-diff mode as one rule per engineer, `e2e-runner`'s repeat runs, and two C# traps from `csharp-reviewer`. Not taken: new agents (each adds resident description context; language reviewers duplicate `backend-patterns`/`frontend-patterns`), the "Prompt Defense Baseline" block on every agent, "MUST BE USED / PROACTIVELY" descriptions, an 80% coverage target. Ideas restated in original wording. No before/after run: additive rules, no tuned sentence reworded. Agent bodies grow by 2,529 characters; budget raised to 105,375.

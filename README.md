@@ -120,7 +120,7 @@ doz-agent/
         ├── business/            # company-roles (role playbooks)
         ├── product/             # product-ownership, business-thinking
         ├── design/              # fe-base, fe-native-feel, fe-dashboard, fe-scroll
-        ├── media/               # demo-video
+        ├── media/               # demo-video; story-video (kit and engine, no skill or agents yet)
         ├── markets/             # trading-analysis
         ├── thinking/            # analytical-thinking
         └── consultant/          # rab-kontraktor-advisor, finance-accounting (domain skills per product/client)

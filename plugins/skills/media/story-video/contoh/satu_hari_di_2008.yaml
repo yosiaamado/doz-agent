@@ -1,0 +1,451 @@
+# The reference video, as data. Read this together with format.md.
+judul: Satu Hari di 2008
+format: "16:9"
+suara: {layanan: piper}
+musik: {gaya: hangat}
+
+adegan:
+  - id: malam
+    latar: {nama: kamar, waktu: malam}
+    awal: 1.0
+    akhir: 1.3
+    musik: pembuka
+    transisi: {keluar: kelopak}
+    kamera:
+      zoom: {0: 1.0, akhir: 1.16}
+      x: {0: 960, akhir: 800}
+      y: {0: 540, akhir: 600}
+    naskah:
+      - narasi: Malam ini kamu tidur seperti biasa.
+        emosi: tenang
+        jeda: 0.3
+      - narasi: Alarm sudah dipasang. Besok, kerja lagi.
+        emosi: datar
+    isi:
+      - {properti: bantal, waktu: malam, posisi: [440, 655]}
+      - karakter: raka
+        varian: dewasa
+        posisi: [885, 712]
+        putar: -1.42
+        kaki: tidak
+        lirik: [0.3, 0.2]
+        tangan: [[-60, 150], [60, 150]]
+        ekspresi: {0: ngantuk, b2: tidur}
+      - {properti: selimut, waktu: malam, kiri: 700, atas: 610}
+      - {properti: jam_meja, posisi: [270, 672], jam: "22:47"}
+      - properti: ponsel_di_ranjang
+        posisi: [765, 470]
+        nyala: {b2-0.18: 1, "+0.2": 0}
+        turun: {b2+0.12: 0, "+0.5": 1}
+      - {properti: zzz, posisi: [600, 570], muncul: b2+0.82}
+    efek_suara:
+      - {nama: jangkrik, mulai: 0, sampai: akhir, keras: 0.012}
+    tegak:
+      kamera: {x: {0: 620, akhir: 600}}
+
+  - id: bangun
+    latar: {nama: kamar, waktu: siang}
+    awal: 1.0
+    akhir: 1.7
+    transisi: {masuk: kelopak}
+    kamera:
+      zoom: {0: 1.16, b2@45%: 1.05}
+      x: {0: 800, b2@45%: 880}
+      y: {0: 600, b2@45%: 570}
+    naskah:
+      - narasi: Tapi yang membangunkan kamu, bukan alarm.
+        emosi: penasaran
+        jeda: 0.3
+      - narasi: Suara ayam. Dan bau nasi goreng.
+        emosi: hangat
+      - dialog: Kok... kecil?!
+        oleh: raka
+        emosi: kaget
+        suara: tidak
+        mulut: diam
+        mulai: b2.akhir+0.15
+        sampai: akhir
+        balon: [1130, 330]
+        ekor: [960, 430]
+        ukuran: 58
+    isi:
+      - properti: ayam_jago
+        posisi: [1395, 438]
+        klip: [1080, 130, 560, 390]
+        kokok: {0.25: 1, 2.0: 0, b2: 1, b2@68%: 0}
+      - {properti: bantal, posisi: [440, 655]}
+      - karakter: raka
+        varian: anak
+        skala: 1.12
+        kaki: tidak
+        posisi: {b2@50%: [800, 722], b2@68%: [830, 722]}
+        putar: {b2@50%: -1.42, "+0.6": [0, memantul]}
+        ekspresi: {0: tidur, 1.9: netral, b2@58%: kaget}
+        lirik: {1.9: [0, 0], 2.7: [0.8, 0], b2-0.3: [-0.8, 0], b2@50%: [0, 0], b2@85%: [0, 0], b2@88%: [-0.1, 0.7]}
+        tangan: {b2@80%: [[-60, 140], [60, 140]], b2@92%: [[-52, 62], [62, 62]]}
+        gerak: {nama: gemetar, mulai: b2@88%}
+      - properti: selimut
+        kiri: {b2@50%: 690, b2@68%: 740}
+        atas: {b2@50%: 625, b2@68%: 672}
+      - {properti: aroma, posisi: [820, 560], muncul: b2+0.75}
+      - {properti: sinar_jendela}
+    efek_suara:
+      - {nama: jago, mulai: 0.25, keras: 0.11}
+      - {nama: jago, mulai: b2+0.1, keras: 0.07}
+      - {nama: pop, mulai: b2.akhir+0.15}
+    tegak:
+      kamera: {x: 770}
+
+  - id: kalender
+    latar: dinding_hijau
+    awal: 0.3
+    akhir: 1.0
+    kamera:
+      zoom: {0: 1.0, b2: 1.10, "+0.35": [1.15, memantul]}
+    naskah:
+      - narasi: Kamu lihat kalender di dinding.
+        emosi: penasaran
+        jeda: 1.2
+      - narasi: Juli, 2008.
+        ucap: Juli, dua ribu delapan.
+        emosi: kaget
+    isi:
+      - properti: kalender
+        posisi: [960, 535]
+        bulan: 7
+        dari: 2026
+        ke: 2008
+        balik: {b1.akhir-0.15: 0, "+1.4": [1, lurus]}
+        lingkar: {b2+0.2: 0, "+0.5": 1}
+    efek_suara:
+      - {nama: whoosh, mulai: -0.22}
+      - {nama: lembar_kalender, mulai: b1.akhir-0.1}
+
+  - id: cermin
+    latar: kamar_mandi
+    awal: 0.3
+    akhir: 0.7
+    kamera:
+      zoom: {0: 1.0, 5.4: 1.10, b2+0.63: 1.02}
+      y: {0: 540, 5.4: 500}
+    naskah:
+      - narasi: Badanmu umur sembilan tahun. Tapi isi kepalamu, masih orang dewasa.
+        emosi: bingung
+        jeda: 0.3
+      - narasi: Kamu tahu harga emas bakal naik. Kamu tahu semua orang bakal punya ponsel pintar.
+        emosi: semangat
+    isi:
+      - karakter: raka
+        skala: 1.95
+        kaki: tidak
+        klip: [612, 102, 696, 756, 34]
+        posisi: {0.1: [960, 1150], 0.6: [960, 850, memantul]}
+        tangan: [[-85, 190], [85, 190]]
+        ekspresi: {0: kaget, b1@64%: curiga, b2+0.23: senyum}
+        lirik: {b2+0.43: [0, 0], "+0.1": [-0.9, -0.6], b2@68%: [-0.9, -0.6], b2@70%: [0.9, -0.6]}
+        gerak:
+          - {nama: cubit_pipi, mulai: b1@25%, sampai: b1@66%}
+          - goyang_kepala
+      - {properti: kilau_cermin, klip: [612, 102, 696, 756, 34]}
+      - properti: gelembung_pikir
+        id: pikir_emas
+        posisi: [330, 330]
+        titik: kanan
+        muncul: b2+0.63
+        cara_muncul: pop
+        gerak: melayang
+        isi:
+          - {properti: emas, posisi: [0, 34]}
+          - {properti: panah_naik, posisi: [0, -36], jadi: {b2+1.18: 0, "+0.65": [1, lurus]}}
+      - properti: gelembung_pikir
+        id: pikir_ponsel
+        posisi: [1590, 330]
+        titik: kiri
+        muncul: b2@72%
+        cara_muncul: pop
+        gerak: {nama: melayang, y: -8}
+        isi:
+          - {properti: ponsel, putar: 0.06}
+    efek_suara:
+      - {nama: whoosh, mulai: -0.22}
+      - {nama: pop, mulai: b2@12%, nada: 500}
+      - {nama: pop, mulai: b2@72%, nada: 500}
+    tegak:
+      isi:
+        pikir_emas: {posisi: [745, -75], skala: 0.7, titik: tanpa}
+        pikir_ponsel: {posisi: [1175, -75], skala: 0.7, titik: tanpa}
+
+  - id: teman
+    latar: gang_kampung
+    awal: 0.3
+    akhir: 1.9
+    kamera:
+      zoom: {b1.akhir: 1.04, "+0.5": 1.16}
+      x: {b1.akhir: 960, "+0.5": 1080}
+      y: {b1.akhir: 560, "+0.5": 520}
+    naskah:
+      - narasi: Kamu cerita ke teman, nanti pesan makan tinggal pencet layar.
+        emosi: bercanda
+        jeda: 0.3
+      - narasi: Dia ketawa.
+        emosi: datar
+      - dialog: Pesan makan dari HP!
+        oleh: raka
+        emosi: semangat
+        suara: tidak
+        mulai: b1@45%
+        sampai: b2-0.18
+        balon: [740, 190]
+        ekor: [700, 330]
+        ukuran: 50
+      - dialog: Ngaco lu!
+        oleh: doni
+        emosi: bercanda
+        suara: tidak
+        mulut: diam
+        mulai: b2.akhir+0.1
+        sampai: akhir
+        balon: [1160, 215]
+        ekor: [1250, 330]
+        ukuran: 64
+    isi:
+      - properti: layang_layang
+        lapis: 1
+        posisi: [820, 200]
+        gerak: {nama: melayang, x: 60, laju_x: 0.8, y: 24, laju_y: 1.3}
+      - {properti: jemuran}
+      - {properti: bayangan, id: bayangan_raka, posisi: [610, 1040]}
+      - {properti: bayangan, id: bayangan_doni, posisi: [1310, 1040]}
+      - karakter: raka
+        posisi: [610, 905]
+        skala: 1.62
+        lirik: [0.8, 0]
+        ekspresi: {0: ragu, 0.3: senang, b1.akhir-0.1: ragu}
+        tangan: [[-80, 128], [80, 128]]
+        gerak: {nama: cerita, mulai: 0.15, sampai: b1.akhir-0.1}
+      - karakter: doni
+        posisi: [1310, 890]
+        skala: 1.62
+        hadap: kiri
+        lirik: [0.8, 0]
+        ekspresi: {0: netral, b2-0.18: tawa}
+        alis: {b1@53%: 0, b1@54%: 0.4, b2-0.19: 0.4, b2-0.18: 0}
+        miring: {b1@48%: 0, "+0.4": 0.07}
+        tangan: [[-80, 140], [80, 140]]
+        gerak: {nama: ketawa, mulai: b2-0.18}
+    efek_suara:
+      - {nama: whoosh, mulai: -0.22}
+      - {nama: pop, mulai: b1@45%}
+      - {nama: pop, mulai: b2.akhir+0.1, nada: 560, keras: 0.4}
+    tegak:
+      kamera: {zoom: {b1.akhir: 1.04, "+0.5": 1.1}, x: 960}
+      isi:
+        raka: {posisi: [715, 925], skala: 1.4}
+        doni: {posisi: [1215, 910], skala: 1.4}
+        bayangan_raka: {posisi: [715, 1108]}
+        bayangan_doni: {posisi: [1215, 1108]}
+      naskah:
+        b3: {balon: null, ekor: null}
+        b4: {balon: null, ekor: null}
+
+  - id: dapur
+    latar: dapur
+    awal: 0.4
+    akhir: 1.393
+    musik: pelan
+    kamera:
+      zoom: {b2@43%: 1.0, b2.akhir+0.84: 1.22}
+      x: {b2@43%: 960, b2.akhir+0.84: 1010}
+      y: {b2@43%: 540, b2.akhir+0.84: 470}
+    naskah:
+      - narasi: Lalu kamu ke dapur. Ibu masih muda.
+        emosi: hangat
+        jeda: 0.4
+      - narasi: Dia menoleh, dan menanyakan hal yang sudah lama tidak kamu dengar.
+        emosi: haru
+      - dialog: Udah makan, Nak?
+        oleh: ibu
+        emosi: hangat
+        suara: tidak
+        lama: 1.0
+        mulai: b2.akhir+0.25
+        sampai: akhir
+        balon: [560, 235]
+        ekor: [880, 370]
+    isi:
+      - {properti: wajan, posisi: [1365, 640]}
+      - karakter: ibu
+        varian: berdiri
+        posisi: [1010, 1095]
+        skala: 1.5
+        kaki: tidak
+        hadap: {0: belakang, b2+0.73: depan}
+        ekspresi: {0: senyum, b2.akhir+0.15: senang}
+        lirik: [-0.75, 0.35]
+        miring: {b2+1.38: 0, "+0.5": -0.09}
+        tangan: [[-96, 190], [130, 95]]
+        gerak: {nama: aduk, sampai: b2+0.98, halus: 0.4}
+      - {properti: sodet, nempel: ibu.tangan_kanan, hilang: b2+0.98}
+      - karakter: raka
+        posisi: {0.2: [120, 1010], 1.0: [470, 1010]}
+        skala: 1.75
+        hadap: belakang
+        miring: 0.05
+        gerak: {nama: langkah, sampai: 1.0}
+      - {properti: cahaya, posisi: [465, 250], jari: 800, warna: "#FFE9A8", kuat: 0.28}
+    efek_suara:
+      - {nama: whoosh, mulai: -0.22}
+      - {nama: masak, mulai: 0, sampai: akhir, keras: 0.035}
+      - {nama: pop, mulai: b2.akhir+0.25, nada: 380}
+    tegak:
+      kamera: {zoom: {b2@43%: 1.0, b2.akhir+0.84: 1.1}, x: 940}
+      isi:
+        ibu: {kaki: ya, posisi: [1060, 1095]}
+        raka: {posisi: {0.2: [300, 1050], 1.0: [650, 1050]}, skala: 1.4}
+      naskah:
+        b3: {balon: null, ekor: null}
+
+  - id: reaksi
+    latar: dapur
+    durasi: 1.2
+    musik: pelan
+    kamera: {zoom: {0: 1.25, akhir: 1.31}, x: 760, y: 470}
+    isi:
+      - karakter: raka
+        posisi: [760, 982]
+        skala: {0: 2.64, akhir: 2.61}
+        kaki: tidak
+        ekspresi: haru
+        lirik: [0.35, -0.45]
+        air_mata: {0.45: 0, 1.35: [1, lurus]}
+        gerak: {nama: gemetar, kuat: 1.2}
+    efek_suara:
+      - {nama: masak, mulai: 0, sampai: akhir, keras: 0.01}
+
+  - id: meja_makan
+    latar: ruang_makan
+    awal: 0.5
+    akhir: 1.2
+    kamera:
+      zoom: {0: 1.20, akhir: 1.03}
+      y: {0: 500, akhir: 540}
+    naskah:
+      - narasi: Dan tiba-tiba, semua rencana jadi kaya itu,
+        emosi: tenang
+        jeda: 0.25
+      - narasi: tidak terasa penting lagi.
+        emosi: haru
+    isi:
+      - {properti: cahaya, posisi: [960, 320], jari: 900, warna: "#FFD98A", kuat: 0.35}
+      - karakter: ibu
+        varian: duduk
+        posisi: [1230, 900]
+        skala: 1.42
+        kaki: tidak
+        ekspresi: {0: senyum, b2: senang}
+        lirik: [-0.8, 0.25]
+        miring: -0.10
+        tangan: [[-110, 196], [60, 212]]
+      - karakter: raka
+        posisi: [700, 880]
+        skala: 1.62
+        kaki: tidak
+        ekspresi: {0: senyum, b2+0.15: senang}
+        lirik: [0.5, 0.4]
+        gerak: makan
+      - {properti: sendok, nempel: raka.tangan_kanan}
+      - {properti: meja_makan}
+      - {properti: nasi_goreng, id: piring_raka, posisi: [720, 868], habis: {0: 0, akhir: 1}}
+      - {properti: nasi_goreng, id: piring_ibu, posisi: [1200, 868], habis: 0.2}
+      - {properti: toples_kerupuk, posisi: [965, 700]}
+      - properti: gelembung_pikir
+        id: pikir_emas
+        posisi: [345, 575]
+        jari: 165
+        skala: {1.0: 0.92, b2+0.2: 0.69}
+        muncul: 0.25
+        cara_muncul: pop
+        hilang: b2+0.2
+        cara_hilang: meletus
+        gerak: {nama: melayang, y: 10}
+        isi: [{properti: emas}]
+      - properti: gelembung_pikir
+        id: pikir_ponsel
+        posisi: [420, 235]
+        jari: 165
+        skala: {1.0: 0.92, b2+0.55: 0.69}
+        muncul: 0.45
+        cara_muncul: pop
+        hilang: b2+0.55
+        cara_hilang: meletus
+        gerak: {nama: melayang, y: 10}
+        isi: [{properti: ponsel}]
+    efek_suara:
+      - {nama: whoosh, mulai: -0.22}
+      - {nama: pop, mulai: b2+0.2, nada: 300, keras: 0.25}
+      - {nama: pop, mulai: b2+0.55, nada: 300, keras: 0.25}
+    tegak:
+      kamera: {zoom: {0: 1.08, akhir: 1.0}}
+      isi:
+        raka: {posisi: [745, 880], skala: 1.4}
+        ibu: {posisi: [1185, 900], skala: 1.25}
+        piring_raka: {posisi: [755, 868]}
+        piring_ibu: {posisi: [1180, 868]}
+        pikir_emas: {posisi: [730, 190], skala: {1.0: 0.7, b2+0.2: 0.55}}
+        pikir_ponsel: {posisi: [960, -10], skala: {1.0: 0.7, b2+0.55: 0.55}}
+
+  - id: penutup
+    latar: bukit_senja
+    awal: 0.6
+    akhir: 2.4
+    subtitle: tidak
+    transisi: {keluar: gelap}
+    kamera:
+      zoom: {0: 1.12, akhir: 1.02}
+    naskah:
+      - narasi: Kalau kamu bisa balik satu hari saja,
+        emosi: hangat
+        jeda: 0.25
+      - narasi: kamu mau ketemu siapa?
+        emosi: penasaran
+    isi:
+      - properti: layang_layang
+        posisi: [1640, 230]
+        skala: 1.5
+        benang: [560, 700]
+        gerak: {nama: melayang, x: 45, laju_x: 0.9, y: 22, laju_y: 1.4}
+      - karakter: ibu
+        varian: duduk
+        posisi: [350, 842]
+        skala: 0.66
+        hadap: belakang
+        miring: 0.08
+        tangan: [[-90, 220], [150, 110]]
+      - karakter: raka
+        posisi: [500, 806]
+        skala: 0.72
+        hadap: belakang
+        miring: 0.08
+        tangan: [[-70, 130], [84, -6]]
+      - properti: tulisan
+        id: tulisan_1
+        teks: Kalau bisa balik satu hari,
+        posisi: [900, 330]
+        muncul: 0.5
+        cara_muncul: naik
+      - properti: tulisan
+        id: tulisan_2
+        teks: kamu mau ketemu siapa?
+        posisi: [900, 440]
+        ukuran: 96
+        warna: "#FFE08A"
+        tebal: 18
+        muncul: b2-0.04
+        cara_muncul: pop
+    tegak:
+      isi:
+        ibu: {posisi: [640, 838]}
+        raka: {posisi: [790, 802]}
+        layang_layang: {posisi: [1190, 60], benang: [850, 696]}
+        tulisan_1: {posisi: [960, 330], ukuran: 48}
+        tulisan_2: {posisi: [960, 415], ukuran: 58}

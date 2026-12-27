@@ -1,0 +1,8 @@
+numpy>=2.0
+scipy>=1.14
+opencv-python-headless>=4.10
+soundfile>=0.13
+PyYAML>=6.0
+pycairo>=1.27; sys_platform == "win32"
+cairocffi>=1.7; sys_platform != "win32"
+piper-tts>=1.3,<2
