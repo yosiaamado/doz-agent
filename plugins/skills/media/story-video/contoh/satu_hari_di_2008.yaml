@@ -95,6 +95,7 @@ adegan:
       - {nama: pop, mulai: b2.akhir+0.15}
     tegak:
       kamera: {x: 770}
+      naskah: {b3: {balon: null, ekor: null}}
 
   - id: kalender
     latar: dinding_hijau
