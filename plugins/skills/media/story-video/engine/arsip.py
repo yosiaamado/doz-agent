@@ -11,9 +11,11 @@ PANJANG = 5  # words in a row that count as the same phrase
 
 
 def _lama(kini):
-    for p in sorted(glob.glob(os.path.join(RUMAH, "video", "*", "*.y*ml")) + glob.glob(os.path.join(RUMAH, "video", "*", "*.json"))
-                    + glob.glob(os.path.join(SKILL, "contoh", "*.yaml"))):
-        if os.path.dirname(os.path.abspath(p)) != os.path.dirname(os.path.abspath(kini)):
+    sini = os.path.dirname(os.path.abspath(kini))
+    folder = {os.path.join(RUMAH, "video"), os.path.dirname(sini)}  # a series keeps its episodes side by side
+    calon = {p for f in folder for pola in ("*.y*ml", "*.json") for p in glob.glob(os.path.join(glob.escape(f), "*", pola))}
+    for p in sorted(calon) + sorted(glob.glob(os.path.join(SKILL, "contoh", "*.yaml"))):
+        if os.path.dirname(os.path.abspath(p)) != sini:
             try:
                 yield p, naskah.baca(p)
             except (naskah.NaskahSalah, ValueError, KeyError, TypeError, AttributeError):

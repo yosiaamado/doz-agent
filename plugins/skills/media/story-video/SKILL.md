@@ -18,6 +18,8 @@ A video is one data file, `naskah.yaml`; the engine draws it. **`$SV`** below me
 
 **The kit** (`kit_karakter`, `kit_latar`, `kit_property`, `kit_move`: one `.py` and one `.md` per part) is the user's and is not in this plugin. A session-start hook looks for it and prints `story-video kit: <folder>`: in `$STORY_VIDEO_KIT`, a `story-video-kit` folder in or next to the project, then `~/.story-video`. `cerita.py kit` lists what was found and where new parts are saved. If the hook named a folder that the engine doesn't see, put `STORY_VIDEO_KIT=<folder>` before the command.
 
+A story in episodes has a **series folder** of its own, with `alur.md`, `kanon.md` and the episodes in it: `serial.md`. Look for an `alur.md` in the project before starting an episode.
+
 In a cloud session `~/.story-video` disappears with the session. A kit in its own repository, cloned next to the project, survives it. Send finished files to the user, and offer to commit what they want to keep.
 
 ## Who does what
@@ -30,17 +32,20 @@ In a cloud session `~/.story-video` disappears with the session. A kit in its ow
 
 You, the main thread, dispatch them, carry reports between them, and ask the user. The agents cannot talk to the user or to each other.
 
-**A brief contains:** (1) the step below by name, (2) the full paths of this skill's folder and the video folder, (3) topic, length and format, (4) the user's own words that matter, copied, (5) the report it must answer, as a file path or pasted, (6) the kit folder, (7) what the user has agreed to: installs, voice service, amount of money.
+**A brief contains:** (1) the step below by name, (2) the full paths of this skill's folder and the video folder, (3) topic, length and format, (4) the user's own words that matter, copied, (5) the report it must answer, as a file path or pasted, (6) the kit folder, (7) what the user has agreed to: installs, voice service, amount of money, (8) the series folder and the episode number, if it is a series.
 
 ## Workflow
 
 Steps 2 and 5 are full stops. Do not go past them on your own, however good the draft is. "Pilihin aja" from the user counts as an answer to step 2; it does not cover step 5.
 
+For an episode whose row in an approved `alur.md` says what happens, steps 1 and 2 are done: start at step 3.
+
 1. **Riset** · `story-director`. First run `cerita.py siapkan`. If something is missing, ask the user once, with the sizes it prints, then `siapkan --pasang`. If `cerita.py kit` finds nothing, ask in the same question where the kit is; without one, every character and place has to be drawn from nothing (`format.md` §8). The research method is in `riset/panduan.md`.
 2. **3 ide** · same call as step 1. Show all three with their reasons and evidence, and which one the director recommends. **STOP: the user picks.**
 3. **Naskah** · `story-director` writes `naskah.yaml` following `naskah.md`.
-4. **Kritik** · `script-critic`, a fresh call, with only the video folder and the topic. Leave out the director's reasoning: the critic must meet the script as a viewer does.
-5. **Revisi** · `story-director` answers the findings, then a fresh `script-critic` looks again. **At most 2 rounds**; stop earlier on `Decision: Approve`. Then show the user the full text (`cerita.py baca`), the critic's open findings, the estimated length and the voice service. **STOP: the user approves.** Changes they ask for are not a round; make them and show the script again.
+4. **Kritik** · `script-critic`, a fresh call, with only the video folder and the topic, plus the series folder for an episode. Leave out the director's reasoning: the critic must meet the script as a viewer does.
+5. **Revisi** · `story-director` answers the findings, then a fresh `script-critic` looks again. **At most 2 rounds**; stop earlier on `Decision: Approve`. Then show the user the full text (`cerita.py baca`), the critic's open findings, the estimated length and the voice service. **STOP: the user approves.** Changes they ask for are not a round: copy their words into `revisi.md`, have them made, and show the script again.
+   **5b. Pelajaran** · right after that yes, `story-director`, following `serial.md` §3 to §5: rules proposed from the user's revisions, and for a series the canon and the plan. Show the proposals and the plan changes; save the rules the user accepts in `selera.md`. Production need not wait for the answer.
 6. **Suara** · `story-director`. Voices come first because their length sets the scenes. A paid service needs a yes for this amount: `suara.md`.
 7. **Gambar** · same call. Stills for every scene, looked at and fixed, then the full render. A second format is rendered here too, if the user wants it.
 8. **QC** · `video-qc`, a fresh call, with the video folder and the formats. On `Recommendation: Fix scenes`, send the findings to `story-director`, which re-renders only those scenes, then run `video-qc` again on the new file. After 2 failed rounds, stop and show the user what is left.
@@ -74,6 +79,7 @@ Put everything foreseeable into one question.
 |---|---|
 | `riset/panduan.md` | step 1, and when logging results |
 | `naskah.md` | steps 3 to 5 |
+| `serial.md` | step 5b, and before writing or judging an episode of a series |
 | `format.md` | writing or changing a scene file |
 | `kit_*/*.md` | all of them, before composing scenes (step 7); `cerita.py kit` lists them, with their folders |
 | `suara.md` | step 6: services, prices, licences |

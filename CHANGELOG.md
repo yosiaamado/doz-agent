@@ -9,6 +9,20 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.19.0] - 2026-12-27
+
+Source: the user, planning a 30-episode series: after they approve a script, the agents should turn their revisions into suggested improvements, so later scripts come closer to what they have in mind, and the story must stay consistent from the first episode to the last one made; the timeline may change along the way. Until now the user's revisions were kept nowhere, and `mirip` did not see episodes stored outside `~/.story-video/video/`.
+
+- `skills/media/story-video/serial.md` (new): the series folder; what to read before an episode; keeping the user's words (`revisi.md`) and drafts (`versi/`); step 5b, rules proposed from revisions and saved in `selera.md` only after the user accepts; `kanon.md`, what approved episodes have fixed; updating the plan for the episodes still to come.
+- `skills/media/story-video/SKILL.md`: step 5b, the series folder in the brief and for the critic, an episode of an approved plan starts at step 3.
+- `skills/media/story-video/naskah.md`: `selera.md` wins over the guide; two checks before handing over.
+- `skills/media/story-video/engine/arsip.py`: `mirip` also compares the episodes next to the script; a script's own drafts are left out.
+- `agents/story-director.md`: reads the taste rules and `serial.md`, keeps drafts, proposes rules and never saves them itself; report line for step 5b.
+- `tests/test_story_video.py`: episodes of a series are compared with each other.
+- Checked headless on a made-up two-episode series, pass rules written first, 2 samples each. Step 5b with five remarks: the repeated one became a rule, the one-word fix did not, the remark against an older rule replaced it, `selera.md` stayed untouched, canon and plan were updated. Step 5b without remarks: no rule invented. A script with four planted breaks: 4 of 4 found, and the clean control (1 sample on the final text) had no false one.
+- Tried and dropped: extra instructions in `agents/script-critic.md`. The old text found the same 4 of 4 once the brief named the series folder, so only the brief changed.
+- `README.md`, `plugin.json` (3.19.0), `tests/context_budget.json` (agent bodies 116,875: the new step in `story-director`).
+
 ## [3.18.1] - 2026-12-27
 
 Source: the user: the agents must be general, not built around one idea. The text leaned on the first request ("Bagaimana jika kamu...") and on its debt test topic: in the first `story-director` run the ideas used openings close to the examples in `naskah.md`, whose debt lines matched the topic.

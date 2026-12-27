@@ -189,6 +189,21 @@ class RisetTest(unittest.TestCase):
 
 
 @unittest.skipUnless(ADA, "story-video packages are not installed")
+class ArsipTest(unittest.TestCase):
+    def test_episodes_of_a_series_are_compared_with_each_other(self):
+        from engine import arsip
+        with tempfile.TemporaryDirectory() as d:
+            for nama, berkas in (("01-a", "naskah.yaml"), ("02-b", "naskah.yaml"), ("02-b", os.path.join("versi", "1.yaml"))):
+                p = os.path.join(d, "seri [1]", "episode", nama, berkas)
+                os.makedirs(os.path.dirname(p), exist_ok=True)
+                with open(p, "w", encoding="utf-8") as f:
+                    f.write(f"judul: {nama}\nadegan: [{{latar: x, naskah: [{{narasi: Halo, emosi: datar}}]}}]\n")
+            kini = os.path.join(d, "seri [1]", "episode", "02-b", "naskah.yaml")
+            judul = [x["judul"] for p, x in arsip._lama(kini) if p.startswith(d)]
+        self.assertEqual(judul, ["01-a"])  # neither itself nor its own drafts
+
+
+@unittest.skipUnless(ADA, "story-video packages are not installed")
 class QcTest(unittest.TestCase):
     def test_numbers_and_punctuation_do_not_count_as_differences(self):
         from engine.qc import mirip, polos, terbilang
