@@ -9,6 +9,17 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.18.0] - 2026-12-27
+
+Source: a user decision: the story-video kit does not belong in this repo, only the skill does, plus a hook that finds the kit. The kit is the user's own artwork and grows with every video, so it now lives outside the plugin and survives plugin updates. Get the 45 starting parts back from history with `git archive 024c5f8:plugins/skills/media/story-video kit_karakter kit_latar kit_property kit_move | tar x -C ~/.story-video`. Agent bodies stay within budget.
+
+- `hooks/story-kit-find.sh` (new), `hooks/hooks.json`: at session start, looks in `$STORY_VIDEO_KIT`, `story-video-kit` in or next to the project, then `~/.story-video`; prints the folder and exports it. Silent when there is none.
+- `skills/media/story-video/kit_karakter/`, `kit_latar/`, `kit_property/`, `kit_move/`: removed.
+- `skills/media/story-video/engine/kit.py`, `engine/cerita.py`: read the kit from there; `kit` names the folders and where new parts are saved; a missing kit gets a clear message.
+- `skills/media/story-video/SKILL.md`, `format.md`, `agents/story-director.md`: where the kit is, and that nothing is saved in the plugin.
+- `tests/test_story_video.py`: the plugin ships no kit, the hook's search order; tests that draw skip without a kit.
+- `README.md`, `plugin.json` (3.18.0).
+
 ## [3.17.0] - 2026-12-27
 
 Source: stage 2 of the story-video request: three agents and the workflow around the 3.16.0 engine. The one who writes never judges, and the two who judge never write. Two stops belong to the user: the choice of idea and the approval of the script. Checked with headless runs, one each: `script-critic` on a deliberately bad script returned `Request changes` and named every planted fault (greeting, lecture, dream ending, bookish dialogue, comment-begging); `video-qc` on a video with planted faults found all of them (wrong anniversary, laughing mother in a crying line, floating wok, adult and child mixed), plus one not planted; on the good sample video it returned `Ready to hand over` with only minor notes, but took 44 turns, so it now opens all sheets in one message and `maxTurns` is 50 (that change is not measured). `cerita.py periksa` was tried on damaged copies of a good mp4: muted line, black picture, low volume, sound 0.3 s late and an outdated scene were all reported. Not tested yet: `story-director`, and the YouTube search against the live API (no key). Descriptions grow by 1,477 characters and agent bodies by 10,798 for three new agents and one skill; budget raised to 15,575 and 116,173.

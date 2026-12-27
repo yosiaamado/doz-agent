@@ -1,5 +1,5 @@
 {
-  "description": "Keeps company/ in sync with the repo named in company-repo.json when enable-company is true, asks the user before any command deletes or moves files in company/, and at session start says when the bundled code graph needs Node.js or an index",
+  "description": "Keeps company/ in sync with the repo named in company-repo.json when enable-company is true, asks the user before any command deletes or moves files in company/, and at session start says when the bundled code graph needs Node.js or an index, and finds the story-video kit",
   "hooks": {
     "PreToolUse": [
       {
@@ -25,6 +25,11 @@
             "type": "command",
             "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/codebase-graph-check.sh\"",
             "timeout": 30
+          },
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/story-kit-find.sh\"",
+            "timeout": 10
           }
         ]
       }

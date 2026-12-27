@@ -1,6 +1,7 @@
 """Finds kit parts by name. Later folders win, so a part you made can override a built-in one.
 
-Order: this skill, then $STORY_VIDEO_HOME (default ~/.story-video), then the video's own folder.
+The kit is not part of the plugin. Order: $STORY_VIDEO_HOME (default ~/.story-video), then
+$STORY_VIDEO_KIT (set by the plugin's story-kit-find hook), then the video's own folder.
 """
 import hashlib
 import importlib.util
@@ -11,6 +12,7 @@ SKILL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RUMAH = os.path.abspath(os.path.expanduser(os.environ.get("STORY_VIDEO_HOME", "~/.story-video")))
 MENGGAMBAR = ("ekspresi.py", "gambar.py", "kamera.py", "kit.py", "naskah.py", "panggung.py", "pustaka_cairo.py", "rangka.py",
               "render.py", "waktu.py")
+KIT = os.path.abspath(os.path.expanduser(os.environ.get("STORY_VIDEO_KIT") or RUMAH))  # new parts are saved here
 JENIS = ("karakter", "property", "latar", "move")
 if SKILL not in sys.path:
     sys.path.insert(0, SKILL)
@@ -23,7 +25,7 @@ class KitTidakAda(KeyError):
 
 class Kit:
     def __init__(self, folder_video=None):
-        self.akar = [SKILL, RUMAH] + ([os.path.abspath(folder_video)] if folder_video else [])
+        self.akar = list(dict.fromkeys([RUMAH, KIT])) + ([os.path.abspath(folder_video)] if folder_video else [])
         self._muat = {}
 
     def daftar(self, jenis):
@@ -41,6 +43,9 @@ class Kit:
         if (jenis, nama) not in self._muat:
             ada = self.daftar(jenis)
             if nama not in ada:
+                if not ada:
+                    raise KitTidakAda(f"no kit_{jenis} found in {', '.join(self.akar)}. The kit is kept outside the plugin: "
+                                      "put its kit_* folders in one of these, or point STORY_VIDEO_KIT at it")
                 raise KitTidakAda(f"no kit_{jenis}/{nama}.py; available: {', '.join(ada)}")
             spek = importlib.util.spec_from_file_location(f"kit_{jenis}_{nama}", ada[nama])
             modul = importlib.util.module_from_spec(spek)

@@ -51,10 +51,14 @@ def _siapkan(a):
 
 
 def _kit(a):
-    from engine.kit import JENIS, Kit
+    from engine.kit import JENIS, KIT, Kit
     kit = Kit(a.folder)
+    if not any(kit.daftar(j) for j in JENIS):
+        print(f"no kit found in {', '.join(kit.akar)}\nput its kit_* folders in one of these, or point STORY_VIDEO_KIT at it")
+        return 1
+    print(f"save new parts in: {KIT}")
     for jenis in JENIS:
-        print(f"\nkit_{jenis}/")
+        print(f"\nkit_{jenis}/  in " + ", ".join(sorted({os.path.dirname(p) for p in kit.daftar(jenis).values()})))
         for nama, p in kit.daftar(jenis).items():
             md = p[:-3] + ".md"
             baris = [x.strip() for x in open(md, encoding="utf-8")] if os.path.exists(md) else []

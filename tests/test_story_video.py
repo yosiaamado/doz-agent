@@ -17,21 +17,61 @@ CONTOH = os.path.join(SKILL, "contoh", "satu_hari_di_2008.yaml")
 sys.path.insert(0, SKILL)
 sys.dont_write_bytecode = True
 
+from engine.kit import KIT, Kit  # noqa: E402
 from engine.waktu import CueSalah, Lintasan, detik  # noqa: E402
 
 ADA = all(importlib.util.find_spec(m) for m in ("numpy", "scipy", "cv2", "yaml", "soundfile")) and (
     importlib.util.find_spec("cairo") or importlib.util.find_spec("cairocffi"))
+KIT_ADA = {"raka", "doni", "ibu"} <= set(Kit().daftar("karakter"))  # the kit lives outside the repo
 GARIS = {"b1": (1.0, 2.0), "b2": (4.0, 1.0)}
 
 
 class KitTest(unittest.TestCase):
+    def test_the_plugin_ships_no_kit(self):
+        self.assertEqual(glob.glob(os.path.join(SKILL, "kit_*")), [])
+
+    @unittest.skipUnless(KIT_ADA, "no story-video kit on this machine")
     def test_every_part_has_code_and_a_description(self):
-        for d in glob.glob(os.path.join(SKILL, "kit_*")):
+        for d in glob.glob(os.path.join(KIT, "kit_*")):
             py = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(d, "*.py"))}
             md = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(d, "*.md"))}
             with self.subTest(kit=os.path.basename(d)):
                 self.assertTrue(py)
                 self.assertEqual(py, md)
+
+
+class CariKitTest(unittest.TestCase):
+    """hooks/story-kit-find.sh"""
+
+    def jalan(self, d, **env):
+        import subprocess
+        os.makedirs(os.path.join(d, "kerja", "proyek"), exist_ok=True)
+        catat = os.path.join(d, "env")
+        bersih = {k: v for k, v in os.environ.items() if not k.startswith("STORY_VIDEO")}
+        h = subprocess.run(["bash", os.path.join(ROOT, "plugins", "hooks", "story-kit-find.sh")], capture_output=True, text=True,
+                           check=True, env={**bersih, "HOME": d, "CLAUDE_PROJECT_DIR": os.path.join(d, "kerja", "proyek"),
+                                            "CLAUDE_ENV_FILE": catat, **env})
+        isi = ""
+        if os.path.exists(catat):
+            with open(catat) as f:
+                isi = f.read()
+            os.remove(catat)
+        return h.stdout, isi
+
+    def test_nearest_kit_wins_and_no_kit_is_silent(self):
+        def bikin(*p):
+            os.makedirs(os.path.join(*p, "kit_latar"))
+            open(os.path.join(*p, "kit_latar", "a.py"), "w").close()
+        with tempfile.TemporaryDirectory() as d:
+            d = os.path.realpath(d)
+            self.assertEqual(self.jalan(d), ("", ""))
+            for tempat in ((d, ".story-video"), (d, "kerja", "story-video-kit"), (d, "kerja", "proyek", "story-video-kit"), (d, "kit ku")):
+                bikin(*tempat)
+                p = os.path.join(*tempat)
+                with self.subTest(tempat=p):
+                    keluar, env = self.jalan(d, **({"STORY_VIDEO_KIT": p} if "kit ku" in p else {}))
+                    self.assertEqual(keluar, f"story-video kit: {p} (1 parts)\n")
+                    self.assertIn("STORY_VIDEO_KIT=", env)
 
 
 class CueTest(unittest.TestCase):
@@ -61,7 +101,7 @@ class CueTest(unittest.TestCase):
             Lintasan({"b2": 0, "b1": 1}, GARIS, 10)
 
 
-@unittest.skipUnless(ADA, "story-video packages are not installed")
+@unittest.skipUnless(ADA and KIT_ADA, "story-video packages or kit are not on this machine")
 class NaskahTest(unittest.TestCase):
     def setUp(self):
         from engine import naskah
@@ -173,7 +213,7 @@ class QcTest(unittest.TestCase):
         self.assertLess(cari_suara(campur, klip, 4.8)[1], .3)  # runs past the end of the sound
 
 
-@unittest.skipUnless(ADA, "story-video packages are not installed")
+@unittest.skipUnless(ADA and KIT_ADA, "story-video packages or kit are not on this machine")
 class SuaraTest(unittest.TestCase):
     def test_a_paid_service_is_refused_without_consent(self):
         from engine import layanan, naskah, suara

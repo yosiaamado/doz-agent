@@ -13,10 +13,12 @@ A video is one data file, `naskah.yaml`; the engine draws it. **`$SV`** below me
 ~/.story-video/
   riset/            research notes, performa.yaml (how published videos did)
   video/<slug>/     naskah.yaml, suara/, contoh/, hasil/, qc/, serah.md
-  kit_*/            parts added for every video
+  kit_*/            the kit, unless it lives elsewhere
 ```
 
-In a cloud session that folder disappears with the session. Send finished files to the user, and offer to commit what they want to keep.
+**The kit** (`kit_karakter`, `kit_latar`, `kit_property`, `kit_move`: one `.py` and one `.md` per part) is the user's and is not in this plugin. A session-start hook looks for it and prints `story-video kit: <folder>`: in `$STORY_VIDEO_KIT`, a `story-video-kit` folder in or next to the project, then `~/.story-video`. `cerita.py kit` lists what was found and where new parts are saved. If the hook named a folder that the engine doesn't see, put `STORY_VIDEO_KIT=<folder>` before the command.
+
+In a cloud session `~/.story-video` disappears with the session. A kit in its own repository, cloned next to the project, survives it. Send finished files to the user, and offer to commit what they want to keep.
 
 ## Who does what
 
@@ -28,13 +30,13 @@ In a cloud session that folder disappears with the session. Send finished files 
 
 You, the main thread, dispatch them, carry reports between them, and ask the user. The agents cannot talk to the user or to each other.
 
-**A brief contains:** (1) the step below by name, (2) the full paths of this skill's folder and the video folder, (3) topic, length and format, (4) the user's own words that matter, copied, (5) the report it must answer, as a file path or pasted, (6) what the user has agreed to: installs, voice service, amount of money.
+**A brief contains:** (1) the step below by name, (2) the full paths of this skill's folder and the video folder, (3) topic, length and format, (4) the user's own words that matter, copied, (5) the report it must answer, as a file path or pasted, (6) the kit folder, (7) what the user has agreed to: installs, voice service, amount of money.
 
 ## Workflow
 
 Steps 2 and 5 are full stops. Do not go past them on your own, however good the draft is. "Pilihin aja" from the user counts as an answer to step 2; it does not cover step 5.
 
-1. **Riset** · `story-director`. First run `cerita.py siapkan`. If something is missing, ask the user once, with the sizes it prints, then `siapkan --pasang`. The research method is in `riset/panduan.md`.
+1. **Riset** · `story-director`. First run `cerita.py siapkan`. If something is missing, ask the user once, with the sizes it prints, then `siapkan --pasang`. If `cerita.py kit` finds nothing, ask in the same question where the kit is; without one, every character and place has to be drawn from nothing (`format.md` §8). The research method is in `riset/panduan.md`.
 2. **3 ide** · same call as step 1. Show all three with their reasons and evidence, and which one the director recommends. **STOP: the user picks.**
 3. **Naskah** · `story-director` writes `naskah.yaml` following `naskah.md`.
 4. **Kritik** · `script-critic`, a fresh call, with only the video folder and the topic. Leave out the director's reasoning: the critic must meet the script as a viewer does.
@@ -73,7 +75,7 @@ Put everything foreseeable into one question.
 | `riset/panduan.md` | step 1, and when logging results |
 | `naskah.md` | steps 3 to 5 |
 | `format.md` | writing or changing a scene file |
-| `kit_*/*.md` | all of them, before composing scenes (step 7); `cerita.py kit` lists them, including the user's own |
+| `kit_*/*.md` | all of them, before composing scenes (step 7); `cerita.py kit` lists them, with their folders |
 | `suara.md` | step 6: services, prices, licences |
 | `qc.md` | step 8 |
-| `contoh/satu_hari_di_2008.yaml` | once, to see a finished scene file. Its story is used up |
+| `contoh/satu_hari_di_2008.yaml` | once, to see a finished scene file. Its story is used up, and it needs the user's original kit to render |

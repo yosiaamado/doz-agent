@@ -138,7 +138,7 @@ Two people fit side by side at x 715 and 1215, `skala` 1.4.
 
 ## 8. Adding to the kit
 
-Write `nama.py` and `nama.md` into `kit_<jenis>/` under `~/.story-video/` (every video) or next to the scene file (this video only). The same name overrides a built-in part. Files inside the plugin are replaced on every plugin update, so add there only when working in the plugin's repository.
+Write `nama.py` and `nama.md` into `kit_<jenis>/` in the folder that `cerita.py kit` names on its first line (every video), or next to the scene file (this video only). A part next to the scene file overrides one of the same name. Never save parts inside the plugin.
 
 Draw with `from engine.gambar import *` in the existing style: flat colours, rounded shapes, one darker shade for shadow, no outlines, no gradients except in skies and light. Copy the closest existing part and change it. The contracts:
 
