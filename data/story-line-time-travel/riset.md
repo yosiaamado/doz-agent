@@ -35,7 +35,7 @@ Aturan platform:
 | GoPay ada | 2016, bulan belum dicek | 4-6 | cocok untuk tahun: [detik](https://inet.detik.com/mobile-apps/d-6842017/lima-milestones-gopay-yang-perlu-anda-tahu) |
 | OVO mulai | 2016 menurut satu ringkasan | 4-6 | belum dicek |
 | DANA meluncur | 2018 | 4 | cocok: [Tirto](https://tirto.id/geliat-dana-di-bawah-dominasi-gopay-dan-ovo-egmo) |
-| Halodoc sudah jalan, dapat pendanaan | Sep 2016 | 16 | cocok: [Global Venturing](https://globalventuring.com/blog/2016/09/12/halodoc-examines-13m-series-a/?format=md); bulan meluncur belum dicek |
+| Halodoc sudah jalan, dapat pendanaan | Sep 2016 | 19 | cocok: [Global Venturing](https://globalventuring.com/blog/2016/09/12/halodoc-examines-13m-series-a/?format=md); bulan meluncur belum dicek |
 | Kredivo berdiri | Des 2015 | 14 | cocok, satu sumber: [Kontan](https://keuangan.kontan.co.id/news/kredivo-alternatif-pembayaran-e-commerce) |
 | Kopi Kenangan berdiri | 2017, bulan belum dicek | 9 | cocok: [Medcom](https://www.medcom.id/ekonomi/keuangan/5b2G8D4k-jadi-unicorn-baru-kopi-kenangan-disuntik-rp1-3-triliun) |
 | Douyin / TikTok ke luar Tiongkok / gabung musical.ly | Sep 2016 / Sep 2017 / 2 Agu 2018 | 11 | cocok: [Jakarta Post](https://www.thejakartapost.com/life/2020/02/20/banned-and-adored-tiktok-in-a-nutshell), [Jakarta Post 2018](https://www.thejakartapost.com/life/2018/08/03/chinas-bytedance-scrubs-musically-brand-in-favor-of-tiktok.html) |
@@ -53,7 +53,7 @@ Hari dihitung dengan kalender: 21 Nov 2015 Sabtu, 21 Nov 2025 Jumat, 1 Des 2015 
 
 Hukum nikah: urutan wali kalau ayah sudah tiada belum dicek, jadi episode 12 tidak lagi memakai wali. Tugas Dito cuma duduk di kursi ayahnya.
 
-Belum dicek sama sekali: aturan izin uang elektronik Bank Indonesia di 2016 (ep 7), tahun berdiri Zoom, sekolah daring mulai kapan (ep 18), aturan pemeriksaan dana kelolaan dan penyitaan (ep 27), proses masuk bursa New York (ep 22).
+Belum dicek sama sekali: aturan izin uang elektronik Bank Indonesia di 2016 (ep 7), tahun berdiri Zoom, sekolah daring mulai kapan (ep 18), aturan pemeriksaan dana kelolaan dan saksi (ep 27), pasal pengembalian saham (ep 8, 25), proses masuk bursa New York (ep 22).
 
 Kejadian luar (demo taksi, blokir 2018, wabah) mengikuti tanggal asli. Nasib perusahaan plesetan tidak. Setelah catatan Arga habis (episode 20), tidak ada lagi kejadian perusahaan yang disamakan dengan sejarah. PHK "seribu orang" di episode 23 itu angka karangan.
 
@@ -70,4 +70,4 @@ Pencarian web sekilas, bukan cek merek di DJKI atau toko aplikasi.
 - "Gasjek" tidak dipakai: terlalu dekat dengan [Gaspol Jek](https://oto.detik.com/motor/d-4696879/pesaing-baru-gojek-dan-grab-disapa-gaspol-dan-punya-shelter), ojek online sungguhan.
 - "Titipin" tidak dipakai: dekat dengan [Titipku](https://www.ycombinator.com/companies/titipku).
 - "Kopi Kenalan", "Cak GPT", "HaloDong", "Zumpa", "GoTong": tidak muncul sebagai perusahaan di hasil pencarian. Bukan bukti namanya kosong.
-- Belum dicari: OpenAja, GoJag, Syopi, Danu, TikTuk, Rantang, Nanti Dulu, dan semua nama cadangan.
+- Belum dicari: OpenAja, GoJag, Syopi, Sangu, TikTuk, Rantang, Nanti Dulu.
