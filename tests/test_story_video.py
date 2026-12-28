@@ -189,6 +189,58 @@ class RisetTest(unittest.TestCase):
 
 
 @unittest.skipUnless(ADA, "story-video packages are not installed")
+class MusikTest(unittest.TestCase):
+    def test_a_silent_last_scene_gets_no_closing_chord(self):
+        from engine.efek import SR
+        from engine.musik import buat
+        akhir = {s: abs(buat(30, [(0, "normal"), (15, s)])[int(28.1 * SR):30 * SR]).max() for s in ("mati", "normal")}
+        self.assertLess(akhir["mati"], 1e-6)
+        self.assertGreater(akhir["normal"], .01)
+
+
+@unittest.skipUnless(ADA, "story-video packages are not installed")
+class ThumbnailTest(unittest.TestCase):
+    def test_a_thumbnail_is_a_full_size_picture(self):
+        import cv2
+        from unittest import mock
+        from engine.naskah import baca
+        from engine.render import gambar, susun
+        with tempfile.TemporaryDirectory() as d, mock.patch.dict(os.environ, {"STORY_VIDEO_KIT": d}):
+            os.makedirs(os.path.join(d, "kit_latar"))
+            with open(os.path.join(d, "kit_latar", "polos.py"), "w") as f:
+                f.write("OPSI = {}\n\n\ndef lapis(o):\n    return [{'gambar': lambda c: None}]\n")
+            naskah, tujuan = os.path.join(d, "thumbnail.yaml"), os.path.join(d, "t.png")
+            with open(naskah, "w") as f:
+                f.write("adegan:\n  - {latar: polos, durasi: 1.0}\n")
+            ad, j, _ = susun(baca(naskah, "9:16"))[0]
+            self.assertEqual(gambar(ad, j, "9:16", d, tujuan, .5), [])
+            self.assertEqual(cv2.imread(tujuan).shape, (1920, 1080, 3))
+
+
+@unittest.skipUnless(ADA, "story-video packages are not installed")
+class SubtitleTest(unittest.TestCase):
+    KERAS = [1.] * 15 + [0.] * 9 + [1.] * 36  # half a second of voice, a pause, 1.2 s of voice
+
+    def test_captions_change_at_the_pause_of_the_voice(self):
+        from engine.panggung import batas_potongan
+        teks = ["Aku balik lagi,", "terus dia pergi."]
+        self.assertAlmostEqual(batas_potongan(teks, 2.)[0], 1., delta=.1)
+        self.assertAlmostEqual(batas_potongan(teks, 2., self.KERAS)[0], .8, delta=.01)
+
+    def test_the_spoken_word_is_found_over_the_voiced_time(self):
+        from engine.panggung import Panggung
+        p = Panggung.__new__(Panggung)
+        p.garis, p.suara = {"b1": (1., 2.)}, {"b1": self.KERAS}
+        awal = p._kata(1., 3., "abcde fghij klmno")
+        self.assertEqual([round(x, 2) for x in awal], [1., 1.87, 2.43])  # the pause is skipped
+
+    def test_a_voice_without_pauses_and_a_single_caption(self):
+        from engine.panggung import batas_potongan
+        self.assertAlmostEqual(batas_potongan(["abcd efgh", "abcd efgh"], 2., [1.] * 60)[0], 1., delta=.05)
+        self.assertEqual(batas_potongan(["abcd"], 2., self.KERAS), [])
+
+
+@unittest.skipUnless(ADA, "story-video packages are not installed")
 class ArsipTest(unittest.TestCase):
     def test_episodes_of_a_series_are_compared_with_each_other(self):
         from engine import arsip

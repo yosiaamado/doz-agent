@@ -9,6 +9,52 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.25.0] - 2026-12-28
+
+Source: the user sent four TikTok stories to learn from. Three could be opened and measured (one is blocked in this region); two of them have over 600,000 views, one from an account with about 1,000 followers. No before/after yet: the first script written with this is the comparison.
+
+- `skills/media/story-video/naskah.md`: new §11 for vertical stories under 2 minutes: one countable rule at the start, repeated on people closer and closer, dialogue first, numbers on screen, the ending. Speech for 9:16 is now 9 to 11 characters a second.
+- `skills/media/story-video/riset/rujukan.md`: new; the measurements, and what is only a guess.
+- `skills/media/story-video/engine/panggung.py`, `format.md`: in 9:16 the spoken word turns yellow in the subtitle; `subtitle: polos` switches it off.
+- `skills/media/story-video/qc.md`, `SKILL.md`: check the yellow word; when to read the new file.
+- `tests/test_story_video.py`: covers the highlight.
+- `plugin.json` (3.25.0).
+
+## [3.24.0] - 2026-12-28
+
+Source: the user, after the first episode: the agent should also make the thumbnail, and write a caption once they approve the video. Until now `serah.md` held only a thumbnail concept.
+
+- `skills/media/story-video/sampul.md`: new; how to make the thumbnail and the caption.
+- `skills/media/story-video/SKILL.md`: step 9 draws the thumbnail and stops for the user's approval of the video; new step 10 writes the caption.
+- `skills/media/story-video/engine/cerita.py`, `render.py`: `thumbnail` draws the first scene of a file as a full-size PNG.
+- `agents/story-director.md`: both added to the handover.
+- `tests/test_story_video.py`: covers the full-size picture.
+- `README.md`, `plugin.json` (3.24.0).
+
+## [3.23.0] - 2026-12-28
+
+Source: with Gemini voices, which pause more than Piper, `video-qc` measured subtitles up to a second ahead of the words in the first episode; they were timed by letter count alone.
+
+- `skills/media/story-video/engine/panggung.py`: captions change at the pauses of the voice, with letters (digits count more) only as the first guess; a caption is gone before the next line.
+- `skills/media/story-video/engine/naskah.py`, `format.md`: `potong` sets the times by hand when the guess is wrong.
+- `tests/test_story_video.py`: covers both.
+- `plugin.json` (3.23.0).
+
+## [3.22.1] - 2026-12-27
+
+Source: `video-qc` heard a closing piano chord in the first episode, whose last scene has `musik: mati`.
+
+- `skills/media/story-video/engine/musik.py`: no closing chord when the last scene is silent.
+- `tests/test_story_video.py`: covers it.
+- `plugin.json` (3.22.1).
+
+## [3.22.0] - 2026-12-27
+
+Source: the approved script of the time-travel story's first episode needs a sound inside a watch, which returns in later episodes, and a lift bell.
+
+- `skills/media/story-video/engine/efek.py`, `format.md`: effects `kertas_geser` (folded paper sliding in a small case) and `ting` (lift bell).
+- `plugin.json` (3.22.0).
+
 ## [3.21.0] - 2026-12-27
 
 Source: the user wants the finished mp4 in the episode's own folder.

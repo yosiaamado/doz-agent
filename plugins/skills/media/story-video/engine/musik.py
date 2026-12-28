@@ -61,7 +61,7 @@ def buat(total, bagian, gaya="hangat", tempo=None, geser=0):
                     if t + j * ketuk / 2 < total - 2:
                         tambah(t + j * ketuk / 2, _piano(_hz(a[p] + 12), 1.4, g["cerah"]), .045 * (.8 if j % 2 else 1.2))
         t, k = t + bar, k + 1
-    for n in akor[0]:
+    for n in akor[0] if suasana(total) != "mati" else ():  # a silent last scene stays silent
         tambah(total - 1.9, _piano(_hz(n + (12 if n < 50 else 0)), 4, .6), .07)
     d, gema = int(.31 * SR), mus.copy()
     gema[d:] += .25 * mus[:-d]

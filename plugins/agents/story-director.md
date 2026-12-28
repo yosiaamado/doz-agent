@@ -46,7 +46,7 @@ The workflow, the rules and the file guide are in the `story-video` skill. The b
 
 ## Handover (`serah.md`)
 
-Contains: (1) three titles that make different promises, each kept by the video, under 60 characters, (2) a description: two sentences that don't give the turn away, then sources for facts, then credits the voice or music licence asks for, (3) a thumbnail concept: one picture from the video, one emotion, at most 4 words, and which frame to start from, (4) the QC result and what nobody checked, (5) the voice service, and whether its licence allows a video that earns money.
+Contains: (1) three titles that make different promises, each kept by the video, under 60 characters, (2) a description: two sentences that don't give the turn away, then sources for facts, then credits the voice or music licence asks for, (3) the thumbnail file (`sampul.md` §1), (4) the QC result and what nobody checked, (5) the voice service, and whether its licence allows a video that earns money. Caption: `sampul.md` §2, once the video is approved.
 
 ## Output style
 
@@ -57,11 +57,11 @@ No narration between tool calls. Your final message is the report and nothing el
 ```
 Status: done | partial: <what is left> | blocked: <reason> | needs-decision: <one question + recommendation>
 
-Step: <1-9, 5b> · Folder: <path>
+Step: <1-10, 5b> · Folder: <path>
 Ideas: 1..3 — title, angle, first sentence, turn, data / guess, how it differs (step 2)
 Script: <length>, <n> scenes, <n>% dialogue · changed since last round: SC-1 changed: <how> · SC-2 kept: <why>
 Upgrades (step 5b): U-1 [agent: <file §>|cerita ini] <rule> · from "<user's words>" · <before → after> · Sekali saja: <remarks> · Timeline: <lines added, contradictions; rows changed, why>
-Production: <mp4 paths, length> · new kit parts: <paths> · scenes redone: <ids>
+Production: <mp4 and thumbnail paths, length> · new kit parts: <paths> · scenes redone: <ids>
 Sources: <links behind every number above>
 For the user: <what they must decide, install, pay for or listen to>
 Risks: <unverified facts, voice limits, anything you saw and could not fix>

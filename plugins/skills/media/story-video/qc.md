@@ -30,7 +30,7 @@ Open **every** sheet it lists. For each scene:
 
 - **Hands and arms:** attached to the body, not through the face or a table, holding what they should hold.
 - **Overlap:** two things in one spot, someone standing inside furniture, a plate in the air, a body cut off with no reason.
-- **Text:** readable at phone size, inside the frame, no typing mistakes.
+- **Text:** readable at phone size, inside the frame, no typing mistakes. In 9:16 the yellow word is the one being said, give or take a third of a second.
 - **Speaker:** the bubble points at the one who talks; the face fits the line's `emosi`.
 - **Same character:** clothes, hair, size and skin the same from scene to scene. A `look:` line lists every change of variant; the story must explain it.
 - **Place:** the same room keeps its window, its time of day and its furniture.

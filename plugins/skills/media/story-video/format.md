@@ -36,7 +36,7 @@ Give every video its own `gaya`, `tempo` and `geser` (semitones up or down), so 
 | `transisi` | `{masuk: kelopak, keluar: gelap}`: eyelids or a fade |
 | `efek_suara` | section 6 |
 | `musik` | `normal`, `pelan` (no melody), `pembuka` (sparse, before the beat starts), `mati` |
-| `subtitle` | `tidak` when large text already says the line |
+| `subtitle` | `tidak` when large text already says the line. In 9:16 the word being spoken turns yellow; `polos` switches that off |
 | `tegak` | changes for 9:16, section 7 |
 | `catatan` | anything for the reader; ignored |
 
@@ -61,6 +61,7 @@ One entry is one sentence, or two that share a feeling. Every entry has an `emos
 | `jeda` | pause after it, default 0.25 |
 | `ucap` | what the voice reads when it differs from the text: `ucap: Juli, dua ribu delapan` |
 | `teks` | what the subtitle or bubble shows, when it differs |
+| `potong` | subtitle captions change at the pauses of the voice; when one still comes at the wrong word, give the seconds into the line at which each caption after the first starts: `potong: [0.9, 2.5]` |
 | `id` | default b1, b2, ... in order |
 | `mulai` | a cue: takes the line out of the queue and places it there, over other lines if need be |
 | `suara: tidak` | bubble only. `lama` sets how long it counts as spoken |
@@ -118,7 +119,7 @@ Both take: `id` (needed when the same thing appears twice), `posisi`, `skala`, `
 
 ## 6. Sound effects
 
-`{nama: pop, mulai: b2, keras: 0.35}`. Available: `pop` (`nada`), `whoosh`, `detak`, `lembar_kalender` (`jumlah`), `jago`; and `jangkrik`, `masak`, which fill the stretch from `mulai` to `sampai`. A `mulai` below 0 starts before the cut.
+`{nama: pop, mulai: b2, keras: 0.35}`. Available: `pop` (`nada`), `whoosh`, `detak`, `lembar_kalender` (`jumlah`), `jago`, `kertas_geser` (folded paper in a small case), `ting` (lift bell); and `jangkrik`, `masak`, which fill the stretch from `mulai` to `sampai`. A `mulai` below 0 starts before the cut.
 
 ## 7. 9:16
 

@@ -16,7 +16,7 @@ TOKOH = {"varian", "ekspresi", "mata", "mulut", "alis", "lirik", "kelopak", "air
 ADEGAN = {"id", "latar", "kamera", "isi", "naskah", "awal", "akhir", "durasi", "transisi", "subtitle",
           "efek_suara", "musik", "tegak", "catatan"}
 BARIS = {"id", "narasi", "dialog", "oleh", "emosi", "ucap", "teks", "jeda", "mulai", "sampai", "suara", "lama",
-         "mulut", "balon", "ekor", "ukuran"}
+         "mulut", "balon", "ekor", "ukuran", "potong"}
 GERAK = {"nama", "mulai", "sampai", "halus"}
 EFEK = {"nama", "mulai", "sampai", "keras"}
 MUNCUL = ("langsung", "pop", "pudar", "naik")

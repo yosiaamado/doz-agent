@@ -71,6 +71,15 @@ def contoh(d, jadwal, suara, folder_video, keluar, pilih=None, waktu=None):
     return _paralel(_contoh, tugas)
 
 
+def gambar(ad, j, format_, folder_video, tujuan, t):
+    """One full-size picture of a scene at second `t`. Returns what overlaps."""
+    b = Bingkai(format_)
+    p = Panggung(ad, j, b, Kit(folder_video))
+    if not cv2.imwrite(tujuan, p.bingkai(max(0, min(j["n"] - 1, int(t * FPS))))[..., :3]):
+        raise RuntimeError(f"cannot write {tujuan}")
+    return tabrakan(p.kotak, b.W, b.H)
+
+
 def _klip(tugas):
     cv2.setNumThreads(1)
     ad, j, format_, folder_video, mulut, tujuan, _ = tugas

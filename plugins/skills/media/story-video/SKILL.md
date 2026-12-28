@@ -12,7 +12,7 @@ A video is one data file, `naskah.yaml`; the engine draws it. **`$SV`** below me
 ```
 ~/.story-video/
   riset/            research notes, performa.yaml (how published videos did)
-  video/<slug>/     naskah.yaml, script.md, revise.md, the finished mp4, serah.md, suara/, contoh/, hasil/ (clips), qc/
+  video/<slug>/     naskah.yaml, script.md, revise.md, the finished mp4, thumbnail.yaml, thumbnail_*.png, serah.md, suara/, contoh/, hasil/ (clips), qc/
   kit_*/            the kit, unless it lives elsewhere
 ```
 
@@ -36,7 +36,7 @@ You, the main thread, dispatch them, carry reports between them, and ask the use
 
 ## Workflow
 
-Steps 2 and 5 are full stops. Do not go past them on your own, however good the draft is. "Pilihin aja" from the user counts as an answer to step 2; it does not cover step 5.
+Steps 2, 5 and 9 are full stops. Do not go past them on your own, however good the draft is. "Pilihin aja" from the user counts as an answer to step 2; it does not cover step 5.
 
 For an episode whose row in an approved `timeline.md` says what happens, steps 1 and 2 are done: start at step 3.
 
@@ -49,7 +49,8 @@ For an episode whose row in an approved `timeline.md` says what happens, steps 1
 6. **Suara** · `story-director`. Voices come first because their length sets the scenes. A paid service needs a yes for this amount: `suara.md`.
 7. **Gambar** · same call. Stills for every scene, looked at and fixed, then the full render. A second format is rendered here too, if the user wants it.
 8. **QC** · `video-qc`, a fresh call, with the video folder and the formats. On `Recommendation: Fix scenes`, send the findings to `story-director`, which re-renders only those scenes, then run `video-qc` again on the new file. After 2 failed rounds, stop and show the user what is left.
-9. **Serah** · `story-director` writes `serah.md`: 3 titles, description, thumbnail concept. Give the user the video, those, the QC result, and what QC could not check. When the video is published, ask for the link; its numbers go into `riset/performa.yaml`.
+9. **Serah** · `story-director` draws the thumbnail (`sampul.md` §1) and writes `serah.md`: 3 titles, description. Give the user the video, the thumbnail picture, those, the QC result, and what QC could not check. **STOP: the user approves the video.** Changes go back to step 5 (words) or 7 (pictures).
+10. **Caption** · right after that yes, without being asked, `story-director` writes the caption (`sampul.md` §2). Give it as text ready to copy. When the video is published, ask for the link; its numbers go into `riset/performa.yaml`.
 
 Entering halfway is fine: a script the user already has starts at step 4, "ganti adegan dapur" at step 7 followed by QC, "cek video ini" at step 8.
 
@@ -78,10 +79,12 @@ Put everything foreseeable into one question.
 | File | When |
 |---|---|
 | `riset/panduan.md` | step 1, and when logging results |
+| `riset/rujukan.md` | step 2 for a 9:16 story: what the user's reference videos do, with numbers |
 | `naskah.md` | steps 3 to 5 |
 | `serial.md` | step 5b, and before writing, revising or judging an episode of a series |
 | `format.md` | writing or changing a scene file |
 | `kit_*/*.md` | all of them, before composing scenes (step 7); `cerita.py kit` lists them, with their folders |
 | `suara.md` | step 6: services, prices, licences |
 | `qc.md` | step 8 |
+| `sampul.md` | steps 9 and 10: thumbnail and caption |
 | `contoh/satu_hari_di_2008.yaml` | once, to see a finished scene file. It shows the format, not the kind of story to tell, and it needs the user's original kit to render |

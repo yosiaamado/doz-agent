@@ -177,6 +177,13 @@ def _jalan(a):
         if _script_beda(a.naskah):
             print("script.md differs from this file: carry over what the user edited there, then `baca --simpan`")
         return 0
+    if a.perintah == "thumbnail":
+        ad, j, _ = render.susun(d)[0]
+        nama = f"thumbnail_{d['format'].replace(':', 'x')}.png"
+        for m in render.gambar(ad, j, d["format"], folder, os.path.join(folder, nama), float(a.waktu or j["durasi"] / 2)):
+            print(f"  ! {m}")
+        print(os.path.join(folder, nama))
+        return 0
     if a.perintah == "periksa":
         kurang = [r for r in suara.rencana(d, kit, folder, a.layanan) if not os.path.exists(r["berkas"])]
         if kurang:
@@ -217,7 +224,7 @@ def main():
     s = p.add_subparsers(dest="perintah", required=True)
     s.add_parser("siapkan").add_argument("--pasang", action="store_true")
     s.add_parser("kit").add_argument("folder", nargs="?")
-    for nama in ("cek", "suara", "contoh", "render", "periksa"):
+    for nama in ("cek", "suara", "contoh", "thumbnail", "render", "periksa"):
         q = s.add_parser(nama)
         q.add_argument("naskah")
         q.add_argument("--format", choices=("16:9", "9:16"))

@@ -40,6 +40,22 @@ def lembar_kalender(rng, lama=None, jumlah=18):
     return hasil
 
 
+def kertas_geser(rng, lama=None):
+    """Folded paper sliding inside a small hard case, then a soft tap when it stops."""
+    q = np.linspace(0, 1, int((lama or .28) * SR))
+    kasar = np.interp(q, np.linspace(0, 1, 26), rng.random(26)) ** 2
+    geser = pita(rng.normal(size=len(q)), 1800, 7000) * kasar * np.sin(np.pi * q ** .6)
+    k = _t(.06)
+    ketuk = (pita(rng.normal(size=len(k)), 250, 1100) + .5 * np.sin(2 * np.pi * 310 * k)) * np.exp(-k * 90)
+    return np.concatenate([geser, ketuk])
+
+
+def ting(rng, lama=None):
+    """Lift arriving: one clear bell."""
+    q = _t(1.2)
+    return sum(a * np.sin(2 * np.pi * f * q) * np.exp(-q * r) for f, a, r in ((1318, .6, 4), (2637, .25, 7), (3955, .1, 11))) * np.minimum(1, q * 400)
+
+
 def jago(rng, lama=None):
     q = _t(1.7)
     f = np.interp(q, [0, .12, .2, .22, .4, .45, .6, 1.2, 1.7], [420, 620, 600, 560, 720, 700, 900, 860, 480])
@@ -65,5 +81,6 @@ def masak(rng, lama=1.):
 # name: (function, default loudness, fills the stretch between mulai and sampai)
 EFEK = {"pop": (pop, .35, False), "whoosh": (whoosh, .16, False), "detak": (detak, .5, False),
         "lembar_kalender": (lembar_kalender, .5, False), "jago": (jago, .1, False),
+        "kertas_geser": (kertas_geser, .5, False), "ting": (ting, .25, False),
         "jangkrik": (jangkrik, .012, True), "masak": (masak, .035, True)}
 OPSI = {"pop": {"nada"}, "lembar_kalender": {"jumlah"}}

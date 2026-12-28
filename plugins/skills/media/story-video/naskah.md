@@ -2,7 +2,9 @@
 
 For whoever writes (`story-director`) and whoever judges (`script-critic`). The script goes straight into `naskah.yaml` (`format.md` §1 to §3): every line with its `emosi`, every scene with `latar` and a `catatan` saying what we see. Camera and poses come later.
 
-About 14 characters a second, so 60 seconds is roughly 700 characters including pauses. Check with `cerita.py baca`.
+A 9:16 story under 2 minutes also follows §11, from the first idea on.
+
+About 14 characters a second without pauses. For 9:16 aim at 9 to 11 over the whole length, so 90 seconds is 800 to 1,000 characters; more has to be sped up to fit. Check with `cerita.py baca`.
 
 An episode of a series: `serial.md` §1 first. Rules under "Gaya" in its `timeline.md` win over this guide where the two differ.
 
@@ -103,3 +105,20 @@ Every checkable claim (year, price, law, statistic) has a source in a `catatan`,
 - `cerita.py mirip`: no shared phrases, a different opening, structure and ending?
 - In a series: every rule under "Gaya" that fits kept, and nothing against "Sudah terjadi"?
 - `cerita.py baca naskah.yaml --simpan`: is `script.md` the latest text?
+
+## 11. Short vertical stories (9:16, under 2 minutes)
+
+From videos the user pointed to; what was measured in them, and what is only a guess, is in `riset/rujukan.md`. The **rule** below means the one thing in this story's world that differs from ours.
+
+1. **Say the rule with something countable in the first 5 seconds**, and show it: an amount, an age, a time, a number left. One rule per video, clear without any other episode.
+2. **Then set it against the main character** before second 10: what the rule makes of this person, today.
+3. **Repeat the rule on 3 to 5 different people or things**, each a scene of two to four short lines, each closer to the heart than the one before: a stranger, a friend, a love, a parent. Nobody explains the rule again; from the second time on the viewer is ahead of the character and waits for the face.
+4. **Let people talk.** At least half of the lines are dialogue. A question, then an answer nobody expects, in one to four words: that is where the laugh sits. The narrator only bridges time.
+5. **Every number spoken is on screen** in one fixed form for the whole video (a price tag, a phone screen), at the moment it is said. Before the turn, show the collected ones together once.
+6. **Put an everyday wish under it** that the viewer knows from home, usually someone else's, and small.
+7. **End on the character doing or saying the thing the viewer wants to stop or answer:** pressing the button unread, asking what the viewer already knows. Then the card at once.
+8. **In a series** the first second carries the episode number and the title over a full picture, so the first frame works as a cover.
+
+Pictures for it: two people in a wide shot, then the speaker alone and large, facing us, from one to the other with a cut. A new picture every 4 to 7 seconds.
+
+Check: write each scene as "rule + who it hits" in one line. Two scenes with the same line: drop one. A scene without the rule, before the turn: drop it, or say what it sets up.

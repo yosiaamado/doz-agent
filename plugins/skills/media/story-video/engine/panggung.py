@@ -1,4 +1,6 @@
 """Turns one scene of data into frames."""
+import re
+
 from engine.ekspresi import EKSPRESI
 from engine.gambar import *  # noqa: F401,F403
 from engine.gambar import back, box, cl, col, cos, cr, ease, el, lebar_teks, pi, rr, sin, text
@@ -90,6 +92,50 @@ class _Benda:
                 **({"benang": self.it["benang"]} if "benang" in self.it else {}), "_t": t}
 
 
+def _berat(s):
+    """How long a text takes to say, in letters; a digit is a whole word."""
+    return sum(5 if k.isdigit() else k.isalpha() for k in s) or 1
+
+
+def batas_potongan(potong, lama, keras=None):
+    """Seconds into the line at which each caption after the first starts.
+
+    Letters give a first guess, counted over the voiced time only; a pause in the voice near that guess wins.
+    Punctuation inside a caption is matched to a pause too, so that its pause isn't taken for the caption's end.
+    """
+    utuh = potong
+    potong = [p for s in utuh for p in re.findall(r"[^.,:?!]+[.,:?!]*", s) or [s]]
+    ujung, n = [], 0  # which borders are the ends of captions
+    for s in utuh[:-1]:
+        n += len(re.findall(r"[^.,:?!]+[.,:?!]*", s) or [s])
+        ujung.append(n - 1)
+    berat = [_berat(s) for s in potong]
+    porsi = [sum(berat[:i]) / sum(berat) for i in range(1, len(berat))]
+    if not keras or not any(keras):
+        return [lama * porsi[i] for i in ujung]
+    bunyi = [i for i, v in enumerate(keras) if v > 0]
+    tebak = [bunyi[min(len(bunyi) - 1, int(p * len(bunyi)))] / FPS for p in porsi]
+    sela = [(a + 1, b) for a, b in zip(bunyi, bunyi[1:]) if b - a > 3]  # silences of .1 s and more
+    # cheapest way to put the borders, in order, on pauses or on their guess
+    jalan = {-1: (0., [])}
+    for s, x in zip(potong, tebak):
+        henti, baru = s[-1:] in ".,:?!", {}
+        for akhir, (biaya, isi) in jalan.items():
+            pilihan = [(akhir, (.75 if henti else .3), x)]
+            pilihan += [(j, abs(b / FPS - x) - .8 * min(.4, (b - a) / FPS), b / FPS)
+                        for j, (a, b) in enumerate(sela) if j > akhir and abs(b / FPS - x) < 1.2]
+            for j, tambah, titik in pilihan:
+                if isi and titik <= isi[-1] + .1:
+                    continue
+                if j not in baru or biaya + tambah < baru[j][0]:
+                    baru[j] = (biaya + tambah, isi + [titik])
+        if not baru:
+            return [lama * porsi[i] for i in ujung]
+        jalan = baru
+    titik = min(jalan.values())[1]
+    return [titik[i] for i in ujung]
+
+
 class Panggung:
     """garis: {line id: (start, length)}; suara: {line id: loudness per frame, 0..1}."""
 
@@ -104,6 +150,8 @@ class Panggung:
         self.isi = [_Benda(it, self.garis, self.durasi, kit) for it in ad["isi"]]
         self.dialog = [b for b in ad["naskah"] if "dialog" in b]
         self.teks = self._subtitle() if ad.get("subtitle", True) is not False else []
+        sorot = bingkai.nama == "9:16" and ad.get("subtitle") != "polos"
+        self.sorot = [self._kata(*x) for x in self.teks] if sorot else []
 
     # ---- text -------------------------------------------------------------------
     def _subtitle(self):
@@ -120,13 +168,25 @@ class Panggung:
                     kini = f"{kini} {k}".strip()
             potong.append(kini)
             t, lama = self.garis[b["id"]]
-            jumlah = sum(map(len, potong))
-            for i, s in enumerate(potong):
-                d = lama * len(s) / jumlah
-                hasil.append((t, t + d + (.35 if i == len(potong) - 1 else 0), s.rstrip(",.")))
-                t += d
+            batasnya = [t + x for x in b.get("potong") or batas_potongan(potong, lama, self.suara.get(b["id"]))]
+            if len(batasnya) != len(potong) - 1:
+                raise ValueError(f"{self.ad['id']}.{b['id']}: `potong` needs {len(potong) - 1} times, for: {' | '.join(potong)}")
+            berikut = min([x for x, _ in self.garis.values() if x > t], default=1e9)
+            akhir = max(t + lama, min(t + lama + .35, berikut - .3))  # gone before a cut on the next line
+            for s, x, y in zip(potong, [t] + batasnya, batasnya + [akhir]):
+                hasil.append((x, y, s.rstrip(",.")))
         # a line that starts early ends the caption before it
         return [(a, min([b] + [x for x, _, _ in hasil if x > a]), s) for a, b, s in hasil]
+
+    def _kata(self, mulai, selesai, s):
+        """When each word of a caption starts: by letters, counted over the frames with voice."""
+        kata, bunyi = s.split(), []
+        for id_, (t, lama) in self.garis.items():
+            if t - .01 <= mulai < t + lama:
+                keras = self.suara.get(id_) or [1.] * int(lama * FPS)
+                bunyi = [t + i / FPS for i, v in enumerate(keras) if v > 0 and mulai <= t + i / FPS < selesai]
+        berat = [_berat(k) for k in kata]
+        return [bunyi[int(sum(berat[:i]) / sum(berat) * len(bunyi))] if bunyi else mulai for i in range(len(kata))]
 
     def _balon(self, c, kam, b, t):
         mulai, lama = self.garis[b["id"]]
@@ -298,10 +358,15 @@ class Panggung:
         c, sf = konteks(a)
         self._transisi(c, t)
         tegak = self.b.nama == "9:16"
-        for x, y, s in self.teks:
+        for i, (x, y, s) in enumerate(self.teks):
             if x <= t < y:
                 uk, py = (62, self.b.H * .74) if tegak else (56, 1012)
                 w = text(c, s, self.b.W / 2, py, uk, "#FFFFFF", tepi="#1B1218", tebal_tepi=16)
+                if self.sorot:
+                    kata, awal = s.split(), self.sorot[i]
+                    k = max([n for n, a_ in enumerate(awal) if a_ <= t], default=0)
+                    kiri = self.b.W / 2 - w / 2 + lebar_teks(c, "".join(q + " " for q in kata[:k]), uk)
+                    text(c, kata[k], kiri, py, uk, "#FFD23F", rata="l")
                 self.kotak.append(("subtitle", self.b.W / 2 - w / 2, py - uk * .8, self.b.W / 2 + w / 2, py + uk * .2))
         sf.flush()
         return a
