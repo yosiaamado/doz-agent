@@ -30,8 +30,8 @@ adegan:
     awal: 0.15
     akhir: 0.4
     naskah:
-      - narasi: "Namanya Sangu, buat bayar pakai HP. Idenya aku curi dari Laras. Aku dari 2025, dan di sana dia bosku."
-        ucap: "Namanya Sangu, buat bayar pakai hape. Idenya aku curi dari Laras. Aku dari 2025, dan di sana dia bosku."
+      - narasi: "Sangu, buat bayar pakai HP. Idenya aku curi dari Laras. Aku dari 2025, di sana dia bosku."
+        ucap: "Sangu, buat bayar pakai hape. Idenya aku curi dari Laras. Aku dari 2025, di sana dia bosku."
         emosi: tenang
       - dialog: "Namanya sama, ya, Mas. Kebetulan?"
         oleh: laras
@@ -94,7 +94,7 @@ adegan:
         oleh: arga
         emosi: penasaran
         jeda: 0.4
-      - dialog: "Sst. Jangan bilang istri saya."
+      - dialog: "Sst. Istri saya jangan sampai tahu."
         oleh: bang_jaka
         emosi: bisik
         jeda: 0.3
@@ -155,7 +155,7 @@ adegan:
 
   - id: pangkalan
     catatan: >
-      Pangkalan ojek. Bang Jaka menunjukkan HP ke lima sopir; semua menengok kiri kanan dulu, lalu mengeluarkan HP. Di b3 berita itu pindah dari mulut ke kuping: sopir ke tukang sayur, tukang sayur ke ibu-ibu. Papan PEMAKAI naik cepat: 1, 40, 900, 10.000. Label TIGA BULAN KEMUDIAN. Pojok: 9 MEI ke 5 AGU 2016.
+      Pangkalan ojek. Bang Jaka menunjukkan HP ke lima sopir; semua menengok kiri kanan dulu, lalu mengeluarkan HP. Di b2 berita itu pindah dari mulut ke kuping: sopir ke tukang sayur, tukang sayur ke ibu-ibu. Papan PEMAKAI naik cepat: 1, 40, 900, 10.000. Label TIGA BULAN KEMUDIAN. Pojok: 9 MEI ke 5 AGU 2016.
     latar: {nama: jalan_kota}
     awal: 0.15
     akhir: 0.4
@@ -164,10 +164,6 @@ adegan:
         oleh: bang_jaka
         emosi: bisik
         jeda: 0.5
-      - dialog: "Mau, Bang!"
-        oleh: sopir
-        emosi: semangat
-        jeda: 0.2
       - narasi: "Tiga bulan, dari satu orang jadi sepuluh ribu."
         emosi: senang
     isi:
