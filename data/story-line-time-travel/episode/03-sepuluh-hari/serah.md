@@ -16,7 +16,7 @@ Aku datang dari 2025, dan sahabatku nggak boleh tahu. Tapi dia mulai curiga 🤫
 
 Kalau kamu jadi Arga, jujur atau tetap bohong?
 
-Part 3 · Cerita fiksi
+Part 3 · Sepuluh Hari
 
 #ceritabersambung #timetravel #animasiindonesia #ceritafiksi #jualanonline
 ```

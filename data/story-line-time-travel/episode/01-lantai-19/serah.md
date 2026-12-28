@@ -24,7 +24,7 @@ Suara: dibuat dengan AI (Google Gemini).
 > Balik ke 2015, bisa jadi kaya. Tapi keponakanku jadi nggak pernah lahir 😭
 > Kalau kamu jadi Arga, terima atau tolak?
 >
-> Part 1 · Cerita fiksi
+> Part 1 · Lantai 19
 > #ceritabersambung #timetravel #animasiindonesia #ceritafiksi #2015
 
 Komentar yang disematkan: "Tim TERIMA atau tim TOLAK? Part 2: Arga udah jawab."
