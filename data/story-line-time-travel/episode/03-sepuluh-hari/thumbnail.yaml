@@ -1,0 +1,18 @@
+# Thumbnail ep 3. Gambar: `cerita.py thumbnail thumbnail.yaml`. Janjinya: Arga punya rahasia, dan sahabatnya mulai curiga.
+# TikTok memotong sampul jadi 3:4 di halaman profil: yang penting ada di y 300-1620.
+judul: Sepuluh Hari
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: kamar_kos}
+    durasi: 1.0
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - {karakter: dito, posisi: [820, 1400], skala: 1.55, ekspresi: curiga, kelopak: 0.28, lirik: [-1, 0.2], miring: -0.1, tangan: [[-104, 196], [104, 196]]}
+          - {karakter: arga, id: a1, posisi: [360, 1700], skala: 2.1, ekspresi: kaget, lirik: [0.9, 0], tangan: [[-104, 196], [90, 60]]}
+          - {properti: tangan, id: bekap, pose: bekap, posisi: [364, 1172], skala: 2.27, lengan: "#276D66"}
+          - {properti: tulisan, id: t1, teks: DIA NGGAK, posisi: [540, 420], ukuran: 160, tebal: 38, warna: '#FFFFFF'}
+          - {properti: tulisan, id: t2, teks: BOLEH TAHU, posisi: [540, 600], ukuran: 160, tebal: 38, warna: '#FFD84D'}
+          - {properti: label, id: p, teks: PART 3, posisi: [540, 1600], ukuran: 60}
