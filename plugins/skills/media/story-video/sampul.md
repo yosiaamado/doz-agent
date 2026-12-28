@@ -16,7 +16,7 @@ Every thumbnail the user gets, first or redrawn, comes with its caption in the s
 
 1. The hook in one sentence: the situation and what is at stake, in the narrator's words. The first 80 characters must work alone; the app hides the rest. The turn stays out.
 2. One question the viewer answers with a word or a side ("terima atau tolak?").
-3. One line. An episode: `Part n · <episode title>` and nothing else; that it is fiction stands in the hashtags. A single video: that it is fiction, or what is reconstructed. A credit a licence asks for goes on a line of its own. Titles, description and caption leave out that the voices are made with AI; where a platform asks for that label, it is the switch in its upload screen, and the user is told so.
+3. One line. An episode: `PART n: TITLE` in capitals, the same words as on the thumbnail, and nothing else; that it is fiction stands in the hashtags. A single video: that it is fiction, or what is reconstructed. A credit a licence asks for goes on a line of its own. Titles, description and caption leave out that the voices are made with AI; where a platform asks for that label, it is the switch in its upload screen, and the user is told so.
 4. 3 to 5 hashtags: the genre, the subject, the series. No invented trends.
 
 Under it, one pinned comment that starts the argument. For an episode it may point to the next part, without giving it away.
