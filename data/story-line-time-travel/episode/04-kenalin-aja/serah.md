@@ -16,7 +16,7 @@ Aku tahu siapa suami kakakku nanti. Masalahnya, mereka belum kenal 😬
 
 Kalau kamu tahu jodoh kakakmu, kasih tahu atau diam aja?
 
-Part 4 · Kenalin Aja
+PART 4: KENALIN AJA
 
 #ceritabersambung #timetravel #animasiindonesia #ceritafiksi #jodoh
 ```
