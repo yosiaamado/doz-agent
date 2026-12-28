@@ -1,6 +1,6 @@
 # Bang Jaka
 
-Perkiraan panjang: 113 detik.
+Perkiraan panjang: 118 detik.
 
 ## pembuka · kamar_kos · 0-5 dtk
 
@@ -50,14 +50,15 @@ Perkiraan panjang: 113 detik.
 - `b3` **ARGA** (datar): Hapus. Orang nggak butuh ayam joget.
 - `b4` **DITO** (sedih): Padahal dia baru bisa muter.
 
-## pangkalan · jalan_kota · 71-79 dtk
+## pangkalan · jalan_kota · 71-84 dtk
 
-*Pangkalan ojek. Bang Jaka menunjukkan HP ke lima sopir; semua menengok kiri kanan dulu, lalu mengeluarkan HP. Di b2 berita itu pindah dari mulut ke kuping: sopir ke tukang sayur, tukang sayur ke ibu-ibu. Papan PEMAKAI naik cepat: 1, 40, 900, 10.000. Label TIGA BULAN KEMUDIAN. Pojok: 9 MEI ke 5 AGU 2016.*
+*Label BESOKNYA, DI PANGKALAN OJEK. Seorang sopir berhelm GOJAG duduk lesu, membalik dompetnya yang kosong. Di b2 Bang Jaka menengok kiri kanan, lalu menunjukkan HP-nya: gambar kantong bergembok dan tombol KODE, uangnya hilang dari layar saat dikunci. Di b3 empat sopir lain ikut mengeluarkan HP, lalu tukang sayur, lalu ibu-ibu. Papan PEMAKAI naik cepat: 1, 40, 900, 10.000. Pojok: 9 MEI ke 5 AGU 2016.*
 
-- `b1` **BANG JAKA** (bisik): Ini kantong rahasia. Istri nggak bakal tahu.
-- `b2` **NARATOR** (senang): Tiga bulan, dari satu orang jadi sepuluh ribu.
+- `b1` **SOPIR** (sedih): Uang jajan saya ketahuan istri lagi.
+- `b2` **BANG JAKA** (bisik): Simpan di Sangu aja. Ada kantong rahasianya, pakai kode.
+- `b3` **NARATOR** (senang): Semua sopir ikut. Tiga bulan, dari satu orang jadi sepuluh ribu.
 
-## istri · kamar_kos · 79-94 dtk
+## istri · kamar_kos · 84-99 dtk
 
 *Ketukan keras. Istri Bang Jaka di pintu, tangan di pinggang, sama persis dengan bayangan di sampul. Dito bersembunyi di bawah meja. Di b3 dia melihat kiri kanan, seperti suaminya tadi. Di b5 kilas HP Bang Jaka jatuh di lampu merah. Sesudah b5 Bang Jaka terlihat di balik pintu, memegang mangkuk bakso, mendengar semuanya. Pojok: 5 AGU 2016, 16.00.*
 
@@ -67,7 +68,7 @@ Perkiraan panjang: 113 detik.
 - `b4` **ARGA** (bingung): Buat apa, Bu?
 - `b5` **ISTRI JAKA** (hangat): Nabung. Mau beliin dia HP baru. HP-nya jatuh mulu.
 
-## surat · kamar_kos · 94-111 dtk
+## surat · kamar_kos · 99-116 dtk
 
 *Sari masuk membawa buku kas dan amplop resmi berlabel PERIZINAN. Di b2 Dito mengangkat tangan, senang. Di b3 tangannya turun. Di b4 papan PEMAKAI 10.000 berkedip merah. Shot terakhir muka Arga. Langsung kartu. Pojok: 17.00.*
 
@@ -77,7 +78,7 @@ Perkiraan panjang: 113 detik.
 - `b4` **SARI** (sedih): Kita belum punya izin. Mulai besok, Sangu harus tutup.
 - `b5` **DITO** (takut): Terus... uang sepuluh ribu orang ini gimana?
 
-## part · kamar_kos · 111-113 dtk
+## part · kamar_kos · 116-118 dtk
 
 *Kartu gelap, tulisan "PART 6". Tanpa suara. Pojoknya kosong.*
 

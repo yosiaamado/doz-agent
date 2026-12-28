@@ -1,4 +1,4 @@
-# Bang Jaka · episode 6 dari 30 · lucu, hangat, lalu tegang · Ronde 2, pola naskah.md §11 dan §12
+# Bang Jaka · episode 6 dari 30 · lucu, hangat, lalu tegang · Ronde 2 + revisi user, pola naskah.md §11 dan §12
 # Satu pertanyaan: kenapa cuma satu orang yang memakai Sangu tiap hari? Jawabannya jadi fitur, dan fiturnya dipakai istrinya juga.
 # Suami menyembunyikan uang buat bakso, istrinya menyembunyikan uang buat suaminya.
 # Papan PEMAKAI: 1 sampai 10.000. Di akhir angka itu jadi beban.
@@ -155,16 +155,20 @@ adegan:
 
   - id: pangkalan
     catatan: >
-      Pangkalan ojek. Bang Jaka menunjukkan HP ke lima sopir; semua menengok kiri kanan dulu, lalu mengeluarkan HP. Di b2 berita itu pindah dari mulut ke kuping: sopir ke tukang sayur, tukang sayur ke ibu-ibu. Papan PEMAKAI naik cepat: 1, 40, 900, 10.000. Label TIGA BULAN KEMUDIAN. Pojok: 9 MEI ke 5 AGU 2016.
+      Label BESOKNYA, DI PANGKALAN OJEK. Seorang sopir berhelm GOJAG duduk lesu, membalik dompetnya yang kosong. Di b2 Bang Jaka menengok kiri kanan, lalu menunjukkan HP-nya: gambar kantong bergembok dan tombol KODE, uangnya hilang dari layar saat dikunci. Di b3 empat sopir lain ikut mengeluarkan HP, lalu tukang sayur, lalu ibu-ibu. Papan PEMAKAI naik cepat: 1, 40, 900, 10.000. Pojok: 9 MEI ke 5 AGU 2016.
     latar: {nama: jalan_kota}
     awal: 0.15
     akhir: 0.4
     naskah:
-      - dialog: "Ini kantong rahasia. Istri nggak bakal tahu."
+      - dialog: "Uang jajan saya ketahuan istri lagi."
+        oleh: sopir
+        emosi: sedih
+        jeda: 0.3
+      - dialog: "Simpan di Sangu aja. Ada kantong rahasianya, pakai kode."
         oleh: bang_jaka
         emosi: bisik
         jeda: 0.5
-      - narasi: "Tiga bulan, dari satu orang jadi sepuluh ribu."
+      - narasi: "Semua sopir ikut. Tiga bulan, dari satu orang jadi sepuluh ribu."
         emosi: senang
     isi:
       - {karakter: bang_jaka}
