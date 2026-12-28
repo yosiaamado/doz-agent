@@ -9,6 +9,13 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.26.2] - 2026-12-28
+
+Source: the user, on the captions of episodes 3 and 4: the series line should be "Part n" and the title. A preference, so there is no before/after.
+
+- `skills/media/story-video/sampul.md`: §2 the line of an episode is `Part n · <episode title>`; fiction is told by the hashtags.
+- `plugin.json` (3.26.2).
+
 ## [3.26.1] - 2026-12-28
 
 Source: the user, after episodes 3 and 4 were handed over with a thumbnail but no caption: the caption should come every time a thumbnail does, and needs no words saying that the voices are made with AI. A changed preference, so there is no before/after; episode 5 is the first run with it.
