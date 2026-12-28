@@ -144,6 +144,7 @@ VARIAN = {
                   dewasa=True, rambut=_helm_sopir, motif=_jaket_sopir),
 }
 VARIAN["sopir_sarung"] = dict(VARIAN["sopir"], motif=_jaket_sarung)
-for _i, (_k, _b) in enumerate((("#9A6542", "#7E4F31"), ("#E3A877", "#C4885A"), ("#7E5236", "#643E28"))):  # other faces, same pouch
+for _i, (_k, _b) in enumerate((("#9A6542", "#7E4F31"), ("#E3A877", "#C4885A"), ("#7E5236", "#643E28"))):  # other faces, without and with the pouch
+    VARIAN[f"sopir{_i + 2}"] = dict(VARIAN["sopir"], kulit=_k, bayang=_b, w=(80, 92, 84)[_i])
     VARIAN[f"sopir_sarung{_i + 2}"] = dict(VARIAN["sopir_sarung"], kulit=_k, bayang=_b, w=(80, 92, 84)[_i])
 SUARA = {"piper": dict(nada=2, tempo=1.05), "gemini": dict(voice="Puck"), "varian": {"mbak": {"gemini": dict(voice="Kore")}}}

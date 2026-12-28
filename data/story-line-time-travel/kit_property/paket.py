@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(jumlah=1, lebar=640, atas=False, warna="#C99B63", pusat=0)
+OPSI = dict(jumlah=1, lebar=640, atas=False, warna="#C99B63", pusat=0, renggang=1)
 _W, _H = 148, 104
 
 
@@ -40,8 +40,8 @@ def gambar(c, t, o):
         i = 0
         for b in range(23):
             for k in range(13):
-                x = (k - 6) * 142 + (b % 2) * 66 + r.uniform(-16, 16)
-                y = (b - 11) * 112 + r.uniform(-14, 14)
+                x = ((k - 6) * 142 + (b % 2) * 66 + r.uniform(-16, 16)) * o["renggang"]
+                y = ((b - 11) * 112 + r.uniform(-14, 14)) * o["renggang"]
                 a = r.uniform(-.5, .5)
                 i += 1
                 if math.hypot(x, y) < o["pusat"] or (1 < o["jumlah"] < i):

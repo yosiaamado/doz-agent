@@ -1,7 +1,7 @@
 from engine.gambar import *
 
 OPSI = dict(judul="YANG AKAN TERJADI", baris=["2015: ojek dari HP", "2016: video pendek", "2020: semua di rumah", "2022: AI bisa ngobrol"], jadi=1, coret=0,
-            ukuran=33, jarak=88, centang=0, lingkar=0, sampul="", rebah=1)
+            ukuran=33, jarak=88, centang=0, lingkar=0, sampul="", rebah=1, terbuka=False, jari="")
 
 
 def _sampul(c, s):
@@ -24,8 +24,33 @@ def _sampul(c, s):
     c.restore()
 
 
+def _terbuka(c, o):
+    """Open in someone's hands, seen by whoever sits opposite: the outside of both covers, the warning on the front one."""
+    poly(c, [(-520, -318), (0, -276), (520, -318), (520, 330), (0, 372), (-520, 330)], "#FFF9EC")
+    for s, w in ((-1, "#375380"), (1, "#3F5E8C")):
+        poly(c, [(0, -262), (s * 534, -306), (s * 534, 352), (0, 392)], w)
+    box(c, -30, -266, 60, 660, "#2E4669", 10)
+    for i in range(9):
+        el(c, 0, -226 + i * 72, 15, 9, "#B9B6BC")
+    c.save()
+    c.translate(284, 34)
+    c.rotate(-.08)
+    box(c, -190, -122, 380, 244, "#FFF9EC", 16)
+    box(c, -178, -110, 356, 220, "#D9432F", 12)
+    b = str(o["sampul"]).split("\n")
+    for i, k in enumerate(b):
+        text(c, k, 0, 28 + (i - (len(b) - 1) / 2) * 92, min(86, 86 * 316 / lebar_teks(c, k, 86)), "#FFF9EC")
+    c.restore()
+    if o["jari"]:  # the reader's fingers on the outside
+        for s in (-1, 1):
+            for i in range(4):
+                line(c, [(s * 548, 120 + i * 44), (s * (452 - (i % 3 == 1) * 14), 112 + i * 44)], o["jari"], 40)
+
+
 def gambar(c, t, o):
     c.scale(1, o["rebah"])
+    if o["terbuka"]:
+        return _terbuka(c, o)
     if o["sampul"]:
         return _sampul(c, str(o["sampul"]))
     box(c, -262, -330, 540, 690, "#000000", 18, .16)
