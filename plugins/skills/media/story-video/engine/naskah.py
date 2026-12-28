@@ -14,7 +14,7 @@ UMUM = {"id", "posisi", "skala", "putar", "alfa", "muncul", "hilang", "cara_munc
 TOKOH = {"varian", "ekspresi", "mata", "mulut", "alis", "lirik", "kelopak", "air_mata", "tangan", "miring",
          "kepala", "hadap", "kaki", "tangan_depan", "napas"}
 ADEGAN = {"id", "latar", "kamera", "isi", "naskah", "awal", "akhir", "durasi", "transisi", "subtitle",
-          "efek_suara", "musik", "tegak", "catatan"}
+          "efek_suara", "musik", "tegak", "catatan", "percakapan"}
 BARIS = {"id", "narasi", "dialog", "oleh", "emosi", "ucap", "teks", "jeda", "mulai", "sampai", "suara", "lama",
          "mulut", "balon", "ekor", "ukuran", "potong"}
 GERAK = {"nama", "mulai", "sampai", "halus"}
@@ -80,6 +80,8 @@ def baca(path, format_=None):
     d.setdefault("judul", os.path.splitext(os.path.basename(path))[0])
     for i, ad in enumerate(d["adegan"], 1):
         ad.setdefault("id", f"adegan{i}")
+        if "percakapan" in d:
+            ad.setdefault("percakapan", d["percakapan"])
         if isinstance(ad.get("latar"), str):
             ad["latar"] = {"nama": ad["latar"]}
         for k, v in (("isi", []), ("naskah", []), ("kamera", {}), ("efek_suara", []), ("transisi", {}),
@@ -123,6 +125,7 @@ def periksa(d, kit):
     for ad in d["adegan"]:
         di = ad["id"]
         cek(di not in lihat, di, "scene id used twice")
+        cek(ad.get("percakapan", "balon") in ("balon", "subtitle"), di, "`percakapan` is balon or subtitle")
         lihat.add(di)
         kunci(ad, ADEGAN, di)
         if cek(ad.get("latar"), di, "needs a `latar`"):

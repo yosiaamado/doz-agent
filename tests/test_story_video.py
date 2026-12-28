@@ -234,6 +234,14 @@ class SubtitleTest(unittest.TestCase):
         awal = p._kata(1., 3., "abcde fghij klmno")
         self.assertEqual([round(x, 2) for x in awal], [1., 1.87, 2.43])  # the pause is skipped
 
+    def test_dialogue_can_be_a_subtitle_unless_it_has_no_voice(self):
+        from engine.panggung import Panggung
+        p = Panggung.__new__(Panggung)
+        suara, diam = {"dialog": "x"}, {"dialog": "x", "suara": False}
+        for cara, harap in (("subtitle", (True, False)), ("balon", (False, False))):
+            p.ad = {"percakapan": cara}
+            self.assertEqual((p._di_bawah(suara), p._di_bawah(diam)), harap)
+
     def test_a_voice_without_pauses_and_a_single_caption(self):
         from engine.panggung import batas_potongan
         self.assertAlmostEqual(batas_potongan(["abcd efgh", "abcd efgh"], 2., [1.] * 60)[0], 1., delta=.05)

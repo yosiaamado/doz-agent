@@ -119,6 +119,6 @@ From videos the user pointed to; what was measured in them, and what is only a g
 7. **End on the character doing or saying the thing the viewer wants to stop or answer:** pressing the button unread, asking what the viewer already knows. Then the card at once.
 8. **In a series** the first second carries the episode number and the title over a full picture, so the first frame works as a cover.
 
-Pictures for it: two people in a wide shot, then the speaker alone and large, facing us, from one to the other with a cut. A new picture every 4 to 7 seconds.
+Give the quiet answer a `jeda` of 0.3 to 0.7 before it, on the line above, and a flat `emosi` (datar, bingung): the one who says it is not joking. Pictures for it: `format.md` §7.
 
 Check: write each scene as "rule + who it hits" in one line. Two scenes with the same line: drop one. A scene without the rule, before the turn: drop it, or say what it sets up.

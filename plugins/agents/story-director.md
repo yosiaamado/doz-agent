@@ -39,7 +39,7 @@ The workflow, the rules and the file guide are in the `story-video` skill. The b
 
 1. Read the kit. List what the script needs and the kit lacks, then draw those parts first, by copying the nearest existing one (`format.md` §8). Each gets its `.md`.
 2. Fill in the scenes. `cerita.py cek` until it is clean.
-3. `cerita.py suara`: now you know the real lengths. A scene over 12 seconds gets a new camera, a move or a cut.
+3. `cerita.py suara`: now you know the real lengths. A scene over 12 seconds gets a new camera, a move or a cut; shots of a 9:16 conversation: `format.md` §7.
 4. `cerita.py contoh`, then **read every sheet**. Fix every `!` line and everything in `qc.md` §2 that you can see.
 5. `cerita.py render`, once per format.
 6. After a QC report: change only the scenes it names, `contoh` those, `render` (the others come from the cache), and name what you changed.

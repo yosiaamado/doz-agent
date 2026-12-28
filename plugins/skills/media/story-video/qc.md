@@ -42,6 +42,8 @@ Something looks odd in a sheet: look at more moments before you report it, `ceri
 
 Read `cerita.py baca` next to the sheets. Does each picture show what the line says, at the moment it is said? Is something visible that the story hasn't reached yet, or that contradicts it: a smartphone in 1998, a sunset at breakfast?
 
+In a 9:16 story under 2 minutes also (`naskah.md` §11): the first frame works as a cover · a spoken number is on screen as it is said, in the same form each time · no picture stays for more than 10 seconds · with dialogue as subtitles, the one who speaks is in the picture and their mouth moves · someone who starts here understands it.
+
 ## 4. Facts
 
 Every `fact:` line, and every year, price, place or claim the tool missed. A checkable claim about the world needs a source: open it. Something the story made up (a character's age) needs only to be consistent. No source found: report it as unverified, not as wrong.

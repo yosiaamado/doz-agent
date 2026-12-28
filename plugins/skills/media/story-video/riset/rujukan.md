@@ -16,6 +16,8 @@ A fourth, by akubayuu___, is not served to this region and was not seen.
 - *bondovibes_:* no narrator. News names the richest man's fortune, and the main character has more in his bag (by second 8). Then the same price rule on rent, a fridge, a ring and a small shop, each with a price tag; the tags come back together before the last scene. Ends with a question the viewer can answer and he can't.
 - *ternyataid.official:* no narrator. A list on a phone screen runs in one direction, then turns against the main character. Quiet stretches of several seconds before the turn. The last line changes what the first half meant. Ends with a question card about the viewer.
 
-**Shared by the first two:** subtitles of two to five words with the spoken word in yellow, episode number in the first second, wide shot then the speaker alone.
+**Shots,** measured by how much the upper part of the picture changes: median 3.0 s and longest 12 s in the first, 4.3 s and 9 s in the second. The third moves its camera all the time and can't be counted this way.
+
+**Shared by the first two:** dialogue as subtitles, no bubbles; subtitles of two to five words with the spoken word in yellow, episode number in the first second, wide shot then the speaker alone.
 
 **Guesses, not measured:** that these traits caused the views; two hits say what is possible, not why. The followers show only that the first did not live off its own audience.

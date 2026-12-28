@@ -148,16 +148,20 @@ class Panggung:
         self.latar = [(gambar_lapis(x["gambar"], bingkai, x.get("blur", 0)), x.get("paralaks", 1.)) for x in lat.lapis(opsi)]
         self.kamera = {k: siapkan(v, self.garis, self.durasi) for k, v in ad["kamera"].items()}
         self.isi = [_Benda(it, self.garis, self.durasi, kit) for it in ad["isi"]]
-        self.dialog = [b for b in ad["naskah"] if "dialog" in b]
+        # with `percakapan: subtitle` only a line without a voice still gets a bubble
+        self.dialog = [b for b in ad["naskah"] if "dialog" in b and not self._di_bawah(b)]
         self.teks = self._subtitle() if ad.get("subtitle", True) is not False else []
         sorot = bingkai.nama == "9:16" and ad.get("subtitle") != "polos"
         self.sorot = [self._kata(*x) for x in self.teks] if sorot else []
 
     # ---- text -------------------------------------------------------------------
+    def _di_bawah(self, b):
+        return "narasi" in b or (self.ad.get("percakapan") == "subtitle" and bersuara(b))
+
     def _subtitle(self):
         batas, hasil = (36 if self.b.nama == "16:9" else 24), []
         for b in self.ad["naskah"]:
-            if "narasi" not in b:
+            if not self._di_bawah(b):
                 continue
             potong, kini = [], ""
             for k in str(b.get("teks") or b["kata"]).split():
@@ -244,7 +248,7 @@ class Panggung:
     # ---- items ------------------------------------------------------------------
     def _bicara(self, siapa, t):
         """Mouth opening from the voice itself, or a stand-in for a line without voice."""
-        for b in self.dialog:
+        for b in [b for b in self.ad["naskah"] if "dialog" in b]:
             mulai, lama = self.garis[b["id"]]
             if b["oleh"] != siapa or b.get("mulut") == "diam" or not mulai <= t < mulai + lama:
                 continue

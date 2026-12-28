@@ -19,6 +19,12 @@ Which service speaks, what it can do, what it costs. Read this when choosing a v
 - **Gemini:** `gemini-3.8-flash-tts` costs $1 per million text tokens and $18 per million audio tokens from 2027-01-01 (half of that until 2026-12-31), at 25 audio tokens a second: about $0.027 per minute. `gemini-3.8-flash-lite-tts` is $12 instead of $18. The free tier costs nothing, but Google may use what you send to improve its products. One request handles at most 2 built-in voices, which does not matter one line at a time. Google claims no ownership of the result.
 - The Gemini voices set in the kit were chosen from their one-word descriptions; nobody has listened to them in Indonesian yet. ElevenLabs has no default voices: the user picks them.
 
+## Dialogue in a short vertical story
+
+- Every character gets clearly their own voice, the narrator and the main character may share one. With the picture off, you know who speaks.
+- Loud or fast for the one who wants something, flat and slower for the one who answers. The answer that gets the laugh is never performed as a joke.
+- Keep the recorded speed near 1.0. A line that has to be sped up by more than 1.15 is too long: report it instead.
+
 ## Set it up
 
 ```yaml

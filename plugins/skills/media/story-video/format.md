@@ -15,6 +15,7 @@ suara:
     ibu: {layanan: rekaman}     # or other settings of that service
 musik: {gaya: hangat, tempo: 78, geser: 0}   # hangat | ceria | tegang | sendu | tanpa
                                 # or {berkas: lagu.mp3}, a file next to this one that you may use
+percakapan: subtitle            # dialogue as subtitles instead of bubbles; default balon. Also per scene
 adegan: [...]
 ```
 
@@ -136,6 +137,19 @@ tegak:
 ```
 
 Two people fit side by side at x 715 and 1215, `skala` 1.4.
+
+**A conversation in a short vertical story** (`naskah.md` §11): `percakapan: subtitle`, because bubbles cover the heads in a close shot. First both people, then a cut to whoever speaks, large, for each line that matters. A cut is two keys .001 apart:
+
+```yaml
+kamera:                          # b1 is said by the one at x 715, b2 by the one at 1215
+  zoom: {0: 1.0, b1@35%: 1.0, b1@35%+0.001: 1.55, b2-0.1: 1.6, b2-0.099: 1.55, akhir: 1.65}
+  x: {0: 960, b1@35%: 960, b1@35%+0.001: 715, b2-0.1: 715, b2-0.099: 1215}
+  y: {0: 540, b1@35%: 540, b1@35%+0.001: 640}
+```
+
+- A new picture every 3 to 5 seconds, never more than 10 on one. A laugh or a shock gets the face of the one who hears it, held for the `jeda`.
+- A spoken number, name or verdict appears as one property (`label`, a price tag, a phone screen), always the same one, at the word: `muncul: b1@60%`. Keep it in the upper third, clear of faces and subtitles.
+- Within a shot the camera creeps (`zoom` +0.05 to +0.1). A cut to the same size and place looks like a mistake: change one of them clearly.
 
 ## 8. Adding to the kit
 

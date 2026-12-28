@@ -9,6 +9,20 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.26.0] - 2026-12-28
+
+Source: the user asked whether the lessons from the reference videos reached the agents and skills for the video, the script, the story and the dialogue. They had reached the writing guide only: production never reads `naskah.md` §11, the checker did not know it, and speech bubbles covered heads in the close shots those videos use. No before/after yet: episode 2 is the comparison.
+
+- `skills/media/story-video/engine/naskah.py`, `panggung.py`: `percakapan: subtitle` shows dialogue as subtitles instead of bubbles.
+- `skills/media/story-video/format.md`: §7 has the shots of a conversation, with a camera that was tried out; §1 the new key.
+- `skills/media/story-video/naskah.md`: how a short answer is timed; pictures now point to `format.md` §7.
+- `skills/media/story-video/suara.md`: how dialogue is spoken, and how far a line may be sped up.
+- `skills/media/story-video/qc.md`: what to check in a short vertical story.
+- `skills/media/story-video/riset/rujukan.md`: measured shot lengths.
+- `agents/story-director.md`, `agents/script-critic.md`: point to those sections at the step that needs them. `tests/context_budget.json`: agent bodies raised by about 110 characters for it.
+- `tests/test_story_video.py`: covers the new key.
+- `plugin.json` (3.26.0).
+
 ## [3.25.0] - 2026-12-28
 
 Source: the user sent four TikTok stories to learn from. Three could be opened and measured (one is blocked in this region); two of them have over 600,000 views, one from an account with about 1,000 followers. No before/after yet: the first script written with this is the comparison.
