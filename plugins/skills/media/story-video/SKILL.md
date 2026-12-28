@@ -49,8 +49,8 @@ For an episode whose row in an approved `timeline.md` says what happens, steps 1
 6. **Suara** · `story-director`. Voices come first because their length sets the scenes. A paid service needs a yes for this amount: `suara.md`.
 7. **Gambar** · same call. Stills for every scene, looked at and fixed, then the full render. A second format is rendered here too, if the user wants it.
 8. **QC** · `video-qc`, a fresh call, with the video folder and the formats. On `Recommendation: Fix scenes`, send the findings to `story-director`, which re-renders only those scenes, then run `video-qc` again on the new file. After 2 failed rounds, stop and show the user what is left.
-9. **Serah** · `story-director` draws the thumbnail (`sampul.md` §1) and writes `serah.md`: 3 titles, description. Give the user the video, the thumbnail picture, those, the QC result, and what QC could not check. **STOP: the user approves the video.** Changes go back to step 5 (words) or 7 (pictures).
-10. **Caption** · right after that yes, without being asked, `story-director` writes the caption (`sampul.md` §2). Give it as text ready to copy. When the video is published, ask for the link; its numbers go into `riset/performa.yaml`.
+9. **Serah** · `story-director` draws the thumbnail (`sampul.md` §1) and writes `serah.md`: 3 titles, description, caption (`sampul.md` §2). Give the user the video, the thumbnail picture with the caption under it as text ready to copy, those, the QC result, and what QC could not check. **STOP: the user approves the video.** Changes go back to step 5 (words) or 7 (pictures).
+10. **Terbit** · if the changes touched what the caption promises, give the new caption. When the video is published, ask for the link; its numbers go into `riset/performa.yaml`.
 
 Entering halfway is fine: a script the user already has starts at step 4, "ganti adegan dapur" at step 7 followed by QC, "cek video ini" at step 8.
 
@@ -86,5 +86,5 @@ Put everything foreseeable into one question.
 | `kit_*/*.md` | all of them, before composing scenes (step 7); `cerita.py kit` lists them, with their folders |
 | `suara.md` | step 6: services, prices, licences |
 | `qc.md` | step 8 |
-| `sampul.md` | steps 9 and 10: thumbnail and caption |
+| `sampul.md` | step 9: thumbnail and caption |
 | `contoh/satu_hari_di_2008.yaml` | once, to see a finished scene file. It shows the format, not the kind of story to tell, and it needs the user's original kit to render |

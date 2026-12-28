@@ -9,6 +9,15 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.26.1] - 2026-12-28
+
+Source: the user, after episodes 3 and 4 were handed over with a thumbnail but no caption: the caption should come every time a thumbnail does, and needs no words saying that the voices are made with AI. A changed preference, so there is no before/after; episode 5 is the first run with it.
+
+- `skills/media/story-video/sampul.md`: §2 the caption goes out with the thumbnail, and leaves the AI voices to the platform's own switch.
+- `skills/media/story-video/SKILL.md`: the caption moves from step 10 to step 9; step 10 is publishing.
+- `agents/story-director.md`: the handover holds the caption.
+- `README.md`: the same in the agent table. `plugin.json` (3.26.1).
+
 ## [3.26.0] - 2026-12-28
 
 Source: the user asked whether the lessons from the reference videos reached the agents and skills for the video, the script, the story and the dialogue. They had reached the writing guide only: production never reads `naskah.md` §11, the checker did not know it, and speech bubbles covered heads in the close shots those videos use. No before/after yet: episode 2 is the comparison.

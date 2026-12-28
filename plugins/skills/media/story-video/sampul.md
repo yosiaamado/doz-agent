@@ -10,13 +10,13 @@ A picture file, drawn with the kit, one for each format of the video.
 4. **Draw it:** `cerita.py thumbnail thumbnail.yaml` writes `thumbnail_9x16.png` (`--format 16:9` for the other one).
 5. **Look at it twice:** full size, and shrunk to 165 px wide after cropping to 3:4 for 9:16. The words still read, nothing is cut off, the emotion is still clear. Otherwise change and redraw.
 
-## 2. Caption (step 10, after the user approved the video)
+## 2. Caption (step 9, with the thumbnail)
 
-For TikTok, Reels and Shorts, saved in `serah.md` under "Caption" and given to the user as a block to copy:
+Every thumbnail the user gets, first or redrawn, comes with its caption in the same message. For TikTok, Reels and Shorts, saved in `serah.md` under "Caption" and given as a block to copy:
 
 1. The hook in one sentence: the situation and what is at stake, in the narrator's words. The first 80 characters must work alone; the app hides the rest. The turn stays out.
 2. One question the viewer answers with a word or a side ("terima atau tolak?").
-3. One line: `Part n` for a series, that it is fiction (or what is reconstructed), that the voices are made with AI if they are, and any credit a licence asks for.
+3. One line: `Part n` for a series, that it is fiction (or what is reconstructed), and any credit a licence asks for. Titles, description and caption leave out that the voices are made with AI; where a platform asks for that label, it is the switch in its upload screen, and the user is told so.
 4. 3 to 5 hashtags: the genre, the subject, the series. No invented trends.
 
 Under it, one pinned comment that starts the argument. For an episode it may point to the next part, without giving it away.

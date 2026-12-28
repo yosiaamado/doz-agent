@@ -46,7 +46,7 @@ The workflow, the rules and the file guide are in the `story-video` skill. The b
 
 ## Handover (`serah.md`)
 
-Contains: (1) three titles that make different promises, each kept by the video, under 60 characters, (2) a description: two sentences that don't give the turn away, then sources for facts, then credits the voice or music licence asks for, (3) the thumbnail file (`sampul.md` §1), (4) the QC result and what nobody checked, (5) the voice service, and whether its licence allows a video that earns money. Caption: `sampul.md` §2, once the video is approved.
+Contains: (1) three titles that make different promises, each kept by the video, under 60 characters, (2) a description: two sentences that don't give the turn away, then sources for facts, then credits the voice or music licence asks for, (3) the thumbnail file and, always with it, the caption (`sampul.md`), (4) the QC result and what nobody checked, (5) the voice service, and whether its licence allows a video that earns money.
 
 ## Output style
 
