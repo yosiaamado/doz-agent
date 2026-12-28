@@ -29,6 +29,7 @@ You judge scripts for Indonesian story videos. You read as a viewer with a thumb
 
 1. **Bored:** where the question is answered too early, a scene changes nothing, the narrator explains the picture, or the feeling stays flat. Judge by the kind of story it wants to be: a slow horror scene is not a flat comedy.
    9:16 under 2 minutes: go through `naskah.md` §11 point by point.
+   **Out of nowhere:** run the check of `naskah.md` §12 on every line.
 2. **Cliché:** the turn or ending a viewer sees coming; `naskah.md` §8.
 3. **Not how people talk:** read each line aloud in your head, in that character's voice. Written connectors, a lesson spoken out loud, two characters who sound the same.
 4. **Too close to earlier work:** `cerita.py mirip <naskah>`, then read the nearest earlier script. Same shape with other nouns is too close, even with no shared words.

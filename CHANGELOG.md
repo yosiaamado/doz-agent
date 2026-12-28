@@ -9,6 +9,16 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.27.0] - 2026-12-28
+
+Source: the user's revisions of episodes 4 and 5: "kok tiba tiba arga tau mas bayu dimana", "sari siapa ga dijelasin", "kok tiba tiba di kocok hpnya", "belom pernah ditawarin tiba tiba banyak yg utang". The critic had judged both scripts twice without raising any of them.
+
+Before/after: the critic with the new check, on the episode 5 draft as the user first saw it, reported all three of its faults as must. One run, and not blind: the user's words had reached its context, and §12 takes its examples from the same episode. Episode 6 is the real test.
+
+- `skills/media/story-video/naskah.md`: new §12, the cause of every line and action comes before it, with a check to run on the script.
+- `agents/script-critic.md`: runs that check on every line. `tests/context_budget.json`: agent bodies raised by 48 characters for it.
+- `plugin.json` (3.27.0).
+
 ## [3.26.5] - 2026-12-28
 
 Source: the user: by "judul besar" they meant the title of the series, on every thumbnail and in the caption, not capitals. 3.26.4 had read it wrong. A preference, so there is no before/after.

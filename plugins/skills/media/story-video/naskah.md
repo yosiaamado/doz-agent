@@ -122,3 +122,14 @@ From videos the user pointed to; what was measured in them, and what is only a g
 Give the quiet answer a `jeda` of 0.3 to 0.7 before it, on the line above, and a flat `emosi` (datar, bingung): the one who says it is not joking. Pictures for it: `format.md` §7.
 
 Check: write each scene as "rule + who it hits" in one line. Two scenes with the same line: drop one. A scene without the rule, before the turn: drop it, or say what it sets up.
+
+## 12. Nothing out of nowhere
+
+A viewer who asks "kok tiba-tiba?" has left the story. For every line and action, the cause was heard or seen **before** it:
+
+- **A new person** gets a name and what they are to the main character, in the line where they first count ("Ini Sari, teman kuliah kami. Dia yang ngatur uangnya."). A label on screen helps, but does not replace it.
+- **An answer** follows an offer or a question: the seller hears what is being sold before he talks about his debts.
+- **An odd action** follows the thought behind it: she says "kayak celengan?" first, then shakes the phone.
+- **Knowledge** has a source: how he knows the name, the place, the date.
+
+Check: go through the script and write "because ..." after each line, using only earlier lines. A blank, or a reason that stands only in a `catatan`, another episode or your head: add the cause, usually one short line.
