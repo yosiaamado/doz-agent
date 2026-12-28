@@ -1,6 +1,6 @@
 # Kenalin Aja
 
-Perkiraan panjang: 100 detik.
+Perkiraan panjang: 101 detik.
 
 ## pembuka · kamar_kos · 0-8 dtk
 
@@ -38,7 +38,7 @@ Perkiraan panjang: 100 detik.
 
 ## coba_3 · warkop · 50-60 dtk
 
-*Meja pojok di belakang. Koran turun: Arga, mulutnya dilakban sendiri, mengangguk. Bayu dan Ratih semeja di depan, Arga mengintip di antara mereka; Bayu menunjuk Arga dengan dagu (b2). Shot Ratih (b3). Di jeda b3 mereka tertawa bareng. Shot Arga di antara keduanya, matanya basah; foto Nala di papan berwarna lagi (b4). Pojok: 16 JAN 2016, 10.00.*
+*Meja pojok di belakang. Koran turun: Arga, mulutnya dilakban sendiri, mengangguk. Ratih sudah duduk; Bayu datang membawa tas dan tehnya, duduk di depannya, Arga mengintip di antara mereka; Bayu menunjuk Arga dengan dagu (b2). Shot Ratih (b3). Di jeda b3 mereka tertawa bareng. Shot Arga di antara keduanya, matanya basah; foto Nala di papan berwarna lagi (b4). Pojok: 16 JAN 2016, 10.00.*
 
 - `b1` **NARATOR** (tenang): Sabtu ketiga, aku janji diam.
 - `b2` **SUAMI RATIH** (hangat): Mbak, adiknya emang selalu begitu?
@@ -59,7 +59,7 @@ Perkiraan panjang: 100 detik.
 - `b1` **RATIH** (sedih): Dia baik, tahu. Kamu yang bikin dia kabur.
 - `b2` **RATIH** (marah): Jangan pernah jodohin aku lagi.
 
-## rencana · warkop · 78-98 dtk
+## rencana · warkop · 78-99 dtk
 
 *Sore, musik pelan. Arga dan Dito semeja, dua gelas kopi; shot Dito ("terus gimana"). Di b2 gelembung pikiran Arga: Ratih dan Bayu terjebak di dalam lift, tertawa; di "kantorku" kelihatan gedungnya dengan lift itu di dalamnya; di "belum ada" gedungnya jadi garis putus-putus, label BELUM ADA. Shot Arga (b3), Dito (b4), Arga (b5). Awal b6: Dito senang, Arga melirik ke samping; di "kantor yang mecat aku" surat dari ep 1 penuh layar, terbaca "Per hari ini, Anda kami pecat.", cap DIPECAT, tanpa nama kantor. Langsung kartu. Pojok: 16 JAN 2016, 17.00.*
 
@@ -70,7 +70,7 @@ Perkiraan panjang: 100 detik.
 - `b5` **ARGA** (datar): Iya.
 - `b6` **NARATOR** (bisik): Yang nggak aku bilang: itu kantor yang mecat aku.
 
-## part · warkop · 98-100 dtk
+## part · warkop · 99-101 dtk
 
 *Kartu gelap, tulisan "PART 4". Tanpa suara. Pojoknya kosong.*
 
