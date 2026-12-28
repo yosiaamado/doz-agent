@@ -8,10 +8,24 @@ Video: `Kenalin_Aja_9x16.mp4` (96 detik, tidak disimpan di git). Thumbnail: `thu
 3. Kalau mereka nggak nikah, keponakanku nggak bakal lahir
 
 ## Deskripsi
-Episode 4. Arga datang dari 2025 dan tahu siapa suami kakaknya nanti. Tiga Sabtu dia coba mengenalkan mereka, dan tiga kali dia tahu terlalu banyak. Cerita fiksi, suara dibuat dengan AI.
+Episode 4. Arga datang dari 2025 dan tahu siapa suami kakaknya nanti. Tiga Sabtu dia coba mengenalkan mereka, dan tiga kali dia tahu terlalu banyak. Cerita fiksi.
 
 ## Caption
-Ditulis sesudah user menyetujui videonya.
+```
+Aku tahu siapa suami kakakku nanti. Masalahnya, mereka belum kenal 😬
+
+Kalau kamu tahu jodoh kakakmu, kasih tahu atau diam aja?
+
+Part 4 · Cerita fiksi
+
+#ceritabersambung #timetravel #animasiindonesia #ceritafiksi #jodoh
+```
+
+Komentar yang disematkan:
+
+```
+Tim KASIH TAHU atau tim DIAM AJA? Part 5: Arga bikin kantor, cuma buat jodohin kakaknya 😭
+```
 
 ## QC
 - Ronde 1: tiga temuan wajib di gambar (lengan di muka Arga; Ratih dan Bayu hilang di dua shot), dibetulkan.

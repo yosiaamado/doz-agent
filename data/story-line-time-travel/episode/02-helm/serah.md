@@ -8,7 +8,7 @@ Video: `Helm_9x16.mp4` (93,9 detik). Thumbnail: `thumbnail_9x16.png`.
 3. Semua orang udah pakai GoJag, termasuk ibuku
 
 ## Deskripsi
-Episode 2. Arga dan Dito mau bikin ojek online pertama di Indonesia. Targetnya cuma satu penumpang. Cerita fiksi, nama perusahaan plesetan, suara dibuat dengan AI.
+Episode 2. Arga dan Dito mau bikin ojek online pertama di Indonesia. Targetnya cuma satu penumpang. Cerita fiksi, nama perusahaan plesetan.
 
 ## Caption
 ```
@@ -16,7 +16,7 @@ Aku balik ke 2015 buat bikin ojek online pertama. Targetnya: satu penumpang aja.
 
 Kalau kamu balik ke 2015, mau bikin bisnis apa?
 
-Part 2 · Cerita fiksi, suara dibuat pakai AI
+Part 2 · Cerita fiksi
 
 #ceritabersambung #timetravel #animasiindonesia #ceritafiksi #ojekonline
 ```

@@ -8,7 +8,7 @@ Video: `Sepuluh_Hari_9x16.mp4` (91 detik, tidak disimpan di git). Thumbnail: `th
 3. Dia nemu buku yang nggak boleh dibuka
 
 ## Deskripsi
-Episode 3. Arga dan Dito mengubah dua puluh ribu jadi satu juta. Masalahnya, Dito terus tanya kenapa Arga bisa tahu. Cerita fiksi, nama perusahaan plesetan, suara dibuat dengan AI.
+Episode 3. Arga dan Dito mengubah dua puluh ribu jadi satu juta. Masalahnya, Dito terus tanya kenapa Arga bisa tahu. Cerita fiksi, nama perusahaan plesetan.
 
 ## Caption
 ```
@@ -16,7 +16,7 @@ Aku datang dari 2025, dan sahabatku nggak boleh tahu. Tapi dia mulai curiga 🤫
 
 Kalau kamu jadi Arga, jujur atau tetap bohong?
 
-Part 3 · Cerita fiksi, suara dibuat pakai AI
+Part 3 · Cerita fiksi
 
 #ceritabersambung #timetravel #animasiindonesia #ceritafiksi #jualanonline
 ```
