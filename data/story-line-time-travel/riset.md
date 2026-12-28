@@ -54,7 +54,9 @@ Hari dihitung dengan kalender: 21 Nov 2015 Sabtu, 21 Nov 2025 Jumat, 1 Des 2015 
 
 Hukum nikah: urutan wali kalau ayah sudah tiada belum dicek, jadi episode 12 tidak lagi memakai wali. Tugas Dito cuma duduk di kursi ayahnya.
 
-Belum dicek sama sekali: aturan izin uang elektronik Bank Indonesia di 2016 (ep 7), tahun berdiri Zoom, sekolah daring mulai kapan (ep 18), aturan pemeriksaan dana kelolaan dan saksi (ep 27), pasal pengembalian saham (ep 8, 25), proses masuk bursa New York (ep 22).
+Izin uang elektronik (ep 6, 7), dicek 28 Des 2026 dari ringkasan pencarian, belum dibaca di dokumen aslinya: penerbit selain bank wajib punya izin Bank Indonesia kalau dana yang dititip pemakai Rp1 miliar atau lebih ([PBI 11/12/2009](https://www.bi.go.id/elicensing/helps/PBI_111209-Emoney.pdf), [Hukumonline](https://www.hukumonline.com/berita/a/bi-perketat-izin-penerbitan-uang-elektronik--begini-isinya-lt5af12aebb465a/)). Di 2017 BI menghentikan isi ulang beberapa layanan karena ini ([Katadata](https://katadata.co.id/berita/2017/10/03/dana-lampaui-rp-1-miliar-bi-bekukan-e-money-bukalapak-dan-tokopedia)). Yang dihentikan isi ulangnya; "harus tutup" di cerita itu fiksi. 10.000 pemakai x Rp100.000 = Rp1 miliar.
+
+Belum dicek sama sekali: tahun berdiri Zoom, sekolah daring mulai kapan (ep 18), aturan pemeriksaan dana kelolaan dan saksi (ep 27), pasal pengembalian saham (ep 8, 25), proses masuk bursa New York (ep 22).
 
 Kejadian luar (demo taksi, blokir 2018, wabah) mengikuti tanggal asli. Nasib perusahaan plesetan tidak. Setelah catatan Arga habis (episode 20), tidak ada lagi kejadian perusahaan yang disamakan dengan sejarah. PHK "seribu orang" di episode 23 itu angka karangan.
 

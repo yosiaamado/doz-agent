@@ -1,0 +1,246 @@
+# Bang Jaka · episode 6 dari 30 · lucu, hangat, lalu tegang · Ronde 2, pola naskah.md §11 dan §12
+# Satu pertanyaan: kenapa cuma satu orang yang memakai Sangu tiap hari? Jawabannya jadi fitur, dan fiturnya dipakai istrinya juga.
+# Suami menyembunyikan uang buat bakso, istrinya menyembunyikan uang buat suaminya.
+# Papan PEMAKAI: 1 sampai 10.000. Di akhir angka itu jadi beban.
+# Baru naskah: kamera dan gambar disusun sesudah user setuju.
+judul: Bang Jaka
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: ceria, tempo: 106, geser: 0}
+
+adegan:
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 6 · BANG JAKA" sejak detik nol. Frame pertama jadi sampul: Bang Jaka menempelkan telunjuk di bibir, HP berlogo SANGU disembunyikan di balik jaketnya; di belakangnya bayangan istrinya, tangan di pinggang. Papan PEMAKAI 1 di pojok kanan, ada sampai akhir. Pojok: 7 MEI 2016.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Aplikasiku cuma dipakai satu orang. Itu pun buat bohong ke istrinya."
+        emosi: bisik
+    isi:
+      - {karakter: bang_jaka}
+
+  - id: laras
+    catatan: >
+      Label TIGA BULAN SEBELUMNYA. Lanjut gambar terakhir ep 5: Arga jongkok memegang kertas bertulisan tangan SANGU, terbaca jelas; Laras berdiri di belakangnya, label LARAS. Sesudah b3 Laras menatapnya lama tanpa bicara, lalu mengambil kertasnya. Papan PEMAKAI belum ada. Pojok: 6 FEB 2016, 17.05.
+    latar: {nama: konter_pulsa}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Namanya Sangu, buat bayar pakai HP. Idenya aku curi dari Laras. Aku dari 2025, dan di sana dia bosku."
+        ucap: "Namanya Sangu, buat bayar pakai hape. Idenya aku curi dari Laras. Aku dari 2025, dan di sana dia bosku."
+        emosi: tenang
+      - dialog: "Namanya sama, ya, Mas. Kebetulan?"
+        oleh: laras
+        emosi: datar
+        jeda: 0.6
+      - dialog: "Iya. Kebetulan."
+        oleh: arga
+        emosi: takut
+        jeda: 0.9
+    isi:
+      - {karakter: arga}
+      - {karakter: laras, varian: kasir}
+
+  - id: sepi
+    catatan: >
+      Di b1 label DITO, BIKIN APLIKASINYA dan SARI, NGATUR UANG. Di b2 Dito memutar laptopnya: stiker ayam berjoget. Sari menunjukkan buku kasnya: satu nama, JAKA, dengan centang tiap hari. Di b6 muka Sari datar, bukunya ditutup. Papan PEMAKAI 1. Pojok: 7 MEI 2016, 08.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Aku bikin Sangu bareng Dito, sahabatku. Sari yang ngatur uangnya."
+        emosi: tenang
+      - dialog: "Lihat! Stikernya bisa joget!"
+        oleh: dito
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Yang pakai cuma Bang Jaka, tukang ojek kita."
+        oleh: sari
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Nanti juga rame!"
+        oleh: dito
+        emosi: semangat
+        jeda: 0.3
+      - dialog: "Kalau rame, uang titipannya lewat satu miliar, kita harus punya izin."
+        oleh: sari
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Satu miliar? Yang pakai aja satu!"
+        oleh: arga
+        emosi: bercanda
+        jeda: 0.4
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+
+  - id: boncengan
+    catatan: >
+      Arga dibonceng Bang Jaka, berhenti di lampu merah. HP Bang Jaka jatuh ke aspal di b1, layarnya sudah retak-retak. Di b3 dia menengok kiri kanan. Di b4 gelembung: istrinya membalik dompet, uangnya diambil. Di b6 HP: Rp50.000 di dalam Sangu, dompetnya kosong. Di b8 semangkuk bakso. Di b9 gelembung: istrinya memegang HP itu, Bang Jaka pucat. Pojok: 10.00.
+    latar: {nama: jalan_kota}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Yah, jatuh lagi."
+        oleh: bang_jaka
+        emosi: sedih
+        jeda: 0.3
+      - dialog: "Bang, tiap hari isi uang ke Sangu, buat apa?"
+        oleh: arga
+        emosi: penasaran
+        jeda: 0.4
+      - dialog: "Sst. Jangan bilang istri saya."
+        oleh: bang_jaka
+        emosi: bisik
+        jeda: 0.3
+      - dialog: "Tiap malam dia cek dompet saya. Lebihnya diambil."
+        oleh: bang_jaka
+        emosi: sedih
+        jeda: 0.3
+      - dialog: "Kalau HP?"
+        oleh: arga
+        ucap: "Kalau hape?"
+        emosi: bingung
+        jeda: 0.3
+      - dialog: "Nggak pernah dicek."
+        oleh: bang_jaka
+        emosi: bercanda
+        jeda: 0.4
+      - dialog: "Uangnya buat apa, Bang?"
+        oleh: arga
+        emosi: penasaran
+        jeda: 0.4
+      - dialog: "Bakso."
+        oleh: bang_jaka
+        emosi: datar
+        jeda: 0.8
+      - dialog: "Tapi semalam dia pinjam HP saya. Hampir ketahuan!"
+        oleh: bang_jaka
+        ucap: "Tapi semalam dia pinjam hape saya. Hampir ketahuan!"
+        emosi: takut
+    isi:
+      - {karakter: arga}
+      - {karakter: bang_jaka}
+
+  - id: kantong
+    catatan: >
+      Arga menggambar kantong bergembok di kertas, ada tombol KODE. Dito memandang ayam jogetnya; sesudah b3 jarinya menekan HAPUS, ayamnya melambai lalu hilang. Pojok: 13.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Kita bikin kantong rahasia. Uangnya baru kelihatan kalau pakai kode."
+        oleh: arga
+        emosi: semangat
+        jeda: 0.2
+      - dialog: "Terus stikerku?"
+        oleh: dito
+        emosi: takut
+        jeda: 0.3
+      - dialog: "Hapus. Orang nggak butuh ayam joget."
+        oleh: arga
+        emosi: datar
+        jeda: 0.7
+      - dialog: "Padahal dia baru bisa muter."
+        oleh: dito
+        emosi: sedih
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: pangkalan
+    catatan: >
+      Pangkalan ojek. Bang Jaka menunjukkan HP ke lima sopir; semua menengok kiri kanan dulu, lalu mengeluarkan HP. Di b3 berita itu pindah dari mulut ke kuping: sopir ke tukang sayur, tukang sayur ke ibu-ibu. Papan PEMAKAI naik cepat: 1, 40, 900, 10.000. Label TIGA BULAN KEMUDIAN. Pojok: 9 MEI ke 5 AGU 2016.
+    latar: {nama: jalan_kota}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Ini kantong rahasia. Istri nggak bakal tahu."
+        oleh: bang_jaka
+        emosi: bisik
+        jeda: 0.5
+      - dialog: "Mau, Bang!"
+        oleh: sopir
+        emosi: semangat
+        jeda: 0.2
+      - narasi: "Tiga bulan, dari satu orang jadi sepuluh ribu."
+        emosi: senang
+    isi:
+      - {karakter: bang_jaka}
+      - {karakter: arga}
+
+  - id: istri
+    catatan: >
+      Ketukan keras. Istri Bang Jaka di pintu, tangan di pinggang, sama persis dengan bayangan di sampul. Dito bersembunyi di bawah meja. Di b3 dia melihat kiri kanan, seperti suaminya tadi. Di b5 kilas HP Bang Jaka jatuh di lampu merah. Sesudah b5 Bang Jaka terlihat di balik pintu, memegang mangkuk bakso, mendengar semuanya. Pojok: 5 AGU 2016, 16.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Saya istrinya Jaka. Kata tetangga, di sini ada kantong rahasia?"
+        oleh: istri_jaka
+        emosi: marah
+        jeda: 0.4
+      - dialog: "A... ada, Bu."
+        oleh: arga
+        emosi: takut
+        jeda: 0.5
+      - dialog: "Saya mau satu. Jangan bilang suami saya."
+        oleh: istri_jaka
+        emosi: bisik
+        jeda: 0.5
+      - dialog: "Buat apa, Bu?"
+        oleh: arga
+        emosi: bingung
+        jeda: 0.3
+      - dialog: "Nabung. Mau beliin dia HP baru. HP-nya jatuh mulu."
+        oleh: istri_jaka
+        ucap: "Nabung. Mau beliin dia hape baru. hape-nya jatuh mulu."
+        emosi: hangat
+        jeda: 1.0
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: surat
+    catatan: >
+      Sari masuk membawa buku kas dan amplop resmi berlabel PERIZINAN. Di b2 Dito mengangkat tangan, senang. Di b3 tangannya turun. Di b4 papan PEMAKAI 10.000 berkedip merah. Shot terakhir muka Arga. Langsung kartu. Pojok: 17.00.
+    latar: {nama: kamar_kos}
+    awal: 0.3
+    akhir: 1.0
+    naskah:
+      - dialog: "Uang titipannya lewat satu miliar."
+        oleh: sari
+        emosi: takut
+        jeda: 0.3
+      - dialog: "Kita kaya!"
+        oleh: dito
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Itu uang orang. Dan ada surat dari pemerintah."
+        oleh: sari
+        emosi: datar
+        jeda: 0.4
+      - dialog: "Kita belum punya izin. Mulai besok, Sangu harus tutup."
+        oleh: sari
+        emosi: sedih
+        jeda: 0.6
+      - dialog: "Terus... uang sepuluh ribu orang ini gimana?"
+        oleh: dito
+        emosi: takut
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+
+  - id: part
+    catatan: >
+      Kartu gelap, tulisan "PART 6". Tanpa suara. Pojoknya kosong.
+    latar: {nama: kamar_kos}
+    musik: mati
+    durasi: 2.0
+    naskah: []
