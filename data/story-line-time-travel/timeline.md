@@ -1,4 +1,4 @@
-# Timeline 30 episode: "Nala Belum Lahir" (judul seri, dipasang 28 Des 2026, menunggu kata terakhir user; pilihan lain: "Kehilangan Nala")
+# Timeline 30 episode: "Nala Belum Lahir" (judul seri)
 
 Rencana seri, belum naskah. Sumber fakta: [riset.md](riset.md). Semua tokoh karangan, nama perusahaan plesetan.
 
