@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(waktu="siang", tahun="2015", kasur=True)
+OPSI = dict(waktu="siang", tahun="2015", kasur=True, kalender=True)
 JENDELA = (1290, 170, 330, 320)
 # wall, floor, skirting; sky from top to bottom; roof next door; light over the room and its strength
 CAHAYA = {
@@ -49,9 +49,10 @@ def lapis(o):
             poly(c, [(580 + q * 32, 362), (580 + q * 60, 420), (580 + q * 32, 404)], "#D9432F")
         poly(c, [(562, 402), (598, 402), (580, 452)], "#F0B429")
         # calendar with the year
-        box(c, 1010, 240, 170, 200, "#FFF9EC", 6)
-        box(c, 1010, 240, 170, 48, "#D9432F", 6)
-        text(c, str(o["tahun"]), 1095, 366, 60, TINTA)
+        if o["kalender"]:
+            box(c, 1010, 240, 170, 200, "#FFF9EC", 6)
+            box(c, 1010, 240, 170, 48, "#D9432F", 6)
+            text(c, str(o["tahun"]), 1095, 366, 60, TINTA)
         # shelf
         box(c, 760, 330, 200, 14, "#8E5836", 4)
         for i, wrn in enumerate(("#D9534F", "#3F7FBF", "#F0B429", "#3FA66B")):
