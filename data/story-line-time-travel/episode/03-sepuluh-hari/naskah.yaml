@@ -7,6 +7,8 @@ judul: Sepuluh Hari
 format: "9:16"
 percakapan: subtitle
 suara:
+  # Gemini 3.8 Flash TTS (paket gratis; ibu memakai Flash Lite), satu permintaan per tokoh lalu dipotong; tempo paling banyak 1,12x.
+  # narator dan arga Puck, dito Fenrir, bang_jaka Algenib, ibu Vindemiatrix.
   layanan: rekaman
 musik: {gaya: ceria, tempo: 110, geser: 0}
 
