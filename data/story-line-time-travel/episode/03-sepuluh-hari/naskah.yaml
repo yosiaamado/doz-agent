@@ -1,0 +1,211 @@
+# Sepuluh Hari · episode 3 dari 30 · komedi, lalu nggak enak hati · Ronde 0, pola naskah.md §11
+# Satu target yang kelihatan: jual 40 sarung HP, dua puluh ribu jadi satu juta. Satu hal yang diulang: tiap Dito tanya dari mana dia tahu, Arga bohong, dan bohongnya langsung kebongkar.
+# Dua papan: TERJUAL 0/40 dan BOHONG 0. Yang pertama bikin senang, yang kedua bikin nggak enak.
+# Yang dikira: menang. Yang ternyata: makin menang, makin kelihatan bohongnya.
+# Baru naskah: kamera dan gambar disusun sesudah user setuju.
+judul: Sepuluh Hari
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: ceria, tempo: 110, geser: 0}
+
+adegan:
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 3 · SEPULUH HARI" sejak detik nol. Frame pertama jadi sampul: Arga menutup mulutnya sendiri, Dito di belakangnya melirik curiga. Label DARI 2025 di "2025". Gelembung: Dito memutar telunjuk di kening (b2). Di b2 Arga cepat-cepat menyelipkan buku catatan ke bawah kasur; sampulnya JANGAN DIBUKA. Papan BOHONG 0 muncul di akhir b2. Pojok: 21 NOV 2015, 19.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Sahabatku nggak boleh tahu kalau aku datang dari 2025."
+        emosi: bisik
+      - narasi: "Sekarang 2015. Kalau aku cerita, dia pasti kira aku gila."
+        emosi: tenang
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: bohong_1
+    catatan: >
+      Shot 1 berdua, selembar Rp20.000 di kasur, label. Shot 2 Dito (b2). Shot 3 Arga, matanya ke mana-mana (jeda). Papan BOHONG jadi 1 di b3. Pojok: 19.05.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Sepuluh hari lagi Syopi launching. Kita jualan di sana, pasti laku!"
+        oleh: arga
+        ucap: "Sepuluh hari lagi Syopi lonching. Kita jualan di sana, pasti laku!"
+        emosi: semangat
+      - dialog: "Kata siapa?"
+        oleh: dito
+        emosi: penasaran
+        jeda: 0.5
+      - dialog: "Kata... ibuku."
+        oleh: arga
+        emosi: bingung
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: ibu
+    catatan: >
+      Potong keras ke Ibu di mesin jahitnya, menatap kita. Arga dan Dito di depan pintu, Dito melirik Arga. Di b2 gambar sarung HP bertali. Di b4 Ibu mengangkat dasternya yang sudah berlubang bentuk HP. Pojok: 22 NOV 2015, 10.00.
+    latar: {nama: gang_kampung}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Syopi itu apa, Nak?"
+        oleh: ibu
+        emosi: bingung
+        jeda: 0.5
+      - dialog: "Toko di HP, Bu. Bisa jahit sarung HP, pakai tali?"
+        oleh: arga
+        ucap: "Toko di hape, Bu. Bisa jahit sarung hape, pakai tali?"
+        emosi: semangat
+      - dialog: "Kainnya dari mana?"
+        oleh: ibu
+        emosi: penasaran
+        jeda: 0.4
+      - dialog: "Dari daster Ibu."
+        oleh: arga
+        emosi: datar
+    isi:
+      - {karakter: ibu, varian: kebaya}
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: target
+    catatan: >
+      Selembar Rp20.000 berubah jadi segulung benang (b1). Empat puluh sarung HP bermotif daster berjajar, bertali. Label Rp25.000 di b2, lalu Rp1.000.000. Papan TERJUAL 0/40 muncul di "empat puluh", tinggal sampai habis. Sudut buku catatan mencuat dari bawah kasur. Shot 2 Dito, shot 3 Arga. Papan BOHONG jadi 2 di b6. Pojok: 30 NOV 2015, 23.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Uang kami habis buat benang. Jadi empat puluh sarung HP."
+        ucap: "Uang kami habis buat benang. Jadi empat puluh sarung hape."
+        emosi: tenang
+      - narasi: "Satunya dua puluh lima ribu. Kalau habis, kami punya satu juta buat mulai perusahaan."
+        emosi: semangat
+      - dialog: "Emang orang mau belanja lewat HP?"
+        oleh: dito
+        ucap: "Emang orang mau belanja lewat hape?"
+        emosi: bingung
+      - dialog: "Mau. Nanti sambil rebahan juga belanja."
+        oleh: arga
+        emosi: semangat
+      - dialog: "Tahu dari mana?"
+        oleh: dito
+        emosi: penasaran
+        jeda: 0.5
+      - dialog: "Dari mimpi."
+        oleh: arga
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Lu kan nggak tidur tiga hari."
+        oleh: dito
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: launching
+    catatan: >
+      HP menampilkan SYOPI LAUNCHING. Papan TERJUAL 0/40 besar. Jam di pojok berputar 09.00 ke 15.00. Di b3 "ting", 1/40, Dito melompat. Shot terakhir Bang Jaka muncul di pintu, mengangkat HP-nya yang retak; Dito mengalungkan sarung bermotif daster ke lehernya. Pojok: 1 DES 2015.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Launching dari pagi. Yang beli nol."
+        oleh: dito
+        emosi: sedih
+      - narasi: "Jangan-jangan masa depannya berubah?"
+        emosi: takut
+        jeda: 0.5
+      - dialog: "Eh, ada! Satu!"
+        oleh: dito
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Itu saya yang beli. HP saya jatuh mulu."
+        oleh: bang_jaka
+        ucap: "Itu saya yang beli. hape saya jatuh mulu."
+        emosi: hangat
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: bang_jaka, varian: gojag}
+
+  - id: ludes
+    catatan: >
+      Bang Jaka mengetik di grup, gelembung: sepuluh sopir berhelm GOJAG, semua mengalungkan HP. Bunyi "ting" makin rapat, papan TERJUAL naik: 2, 9, 23, 40/40 HABIS. Label Rp1.000.000 di b3. Shot Bang Jaka (b5): muka polos. Papan BOHONG jadi 3 di b4. Pojok: 1 DES 2015, 15.10 ke 20.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Saya sebar ke grup ojek, ya."
+        oleh: bang_jaka
+        emosi: hangat
+        jeda: 0.5
+      - dialog: "Sembilan. Dua puluh tiga. Habis!"
+        oleh: dito
+        emosi: kaget
+      - dialog: "Satu juta! Lu kok tahu bakal laku, sih?"
+        oleh: dito
+        emosi: senang
+        jeda: 0.5
+      - dialog: "Dikasih tahu Bang Jaka."
+        oleh: arga
+        emosi: datar
+        jeda: 0.4
+      - dialog: "Lah. Saya aja tahunya dari Mas."
+        oleh: bang_jaka
+        emosi: bingung
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: bang_jaka, varian: gojag}
+
+  - id: paket
+    catatan: >
+      Musik turun. Lampu tidur. Kamar penuh paket, Dito berbaring di atasnya, menatap langit-langit. Shot 2 Arga di lantai, melek, tidak menjawab. Papan TERJUAL hilang, tinggal papan BOHONG 3. Pojok: 1 DES 2015, 23.50.
+    latar: {nama: kamar_kos}
+    awal: 0.3
+    akhir: 0.6
+    naskah:
+      - dialog: "Gue tahu lu nyembunyiin sesuatu."
+        oleh: dito
+        emosi: tenang
+        jeda: 0.7
+      - dialog: "Nggak apa-apa. Gue percaya sama lu."
+        oleh: dito
+        emosi: hangat
+        jeda: 1.2
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: buku
+    catatan: >
+      Pagi. Arga masih tidur. Dito menarik lakban dari bawah kasur, buku JANGAN DIBUKA ikut tertarik dan terbuka. Satu halaman penuh layar, tulisan tangan besar: "SYOPI: 1 DES 2015" dicentang, di bawahnya "TIKTUK: 2017". Shot Dito membeku. Shot terakhir: Arga membuka mata. Langsung kartu. Pojok: 2 DES 2015, 07.00.
+    latar: {nama: kamar_kos}
+    awal: 0.8
+    akhir: 1.0
+    naskah:
+      - dialog: "Ga. Ini buku lu?"
+        oleh: dito
+        emosi: bingung
+        jeda: 0.6
+      - dialog: "Kok ada tulisan tahun 2017?"
+        oleh: dito
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: part
+    catatan: >
+      Kartu gelap, tulisan "PART 3". Tanpa suara. Pojoknya kosong.
+    latar: {nama: kamar_kos}
+    musik: mati
+    durasi: 2.0
+    naskah: []

@@ -170,7 +170,7 @@ HaloDong dibuang.
 
 Aturan dari revisi yang sudah disetujui.
 
-- G-1 Diceritakan "aku" langsung ke penonton, kalimat pendek, satu pikiran per baris. Tokoh lain cuma bicara di momen yang menentukan, biasanya satu baris. (ep 1: "pembawaan cerita, scriptnya kalo di buat konsep kayak gini")
+- G-1 Diceritakan "aku" langsung ke penonton, kalimat pendek, satu pikiran per baris. Mulai ep 2 minimal separuh barisnya percakapan; "aku" cuma menyambung. (ep 1: "pembawaan cerita, scriptnya kalo di buat konsep kayak gini")
 - G-2 "Aku" biasanya Arga. Episode dari mata orang lain (5 Laras, 21 Ibu, 28 Pak Wira) diceritakan orang itu, dan penonton tahu dari baris pertama.
 - G-3 Pembuka memberi hasil atau janjinya dulu, baru mundur ke awal.
 - G-4 Latar dilihat dari mata "aku": tangannya, HP-nya, orang di depannya. Masa yang ditinggalkan gelap, 2015 terang. (ep 1: "liat latarnya")
