@@ -9,6 +9,13 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.26.5] - 2026-12-28
+
+Source: the user: by "judul besar" they meant the title of the series, on every thumbnail and in the caption, not capitals. 3.26.4 had read it wrong. A preference, so there is no before/after.
+
+- `skills/media/story-video/sampul.md`: §1 the thumbnail carries the series' title above the part and episode title; §2 the caption does the same.
+- `plugin.json` (3.26.5).
+
 ## [3.26.4] - 2026-12-28
 
 Source: the user: the title in the caption should be in capitals. A preference, so there is no before/after.
