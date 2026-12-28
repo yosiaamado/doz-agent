@@ -10,4 +10,4 @@ The one who had the idea first: founder of Sangu in 2025, cashier at a phone-cre
 | varian | Look |
 |---|---|
 | `pendiri` (default) | dark green blazer: the photo in `lobi` |
-| `kasir` | orange polo with a name tag (episode 4) |
+| `kasir` | orange polo with the name tag LARAS (episode 5); behind the counter of `konter_pulsa`. Never `hadap: kiri`, the tag would be mirrored |

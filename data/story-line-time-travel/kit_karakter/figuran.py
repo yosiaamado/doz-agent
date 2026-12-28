@@ -147,4 +147,55 @@ VARIAN["sopir_sarung"] = dict(VARIAN["sopir"], motif=_jaket_sarung)
 for _i, (_k, _b) in enumerate((("#9A6542", "#7E4F31"), ("#E3A877", "#C4885A"), ("#7E5236", "#643E28"))):  # other faces, without and with the pouch
     VARIAN[f"sopir{_i + 2}"] = dict(VARIAN["sopir"], kulit=_k, bayang=_b, w=(80, 92, 84)[_i])
     VARIAN[f"sopir_sarung{_i + 2}"] = dict(VARIAN["sopir_sarung"], kulit=_k, bayang=_b, w=(80, 92, 84)[_i])
+
+
+def _toko_rambut(jenis, kulit):
+    """Shopkeepers, one trait each: a pink headband, a bald head with a moustache, a straw hat."""
+    def rambut(c, belakang):
+        if belakang:
+            return el(c, 0, -4, 97, 93, TINTA)
+        el(c, 0, 0, 94, 90, kulit)
+        if jenis == "bando":
+            c.new_path()
+            c.move_to(-96, 60)
+            c.curve_to(-128, -70, -70, -116, 0, -112)
+            c.curve_to(70, -116, 128, -70, 96, 60)
+            c.curve_to(92, 0, 84, -30, 66, -50)
+            c.curve_to(20, -40, -20, -40, -66, -50)
+            c.curve_to(-84, -30, -92, 0, -96, 60)
+            col(c, "#33201C")
+            c.fill()
+            line(c, [(-86, -58), (-40, -88), (0, -94), (40, -88), (86, -58)], "#E58A7B", 20)
+        elif jenis == "botak":
+            for q in (-1, 1):
+                el(c, q * 90, -4, 11, 26, "#6B5A56")
+            el(c, -30, -66, 22, 10, "#FFFFFF", .3)
+            line(c, [(-34, 34), (0, 27), (34, 34)], "#6B5A56", 13)
+        else:
+            for q in (-1, 1):
+                el(c, q * 90, -14, 12, 26, TINTA)
+            c.new_path()
+            c.move_to(-76, -40)
+            c.curve_to(-70, -134, 70, -134, 76, -40)
+            col(c, "#E3C27A")
+            c.fill()
+            el(c, 0, -42, 142, 20, "#D0AB5E")
+            box(c, -75, -66, 150, 18, "#3FA66B", 4)
+    return rambut
+
+
+def _toko_baju(warna):
+    def motif(c, belakang):
+        if not belakang:
+            box(c, -58, 60, 116, 260, warna, 12)
+            for q in (-1, 1):
+                line(c, [(q * 48, 66), (q * 54, 0)], warna, 12)
+    return motif
+
+
+for _n, _j, _k, _b, _w1, _w2, _c in (("penjual_laundry", "bando", "#D99A68", "#BC7D4E", "#8FC7D8", "#6FA8BC", "#FFF9EC"),
+                                     ("penjual_cukur", "botak", "#9A6542", "#7E4F31", "#FFF9EC", "#D8CDB8", "#D9432F"),
+                                     ("penjual_sayur", "topi", "#E3A877", "#C4885A", "#C79BB0", "#A97C93", "#3FA66B")):
+    VARIAN[_n] = dict(kulit=_k, bayang=_b, baju=_w1, baju2=_w2, celana="#3A3F52", w=84, T=205, kaki=190, bulu_mata=_j == "bando",
+                      rambut=_toko_rambut(_j, _k), motif=_toko_baju(_c))
 SUARA = {"piper": dict(nada=2, tempo=1.05), "gemini": dict(voice="Puck"), "varian": {"mbak": {"gemini": dict(voice="Kore")}}}

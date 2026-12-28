@@ -49,7 +49,8 @@ def polo(c, belakang):
     for q in (-1, 1):
         poly(c, [(q * 6, 6), (q * 40, 0), (q * 34, 40)], "#FFF9EC")
     line(c, [(0, 20), (0, 80)], "#C9552F", 5)
-    box(c, 22, 84, 44, 18, "#FFF9EC", 4)
+    box(c, -8, 46, 62, 30, "#FFF9EC", 5)
+    text(c, "LARAS", 23, 67, 17.5, "#2B3450")
 
 
 _D = dict(kulit=KULIT, bayang=BAYANG, w=76, T=205, kaki=185, dewasa=True, bulu_mata=True, rambut=rambut, sanggul=rambut_belakang)

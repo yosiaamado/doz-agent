@@ -23,7 +23,7 @@ def gambar(c, t, o):
     rr(c, x, y, w, h, 3 if lama else 18)
     c.clip()
     jenis = o["layar"]
-    box(c, x, y, w, h, {"peta": "#DDEBD0", "chat": "#F3EAD9", "toko": "#FFF9EC", "mati": "#15151F", "suara": "#1D2B3A", "foto": "#FFF3DB", "telepon": "#2F6F8F", "tanggal": "#3F7FBF", "ojek": "#DDEBD0", "bintang": "#FFF9EC", "launching": o["warna"], "pesanan": "#FFF9EC", "grup": "#F3EAD9"}.get(jenis, "#4FA8D8"))
+    box(c, x, y, w, h, {"peta": "#DDEBD0", "chat": "#F3EAD9", "toko": "#FFF9EC", "mati": "#15151F", "suara": "#1D2B3A", "foto": "#FFF3DB", "telepon": "#2F6F8F", "tanggal": "#3F7FBF", "ojek": "#DDEBD0", "bintang": "#FFF9EC", "launching": o["warna"], "pesanan": "#FFF9EC", "grup": "#F3EAD9", "sangu": o["warna"]}.get(jenis, "#4FA8D8"))
     if jenis == "ikon":
         for i in range(12):
             box(c, x + 12 + i % 3 * 28, y + 18 + i // 3 * 32, 21, 21, _IKON[(i * 2) % 5], 5)
@@ -139,6 +139,17 @@ def gambar(c, t, o):
                 X, Y = x + 7 + i % 3 * 30, y + 110 + i // 3 * 23
                 box(c, X, Y, 26, 19, "#FFFFFF", 7)
                 text(c, ("MAU", "+1", "2 ya", "ikut", "MAU", "+1")[i], X + 13, Y + 13.5, 9.5, "#2B3450")
+    elif jenis == "sangu":  # the payment app: wallet, name, one button; `maju` 0 to 1 shows the tick of a payment
+        box(c, -34, y + 34, 68, 50, "#FFF9EC", 9)
+        box(c, 6, y + 50, 34, 18, o["warna"], 7)
+        el(c, 16, y + 59, 4.5, 4.5, "#FFF9EC")
+        text(c, str(o["nama"]) or "SANGU", 0, y + 112, min(29, 29 * 92 / lebar_teks(c, str(o["nama"]) or "SANGU", 29)), "#FFE08A")
+        box(c, -38, y + 124, 76, 24, "#FFF9EC", 11)
+        text(c, "BAYAR", 0, y + 142, 17, o["warna"])
+        if o["maju"] > 0:
+            r = 40 * back(o["maju"], 0, 1)
+            el(c, 0, y + 72, r, r, "#3FA66B")
+            line(c, [(-.45 * r, y + 72), (-.1 * r, y + 72 + .35 * r), (.5 * r, y + 72 - .35 * r)], "#FFF9EC", max(1, .2 * r))
     elif jenis == "tanggal":  # lock screen
         el(c, x + w, y + h, 92, 80, "#6FA8DC")
         el(c, x, y + h, 60, 44, "#8FC7D8")

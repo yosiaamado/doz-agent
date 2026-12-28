@@ -3,7 +3,7 @@ import os
 
 from engine.gambar import *
 
-OPSI = dict(nama="kamar_kos", opsi=[])
+OPSI = dict(nama="kamar_kos", opsi=[], bagian="semua")
 _DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_latar")
 _MODUL = {}
 
@@ -16,5 +16,6 @@ def gambar(c, t, o):
         s.loader.exec_module(m)
         _MODUL[o["nama"]] = m
     m = _MODUL[o["nama"]]
-    for x in m.lapis({**m.OPSI, **dict(o["opsi"])}):
+    semua = m.lapis({**m.OPSI, **dict(o["opsi"])})
+    for x in {"semua": semua, "belakang": semua[:-1], "depan": semua[-1:]}[o["bagian"]]:
         x["gambar"](c)
