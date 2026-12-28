@@ -209,3 +209,6 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 5 · Arga ke penonton: "Ini demi Nala, keponakanku yang belum lahir." Penonton tahu dia nyolong idenya; Dito dan Sari tidak.
 - ep 5 · Laras menggambar ide yang sama tiap malam di struk, dengan nama SANGU, dan sedang menabung. "Bagus namanya." "Yah. Keduluan." Arga memegang struknya. Laras sudah curiga namanya sama: "Kebetulan?" Di ep 9 dan 21 dia sudah punya alasan buat bertanya "Kok bisa?".
 - ep 5 · Belum terjawab: "Namanya sama, ya, Mas. Kebetulan?" (6).
+- ep 6 · "Iya. Kebetulan." Laras tidak percaya, diam, dan mengambil lagi struknya.
+- ep 6 · Kantong rahasia (pakai kode) lahir dari Bang Jaka yang menyembunyikan uang bakso dari istrinya. Stiker ayam joget buatan Dito dihapus. Istri Bang Jaka juga minta kantong, buat beliin dia HP baru; Bang Jaka mendengarnya.
+- ep 6 · 5 Agu 2016: 10.000 pemakai, uang titipan lewat Rp1 miliar, izinnya belum ada, Sangu harus tutup mulai besok. Belum terjawab: uang sepuluh ribu orang itu gimana (7).

@@ -83,9 +83,9 @@ adegan:
         jeda: 1.5
         potong: [0.83]
     kamera:
-      zoom: {0: 1.1, b1@32%-0.001: 1.12, b1@32%: 1.12, b2-0.121: 1.2, b2-0.12: 1.35, b2@64%-0.001: 1.42, b2@64%: 1.85, b3-0.121: 1.95, b3-0.12: 1.75, b3.akhir+0.149: 1.85, b3.akhir+0.15: 1.25, akhir: 1.32}
-      x: {0: 815, b1@32%-0.001: 815, b1@32%: 830, b2-0.121: 830, b2-0.12: 885, b2@64%-0.001: 890, b2@64%: 985, b3-0.121: 985, b3-0.12: 690, b3.akhir+0.149: 685, b3.akhir+0.15: 830, akhir: 840}
-      y: {0: 735, b1@32%-0.001: 735, b1@32%: 700, b2-0.121: 695, b2-0.12: 660, b2@64%-0.001: 655, b2@64%: 560, b3-0.121: 555, b3-0.12: 720, b3.akhir+0.149: 715, b3.akhir+0.15: 690, akhir: 680}
+      zoom: {0: 1.1, b1@32%-0.001: 1.12, b1@32%: 1.12, b2-0.121: 1.2, b2-0.12: 1.35, b2@64%-0.001: 1.42, b2@64%: 1.85, b3-0.121: 1.95, b3-0.12: 1.75, b3.akhir+0.14999: 1.85, b3.akhir+0.15: 1.25, akhir: 1.32}
+      x: {0: 815, b1@32%-0.001: 815, b1@32%: 830, b2-0.121: 830, b2-0.12: 885, b2@64%-0.001: 890, b2@64%: 985, b3-0.121: 985, b3-0.12: 690, b3.akhir+0.14999: 685, b3.akhir+0.15: 830, akhir: 840}
+      y: {0: 735, b1@32%-0.001: 735, b1@32%: 700, b2-0.121: 695, b2-0.12: 660, b2@64%-0.001: 655, b2@64%: 560, b3-0.121: 555, b3-0.12: 720, b3.akhir+0.14999: 715, b3.akhir+0.15: 690, akhir: 680}
     isi:
       - {properti: stiker_sangu, id: st, posisi: [1125, 950], skala: 0.62, putar: -0.05}
       - {karakter: laras, id: l1, varian: kasir, posisi: [960, 850], skala: 1.3, ekspresi: {0: netral, b2@64%: curiga}, lirik: {0: [-0.6, 0.7]}, miring: {b2@64%: 0, b2.akhir: -0.08}, tangan: [[-90, 176], [90, 176]], hilang: b3.akhir+0.15}
@@ -243,6 +243,7 @@ adegan:
     catatan: >
       Arga dibonceng Bang Jaka, berhenti di lampu merah. HP Bang Jaka jatuh ke aspal di b1, layarnya sudah retak-retak. Di b3 dia menengok kiri kanan. Di b4 gelembung: istrinya membalik dompet, uangnya diambil. Di b6 HP: Rp50.000 di dalam Sangu, dompetnya kosong. Di b8 semangkuk bakso. Di b9 gelembung: istrinya memegang HP itu, Bang Jaka pucat. Pojok: 10.00.
     latar: {nama: jalan_kota, trotoar: 220, ruko: 2}
+    musik: pelan
     awal: 0.15
     akhir: 0.4
     naskah:
@@ -564,6 +565,7 @@ adegan:
     catatan: >
       Ketukan keras. Istri Bang Jaka di pintu, tangan di pinggang, sama persis dengan bayangan di sampul. Dito bersembunyi di bawah meja. Di b3 dia melihat kiri kanan, seperti suaminya tadi. Di b5 kilas HP Bang Jaka jatuh di lampu merah. Sesudah b5 Bang Jaka terlihat di balik pintu, memegang mangkuk bakso, mendengar semuanya. Pojok: 5 AGU 2016, 16.00.
     latar: {nama: kamar_kos_pintu, waktu: sore}
+    musik: pelan
     awal: 1.15
     akhir: 2.95
     naskah:
@@ -600,7 +602,7 @@ adegan:
     isi:
       - {properti: tempat_lain, id: tutup, nama: kamar_kos_pintu, opsi: [[waktu, sore], [buka, tidak]], hilang: 0.8}
       - {properti: tempat_lain, id: jalan, nama: jalan_kota, opsi: [[trotoar, 220], [ruko, 2]], muncul: b5@64%, hilang: b5.akhir+0.05}
-      - {karakter: bang_jaka, id: j, varian: gojag, posisi: {b5.akhir+0.05: [1480, 842], b5.akhir+0.2: [1480, 842], b5.akhir+0.65: [1262, 842]}, skala: 1.05, kaki: tidak, klip: [1090, 250, 300, 700, 0], ekspresi: haru, mata: basah, mulut: {0: gemetar, b5.akhir+2.1: senyum}, lirik: {b5.akhir+0.05: [-0.8, 0.2]}, air_mata: {b5.akhir+1.5: 0, b5.akhir+2.8: 0.8}, tangan: [[-70, 150], [70, 150]], muncul: b5.akhir+0.05}
+      - {karakter: bang_jaka, id: j, varian: gojag, posisi: {b5.akhir+0.05: [1480, 842], b5.akhir+0.2: [1480, 842], b5.akhir+0.65: [1262, 842]}, skala: 1.05, klip: [1090, 250, 300, 950, 0], ekspresi: haru, mata: basah, mulut: {0: gemetar, b5.akhir+2.1: senyum}, lirik: {b5.akhir+0.05: [-0.8, 0.2]}, air_mata: {b5.akhir+1.5: 0, b5.akhir+2.8: 0.8}, tangan: [[-70, 150], [70, 150]], muncul: b5.akhir+0.05}
       - {properti: mangkuk_bakso, id: mb, posisi: {b5.akhir+0.05: [1480, 768], b5.akhir+0.2: [1480, 768], b5.akhir+0.65: [1262, 768]}, skala: 0.46, klip: [1090, 250, 300, 700, 0], jari: "#9A6542", sendok: tidak, muncul: b5.akhir+0.05}
       - {karakter: istri_jaka, id: i, posisi: [1185, 806], skala: 1.08, ekspresi: {0: marah, b3-0.12: curiga, b4-0.12: netral, b5-0.12: senyum, b5.akhir+0.05: lega}, lirik: {0: [-0.5, 0], b1@37%: [-0.4, 0], b3-0.12: [-1, 0], b3@8%: [-1, 0], b3@13%: [1, 0], b3@24%: [1, 0], b3@29%: [-0.4, 0], b5-0.12: [-0.3, 0.3], b5.akhir+0.05: [-0.7, 0]}, miring: {b3@40%: 0, b3@62%: -0.09, b4-0.12: 0, b5-0.12: 0, b5@60%: 0.06}, tangan: {0: [[-81, 37], [81, 37]], b3@60%-0.001: [[-81, 37], [81, 37]], b3@60%: [[-81, 37], [78, 52]], b4-0.121: [[-81, 37], [78, 52]], b4-0.12: [[-81, 37], [81, 37]], b5-0.121: [[-81, 37], [81, 37]], b5-0.12: [[-44, 170], [44, 170]]}, muncul: 0.8, hilang: b5@64%}
       - {properti: tangan_pinggang, id: tp1, posisi: [1185, 806], skala: 1.08, muncul: 0.8, hilang: b3-0.12}
