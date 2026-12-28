@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(tanggal="21 NOV 2025", jam="09.20", gulir=False, nyala=0, warna="#FFF9EC", tepi="#14121C")
+OPSI = dict(tanggal="21 NOV 2025", jam="09.20", gulir=False, nyala=0, warna="#FFF9EC", tepi="#14121C", alas=0)
 
 
 def _angka_gulir(c, x, y, uk, t, warna, tepi):
@@ -33,6 +33,9 @@ def gambar(c, t, o):
     c.save()
     c.translate(48, 176)
     c.scale(1 + .22 * n, 1 + .22 * n)
+    if o["alas"]:  # a dark plate, for a wall with letters on it
+        lebar = max(lebar_teks(c, str(o["tanggal"]), uk), lebar_teks(c, str(o["jam"]), 54))
+        box(c, -20, -62, lebar + 40, 146 if o["jam"] else 82, o["tepi"], 20, o["alas"])
     if o["gulir"]:
         hari = str(o["tanggal"]).rsplit(" ", 1)[0] + " "
         text(c, hari, 0, 0, uk, warna, rata="l", tepi=o["tepi"], tebal_tepi=12)

@@ -8,9 +8,9 @@ def gambar(c, t, o):
         for i in (-1, 1):
             titik = [(i * 13 + 8 * sin(o["_t"] * 2.4 + j * .8 + i), -96 - j * 11) for j in range(7)]
             line(c, titik, "#FFFFFF", 7, .55)
-    if o["jenis"] == "gelas":
+    if o["jenis"] in ("gelas", "teh"):
         poly(c, [(-34, -84), (34, -84), (27, 0), (-27, 0)], "#DCEBF0")
-        poly(c, [(-31, -66), (31, -66), (26, -5), (-26, -5)], "#5A3525")
+        poly(c, [(-31, -66), (31, -66), (26, -5), (-26, -5)], "#D98A2B" if o["jenis"] == "teh" else "#5A3525")
         el(c, 0, 1, 50, 9, "#F4EEDF")
     else:
         c.new_path()

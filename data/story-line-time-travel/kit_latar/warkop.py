@@ -1,19 +1,27 @@
 from engine.gambar import *
 
-OPSI = dict(nama="WARKOP BAROKAH")
+OPSI = dict(nama="WARKOP BAROKAH", waktu="malam")
+# sky from top to bottom, buildings, their windows (none by day), strength of the two lamps
+CAHAYA = {
+    "malam": (("#1B2350", "#5B4A7A"), "#262F5C", "#F5C35B", .45),
+    "siang": (("#8FD3EC", "#E4F4EC"), "#A9C9DA", "#C6DEE9", 0),
+    "sore": (("#F08A4B", "#FFD58A"), "#B0676A", "#FFD98A", .3),
+}
 
 
 def lapis(o):
+    langit, gedung, jendela, lampu = CAHAYA[o["waktu"]]
+
     def luar(c):
-        grad(c, 0, 0, 0, 800, [(0, "#1B2350"), (1, "#5B4A7A")])
+        grad(c, 0, 0, 0, 800, [(0, langit[0]), (1, langit[1])])
         penuh(c)
         r = random.Random(1)
         for i in range(24):
             h = 120 + r.random() * 240
-            box(c, -500 + i * 130, 700 - h, 118, 900, "#262F5C")
+            box(c, -500 + i * 130, 700 - h, 118, 900, gedung)
             for b in range(int(h / 44)):
                 if r.random() < .6:
-                    box(c, -500 + i * 130 + 24 + 40 * (b % 2), 720 - h + b * 44, 16, 22, "#F5C35B", 2)
+                    box(c, -500 + i * 130 + 24 + 40 * (b % 2), 720 - h + b * 44, 16, 22, jendela, 2)
         for i in range(-1, 6):  # string lights hang in front of the skyline, above the roof
             for j in range(8):
                 x, y = i * 480 + j * 60, -190 + 60 * sin(j * pi / 8)
@@ -54,7 +62,8 @@ def lapis(o):
         for x in (420, 1500):
             line(c, [(x, 200), (x, 268)], "#3A3F4E", 5)
             el(c, x, 284, 20, 24, "#FFF6CF")
-            glow(c, x, 284, 420, "#FFD98A", .45)
+            if lampu:
+                glow(c, x, 284, 420, "#FFD98A", lampu)
         # the counter customers sit at
         box(c, 220, 700, 1480, 44, "#8E5836", 10)
         box(c, 250, 744, 1420, 136, "#A9714A")

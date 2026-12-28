@@ -1,0 +1,19 @@
+# Thumbnail ep 4. Gambar: `cerita.py thumbnail thumbnail.yaml`. Janjinya: Arga tahu terlalu banyak soal orang yang belum kenal dia.
+# TikTok memotong sampul jadi 3:4 di halaman profil: yang penting ada di y 300-1620.
+judul: Kenalin Aja
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: warkop, waktu: siang}
+    durasi: 1.0
+    kamera: {zoom: 1.5, x: 620, y: 725}
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - {karakter: arga, id: a1, posisi: [800, 1420], skala: 1.6, ekspresi: tawa, lirik: [-0.8, 0.2], miring: -0.08, tangan: [[-170, 96], [104, 196]]}
+          - {karakter: suami_ratih, id: b1, posisi: [370, 1720], skala: 2.1, ekspresi: kaget, lirik: [0.8, -0.2], miring: -0.05, tangan: [[-132, 176], [132, 176]]}
+          - {properti: tulisan, id: t1, teks: KOK KAMU, posisi: [540, 420], ukuran: 170, tebal: 38, warna: '#FFFFFF'}
+          - {properti: tulisan, id: t2, teks: "TAHU?", posisi: [540, 610], ukuran: 190, tebal: 38, warna: '#FFD84D'}
+          - {properti: buku_baca, posisi: [370, 1655], skala: 1.4, jari: "#C98A5B"}
+          - {properti: label, id: p, teks: PART 4, posisi: [540, 1600], ukuran: 60}

@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(judul="STARTUP LOKAL\nJADI RAKSASA", tahun="2018", nama="KABAR KOTA")
+OPSI = dict(judul="STARTUP LOKAL\nJADI RAKSASA", tahun="2018", nama="KABAR KOTA", jari="")
 
 
 def gambar(c, t, o):
@@ -25,3 +25,7 @@ def gambar(c, t, o):
         if Y > y + 236:
             box(c, -280, Y, 330, 9, "#BDB3A4", 4)
         box(c, 76, Y, 204 if i % 5 != 4 else 120, 9, "#BDB3A4", 4)
+    if o["jari"]:  # the reader's fingers, on the side we see
+        for q in (-1, 1):
+            for i in range(4):
+                line(c, [(q * 318, -70 + i * 52), (q * (250 - (i % 3 == 1) * 14), -76 + i * 52)], o["jari"], 46)
