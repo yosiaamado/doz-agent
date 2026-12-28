@@ -29,7 +29,7 @@ adegan:
 
   - id: rencana
     catatan: >
-      Arga menunjukkan HP: logo SANGU, uang meluncur dari HP satu ke HP lain. Label nama DITO dan SARI. Di b3 Sari menaruh setumpuk stiker SANGU di tangan Arga; hitungannya SISA 10 di pojok kanan, dan itu ada sampai akhir. Pojok: 08.05.
+      Arga menunjukkan HP: logo SANGU, uang meluncur dari HP satu ke HP lain. Label nama DITO dan SARI muncul waktu namanya disebut; Sari memegang buku kas dan kalkulator. Di b3 Sari menaruh setumpuk stiker SANGU di tangan Arga; hitungannya SISA 10 di pojok kanan, dan itu ada sampai akhir. Pojok: 08.05.
     latar: {nama: kamar_kos}
     awal: 0.15
     akhir: 0.4
@@ -38,7 +38,7 @@ adegan:
         oleh: arga
         ucap: "Udah jadi! Namanya Sangu. Bayar pakai hape, nggak usah bawa dompet."
         emosi: semangat
-      - narasi: "Dito yang bikin. Sari yang pegang uang."
+      - narasi: "Yang bikin Dito, sahabatku. Yang ini Sari, teman kuliah kami. Dia yang ngatur uangnya."
         emosi: tenang
       - dialog: "Hari ini cari sepuluh toko yang mau. Kalau nggak ada yang mau, buat apa diterusin?"
         oleh: sari
@@ -50,27 +50,26 @@ adegan:
 
   - id: toko_1
     catatan: >
-      Warung kelontong. Ibu warung menerima HP Arga dengan dua tangan, senang sekali. Di b4 dia mengocok HP itu di dekat telinga. Stiker tetap SISA 10. Pojok: 09.00.
+      Warung kelontong. Arga menunjukkan HP berlogo SANGU. Di b2 gelembung pikiran Ibu warung: celengan ayam. Sesudah b3 dia mengambil HP itu dan mengocoknya di dekat telinga, seperti mengocok celengan; baru b4. Stiker tetap SISA 10. Pojok: 09.00.
     latar: {nama: warung}
     awal: 0.15
     akhir: 0.4
     naskah:
-      - dialog: "Bu, sekarang bayarnya bisa pakai HP."
+      - dialog: "Bu, sekarang bisa bayar pakai HP. Uangnya disimpan di dalam sini."
         oleh: arga
-        ucap: "Bu, sekarang bayarnya bisa pakai hape."
+        ucap: "Bu, sekarang bisa bayar pakai hape. Uangnya disimpan di dalam sini."
         emosi: semangat
         jeda: 0.3
-      - dialog: "HP-nya buat saya?"
+      - dialog: "Di dalam HP? Kayak celengan?"
         oleh: ibu_warung
-        ucap: "hape-nya buat saya?"
-        emosi: senang
-        jeda: 0.4
-      - dialog: "Bukan, Bu. Uangnya di dalam HP."
+        ucap: "Di dalam hape? Kayak celengan?"
+        emosi: penasaran
+        jeda: 0.2
+      - dialog: "Iya, Bu. Kayak celengan."
         oleh: arga
-        ucap: "Bukan, Bu. Uangnya di dalam hape."
-        emosi: bingung
-        jeda: 0.4
-      - dialog: "Mana? Kok nggak bunyi?"
+        emosi: senang
+        jeda: 0.9
+      - dialog: "Kok dikocok nggak bunyi?"
         oleh: ibu_warung
         emosi: bingung
     isi:
@@ -79,14 +78,20 @@ adegan:
 
   - id: toko_2
     catatan: >
-      Gerobak bakso, daftar utang panjang tergantung di gerobaknya. Di b3 dia menyambar stikernya dan menempelkannya sendiri. Di b4 toko lain menempel stiker bergantian, cepat, sampai SISA 1. Pojok: 11.00 ke 16.00.
+      Gerobak bakso, daftar utang panjang tergantung di gerobaknya. Di b1 Arga menyodorkan HP dan stiker. Di b2 dia menunjuk daftar utangnya. Di b4 dia menyambar stikernya dan menempelkannya sendiri. Di b5 toko lain menempel stiker bergantian, cepat, sampai SISA 1. Pojok: 11.00 ke 16.00.
     latar: {nama: jalan_kota}
     awal: 0.15
     akhir: 0.4
     naskah:
-      - dialog: "Banyak yang ngutang, Mas. Alasannya dompet ketinggalan."
+      - dialog: "Bang, mau pakai ini? Pembelinya tinggal bayar pakai HP."
+        oleh: arga
+        ucap: "Bang, mau pakai ini? Pembelinya tinggal bayar pakai hape."
+        emosi: semangat
+        jeda: 0.2
+      - dialog: "Pembeli saya malah suka ngutang. Alasannya dompetnya ketinggalan."
         oleh: tukang_bakso
         emosi: sedih
+        jeda: 0.3
       - dialog: "HP nggak pernah ketinggalan, Bang."
         oleh: arga
         ucap: "hape nggak pernah ketinggalan, Bang."

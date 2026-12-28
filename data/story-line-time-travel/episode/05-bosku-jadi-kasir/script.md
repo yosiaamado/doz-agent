@@ -1,6 +1,6 @@
 # Bosku Jadi Kasir
 
-Perkiraan panjang: 89 detik.
+Perkiraan panjang: 100 detik.
 
 ## pembuka · kamar_kos · 0-13 dtk
 
@@ -10,33 +10,34 @@ Perkiraan panjang: 89 detik.
 - `b2` **NARATOR** (bercanda): Aku dari 2025. Sekarang masih 2016, jadi aku duluan.
 - `b3` **NARATOR** (sedih): Ini demi Nala, keponakanku yang belum lahir.
 
-## rencana · kamar_kos · 13-28 dtk
+## rencana · kamar_kos · 13-31 dtk
 
-*Arga menunjukkan HP: logo SANGU, uang meluncur dari HP satu ke HP lain. Label nama DITO dan SARI. Di b3 Sari menaruh setumpuk stiker SANGU di tangan Arga; hitungannya SISA 10 di pojok kanan, dan itu ada sampai akhir. Pojok: 08.05.*
+*Arga menunjukkan HP: logo SANGU, uang meluncur dari HP satu ke HP lain. Label nama DITO dan SARI muncul waktu namanya disebut; Sari memegang buku kas dan kalkulator. Di b3 Sari menaruh setumpuk stiker SANGU di tangan Arga; hitungannya SISA 10 di pojok kanan, dan itu ada sampai akhir. Pojok: 08.05.*
 
 - `b1` **ARGA** (semangat): Udah jadi! Namanya Sangu. Bayar pakai HP, nggak usah bawa dompet.
-- `b2` **NARATOR** (tenang): Dito yang bikin. Sari yang pegang uang.
+- `b2` **NARATOR** (tenang): Yang bikin Dito, sahabatku. Yang ini Sari, teman kuliah kami. Dia yang ngatur uangnya.
 - `b3` **SARI** (datar): Hari ini cari sepuluh toko yang mau. Kalau nggak ada yang mau, buat apa diterusin?
 
-## toko_1 · warung · 28-38 dtk
+## toko_1 · warung · 31-44 dtk
 
-*Warung kelontong. Ibu warung menerima HP Arga dengan dua tangan, senang sekali. Di b4 dia mengocok HP itu di dekat telinga. Stiker tetap SISA 10. Pojok: 09.00.*
+*Warung kelontong. Arga menunjukkan HP berlogo SANGU. Di b2 gelembung pikiran Ibu warung: celengan ayam. Sesudah b3 dia mengambil HP itu dan mengocoknya di dekat telinga, seperti mengocok celengan; baru b4. Stiker tetap SISA 10. Pojok: 09.00.*
 
-- `b1` **ARGA** (semangat): Bu, sekarang bayarnya bisa pakai HP.
-- `b2` **IBU WARUNG** (senang): HP-nya buat saya?
-- `b3` **ARGA** (bingung): Bukan, Bu. Uangnya di dalam HP.
-- `b4` **IBU WARUNG** (bingung): Mana? Kok nggak bunyi?
+- `b1` **ARGA** (semangat): Bu, sekarang bisa bayar pakai HP. Uangnya disimpan di dalam sini.
+- `b2` **IBU WARUNG** (penasaran): Di dalam HP? Kayak celengan?
+- `b3` **ARGA** (senang): Iya, Bu. Kayak celengan.
+- `b4` **IBU WARUNG** (bingung): Kok dikocok nggak bunyi?
 
-## toko_2 · jalan_kota · 38-50 dtk
+## toko_2 · jalan_kota · 44-61 dtk
 
-*Gerobak bakso, daftar utang panjang tergantung di gerobaknya. Di b3 dia menyambar stikernya dan menempelkannya sendiri. Di b4 toko lain menempel stiker bergantian, cepat, sampai SISA 1. Pojok: 11.00 ke 16.00.*
+*Gerobak bakso, daftar utang panjang tergantung di gerobaknya. Di b1 Arga menyodorkan HP dan stiker. Di b2 dia menunjuk daftar utangnya. Di b4 dia menyambar stikernya dan menempelkannya sendiri. Di b5 toko lain menempel stiker bergantian, cepat, sampai SISA 1. Pojok: 11.00 ke 16.00.*
 
-- `b1` **TUKANG BAKSO** (sedih): Banyak yang ngutang, Mas. Alasannya dompet ketinggalan.
-- `b2` **ARGA** (tenang): HP nggak pernah ketinggalan, Bang.
-- `b3` **TUKANG BAKSO** (tegas): Daftar. Sekarang.
-- `b4` **NARATOR** (senang): Sorenya, udah sembilan toko. Kurang satu.
+- `b1` **ARGA** (semangat): Bang, mau pakai ini? Pembelinya tinggal bayar pakai HP.
+- `b2` **TUKANG BAKSO** (sedih): Pembeli saya malah suka ngutang. Alasannya dompetnya ketinggalan.
+- `b3` **ARGA** (tenang): HP nggak pernah ketinggalan, Bang.
+- `b4` **TUKANG BAKSO** (tegas): Daftar. Sekarang.
+- `b5` **NARATOR** (senang): Sorenya, udah sembilan toko. Kurang satu.
 
-## konter · konter_pulsa · 50-66 dtk
+## konter · konter_pulsa · 61-77 dtk
 
 *Konter pulsa kecil. Kasirnya mengangkat muka: Laras, papan nama LARAS, foto 2025 berblazer sekilas di sebelahnya. Arga panik, bersembunyi di balik Dito, lalu maju. Di b3 Laras menjawab sambil terus menulis di struk. Musik putus di b4. Di b5 struknya: gambar HP, panah, uang; tulisan di atasnya tertutup jarinya. Pojok: 17.00.*
 
@@ -46,7 +47,7 @@ Perkiraan panjang: 89 detik.
 - `b4` **ARGA** (kaget): Kok tahu?
 - `b5` **LARAS** (hangat): Aku gambar ini tiap malam, Mas. Lagi nabung buat bikin.
 
-## keduluan · konter_pulsa · 66-76 dtk
+## keduluan · konter_pulsa · 77-87 dtk
 
 *Arga membuka mulut, tidak jadi bicara. Di b2 jeda panjang: Laras melihat struknya, lalu logo SANGU di HP. Di b5 dia tersenyum tipis, meremas struknya, membuangnya ke tempat sampah, dan menempel stiker terakhir. SISA 0. Pojok: 17.02.*
 
@@ -56,7 +57,7 @@ Perkiraan panjang: 89 detik.
 - `b4` **LARAS** (sedih): Yah. Keduluan.
 - `b5` **LARAS** (hangat): Ya udah. Tempel di sini.
 
-## kertas · konter_pulsa · 76-87 dtk
+## kertas · konter_pulsa · 87-98 dtk
 
 *Dito melompat keluar, menelepon Sari. Arga tinggal, jongkok di tempat sampah. Di b2 struk kusut dibuka: gambar yang sama, di atasnya tulisan tangan "SANGU". Di b4 Laras berdiri di belakangnya. Shot terakhir muka Arga, mulutnya terbuka, tidak ada jawaban. Langsung kartu. Pojok: 17.05.*
 
@@ -65,7 +66,7 @@ Perkiraan panjang: 89 detik.
 - `b3` **NARATOR** (bisik): Sangu.
 - `b4` **LARAS** (datar): Namanya sama, ya, Mas. Kebetulan?
 
-## part · kamar_kos · 87-89 dtk
+## part · kamar_kos · 98-100 dtk
 
 *Kartu gelap, tulisan "PART 5". Tanpa suara. Pojoknya kosong.*
 
