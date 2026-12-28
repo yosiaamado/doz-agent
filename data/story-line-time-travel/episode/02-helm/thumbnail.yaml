@@ -15,4 +15,4 @@ adegan:
           - {properti: helm, tulisan: DITOJEK, cat: ya, posisi: [800, 1370], skala: 2.0, putar: 0.08}
           - {properti: tulisan, id: t1, teks: '0', posisi: [540, 465], ukuran: 270, tebal: 48, warna: '#FFD84D'}
           - {properti: tulisan, id: t2, teks: PENUMPANG, posisi: [540, 690], ukuran: 145, tebal: 36, warna: '#FFFFFF'}
-          - {properti: label, id: p, teks: PART 2, posisi: [540, 1600], ukuran: 60}
+          - {properti: label, id: p, teks: "PART 2: HELM", posisi: [540, 1600], ukuran: 62}

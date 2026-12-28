@@ -15,4 +15,4 @@ adegan:
           - {properti: tangan, id: bekap, pose: bekap, posisi: [364, 1172], skala: 2.27, lengan: "#276D66"}
           - {properti: tulisan, id: t1, teks: DIA NGGAK, posisi: [540, 420], ukuran: 160, tebal: 38, warna: '#FFFFFF'}
           - {properti: tulisan, id: t2, teks: BOLEH TAHU, posisi: [540, 600], ukuran: 160, tebal: 38, warna: '#FFD84D'}
-          - {properti: label, id: p, teks: PART 3, posisi: [540, 1600], ukuran: 60}
+          - {properti: label, id: p, teks: "PART 3: SEPULUH HARI", posisi: [540, 1600], ukuran: 62}
