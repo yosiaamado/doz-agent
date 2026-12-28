@@ -1,6 +1,6 @@
 # Kenalin Aja
 
-Perkiraan panjang: 82 detik.
+Perkiraan panjang: 90 detik.
 
 ## pembuka · kamar_kos · 0-8 dtk
 
@@ -18,15 +18,16 @@ Perkiraan panjang: 82 detik.
 - `b3` **DITO** (datar): Lu butuh tidur.
 - `b4` **ARGA** (semangat): Aku butuh jodohin kakakku. Bantuin!
 
-## coba_1 · warkop · 22-27 dtk
+## coba_1 · warkop · 22-35 dtk
 
-*Warkop, siang. Mas Bayu duduk sendirian membaca. Arga menyeret Ratih, Dito di belakang. Di jeda b2 Arga membeku. Bayu pindah meja. Papan GAGAL 1 muncul, foto kecil Nala menempel di papan itu sampai akhir, makin pudar tiap gagal. Pojok: 2 JAN 2016, 10.00.*
+*Di b1 kenangan 2025, bertepi foto: makan malam keluarga, Mas Bayu bercerita sambil tertawa, Ratih di sebelahnya, Nala di pangkuan, Arga mendengarkan; label 2025. Di "warkop ini" kenangan itu berubah jadi warkop yang sama, label SABTU. Lalu warkop, siang. Mas Bayu duduk sendirian membaca. Arga menyeret Ratih, Dito di belakang. Di jeda b3 Arga membeku. Bayu pindah meja. Papan GAGAL 1 muncul, foto kecil Nala menempel di papan itu sampai akhir, makin pudar tiap gagal. Pojok: 2 JAN 2016, 10.00.*
 
-- `b1` **ARGA** (semangat): Kak, kenalin. Ini Mas Bayu!
-- `b2` **SUAMI RATIH** (kaget): Kok tahu nama saya?
-- `b3` **ARGA** (datar): Nebak.
+- `b1` **NARATOR** (tenang): Di 2025, Mas Bayu itu iparku. Dia sering cerita, waktu muda, tiap Sabtu dia nongkrong di warkop ini.
+- `b2` **ARGA** (semangat): Kak, kenalin. Ini Mas Bayu!
+- `b3` **SUAMI RATIH** (kaget): Kok tahu nama saya?
+- `b4` **ARGA** (datar): Nebak.
 
-## coba_2 · warkop · 27-38 dtk
+## coba_2 · warkop · 35-45 dtk
 
 *Bayu di meja lain. Arga menaruh teh di depannya. Shot Bayu memegang perutnya. Shot Ratih menoleh pelan ke Arga. Papan GAGAL 2. Pojok: 9 JAN 2016, 10.00.*
 
@@ -35,7 +36,7 @@ Perkiraan panjang: 82 detik.
 - `b3` **SUAMI RATIH** (takut): Kok tahu saya punya maag?
 - `b4` **RATIH** (marah): Kamu nguntit dia?
 
-## coba_3 · warkop · 38-47 dtk
+## coba_3 · warkop · 45-54 dtk
 
 *Arga di meja pojok, di balik koran, mulutnya dilakban sendiri. Bayu menghampiri Ratih, menunjuk Arga dengan dagu. Di b3 mereka tertawa bareng. Musik manis. Foto Nala di papan berwarna lagi (b4). Pojok: 16 JAN 2016, 10.00.*
 
@@ -44,21 +45,21 @@ Perkiraan panjang: 82 detik.
 - `b3` **RATIH** (senang): Dari kecil, Mas.
 - `b4` **NARATOR** (haru): Sebentar lagi, Nala.
 
-## meledak · warkop · 47-54 dtk
+## meledak · warkop · 54-61 dtk
 
 *Shot Arga: matanya berkaca-kaca, lakbannya lepas. Dia berdiri dan berteriak. Musik putus. Jeda panjang: dua muka membeku. Bayu mengambil tasnya. Foto Nala nyaris hilang. Papan GAGAL 3. Pojok: 16 JAN 2016, 10.05.*
 
 - `b1` **ARGA** (semangat): Tuh, kan, cocok! Nanti kalian nikah! Anaknya namanya Nala!
 - `b2` **SUAMI RATIH** (takut): Saya... pulang dulu, ya.
 
-## ratih · warkop · 54-60 dtk
+## ratih · warkop · 61-68 dtk
 
 *Kursi Bayu kosong. Ratih berdiri, tasnya dipeluk. Shot Arga, kecil. Pojok: 10.07.*
 
 - `b1` **RATIH** (sedih): Dia baik, tahu. Kamu yang bikin dia kabur.
 - `b2` **RATIH** (marah): Jangan pernah jodohin aku lagi.
 
-## rencana · warkop · 60-80 dtk
+## rencana · warkop · 68-88 dtk
 
 *Musik pelan. Arga dan Dito, dua gelas kopi. Di b2 gelembung: kantor lama, Ratih dan Bayu terjebak di dalam lift, tertawa; di "belum ada" kantornya jadi garis putus-putus, label BELUM ADA. Shot Arga (b3), Dito (b4), Arga (b5). b6: surat dari ep 1, terbaca "Per hari ini, Anda kami pecat.", tanpa nama kantor. Langsung kartu. Pojok: 17.00.*
 
@@ -69,7 +70,7 @@ Perkiraan panjang: 82 detik.
 - `b5` **ARGA** (datar): Iya.
 - `b6` **NARATOR** (bisik): Yang nggak aku bilang: itu kantor yang mecat aku.
 
-## part · kamar_kos · 80-82 dtk
+## part · kamar_kos · 88-90 dtk
 
 *Kartu gelap, tulisan "PART 4". Tanpa suara. Pojoknya kosong.*
 

@@ -52,11 +52,13 @@ adegan:
 
   - id: coba_1
     catatan: >
-      Warkop, siang. Mas Bayu duduk sendirian membaca. Arga menyeret Ratih, Dito di belakang. Di jeda b2 Arga membeku. Bayu pindah meja. Papan GAGAL 1 muncul, foto kecil Nala menempel di papan itu sampai akhir, makin pudar tiap gagal. Pojok: 2 JAN 2016, 10.00.
+      Di b1 kenangan 2025, bertepi foto: makan malam keluarga, Mas Bayu bercerita sambil tertawa, Ratih di sebelahnya, Nala di pangkuan, Arga mendengarkan; label 2025. Di "warkop ini" kenangan itu berubah jadi warkop yang sama, label SABTU. Lalu warkop, siang. Mas Bayu duduk sendirian membaca. Arga menyeret Ratih, Dito di belakang. Di jeda b3 Arga membeku. Bayu pindah meja. Papan GAGAL 1 muncul, foto kecil Nala menempel di papan itu sampai akhir, makin pudar tiap gagal. Pojok: 2 JAN 2016, 10.00.
     latar: {nama: warkop}
     awal: 0.15
     akhir: 0.4
     naskah:
+      - narasi: "Di 2025, Mas Bayu itu iparku. Dia sering cerita, waktu muda, tiap Sabtu dia nongkrong di warkop ini."
+        emosi: tenang
       - dialog: "Kak, kenalin. Ini Mas Bayu!"
         oleh: arga
         emosi: semangat
