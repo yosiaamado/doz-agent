@@ -1,0 +1,199 @@
+# Bosku Jadi Kasir · episode 5 dari 30 · lucu, lalu nggak enak hati · Ronde 0, pola naskah.md §11
+# Satu target: sepuluh toko yang mau, hari ini. Stikernya dihitung mundur dari 10. Toko kesepuluh dijaga pemilik ide aslinya.
+# Kalimat pertama ("dia belum punya idenya") dibantah gambar terakhir: idenya sudah ada, sampai namanya.
+# "Kok tahu?" kebalikan dari ep 4: sekarang Arga yang kaget.
+# Baru naskah: kamera dan gambar disusun sesudah user setuju.
+judul: Bosku Jadi Kasir
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: ceria, tempo: 104, geser: 0}
+
+adegan:
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 5 · BOSKU JADI KASIR" sejak detik nol. Frame pertama jadi sampul: kiri Laras 2025 berblazer (label BOSKU, 2025), kanan Laras yang sama berkaus kasir (label 2016), Arga di tengah memegang HP berlogo SANGU. Di b2 label DARI 2025. Di b3 foto Nala, pudar seperti di akhir ep 4. Pojok: 6 FEB 2016, 08.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Aku nyolong ide bosku. Dia nggak bakal marah, soalnya dia belum punya idenya."
+        emosi: bisik
+      - narasi: "Aku dari 2025. Sekarang masih 2016, jadi aku duluan."
+        emosi: bercanda
+      - narasi: "Ini demi Nala, keponakanku yang belum lahir."
+        emosi: sedih
+    isi:
+      - {karakter: arga}
+
+  - id: rencana
+    catatan: >
+      Arga menunjukkan HP: logo SANGU, uang meluncur dari HP satu ke HP lain. Label nama DITO dan SARI. Di b3 Sari menaruh setumpuk stiker SANGU di tangan Arga; hitungannya SISA 10 di pojok kanan, dan itu ada sampai akhir. Pojok: 08.05.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Udah jadi! Namanya Sangu. Bayar pakai HP, nggak usah bawa dompet."
+        oleh: arga
+        ucap: "Udah jadi! Namanya Sangu. Bayar pakai hape, nggak usah bawa dompet."
+        emosi: semangat
+      - narasi: "Dito yang bikin. Sari yang pegang uang."
+        emosi: tenang
+      - dialog: "Hari ini cari sepuluh toko yang mau. Kalau nggak ada yang mau, buat apa diterusin?"
+        oleh: sari
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+
+  - id: toko_1
+    catatan: >
+      Warung kelontong. Ibu warung menerima HP Arga dengan dua tangan, senang sekali. Di b4 dia mengocok HP itu di dekat telinga. Stiker tetap SISA 10. Pojok: 09.00.
+    latar: {nama: warung}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Bu, sekarang bayarnya bisa pakai HP."
+        oleh: arga
+        ucap: "Bu, sekarang bayarnya bisa pakai hape."
+        emosi: semangat
+        jeda: 0.3
+      - dialog: "HP-nya buat saya?"
+        oleh: ibu_warung
+        ucap: "hape-nya buat saya?"
+        emosi: senang
+        jeda: 0.4
+      - dialog: "Bukan, Bu. Uangnya di dalam HP."
+        oleh: arga
+        ucap: "Bukan, Bu. Uangnya di dalam hape."
+        emosi: bingung
+        jeda: 0.4
+      - dialog: "Mana? Kok nggak bunyi?"
+        oleh: ibu_warung
+        emosi: bingung
+    isi:
+      - {karakter: arga}
+      - {karakter: figuran}
+
+  - id: toko_2
+    catatan: >
+      Gerobak bakso, daftar utang panjang tergantung di gerobaknya. Di b3 dia menyambar stikernya dan menempelkannya sendiri. Di b4 toko lain menempel stiker bergantian, cepat, sampai SISA 1. Pojok: 11.00 ke 16.00.
+    latar: {nama: jalan_kota}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Banyak yang ngutang, Mas. Alasannya dompet ketinggalan."
+        oleh: tukang_bakso
+        emosi: sedih
+      - dialog: "HP nggak pernah ketinggalan, Bang."
+        oleh: arga
+        ucap: "hape nggak pernah ketinggalan, Bang."
+        emosi: tenang
+        jeda: 0.5
+      - dialog: "Daftar. Sekarang."
+        oleh: tukang_bakso
+        emosi: tegas
+        jeda: 0.3
+      - narasi: "Sorenya, udah sembilan toko. Kurang satu."
+        emosi: senang
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: figuran}
+
+  - id: konter
+    catatan: >
+      Konter pulsa kecil. Kasirnya mengangkat muka: Laras, papan nama LARAS, foto 2025 berblazer sekilas di sebelahnya. Arga panik, bersembunyi di balik Dito, lalu maju. Di b3 Laras menjawab sambil terus menulis di struk. Musik putus di b4. Di b5 struknya: gambar HP, panah, uang; tulisan di atasnya tertutup jarinya. Pojok: 17.00.
+    latar: {nama: konter_pulsa}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Toko terakhir. Kasirnya... Laras. Bosku di 2025."
+        emosi: kaget
+        jeda: 0.3
+      - dialog: "Mbak, kami punya aplikasi buat..."
+        oleh: arga
+        emosi: takut
+        jeda: 0.2
+      - dialog: "Bayar pakai HP. Tinggal scan, uangnya pindah."
+        oleh: laras
+        ucap: "Bayar pakai hape. Tinggal scan, uangnya pindah."
+        emosi: datar
+        jeda: 0.5
+      - dialog: "Kok tahu?"
+        oleh: arga
+        emosi: kaget
+        jeda: 0.5
+      - dialog: "Aku gambar ini tiap malam, Mas. Lagi nabung buat bikin."
+        oleh: laras
+        emosi: hangat
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: laras, varian: kasir}
+
+  - id: keduluan
+    catatan: >
+      Arga membuka mulut, tidak jadi bicara. Di b2 jeda panjang: Laras melihat struknya, lalu logo SANGU di HP. Di b5 dia tersenyum tipis, meremas struknya, membuangnya ke tempat sampah, dan menempel stiker terakhir. SISA 0. Pojok: 17.02.
+    latar: {nama: konter_pulsa}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Punya kalian... udah jadi?"
+        oleh: laras
+        emosi: penasaran
+        jeda: 0.4
+      - dialog: "Udah! Namanya Sangu."
+        oleh: dito
+        emosi: semangat
+        jeda: 1.0
+      - dialog: "Bagus namanya."
+        oleh: laras
+        emosi: sedih
+        jeda: 0.5
+      - dialog: "Yah. Keduluan."
+        oleh: laras
+        emosi: sedih
+        jeda: 0.6
+      - dialog: "Ya udah. Tempel di sini."
+        oleh: laras
+        emosi: hangat
+    isi:
+      - {karakter: laras, varian: kasir}
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: kertas
+    catatan: >
+      Dito melompat keluar, menelepon Sari. Arga tinggal, jongkok di tempat sampah. Di b2 struk kusut dibuka: gambar yang sama, di atasnya tulisan tangan "SANGU". Di b4 Laras berdiri di belakangnya. Shot terakhir muka Arga, mulutnya terbuka, tidak ada jawaban. Langsung kartu. Pojok: 17.05.
+    latar: {nama: konter_pulsa}
+    awal: 0.3
+    akhir: 1.2
+    naskah:
+      - dialog: "Sepuluh! Sari, kita lanjut!"
+        oleh: dito
+        emosi: semangat
+        jeda: 0.4
+      - narasi: "Di kertas yang dia buang, udah ada namanya."
+        emosi: sedih
+        jeda: 0.6
+      - narasi: "Sangu."
+        emosi: bisik
+        jeda: 0.7
+      - dialog: "Namanya sama, ya, Mas. Kebetulan?"
+        oleh: laras
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: laras, varian: kasir}
+
+  - id: part
+    catatan: >
+      Kartu gelap, tulisan "PART 5". Tanpa suara. Pojoknya kosong.
+    latar: {nama: kamar_kos}
+    musik: mati
+    durasi: 2.0
+    naskah: []
