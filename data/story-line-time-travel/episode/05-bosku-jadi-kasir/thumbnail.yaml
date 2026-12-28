@@ -12,8 +12,8 @@ adegan:
         goyang: 0
         isi:
           - {karakter: arga, id: a1, posisi: [825, 1500], skala: 1.9, ekspresi: ragu, lirik: [-0.8, 0.2], miring: 0.06, tangan: [[-104, 196], [104, 196]]}
-          - {karakter: laras, varian: kasir, id: l1, posisi: [365, 1630], skala: 2.1, ekspresi: sedih, lirik: [0.3, 0.9], miring: -0.05, tangan: [[-56, 58], [56, 58]]}
-          - {properti: struk_laras, id: k1, posisi: [365, 1424], skala: 0.5, putar: -0.05, kusut: 0.6}
+          - {karakter: laras, varian: kasir, id: l1, posisi: [365, 1630], skala: 2.1, ekspresi: sedih, lirik: [0.9, -0.2], miring: -0.05, tangan: [[-56, 58], [56, 58]]}
+          - {properti: struk_laras, id: k1, posisi: [365, 1424], skala: 0.5, putar: -0.05, kusut: 0.6, nama: 0}
           - {properti: tulisan, id: t1, teks: IDENYA, posisi: [540, 420], ukuran: 180, tebal: 38, warna: '#FFFFFF'}
           - {properti: tulisan, id: t2, teks: DICURI, posisi: [540, 615], ukuran: 200, tebal: 38, warna: '#FFD84D'}
           - {properti: label, id: seri, teks: NALA BELUM LAHIR, posisi: [540, 1478], ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}
