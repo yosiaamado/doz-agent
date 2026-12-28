@@ -1,0 +1,198 @@
+# Kenalin Aja · episode 4 dari 30 · komedi malu, lalu sedih · Ronde 0, pola naskah.md §11
+# Satu target: jodohin Ratih dan Mas Bayu. Tiga kali dicoba, dan tiap kali gagal karena sebab yang sama: Arga tahu terlalu banyak.
+# Puncaknya: yang ketiga berhasil sendiri, waktu Arga diam. Lalu dia tidak tahan.
+# Papan GAGAL 1, 2, 3, dan foto kecil Nala yang makin pudar.
+# Baru naskah: kamera dan gambar disusun sesudah user setuju.
+judul: Kenalin Aja
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: ceria, tempo: 100, geser: -1}
+
+adegan:
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 4 · KENALIN AJA" sejak detik nol. Frame pertama jadi sampul: foto Kak Ratih dan Mas Bayu, tanda tambah, panah ke foto Nala; Arga di depannya, panik. Nama di bawah tiap foto. Di "nggak bakal lahir" foto Nala memudar. Label DARI 2025 (b2). Pojok: 2 DES 2015, 07.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Kakakku harus nikah sama Mas Bayu. Kalau nggak, keponakanku nggak bakal lahir."
+        emosi: takut
+      - narasi: "Kok aku tahu? Aku dari 2025."
+        emosi: bisik
+    isi:
+      - {karakter: arga}
+
+  - id: buku
+    catatan: >
+      Lanjut gambar terakhir ep 3. Dito memegang buku JANGAN DIBUKA; halaman TIKTUK: 2017. Di b2 gelembung jam dinding, berdetak. Di b3 Dito menatap lama, tidak percaya. b4 Arga merebut bukunya. Pojok: 2 DES 2015, 07.01.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Buku lu aneh. Kok ada TikTuk, tahun 2017? Ini kan 2015."
+        oleh: dito
+        emosi: penasaran
+        jeda: 0.4
+      - dialog: "Itu jam dinding. Tik, tuk. Jumlahnya dua ribu tujuh belas."
+        oleh: arga
+        emosi: datar
+        jeda: 0.6
+      - dialog: "Lu butuh tidur."
+        oleh: dito
+        emosi: datar
+      - dialog: "Aku butuh jodohin kakakku. Bantuin!"
+        oleh: arga
+        emosi: semangat
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: coba_1
+    catatan: >
+      Warkop, siang. Mas Bayu duduk sendirian membaca. Arga menyeret Ratih, Dito di belakang. Di jeda b2 Arga membeku. Bayu pindah meja. Papan GAGAL 1 muncul, foto kecil Nala menempel di papan itu sampai akhir, makin pudar tiap gagal. Pojok: 2 JAN 2016, 10.00.
+    latar: {nama: warkop}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Kak, kenalin. Ini Mas Bayu!"
+        oleh: arga
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Kok tahu nama saya?"
+        oleh: suami_ratih
+        emosi: kaget
+        jeda: 0.5
+      - dialog: "Nebak."
+        oleh: arga
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: ratih}
+      - {karakter: suami_ratih}
+
+  - id: coba_2
+    catatan: >
+      Bayu di meja lain. Arga menaruh teh di depannya. Shot Bayu memegang perutnya. Shot Ratih menoleh pelan ke Arga. Papan GAGAL 2. Pojok: 9 JAN 2016, 10.00.
+    latar: {nama: warkop}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Sabtu depannya, coba lagi."
+        emosi: semangat
+      - dialog: "Mas, ini teh dari kakakku. Jangan ngopi, Mas kan punya maag."
+        oleh: arga
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Kok tahu saya punya maag?"
+        oleh: suami_ratih
+        emosi: takut
+        jeda: 0.4
+      - dialog: "Kamu nguntit dia?"
+        oleh: ratih
+        emosi: marah
+    isi:
+      - {karakter: arga}
+      - {karakter: ratih}
+      - {karakter: suami_ratih}
+
+  - id: coba_3
+    catatan: >
+      Arga di meja pojok, di balik koran, mulutnya dilakban sendiri. Bayu menghampiri Ratih, menunjuk Arga dengan dagu. Di b3 mereka tertawa bareng. Musik manis. Foto Nala di papan berwarna lagi (b4). Pojok: 16 JAN 2016, 10.00.
+    latar: {nama: warkop}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Sabtu ketiga, aku janji diam."
+        emosi: tenang
+      - dialog: "Mbak, adiknya emang selalu begitu?"
+        oleh: suami_ratih
+        emosi: hangat
+      - dialog: "Dari kecil, Mas."
+        oleh: ratih
+        emosi: senang
+        jeda: 0.5
+      - narasi: "Sebentar lagi, Nala."
+        emosi: haru
+        jeda: 0.6
+    isi:
+      - {karakter: ratih}
+      - {karakter: suami_ratih}
+      - {karakter: arga}
+
+  - id: meledak
+    catatan: >
+      Shot Arga: matanya berkaca-kaca, lakbannya lepas. Dia berdiri dan berteriak. Musik putus. Jeda panjang: dua muka membeku. Bayu mengambil tasnya. Foto Nala nyaris hilang. Papan GAGAL 3. Pojok: 16 JAN 2016, 10.05.
+    latar: {nama: warkop}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Tuh, kan, cocok! Nanti kalian nikah! Anaknya namanya Nala!"
+        oleh: arga
+        emosi: semangat
+        jeda: 1.0
+      - dialog: "Saya... pulang dulu, ya."
+        oleh: suami_ratih
+        emosi: takut
+    isi:
+      - {karakter: arga}
+      - {karakter: ratih}
+      - {karakter: suami_ratih}
+
+  - id: ratih
+    catatan: >
+      Kursi Bayu kosong. Ratih berdiri, tasnya dipeluk. Shot Arga, kecil. Pojok: 10.07.
+    latar: {nama: warkop}
+    awal: 0.3
+    akhir: 0.6
+    naskah:
+      - dialog: "Dia baik, tahu. Kamu yang bikin dia kabur."
+        oleh: ratih
+        emosi: sedih
+        jeda: 0.4
+      - dialog: "Jangan pernah jodohin aku lagi."
+        oleh: ratih
+        emosi: marah
+    isi:
+      - {karakter: arga}
+      - {karakter: ratih}
+
+  - id: rencana
+    catatan: >
+      Musik pelan. Arga dan Dito, dua gelas kopi. Di b2 gelembung: kantor lama, Ratih dan Bayu terjebak di dalam lift, tertawa; di "belum ada" kantornya jadi garis putus-putus, label BELUM ADA. Shot Arga (b3), Dito (b4), Arga (b5). b6: surat dari ep 1, terbaca "Per hari ini, Anda kami pecat.", tanpa nama kantor. Langsung kartu. Pojok: 17.00.
+    latar: {nama: warkop}
+    awal: 0.3
+    akhir: 0.8
+    naskah:
+      - dialog: "Mas Bayu nggak bakal ke sini lagi. Terus gimana?"
+        oleh: dito
+        emosi: sedih
+      - narasi: "Aslinya, mereka ketemu nggak sengaja, di kantorku. Tapi sekarang kantornya belum ada."
+        emosi: tenang
+      - dialog: "Dit. Kita bikin kantor."
+        oleh: arga
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Buat jodohin kakak lu?"
+        oleh: dito
+        emosi: bingung
+        jeda: 0.3
+      - dialog: "Iya."
+        oleh: arga
+        emosi: datar
+        jeda: 0.5
+      - narasi: "Yang nggak aku bilang: itu kantor yang mecat aku."
+        emosi: bisik
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: part
+    catatan: >
+      Kartu gelap, tulisan "PART 4". Tanpa suara. Pojoknya kosong.
+    latar: {nama: kamar_kos}
+    musik: mati
+    durasi: 2.0
+    naskah: []
