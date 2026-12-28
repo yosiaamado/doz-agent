@@ -79,6 +79,17 @@ def hoodie(c, belakang):
     poly(c, [(-46, 160), (46, 160), (62, 212), (-62, 212)], "#23655F")
 
 
+def raglan(c, belakang):
+    """At home: cream T-shirt with green sleeves and a green collar."""
+    if belakang:
+        return
+    c.new_path()
+    c.arc(0, -4, 44, .1, pi - .1)
+    garis(c, "#2F8078", 13)
+    text(c, "2015", 0, 128, 52, "#2F8078")
+    line(c, [(-52, 146), (52, 146)], "#F0B429", 7)
+
+
 def toga(c, belakang):
     if belakang:
         return
@@ -104,6 +115,7 @@ VARIAN = {
     "lulusan": dict(_D, baju="#2F8078", baju2="#276D66", celana="#3E5077", rambut=rambut_muda, motif=hoodie),
     "wisuda": dict(_D, baju="#2B2E42", baju2="#1F2232", celana="#1F2232", T=330, kaki=85, gaun=True,
                    rambut=rambut_wisuda, motif=toga),
+    "kaos": dict(_D, baju="#F6E7C8", baju2="#2F8078", celana="#3E5077", rambut=rambut_muda, motif=raglan),
     "bos": dict(_D, baju="#2B3450", baju2="#222A42", celana="#222A42", rambut=rambut_muda, motif=blazer),
     "tua": dict(_D, baju="#C3D3E2", baju2="#A9BDD0", celana="#3B3F52", rambut=rambut_lelah, motif=kemeja_kantor),
 }

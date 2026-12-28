@@ -6,6 +6,9 @@ from engine.gambar import *
 _s = importlib.util.spec_from_file_location("kit_helm", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_property", "helm.py"))
 _helm_kit = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(_helm_kit)
+_t = importlib.util.spec_from_file_location("kit_sarung", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_property", "sarung_hp.py"))
+_sarung_kit = importlib.util.module_from_spec(_t)
+_t.loader.exec_module(_sarung_kit)
 
 
 def _topi(c, belakang):
@@ -119,6 +122,17 @@ def _jaket_sopir(c, belakang):
             poly(c, [(0, 14), (q * 46, 0), (q * 36, 40)], "#C95A26")
 
 
+def _jaket_sarung(c, belakang):
+    """The jacket with Ibu's pouch hanging from the neck."""
+    _jaket_sopir(c, belakang)
+    if not belakang:
+        c.save()
+        c.translate(0, 134)
+        c.scale(.72, .72)
+        _sarung_kit.kantong(c, "leher", True, False)
+        c.restore()
+
+
 _D = dict(baju="#2B2E42", baju2="#3A3E58", celana="#1F2232", T=300, kaki=95, gaun=True, dewasa=True)
 VARIAN = {
     "wisudawan": dict(_D, kulit="#E3A877", bayang="#C4885A", w=84, rambut=_pendek("#E3A877", TINTA), motif=_toga("#57A96C")),
@@ -129,4 +143,7 @@ VARIAN = {
     "sopir": dict(kulit="#C98A5B", bayang="#AC7146", baju="#E8743B", baju2="#C95A26", celana="#3A3F52", w=86, T=206, kaki=190,
                   dewasa=True, rambut=_helm_sopir, motif=_jaket_sopir),
 }
+VARIAN["sopir_sarung"] = dict(VARIAN["sopir"], motif=_jaket_sarung)
+for _i, (_k, _b) in enumerate((("#9A6542", "#7E4F31"), ("#E3A877", "#C4885A"), ("#7E5236", "#643E28"))):  # other faces, same pouch
+    VARIAN[f"sopir_sarung{_i + 2}"] = dict(VARIAN["sopir_sarung"], kulit=_k, bayang=_b, w=(80, 92, 84)[_i])
 SUARA = {"piper": dict(nada=2, tempo=1.05), "gemini": dict(voice="Puck"), "varian": {"mbak": {"gemini": dict(voice="Kore")}}}

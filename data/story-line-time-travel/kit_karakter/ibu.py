@@ -106,6 +106,21 @@ def kebaya(c, belakang):
     box(c, -140, 190, 280, 14, "#F0B429")
 
 
+def blus_rumah(c, belakang):
+    """An everyday blouse: collar, buttons, small dots."""
+    for i in range(6):
+        for j in range(8):
+            el(c, -100 + i * 40 + (j % 2) * 20, 40 + j * 34, 4, 4, "#FFF3DB", .7)
+    if belakang:
+        return
+    poly(c, [(-24, 0), (24, 0), (0, 50)], "#E3A877")
+    for q in (-1, 1):
+        poly(c, [(0, 56), (q * 12, 0), (q * 50, 4), (q * 34, 44)], "#FFF3DB")
+    line(c, [(0, 56), (0, 300)], "#BC6480", 5)
+    for y in (92, 138, 184):
+        el(c, 0, y, 7, 7, "#FFF3DB")
+
+
 _WISUDA = dict(kulit="#E3A877", bayang="#C98A5B", baju="#D97F98", baju2="#BC6480", celana="#7A4B34", w=78, T=330, kaki=66,
                gaun=True, bulu_mata=True, motif=kebaya)
 _DASAR = dict(kulit="#E3A877", bayang="#C98A5B", baju="#B8405E", baju2="#96304B", celana="#96304B", w=82, kaki=60,
@@ -114,6 +129,7 @@ VARIAN = {
     "duduk": dict(_DASAR, T=300),
     "berdiri": dict(_DASAR, T=430),
     "kebaya": dict(_WISUDA, rambut=rambut_wisuda, sanggul=sanggul_wisuda),
+    "rumah": dict(_WISUDA, T=250, rambut=rambut_wisuda, sanggul=sanggul, motif=blus_rumah),
     "kebaya_helm": dict(_WISUDA, rambut=rambut_helm),
     "kebaya_duduk": dict(_WISUDA, T=200, rambut=rambut_helm),
 }

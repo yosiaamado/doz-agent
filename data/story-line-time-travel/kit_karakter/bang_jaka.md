@@ -12,5 +12,7 @@ Motorcycle-taxi driver at the corner: the first user, and the first person a new
 | `helm` (default) | orange helmet and jacket |
 | `biasa` | the same jacket, no helmet |
 | `gojag` | the same jacket, helmet with GOJAG on it: he drives for them since January 2015 (episode 2) |
+| `gojag_sarung` | `gojag` with a pouch from Ibu's daster (`sarung_hp`) round his neck, his cracked phone in it: from 1 December 2015 (episode 3) |
+| `gojag_sarung_kosong` | the same, the pouch empty: while he holds the phone |
 
 Orange belongs to no ride-hailing company on purpose. Goes with `motor`: how he sits on it is in `motor.md`. From behind (`hadap: belakang`) the name on his helmet is not visible.

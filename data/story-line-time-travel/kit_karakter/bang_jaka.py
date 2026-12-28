@@ -6,6 +6,9 @@ from engine.gambar import *
 _s = importlib.util.spec_from_file_location("kit_helm", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_property", "helm.py"))
 _helm_kit = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(_helm_kit)
+_t = importlib.util.spec_from_file_location("kit_sarung", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_property", "sarung_hp.py"))
+_sarung_kit = importlib.util.module_from_spec(_t)
+_t.loader.exec_module(_sarung_kit)
 
 JAKET, GELAP = "#E8743B", "#C95A26"
 
@@ -57,8 +60,21 @@ def jaket(c, belakang):
         poly(c, [(0, 14), (q * 46, 0), (q * 36, 40)], GELAP)
 
 
+def jaket_sarung(c, belakang, hp=True):
+    """The jacket with Ibu's pouch hanging from the neck."""
+    jaket(c, belakang)
+    if not belakang:
+        c.save()
+        c.translate(0, 134)
+        c.scale(.72, .72)
+        _sarung_kit.kantong(c, "leher", hp, True)
+        c.restore()
+
+
 _D = dict(kulit="#9A6542", bayang="#7E4F31", baju=JAKET, baju2=GELAP, celana="#3A3F52", T=208, w=88, kaki=190,
           dewasa=True, motif=jaket)
 VARIAN = {"helm": dict(_D, rambut=_helm), "biasa": dict(_D, rambut=_peci_rambut),
-          "gojag": dict(_D, rambut=_helm_gojag)}
+          "gojag": dict(_D, rambut=_helm_gojag),
+          "gojag_sarung": dict(_D, rambut=_helm_gojag, motif=jaket_sarung),
+          "gojag_sarung_kosong": dict(_D, rambut=_helm_gojag, motif=lambda c, b: jaket_sarung(c, b, False))}
 SUARA = {"piper": dict(nada=-1.5, tempo=1.06), "gemini": dict(voice="Algenib")}

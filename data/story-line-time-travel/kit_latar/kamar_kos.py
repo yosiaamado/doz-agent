@@ -1,12 +1,20 @@
 from engine.gambar import *
 
-OPSI = dict(waktu="siang", tahun="2015")
+OPSI = dict(waktu="siang", tahun="2015", kasur=True)
 JENDELA = (1290, 170, 330, 320)
+# wall, floor, skirting; sky from top to bottom; roof next door; light over the room and its strength
+CAHAYA = {
+    "siang": (("#A9D3C4", "#D9B98C", "#7DAE9C"), ("#8FD3EC", "#FFE9B8"), "#C5553A", ("#FFFFFF", 0)),
+    "pagi": (("#CFE6D6", "#E8CBA0", "#9CC4B2"), ("#FFC9A8", "#FFF1C4"), "#D98A6A", ("#FFE9A8", .1)),
+    "sore": (("#D9B88F", "#C98F5C", "#B08A62"), ("#F08A4B", "#FFD58A"), "#8E3A34", ("#FF9A4A", .12)),
+    "petang": (("#7F84AE", "#94726A", "#646892"), ("#3B3468", "#E0785E"), "#3A2748", ("#FFB45E", .07)),
+    "malam": (("#31405A", "#1F2A40", "#18213A"), ("#101938", "#33406F"), "#1B2344", ("#101730", .38)),
+}
 
 
 def lapis(o):
     malam = o["waktu"] == "malam"
-    dinding, lantai, lis = ("#31405A", "#1F2A40", "#18213A") if malam else ("#A9D3C4", "#D9B98C", "#7DAE9C")
+    (dinding, lantai, lis), langit, atap, (tirai, kuat) = CAHAYA[o["waktu"]]
 
     def ruang(c):
         penuh(c, dinding)
@@ -19,11 +27,14 @@ def lapis(o):
         c.save()
         c.rectangle(x, y, w, h)
         c.clip()
-        grad(c, 0, y, 0, y + h, [(0, "#101938"), (1, "#33406F")] if malam else [(0, "#8FD3EC"), (1, "#FFE9B8")])
+        grad(c, 0, y, 0, y + h, [(0, langit[0]), (1, langit[1])])
         c.paint()
         if malam:
             el(c, x + 240, y + 80, 34, 34, "#F3EBCB")
-        poly(c, [(x - 10, y + h), (x - 10, y + 230), (x + 110, y + 180), (x + 230, y + 230), (x + 230, y + h)], "#1B2344" if malam else "#C5553A")
+        poly(c, [(x - 10, y + h), (x - 10, y + 230), (x + 110, y + 180), (x + 230, y + 230), (x + 230, y + h)], atap)
+        if o["waktu"] == "petang":
+            for i in range(3):
+                box(c, x + 40 + i * 62, y + 236, 26, 30, "#FFD98A", 3)
         c.restore()
         box(c, x + w / 2 - 6, y, 12, h, "#8E5836")
         # posters: code and a rocket
@@ -46,9 +57,10 @@ def lapis(o):
         for i, wrn in enumerate(("#D9534F", "#3F7FBF", "#F0B429", "#3FA66B")):
             box(c, 776 + i * 32, 250 + (i % 2) * 14, 26, 80 - (i % 2) * 14, wrn, 3)
         # mattress on the floor, left; wardrobe, right
-        box(c, -300, 790, 700, 100, "#F4EEDF", 26)
-        box(c, -300, 800, 520, 92, "#5B7FB8", 26)
-        box(c, 230, 750, 150, 70, "#FFFFFF", 28)
+        if o["kasur"]:
+            box(c, -300, 790, 700, 100, "#F4EEDF", 26)
+            box(c, -300, 800, 520, 92, "#5B7FB8", 26)
+            box(c, 230, 750, 150, 70, "#FFFFFF", 28)
         box(c, 1730, 250, 400, 630, "#9A5E38", 10)
         box(c, 1926, 260, 6, 610, "#7A4B34")
         for q in (-22, 22):
@@ -58,5 +70,18 @@ def lapis(o):
             col(c, "#101730", .38)
             c.fill()
             glow(c, 960, 560, 700, "#FFD98A", .3)
+        elif kuat:
+            c.rectangle(-600, -700, 3200, 2600)
+            col(c, tirai, kuat)
+            c.fill()
+        if o["waktu"] == "petang":  # the bulb is on
+            line(c, [(960, -700), (960, -150)], "#3A2F38", 6)
+            glow(c, 960, 60, 1150, "#FFD98A", .42)
+            el(c, 960, -120, 40, 46, "#FFF1C4")
+            box(c, 936, -186, 48, 40, "#5B5148", 8)
+        elif o["waktu"] in ("pagi", "sore"):  # sun through the window, across the floor
+            for a, b in ((x + 8, x + w / 2 - 14), (x + w / 2 + 14, x + w - 8)):
+                poly(c, [(a, y), (b, y), (b - 620, 1240), (a - 720, 1240)], "#FFF1B8" if o["waktu"] == "pagi" else "#FFC070", .2)
+                poly(c, [(a - 400, 880), (b - 330, 880), (b - 560, 1180), (a - 660, 1180)], "#FFF6D0" if o["waktu"] == "pagi" else "#FFD08A", .34)
 
     return [dict(gambar=ruang)]

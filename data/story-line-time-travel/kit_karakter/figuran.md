@@ -12,5 +12,6 @@ People without a name: the graduates of 2015, a passer-by, a driver.
 | `wisudawati` | long brown hair, pink stole |
 | `mbak` | office worker: yellow blouse, blue lanyard, shoulder-length hair; answers without looking up (voice Kore) |
 | `sopir` | another GOJAG driver: orange jacket, GOJAG helmet, moustache; not Bang Jaka |
+| `sopir_sarung`, `sopir_sarung2` to `4` | the same driver and three with another skin and build, each with a pouch from Ibu's daster round his neck: a whole row of them |
 
 Gowns are long (T 300); `mbak` and `sopir` are T 205 with legs. From behind, use the property `wisudawan`.

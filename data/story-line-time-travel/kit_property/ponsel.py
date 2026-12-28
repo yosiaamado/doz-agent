@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(tahun=2015, layar="ikon", warna="#E8743B", sisi="depan", nama="", tanggal="", jam="", maju=0, siluet="")
+OPSI = dict(tahun=2015, layar="ikon", warna="#E8743B", sisi="depan", nama="", tanggal="", jam="", maju=0, angka="0", siluet="", retak=False)
 _IKON = ("#F07A3C", "#3FA66B", "#8FC7D8", "#D9432F", "#F0B429")
 
 
@@ -23,7 +23,7 @@ def gambar(c, t, o):
     rr(c, x, y, w, h, 3 if lama else 18)
     c.clip()
     jenis = o["layar"]
-    box(c, x, y, w, h, {"peta": "#DDEBD0", "chat": "#F3EAD9", "toko": "#FFF9EC", "mati": "#15151F", "suara": "#1D2B3A", "foto": "#FFF3DB", "telepon": "#2F6F8F", "tanggal": "#3F7FBF", "ojek": "#DDEBD0", "bintang": "#FFF9EC"}.get(jenis, "#4FA8D8"))
+    box(c, x, y, w, h, {"peta": "#DDEBD0", "chat": "#F3EAD9", "toko": "#FFF9EC", "mati": "#15151F", "suara": "#1D2B3A", "foto": "#FFF3DB", "telepon": "#2F6F8F", "tanggal": "#3F7FBF", "ojek": "#DDEBD0", "bintang": "#FFF9EC", "launching": o["warna"], "pesanan": "#FFF9EC", "grup": "#F3EAD9"}.get(jenis, "#4FA8D8"))
     if jenis == "ikon":
         for i in range(12):
             box(c, x + 12 + i % 3 * 28, y + 18 + i // 3 * 32, 21, 21, _IKON[(i * 2) % 5], 5)
@@ -103,12 +103,53 @@ def gambar(c, t, o):
         for i in range(5):
             bx, by = (-30 + i * 30, y + 80) if i < 3 else (-15 + (i - 3) * 30, y + 112)
             bintang(c, bx, by, 16, "#F0B429" if i < n else "#DAD2C2")
+    elif jenis == "launching":  # an app's opening day: bag, name, ribbon
+        for i in range(12):
+            a = i * pi / 6 + o["_t"] * .25
+            poly(c, [(0, -34), (190 * cos(a), -34 + 190 * sin(a)), (190 * cos(a + .26), -34 + 190 * sin(a + .26))], "#FFFFFF", .13)
+        el(c, 0, -34, 32, 32, "#FFF9EC")
+        c.new_path()
+        c.arc(0, -46, 8, pi, 2 * pi)
+        garis(c, o["warna"], 4)
+        poly(c, [(-16, -46), (16, -46), (19, -19), (-19, -19)], o["warna"])
+        c.new_path()
+        c.arc(0, -37, 8, .2, pi - .2)
+        garis(c, "#FFF9EC", 3)
+        text(c, str(o["nama"]), 0, 26, min(29, 29 * 90 / lebar_teks(c, str(o["nama"]) or "-", 29)), "#FFF9EC")
+        box(c, x, 36, w, 26, "#FFD84D")
+        text(c, "LAUNCHING", 0, 54.5, 15.5, "#7A2E1E")
+    elif jenis == "pesanan":  # the seller's page: how many orders (`angka`)
+        box(c, x, y, w, 34, o["warna"])
+        text(c, str(o["nama"]), 0, y + 24, 19, "#FFFFFF")
+        text(c, "PESANAN", 0, y + 58, 17, "#8A7A70")
+        s = str(o["angka"])
+        text(c, s, 0, y + 124, min(76, 76 * 84 / lebar_teks(c, s or "0", 76)), "#D9432F" if s == "0" else "#2E8453")
+        box(c, -30, y + 136, 60, 6, "#DAD2C2", 3)
+    elif jenis == "grup":  # a group chat: one picture sent (`isi`, about 62 x 62), then the thumbs come in (`maju`)
+        box(c, x, y, w, 30, o["warna"])
+        text(c, str(o["nama"]), 0, y + 21, min(17, 17 * 88 / lebar_teks(c, str(o["nama"]) or "-", 17)), "#FFFFFF")
+        box(c, x + 26, y + 36, 68, 68, "#CDE8B5", 8)
+        c.save()
+        c.translate(x + 60, y + 70)
+        o["_isi"](c)
+        c.restore()
+        n = o["maju"] * 6
+        for i in range(6):
+            if n > i + .01:
+                X, Y = x + 7 + i % 3 * 30, y + 110 + i // 3 * 23
+                box(c, X, Y, 26, 19, "#FFFFFF", 7)
+                text(c, ("MAU", "+1", "2 ya", "ikut", "MAU", "+1")[i], X + 13, Y + 13.5, 9.5, "#2B3450")
     elif jenis == "tanggal":  # lock screen
         el(c, x + w, y + h, 92, 80, "#6FA8DC")
         el(c, x, y + h, 60, 44, "#8FC7D8")
         text(c, str(o["jam"]), 0, y + 36, 26, "#FFF9EC")
         for i, s in enumerate(str(o["tanggal"]).split("\n")):
             text(c, s, 0, y + 66 + i * 32, 24 if i == 0 else 36, "#FFFFFF" if i == 0 else "#FFE08A")
+    if o["retak"]:  # a cracked screen
+        for a in ((-10, -8), (34, 30), (-44, 44), (44, -46), (-40, -52), (6, 70), (0, -78)):
+            line(c, [(8, -20), (lerp(8, a[0], .5) + 5, lerp(-20, a[1], .5) - 4), a], "#E9EDF5" if jenis == "mati" else "#5B6275", 1.8 if jenis == "mati" else 1.1, 1 if jenis == "mati" else .7)
+        for r in (13, 27):
+            line(c, [(8 + r * cos(i * pi / 4 + .3), -20 + r * sin(i * pi / 4 + .3) * (1 + .2 * (i % 2))) for i in range(7)], "#E9EDF5" if jenis == "mati" else "#5B6275", 1.3 if jenis == "mati" else .8, 1 if jenis == "mati" else .7)
     c.restore()
     if not lama:
         box(c, -16, -96, 32, 9, "#15151F", 4)

@@ -262,8 +262,25 @@ def tunjuk(c, o):
         garis(c, b, 3.5, .6)
 
 
+def bekap(c, o):
+    """A hand held flat over a mouth, which is at the origin: four fingers across, thumb along the cheek, the
+    elbow out to the right and the sleeve back to his shoulder."""
+    k, b = o["kulit"], o["bayang"]
+    line(c, [(86, 36), (152, 142)], k, 48)  # forearm up from the elbow
+    line(c, [(150, 146), (72, 100)], o["lengan"] or k, 62)  # sleeve back to the shoulder
+    line(c, [(150, 146), (132, 112)], o["lengan"] or k, 58)
+    _jari(c, [(62, 18), (70, -34), (62, -62)], 25, k, b)  # thumb
+    for i, (y, x) in enumerate(((34, -34), (14, -50), (-6, -54), (-25, -42))):
+        _jari(c, [(60, y + 10), (x, y)], 22, k, b)
+    box(c, 30, -30, 66, 86, k, 30)
+    for x, y in ((40, 40), (38, 20), (38, 1), (42, -16)):  # knuckles
+        c.new_path()
+        c.arc(x, y, 6, pi * .6, pi * 1.4)
+        garis(c, b, 3, .7)
+
+
 def gambar(c, t, o):
     if o["arah"] == "kanan":
         c.scale(-1, 1)
     {"ulur": ulur, "telapak": telapak, "jari": jari, "jempol": jempol, "pergelangan": pergelangan,
-     "jabat": jabat, "lengan_dekat": lengan_dekat, "punggung": punggung, "cubit": cubit, "salam": salam, "tunjuk": tunjuk}[o["pose"]](c, o)
+     "jabat": jabat, "lengan_dekat": lengan_dekat, "punggung": punggung, "cubit": cubit, "salam": salam, "tunjuk": tunjuk, "bekap": bekap}[o["pose"]](c, o)

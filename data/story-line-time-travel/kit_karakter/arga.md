@@ -11,6 +11,7 @@ The lead: an IT worker from 2025 who wakes up in 2015, just graduated, with ten 
 |---|---|---|
 | `lulusan` (default) | green hoodie with `<>`, jeans | 212 |
 | `wisuda` | black gown and cap | 330 |
+| `kaos` | cream T-shirt with green sleeves, jeans: at home, another day than the hoodie | 212 |
 | `bos` | navy blazer: the company has grown | 212 |
 | `tua` | office shirt, lanyard, grey temples, tired eyes | 212 |
 
