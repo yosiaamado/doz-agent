@@ -34,4 +34,5 @@ adegan:
               - {properti: uang, id: u2, jumlah: 7, posisi: [930, 1610], skala: 1.25}
           - {properti: tulisan, id: t1, teks: KAYA, posisi: [540, 520], ukuran: 250, tebal: 44, warna: '#FFD84D'}
           - {properti: tulisan, id: t2, teks: 'ATAU DIA?', posisi: [540, 725], ukuran: 170, tebal: 38, warna: '#FFFFFF'}
+          - {properti: label, id: seri, teks: NALA BELUM LAHIR, posisi: [540, 1478], ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}
           - {properti: label, id: p, teks: "PART 1: LANTAI 19", posisi: [540, 1600], ukuran: 62}

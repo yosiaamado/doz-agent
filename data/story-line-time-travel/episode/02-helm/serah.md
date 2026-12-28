@@ -16,7 +16,8 @@ Aku balik ke 2015 buat bikin ojek online pertama. Targetnya: satu penumpang aja.
 
 Kalau kamu balik ke 2015, mau bikin bisnis apa?
 
-PART 2: HELM
+NALA BELUM LAHIR
+Part 2: Helm
 
 #ceritabersambung #timetravel #animasiindonesia #ceritafiksi #ojekonline
 ```
