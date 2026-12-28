@@ -5,7 +5,7 @@ OPSI = dict(sisi="belakang", layar="kode", warna="#5B6275", teks="")
 
 def _layar(c, o, x, y, w, h):
     s, jenis = o["_t"], o["layar"]
-    box(c, x, y, w, h, {"kode": "#1E2233", "grafik": "#FFF9EC", "aplikasi": "#FFF9EC", "error": "#2D5FB8"}.get(jenis, "#12131C"))
+    box(c, x, y, w, h, {"kode": "#1E2233", "grafik": "#FFF9EC", "aplikasi": "#FFF9EC", "error": "#2D5FB8", "isi": "#8FD0C8"}.get(jenis, "#12131C"))
     if jenis == "kode":
         warna = ("#6FE3FF", "#FFE08A", "#8FE39A", "#F58F8F")
         r = random.Random(4)
@@ -27,6 +27,11 @@ def _layar(c, o, x, y, w, h):
         text(c, ":(", x + w * .2, y + h * .48, h * .32, "#FFFFFF")
         for i in range(3):
             box(c, x + w * .12, y + h * (.6 + i * .1), w * (.6 - i * .15), 8, "#FFFFFF", 4, .8)
+    elif jenis == "isi":  # whatever the scene puts there, measured from the middle of the screen
+        c.save()
+        c.translate(x + w / 2, y + h / 2)
+        o["_isi"](c)
+        c.restore()
     if o["teks"]:
         text(c, str(o["teks"]), x + w / 2, y + h / 2 + 12, 34, "#FFFFFF" if jenis not in ("grafik", "aplikasi") else TINTA)
 

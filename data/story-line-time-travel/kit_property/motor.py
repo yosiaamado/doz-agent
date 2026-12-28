@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(warna="#E8743B", jalan=0, hadap="kanan", lampu=0, butut=False, asap=0, penunggang="", boncengan=False)
+OPSI = dict(warna="#E8743B", jalan=0, hadap="kanan", lampu=0, butut=False, asap=0, penunggang="", boncengan=False, penumpang="")
 
 
 def _butut(c):
@@ -16,11 +16,11 @@ def _butut(c):
     c.restore()
 
 
-def _kaki(c, warna):
+def _kaki(c, warna, x=0):
     """The rider's near leg, over the frame; the rider is a character listed before this item."""
-    line(c, [(-66, -118), (24, -98)], warna, 54)
-    line(c, [(24, -98), (4, -4)], warna, 44)
-    line(c, [(0, 14), (34, 16)], "#3B2A2A", 25)
+    line(c, [(x - 66, -118), (x + 24, -98)], warna, 54)
+    line(c, [(x + 24, -98), (x + 4, -4)], warna, 44)
+    line(c, [(x, 14), (x + 34, 16)], "#3B2A2A", 25)
 
 
 def gambar(c, t, o):
@@ -58,6 +58,8 @@ def gambar(c, t, o):
     el(c, 82, -252, 17, 13, "#7B8296")
     if o["butut"]:
         _butut(c)
+    if o["penumpang"]:
+        _kaki(c, o["penumpang"], -146)
     if o["penunggang"]:
         _kaki(c, o["penunggang"])
     if o["asap"] > 0:

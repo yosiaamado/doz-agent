@@ -1,0 +1,25 @@
+# Thumbnail ep 6. Gambar: `cerita.py thumbnail thumbnail.yaml`. Janjinya: Bang Jaka menyembunyikan sesuatu di HP dari istrinya.
+# TikTok memotong sampul jadi 3:4 di halaman profil: yang penting ada di y 300-1620.
+judul: Bang Jaka
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: gang_kampung}
+    durasi: 1.0
+    kamera: {zoom: 1.3, x: 960, y: 640}
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - {properti: gelap, id: g, kuat: 0.3, warna: "#2A1B3E", lampu: []}
+          - {karakter: istri_jaka, id: ij, posisi: [742, 1610], skala: 1.72, ekspresi: marah, lirik: [-0.8, 0.3], miring: -0.06, tangan: [[-81, 37], [81, 37]]}
+          - {properti: tangan_pinggang, id: tp, posisi: [742, 1610], skala: 1.72}
+          - {karakter: bang_jaka, id: jaka, varian: gojag, posisi: [375, 1700], skala: 2.05, ekspresi: ragu, lirik: [0.9, -0.2], tangan: [[-92, 150], [84, 62]]}
+          - {properti: balik_jaket, id: b0, buka: 0, posisi: [330, 1470], skala: 1.2}
+          - {properti: ponsel, id: hp, layar: sangu, warna: "#3F7FBF", retak: ya, posisi: [240, 1284], skala: 1.22, putar: -0.1}
+          - {properti: balik_jaket, id: b1, posisi: [338, 1470], skala: 1.4}
+          - {properti: tangan, id: st, pose: sst, posisi: [375, 1192], skala: 2.05, kulit: "#9A6542", bayang: "#7E4F31", lengan: "#C95A26"}
+          - {properti: tulisan, id: t1, teks: JANGAN, posisi: [540, 400], ukuran: 180, tebal: 38, warna: '#FFFFFF'}
+          - {properti: tulisan, id: t2, teks: BILANG!, posisi: [540, 595], ukuran: 200, tebal: 38, warna: '#FFD84D'}
+          - {properti: label, id: seri, teks: NALA BELUM LAHIR, posisi: [540, 1478], ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}
+          - {properti: label, id: p, teks: "PART 6: BANG JAKA", posisi: [540, 1600], ukuran: 62}

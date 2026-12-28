@@ -8,3 +8,4 @@ Smartphone from its year: thick bezels and a home button before 2018, full scree
 - `siluet`: a colour draws only the outline shape, so the model and its year cannot be told.
 - **Selling:** `layar: launching` (an app's opening day: `nama`, `warna`), `pesanan` (the seller's page: `angka` in large, red at "0", green after), `grup` (a group chat, `nama` in the header; the picture that was sent goes in `isi`, about 62 x 62; `maju` 0 to 1 lets six answers in). `retak: ya`: a cracked screen.
 - **Paying:** `layar: sangu` with `warna: "#3F7FBF"`: the wallet of SANGU and a button BAYAR; `nama` when it is called something else; `maju` 0 to 1 brings the green tick of a payment.
+- **What is in it:** `layar: saldo`: SANGU, UANG SAYA and `angka` ("Rp50.000"); `layar: kantong`: the secret pocket of episode 6, a bag with the button KODE; `maju` 0 to 1 locks it: the notes go in, the padlock comes on, `angka` becomes KOSONG.

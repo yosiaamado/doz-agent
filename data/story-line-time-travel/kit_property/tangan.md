@@ -18,6 +18,7 @@ A hand with real fingers, for close-ups and for the moments when the round hands
 | `salam` | someone facing us offers a handshake: his right arm reaches out to the left of the screen, thumb on top, open palm to us. `bahu`: his shoulder from the origin, in this item's own units, about `[227, -185]` so that a forearm shows; `condong` tips the hand down (0.3) while the arm stays on the shoulder. His own arm underneath: `tangan` hand just below the shoulder | the wrist |
 | `tunjuk` | pointing straight at the viewer, the finger grows towards us; on a character: `nempel: arga.tangan_kanan`, `skala` 1-1.3 | the fist's centre |
 | `bekap` | a hand held flat over a mouth: `nempel: arga.mulut`, `skala` a little above the character's. Give the character's own arm on that side a hand just below the shoulder, and `lengan` the sleeve colour | the mouth |
+| `sst` | index finger upright on the lips: `nempel: bang_jaka.mulut`, the character's `skala`; his own arm on that side a hand just below the shoulder, `lengan` the sleeve colour | the lips |
 | `jempol` | fist with the thumb on a button | the thumb's tip |
 
 Skins: Arga `#D99A68`/`#BC7D4E`, Dito `#A9714A`/`#8E5A38`, Pak Wira `#D8A47C`/`#BA8560`.

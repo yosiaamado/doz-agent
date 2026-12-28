@@ -279,8 +279,23 @@ def bekap(c, o):
         garis(c, b, 3, .7)
 
 
+def sst(c, o):
+    """Index finger upright on the lips, which are at the origin: "sst". Fist under the chin, the elbow out to the
+    right, the sleeve back to the shoulder."""
+    k, b = o["kulit"], o["bayang"]
+    line(c, [(28, 88), (126, 176)], k, 48)  # forearm up from the elbow
+    line(c, [(126, 180), (76, 92)], o["lengan"] or k, 64)
+    line(c, [(126, 180), (92, 146)], o["lengan"] or k, 60)
+    _jari(c, [(2, 62), (0, -20)], 25, k, b)  # the finger
+    box(c, -8, -30, 16, 15, "#F0BE92", 7)
+    box(c, -26, 42, 66, 56, k, 24)
+    for i in range(3):  # folded fingers
+        _jari(c, [(22 + i * 2, 58 + i * 15), (-14 + i * 3, 60 + i * 15)], 17, k, b)
+    _jari(c, [(34, 82), (18, 60), (0, 54)], 18, k, b)  # thumb over them
+
+
 def gambar(c, t, o):
     if o["arah"] == "kanan":
         c.scale(-1, 1)
     {"ulur": ulur, "telapak": telapak, "jari": jari, "jempol": jempol, "pergelangan": pergelangan,
-     "jabat": jabat, "lengan_dekat": lengan_dekat, "punggung": punggung, "cubit": cubit, "salam": salam, "tunjuk": tunjuk, "bekap": bekap}[o["pose"]](c, o)
+     "jabat": jabat, "lengan_dekat": lengan_dekat, "punggung": punggung, "cubit": cubit, "salam": salam, "tunjuk": tunjuk, "bekap": bekap, "sst": sst}[o["pose"]](c, o)

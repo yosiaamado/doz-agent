@@ -1,4 +1,11 @@
+import importlib.util
+import os
+
 from engine.gambar import *
+
+_s = importlib.util.spec_from_file_location("kit_helm", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_property", "helm.py"))
+_helm_kit = importlib.util.module_from_spec(_s)
+_s.loader.exec_module(_helm_kit)
 
 KULIT, BAYANG = "#D99A68", "#BC7D4E"
 
@@ -35,6 +42,20 @@ def rambut_muda(c, belakang):
     _poni(c)
     for q in (-1, 1):
         el(c, q * 91, -8, 13, 30, TINTA)
+
+
+def rambut_helm(c, belakang):
+    """A passenger: the helmet Dito painted, which Bang Jaka bought in episode 2; the fringe still shows."""
+    if not belakang:
+        el(c, 0, 0, 94, 90, KULIT)
+        c.save()
+        c.rectangle(-94, -74, 188, 160)
+        c.clip()
+        _poni(c)
+        c.restore()
+        for q in (-1, 1):
+            line(c, [(q * 88, 20), (q * 62, 74)], "#3A2A2A", 8)
+    _helm_kit.cangkang(c, "#FFF3DB", "#D9C49C", "DITOJEK", "#2F6FB5", cat=True, belakang=belakang)
 
 
 def rambut_lelah(c, belakang):
@@ -113,6 +134,7 @@ def blazer(c, belakang):
 _D = dict(kulit=KULIT, bayang=BAYANG, w=82, T=212, kaki=205, dewasa=True)
 VARIAN = {
     "lulusan": dict(_D, baju="#2F8078", baju2="#276D66", celana="#3E5077", rambut=rambut_muda, motif=hoodie),
+    "helm": dict(_D, baju="#2F8078", baju2="#276D66", celana="#3E5077", rambut=rambut_helm, motif=hoodie),
     "wisuda": dict(_D, baju="#2B2E42", baju2="#1F2232", celana="#1F2232", T=330, kaki=85, gaun=True,
                    rambut=rambut_wisuda, motif=toga),
     "kaos": dict(_D, baju="#F6E7C8", baju2="#2F8078", celana="#3E5077", rambut=rambut_muda, motif=raglan),
