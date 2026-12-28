@@ -9,6 +9,13 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.26.3] - 2026-12-28
+
+Source: the user: the thumbnail should carry the episode's title too. A preference, so there is no before/after; the four thumbnails so far were redrawn with it.
+
+- `skills/media/story-video/sampul.md`: §1 the label of an episode is `PART n: TITLE`.
+- `plugin.json` (3.26.3).
+
 ## [3.26.2] - 2026-12-28
 
 Source: the user, on the captions of episodes 3 and 4: the series line should be "Part n" and the title. A preference, so there is no before/after.
