@@ -1,0 +1,73 @@
+from engine.gambar import *
+
+KULIT, BAYANG, COKLAT = "#D99A68", "#BC7D4E", "#3E2723"
+
+
+def _depan(c):
+    """Centre parting, the same dark brows and skin as her brother Arga."""
+    el(c, 0, 0, 94, 90, KULIT)
+    for q in (-1, 1):
+        c.new_path()
+        c.move_to(q * 2, -78)
+        c.curve_to(q * 40, -64, q * 78, -40, q * 88, 24)
+        c.curve_to(q * 122, -30, q * 108, -116, 0, -114)
+        c.close_path()
+        col(c, COKLAT)
+        c.fill()
+
+
+def ikat(c, belakang):
+    if belakang:
+        el(c, 0, -4, 97, 94, COKLAT)
+        line(c, [(0, 60), (10, 150)], COKLAT, 46)
+        return
+    _depan(c)
+    line(c, [(-44, -96), (-70, -66)], "#8D8488", 5)
+    for q in (-1, 1):
+        line(c, [(q * 26, 32), (q * 45, 34)], BAYANG, 4, .7)
+
+
+def kuncir(c):
+    c.new_path()
+    c.move_to(74, 20)
+    c.curve_to(140, 50, 128, 130, 96, 168)
+    c.curve_to(84, 130, 78, 90, 60, 60)
+    c.close_path()
+    col(c, COKLAT)
+    c.fill()
+    el(c, 92, 52, 15, 13, "#D9432F")
+
+
+def gerai(c, belakang):
+    if belakang:
+        box(c, -108, -104, 216, 280, COKLAT, 90)
+        return
+    _depan(c)
+    c.new_path()
+    c.arc(0, 0, 98, pi * 1.16, pi * 1.84)
+    garis(c, "#F0B429", 15)
+
+
+def gerai_belakang(c):
+    for q in (-1, 1):  # beside the neck, not across it
+        box(c, q * 84 - 30, -60, 60, 226, "#33201C", 30)
+
+
+def kardigan(c, belakang):
+    if not belakang:
+        poly(c, [(-32, 0), (32, 0), (22, 260), (-22, 260)], "#FFF3DB")
+
+
+def kaus(c, belakang):
+    if not belakang:
+        for i in range(5):
+            box(c, -140, 50 + i * 44, 280, 16, "#FFF3DB", 0, .8)
+
+
+_D = dict(kulit=KULIT, bayang=BAYANG, w=76, T=215, kaki=185, dewasa=True, bulu_mata=True, celana="#4B4038")
+VARIAN = {
+    "ibu_nala": dict(_D, baju="#C46A86", baju2="#A8536F", rambut=ikat, sanggul=kuncir, motif=kardigan),
+    "muda": dict(_D, baju="#4E8FB8", baju2="#3F789C", rambut=gerai, sanggul=gerai_belakang, motif=kaus),
+}
+SUARA = {"piper": dict(nada=4, tempo=1.02), "gemini": dict(voice="Aoede"),
+         "varian": {"muda": {"piper": dict(nada=5, tempo=1.08)}}}

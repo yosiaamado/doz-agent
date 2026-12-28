@@ -30,7 +30,8 @@ Aturan platform:
 | Kejadian | Tanggal | Episode | Status |
 |---|---|---|---|
 | Aplikasi Gojek meluncur, jadi ojek online tidak bisa "ditemukan" akhir 2015 | Jan 2015 | 2 | cocok: [Gojek](https://gojek.com/about) |
-| Shopee resmi di Indonesia | 1 Des 2015 | 3 | cocok: [Jakarta Post](https://www.thejakartapost.com/news/2015/12/01/c2c-marketplace-shopee-officially-launches-indonesia) |
+| GoFood, pesan makanan lewat aplikasi Gojek | Apr 2015 | 2 | ringkasan pencarian: [detik](https://inet.detik.com/cyberlife/d-2881604/pesan-makanan-via-tukang-ojek-digital), [Suara](https://www.suara.com/news/2015/04/08/210455/go-jek-jamin-fitur-go-food-aman) |
+| Shopee diresmikan di Indonesia; aplikasinya sudah bisa diunduh sejak Juni 2015, 1,3 juta pengguna per 30 Nov ([Selular.ID](https://selular.id/2015/12/shopee-ajak-penjual-socmed-pindah-ke-platformnya/), ringkasan pencarian). Jadi "launching", bukan "baru" | 1 Des 2015 | 3 | cocok: [Jakarta Post](https://www.thejakartapost.com/news/2015/12/01/c2c-marketplace-shopee-officially-launches-indonesia) |
 | Demo besar sopir taksi di Jakarta | 22 Mar 2016 | 5 | cocok: [Jakarta Post](https://www.thejakartapost.com/news/2016/03/22/taxi-protest-turns-violent-drivers-target-other-drivers) |
 | GoPay ada | 2016, bulan belum dicek | 4-6 | cocok untuk tahun: [detik](https://inet.detik.com/mobile-apps/d-6842017/lima-milestones-gopay-yang-perlu-anda-tahu) |
 | OVO mulai | 2016 menurut satu ringkasan | 4-6 | belum dicek |

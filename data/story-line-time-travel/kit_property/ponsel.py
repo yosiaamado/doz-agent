@@ -1,12 +1,20 @@
 from engine.gambar import *
 
-OPSI = dict(tahun=2015, layar="ikon", warna="#E8743B")
+OPSI = dict(tahun=2015, layar="ikon", warna="#E8743B", sisi="depan", nama="", tanggal="", jam="", maju=0, siluet="")
 _IKON = ("#F07A3C", "#3FA66B", "#8FC7D8", "#D9432F", "#F0B429")
 
 
 def gambar(c, t, o):
     lama = o["tahun"] < 2018
+    if o["siluet"]:
+        box(c, -58, -108, 116, 216, o["siluet"], 20)
+        return
     box(c, -58, -108, 116, 216, "#ECECF0" if lama else "#23233A", 18 if lama else 24)
+    if o["sisi"] == "belakang":  # the back, as seen when someone holds it to the ear
+        el(c, -34, -86, 11, 11, "#6E6E7A")
+        el(c, -34, -86, 5, 5, "#23233A")
+        el(c, 0, -20, 15, 15, "#C9C9D2" if lama else "#3A3A55")
+        return
     x, y, w, h = (-50, -82, 100, 158) if lama else (-52, -102, 104, 204)
     if lama:
         box(c, -14, -97, 28, 6, "#9A9AA6", 3)
@@ -15,7 +23,7 @@ def gambar(c, t, o):
     rr(c, x, y, w, h, 3 if lama else 18)
     c.clip()
     jenis = o["layar"]
-    box(c, x, y, w, h, {"peta": "#DDEBD0", "chat": "#F3EAD9", "toko": "#FFF9EC", "mati": "#15151F"}.get(jenis, "#4FA8D8"))
+    box(c, x, y, w, h, {"peta": "#DDEBD0", "chat": "#F3EAD9", "toko": "#FFF9EC", "mati": "#15151F", "suara": "#1D2B3A", "foto": "#FFF3DB", "telepon": "#2F6F8F", "tanggal": "#3F7FBF", "ojek": "#DDEBD0", "bintang": "#FFF9EC"}.get(jenis, "#4FA8D8"))
     if jenis == "ikon":
         for i in range(12):
             box(c, x + 12 + i % 3 * 28, y + 18 + i // 3 * 32, 21, 21, _IKON[(i * 2) % 5], 5)
@@ -39,6 +47,68 @@ def gambar(c, t, o):
             box(c, X, Y, 39, 34, _IKON[(i * 2 + 1) % 5], 5)
             box(c, X, Y + 39, 30, 6, "#8A7A70", 3)
             box(c, X, Y + 48, 20, 6, o["warna"], 3)
+    elif jenis == "suara":  # a voice message: who sent it, their picture (`isi`), the wave filling up
+        el(c, 0, -34, 45, 45, "#FFF9EC")
+        el(c, 0, -34, 42, 42, "#F3C9B5")
+        c.save()
+        c.new_path()
+        c.arc(0, -34, 42, 0, 2 * pi)
+        c.clip()
+        c.translate(0, -34)
+        o["_isi"](c)
+        c.restore()
+        text(c, str(o["nama"]), 0, 32, 16, "#FFF9EC")
+        box(c, x + 6, 42, w - 12, 32, o["warna"], 16)
+        el(c, x + 22, 58, 10, 10, "#FFF9EC")
+        poly(c, [(x + 19, 53), (x + 19, 63), (x + 28, 58)], o["warna"])
+        for i in range(12):
+            q = 4 + 15 * abs(sin(i * 1.9 + 1))
+            box(c, x + 38 + i * 4.7, 58 - q / 2, 2.8, q, "#FFF9EC", 1.4, 1 if i / 12 < o["maju"] else .4)
+    elif jenis == "foto":  # a picture over the whole screen
+        o["_isi"](c)
+    elif jenis == "telepon":  # a call: the other one's picture (`isi`), name, red button
+        el(c, 0, -24, 44, 44, "#FFF9EC")
+        c.save()
+        c.new_path()
+        c.arc(0, -24, 40, 0, 2 * pi)
+        c.clip()
+        el(c, 0, -24, 41, 41, "#F3C9B5")
+        c.translate(0, -24)
+        o["_isi"](c)
+        c.restore()
+        text(c, str(o["nama"]), 0, 37, 15, "#FFF9EC")
+        el(c, 0, 57, 13, 13, "#D9432F")
+        line(c, [(-6, 58), (0, 55), (6, 58)], "#FFF9EC", 5)
+    elif jenis == "ojek":  # a ride on its way: company in the header, the motorcycle's dot on its route (`maju`)
+        jalur = [(x + 8, y + 146), (x + 34, y + 128), (x + 30, y + 88), (x + 74, y + 82), (x + 72, y + 62)]
+        for a, b in (((x, y + 60), (x + w, y + 48)), ((x, y + 112), (x + w, y + 128)), ((x + 58, y), (x + 50, y + h))):
+            line(c, [a, b], "#FFFFFF", 9)
+        line(c, jalur, o["warna"], 6)
+        poly(c, [(x + 61, y + 48), (x + 83, y + 48), (x + 72, y + 64)], "#D9432F")
+        el(c, x + 72, y + 44, 11, 11, "#D9432F")
+        el(c, x + 72, y + 44, 4, 4, "#FFFFFF")
+        u = cl(o["maju"]) * (len(jalur) - 1)
+        i = min(len(jalur) - 2, int(u))
+        X, Y = (lerp(jalur[i][j], jalur[i + 1][j], u - i) for j in (0, 1))
+        el(c, X, Y, 15, 15, "#FFFFFF")
+        for q in (-6, 6):
+            el(c, X + q, Y + 4, 4, 4, TINTA)
+        line(c, [(X - 6, Y - 1), (X + 3, Y - 1), (X + 7, Y - 7)], o["warna"], 4)
+        box(c, x, y, w, 32, o["warna"])
+        text(c, str(o["nama"]), 0, y + 24, 23, "#FFFFFF")
+    elif jenis == "bintang":  # rating a ride: `maju` 0 to 1 lights five stars
+        box(c, x, y, w, 40, o["warna"])
+        text(c, str(o["nama"]), 0, y + 29, 26, "#FFFFFF")
+        n = int(o["maju"] * 5 + .01)
+        for i in range(5):
+            bx, by = (-30 + i * 30, y + 80) if i < 3 else (-15 + (i - 3) * 30, y + 112)
+            bintang(c, bx, by, 16, "#F0B429" if i < n else "#DAD2C2")
+    elif jenis == "tanggal":  # lock screen
+        el(c, x + w, y + h, 92, 80, "#6FA8DC")
+        el(c, x, y + h, 60, 44, "#8FC7D8")
+        text(c, str(o["jam"]), 0, y + 36, 26, "#FFF9EC")
+        for i, s in enumerate(str(o["tanggal"]).split("\n")):
+            text(c, s, 0, y + 66 + i * 32, 24 if i == 0 else 36, "#FFFFFF" if i == 0 else "#FFE08A")
     c.restore()
     if not lama:
         box(c, -16, -96, 32, 9, "#15151F", 4)

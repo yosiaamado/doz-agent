@@ -4,3 +4,5 @@
 **/qc/
 **/contoh/
 __pycache__/
+# Finished videos stay out of the repo (user, 2026-12-28)
+*.mp4

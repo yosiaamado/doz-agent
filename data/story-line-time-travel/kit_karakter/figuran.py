@@ -1,0 +1,132 @@
+import importlib.util
+import os
+
+from engine.gambar import *
+
+_s = importlib.util.spec_from_file_location("kit_helm", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_property", "helm.py"))
+_helm_kit = importlib.util.module_from_spec(_s)
+_s.loader.exec_module(_helm_kit)
+
+
+def _topi(c, belakang):
+    box(c, -76, -112, 152, 48, "#26283A", 14)
+    poly(c, [(-128, -112), (0, -154), (128, -112), (0, -74)], "#33364C")
+    poly(c, [(-128, -112), (0, -74), (128, -112), (128, -105), (0, -66), (-128, -105)], "#1D1F2E")
+    if not belakang:
+        line(c, [(0, -114), (92, -100), (96, -40)], "#F0B429", 6)
+
+
+def _pendek(kulit, warna):
+    def rambut(c, belakang):
+        if belakang:
+            el(c, 0, -4, 97, 94, warna)
+        else:
+            el(c, 0, 0, 94, 90, kulit)
+            box(c, -94, -84, 188, 46, warna, 22)
+            for q in (-1, 1):
+                el(c, q * 90, -22, 13, 34, warna)
+        _topi(c, belakang)
+    return rambut
+
+
+def _panjang(kulit, warna):
+    def rambut(c, belakang):
+        if belakang:
+            box(c, -104, -100, 208, 260, warna, 80)
+        else:
+            el(c, 0, 0, 94, 90, kulit)
+            box(c, -94, -84, 188, 44, warna, 22)
+            for q in (-1, 1):
+                box(c, q * 92 - 20, -70, 40, 120, warna, 20)
+        _topi(c, belakang)
+    return rambut
+
+
+def _belakang_panjang(warna):
+    return lambda c: box(c, -112, -80, 224, 230, warna, 60)
+
+
+def _toga(warna):
+    def motif(c, belakang):
+        if belakang:
+            return
+        for q in (-1, 1):
+            poly(c, [(q * 20, 0), (q * 58, 0), (q * 34, 350), (q * 4, 350)], warna)
+        poly(c, [(-22, 0), (22, 0), (0, 52)], "#FFFFFF")
+    return motif
+
+
+def _mbak(c, belakang):
+    """Office worker: shoulder-length hair, side parting, small earrings."""
+    if belakang:
+        box(c, -104, -100, 208, 230, "#33201C", 80)
+        return
+    c.new_path()
+    c.move_to(-94, 40)
+    c.curve_to(-124, -70, -70, -118, 4, -112)
+    c.curve_to(76, -116, 122, -66, 94, 40)
+    c.curve_to(92, -8, 80, -34, 58, -54)
+    c.curve_to(20, -34, -30, -34, -54, -66)
+    c.curve_to(-72, -40, -88, -10, -94, 40)
+    col(c, "#33201C")
+    c.fill()
+    for q in (-1, 1):
+        el(c, q * 92, 40, 7, 7, "#F0B429")
+
+
+def _mbak_rapi(c, belakang):
+    if not belakang:
+        el(c, 0, 0, 94, 90, "#E3A877")
+    _mbak(c, belakang)
+
+
+def _mbak_belakang(c):
+    box(c, -112, -60, 224, 182, "#33201C", 56)
+
+
+def _blus(c, belakang):
+    if belakang:
+        return
+    poly(c, [(-26, 0), (26, 0), (0, 58)], "#E3A877")
+    for q in (-1, 1):
+        poly(c, [(q * 10, 0), (q * 44, 0), (0, 74)], "#FFFFFF")
+    line(c, [(-40, 4), (-6, 120)], "#3F7FBF", 6)  # lanyard
+    line(c, [(40, 4), (6, 120)], "#3F7FBF", 6)
+    box(c, -22, 116, 44, 56, "#FFF9EC", 6)
+    box(c, -12, 128, 24, 20, "#8FC7D8", 3)
+
+
+def _helm_sopir(c, belakang):
+    if not belakang:
+        c.new_path()  # moustache
+        c.move_to(-34, 38)
+        c.curve_to(-20, 22, -6, 26, 0, 32)
+        c.curve_to(6, 26, 20, 22, 34, 38)
+        c.curve_to(16, 36, 8, 38, 0, 38)
+        c.curve_to(-8, 38, -16, 36, -34, 38)
+        col(c, TINTA)
+        c.fill()
+        for q in (-1, 1):
+            line(c, [(q * 88, 20), (q * 62, 74)], "#3A2A2A", 8)
+    _helm_kit.cangkang(c, "#E8743B", "#C95A26", "GOJAG", "#FFFFFF", belakang=belakang)
+
+
+def _jaket_sopir(c, belakang):
+    box(c, -140, 92, 280, 26, "#FFF3DB")
+    if not belakang:
+        line(c, [(0, 12), (0, 250)], "#C95A26", 7)
+        for q in (-1, 1):
+            poly(c, [(0, 14), (q * 46, 0), (q * 36, 40)], "#C95A26")
+
+
+_D = dict(baju="#2B2E42", baju2="#3A3E58", celana="#1F2232", T=300, kaki=95, gaun=True, dewasa=True)
+VARIAN = {
+    "wisudawan": dict(_D, kulit="#E3A877", bayang="#C4885A", w=84, rambut=_pendek("#E3A877", TINTA), motif=_toga("#57A96C")),
+    "wisudawati": dict(_D, kulit="#C98A5B", bayang="#AC7146", w=74, bulu_mata=True, rambut=_panjang("#C98A5B", "#4B2E20"),
+                       sanggul=_belakang_panjang("#4B2E20"), motif=_toga("#E58A7B")),
+    "mbak": dict(kulit="#E3A877", bayang="#C4885A", baju="#F0C95C", baju2="#D6AC3E", celana="#3B3F52", w=74, T=204, kaki=190,
+                 dewasa=True, bulu_mata=True, rambut=_mbak_rapi, sanggul=_mbak_belakang, motif=_blus),
+    "sopir": dict(kulit="#C98A5B", bayang="#AC7146", baju="#E8743B", baju2="#C95A26", celana="#3A3F52", w=86, T=206, kaki=190,
+                  dewasa=True, rambut=_helm_sopir, motif=_jaket_sopir),
+}
+SUARA = {"piper": dict(nada=2, tempo=1.05), "gemini": dict(voice="Puck"), "varian": {"mbak": {"gemini": dict(voice="Kore")}}}

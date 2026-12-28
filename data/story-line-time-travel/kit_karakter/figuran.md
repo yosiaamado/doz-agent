@@ -1,0 +1,16 @@
+# figuran
+
+People without a name: the graduates of 2015, a passer-by, a driver.
+
+- **Personality:** none; they react. Phones held still, faces blank or happy.
+- **Age:** 22 in 2015.
+- **Voice:** piper raised 2 semitones, never used so far.
+
+| varian | Look |
+|---|---|
+| `wisudawan` (default) | short black hair, green stole |
+| `wisudawati` | long brown hair, pink stole |
+| `mbak` | office worker: yellow blouse, blue lanyard, shoulder-length hair; answers without looking up (voice Kore) |
+| `sopir` | another GOJAG driver: orange jacket, GOJAG helmet, moustache; not Bang Jaka |
+
+Gowns are long (T 300); `mbak` and `sopir` are T 205 with legs. From behind, use the property `wisudawan`.

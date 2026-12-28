@@ -1,7 +1,7 @@
 from engine.gambar import *
 
 OPSI = dict(bentuk="roda", nama="", warna="#E8743B", warna2="#FFF9EC", kartu=True)
-BENTUK = ("roda", "tas", "pesawat", "putar", "chat", "otak", "dompet", "makan")
+BENTUK = ("roda", "tas", "pesawat", "putar", "chat", "otak", "dompet", "makan", "kopi")
 
 
 def _tanda(c, b, w, k):
@@ -50,6 +50,11 @@ def _tanda(c, b, w, k):
         box(c, -24, 56, 48, 10, w, 5)
         for i in (-1, 0, 1):
             line(c, [(i * 26, -14), (i * 26 + 8, -32), (i * 26 - 4, -52)], w, 8)
+    elif b == "kopi":  # paper cup to go
+        poly(c, [(-44, -30), (44, -30), (32, 64), (-32, 64)], w)
+        box(c, -52, -48, 104, 20, w, 8)
+        box(c, -38, -62, 76, 18, w, 7)
+        poly(c, [(-40, 2), (40, 2), (36, 34), (-36, 34)], k)
     else:
         raise ValueError(f"unknown bentuk {b!r}; use {', '.join(BENTUK)}")
 

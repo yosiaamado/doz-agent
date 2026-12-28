@@ -11,5 +11,10 @@ Ibu, Raka's mother in her early thirties: warmth, and the emotional turn of a st
 |---|---|---|
 | `duduk` (default) | flowered red dress; behind a table or seen from afar | 300 |
 | `berdiri` | same dress, full length | 430 |
+| `kebaya` | 2015, Arga's graduation day, about 50: grey streaks, pink kebaya, batik cloth to the ankles | 330 |
+| `kebaya_helm` | the same, with a GOJAG helmet, standing | 330 |
+| `kebaya_duduk` | the same with the helmet, sitting: `kaki: tidak` and the property `kaki_samping` after her | 200 |
 
 `berdiri` has short legs under the dress: set `kaki: tidak` when the frame cuts her off.
+
+In the story with Arga she is his mother, about 50 in 2015: use the `kebaya` face (grey streaks, lines at the eyes) for her, never the two young ones. On a motorcycle she sits sideways: `motor.md`. For both `kebaya` varian give `tangan`, for example `[[-52, 170], [52, 170]]`; hanging arms look too long.

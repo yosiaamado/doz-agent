@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(jenis="gelas", asap=True)
+OPSI = dict(jenis="gelas", asap=True, kosong=False, gagang="kanan")
 
 
 def gambar(c, t, o):
@@ -14,7 +14,8 @@ def gambar(c, t, o):
         el(c, 0, 1, 50, 9, "#F4EEDF")
     else:
         c.new_path()
-        c.arc(38, -44, 20, -pi / 2, pi / 2)
+        kiri = o["gagang"] == "kiri"
+        c.arc(-38 if kiri else 38, -44, 20, *((pi / 2, pi * 1.5) if kiri else (-pi / 2, pi / 2)))
         garis(c, "#D9432F", 11)
         box(c, -40, -84, 80, 84, "#D9432F", 12)
-        el(c, 0, -80, 36, 9, "#5A3525")
+        el(c, 0, -80, 36, 9, "#8E241F" if o["kosong"] else "#5A3525")

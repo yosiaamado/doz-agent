@@ -3,4 +3,6 @@
 Smartphone from its year: thick bezels and a home button before 2018, full screen after.
 
 - **Where:** Alone, in `gelembung_pikir`, or in a hand with `nempel` and `skala: 0.7`. The old and new model side by side show the time gap.
-- **Options:** `tahun`: default 2015; `layar`: `ikon`, `peta` (ride), `chat` (messages arrive), `toko`, `mati`; `warna`: the app's colour.
+- **Options:** `tahun`: default 2015; `layar`: `ikon`, `peta` (ride), `chat` (messages arrive), `toko`, `mati`, `suara` (voice message: `nama`, the sender's picture in `isi` inside a circle of radius 42, `maju` 0 to 1 fills the wave), `foto` (`isi` fills the screen; start it with the property `foto`, `bingkai: tidak`), `telepon` (a call: `nama`, the other one in `isi` inside a circle of radius 40), `tanggal` (lock screen: `jam`, and `tanggal` with a line break before the year), `ojek` (a ride: `nama` in the header, `maju` 0 to 1 brings the motorcycle's dot to the pin), `bintang` (`nama`, `maju` 0 to 1 lights five stars); `sisi`: `belakang` for a phone held to the ear; `warna`: the app's colour.
+- **In our own hand:** inside `layar` at `skala` 3.5-4.5, between `tangan` `telapak` and `jari` at 0.6 of that.
+- `siluet`: a colour draws only the outline shape, so the model and its year cannot be told.

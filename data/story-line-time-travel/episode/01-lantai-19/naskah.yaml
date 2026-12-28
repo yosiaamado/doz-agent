@@ -1,0 +1,751 @@
+# Lantai 19 · episode 1 dari 30 · "bagaimana kalau", ringan dan cepat · versi gampang (Ronde 4)
+# Siapa: Arga, 32, tukang bikin aplikasi, di pagi dia dipecat. Jumat, 21 November 2025.
+# Yang berubah: bos besarnya memberi jam tangan. Aturannya satu, diucapkan: jamnya membawa dia ke sepuluh tahun lalu, dan tidak bisa pulang.
+# Yang dikira: tinggal nyontek masa depan, lalu kaya.
+# Yang ternyata: saking senangnya dia menelepon kakaknya, dan kakaknya belum punya anak. Nala belum lahir.
+# Yang tersisa: terima ajakan Dito (kaya, tapi Nala bisa tidak pernah lahir) atau tolak (Nala lahir, tapi dia dipecat lagi).
+# Pencerita: "aku", Arga. Urutannya lurus; cuma dua kalimat pertama yang mendahului.
+# Aturan utama: G-0. Satu hal aneh (jam tangannya). Yang tidak diucapkan tidak diperlihatkan: tidak ada lubang kunci, bunyi kertas, pintu ditahan, kenop diputar.
+# Pojok kiri atas = tanggal yang benar di adegan itu.
+# Sudut pandang: mata Arga. Tangan, HP dan jam tangannya ada di properti `layar` (piksel layar 1080x1920), jadi tidak ikut kamera.
+# `teks` di baris narasi cuma mengatur potongan subtitle: koma berderet memaksa ganti potongan dan tidak pernah tampil. Kata yang disetujui tetap yang di `narasi`.
+# `telepon` dan `nala_siapa` satu adegan di naskah; dipisah supaya musiknya bisa berhenti tepat di "Nala siapa?".
+judul: Lantai 19
+format: "9:16"
+suara:
+  # Rekaman dari Gemini 3.8 Flash TTS (paket gratis), jedanya dirapatkan dan temponya dinaikkan. Narator = Arga.
+  # Suaranya: narator dan arga Puck, ratih Aoede, dito Fenrir, pak_wira Charon, staf_hrd Erinome.
+  layanan: rekaman
+musik: {gaya: ceria, tempo: 93.7, geser: -2}
+
+adegan:
+  - id: janji
+    catatan: >
+      Mata: lorong waktu, angka 2025 mundur sampai 2015 dan berhenti jelas di 2015. Di b1 logo perusahaan karangan beterbangan ke arah kita (pakai lagi `janji` lama).
+      Di b2 semua logo hilang, tinggal foto Nala kecil di tengah. Tangan: kosong; jam tangannya jangan diperlihatkan dulu, belum dijelaskan.
+      Pojok: 21 NOV, tahunnya berputar dan berhenti di 2015.
+    latar: {nama: lorong_waktu, tahun: []}
+    awal: 0.2
+    akhir: 0.3
+    naskah:
+      - narasi: Aku balik ke 2015, dan aku ingat perusahaan apa aja yang bakal jadi raksasa.
+        teks: "Aku balik ke 2015, dan aku ingat, perusahaan apa aja, yang bakal jadi raksasa."
+        potong: [2.6, 3.57, 4.88]
+        ucap: Aku balik ke dua ribu lima belas, dan aku ingat perusahaan apa aja yang bakal jadi raksasa.
+        emosi: semangat
+        jeda: 0.3
+      - narasi: "Masalahnya satu: keponakanku."
+        emosi: takut
+        jeda: 0.4
+    kamera:
+      zoom: {0: 1.0, b2-0.1: 1.3, b2-0.099: 1.05, akhir: 1.2}
+    isi:
+      - {properti: melesat, posisi: [960, 540], tahun: []}
+      - properti: layar
+        id: tahun
+        hilang: b2-0.1
+        isi:
+          - {properti: tulisan, teks: {0: '2025', 0.35: '2024', 0.465: '2023', 0.58: '2022', 0.695: '2021', 0.81: '2020', 0.925: '2019', 1.04: '2018', 1.155: '2017', 1.27: '2016', 1.385: '2015'}, posisi: {0: [540, 880], 1.75: [540, 880], 2.15: [540, 440]}, ukuran: 330, tebal: 34, warna: {0: '#FFF9EC', 1.5: '#FFD84D'}, skala: {0: 1.0, 1.5: 1.0, 1.6: 1.15, 1.75: 1.15, 2.15: 0.62}}
+      - properti: layar
+        id: logo2
+        goyang: 5
+        hilang: b2-0.1
+        isi:
+          - {properti: logo, id: l1, bentuk: putar, nama: TikTuk, warna: '#7D5A9B', posisi: {b1@38%: [540, 900], '+0.7': [285, 660]}, skala: {b1@38%: 0.1, '+0.7': 1.0, b1@84%: 1.0, '+0.35': [1.2, memantul]}, muncul: b1@38%}
+          - {properti: logo, id: l2, bentuk: kopi, nama: Kopi Kenalan, warna: '#8A4B2E', posisi: {b1@47%: [540, 900], '+0.7': [790, 660]}, skala: {b1@47%: 0.1, '+0.7': 1.0, b1@84%: 1.0, '+0.35': [1.2, memantul]}, muncul: b1@47%}
+          - {properti: logo, id: l3, bentuk: tas, nama: Syopi, warna: '#3FA6A0', posisi: {b1@56%: [540, 900], '+0.7': [285, 1065]}, skala: {b1@56%: 0.1, '+0.7': 1.0, b1@84%: 1.0, '+0.35': [1.2, memantul]}, muncul: b1@56%}
+          - {properti: logo, id: l4, bentuk: dompet, nama: Sangu, warna: '#3F7FBF', posisi: {b1@65%: [540, 900], '+0.7': [790, 1065]}, skala: {b1@65%: 0.1, '+0.7': 1.0, b1@84%: 1.0, '+0.35': [1.2, memantul]}, muncul: b1@65%}
+      - properti: layar
+        id: satu
+        goyang: 6
+        muncul: b2-0.1
+        isi:
+          - {properti: cahaya, posisi: [540, 830], jari: 760, warna: '#FFE9A8', kuat: 0.55}
+          - properti: foto
+            posisi: [540, 830]
+            skala: {b2-0.1: 0.6, '+0.3': [1.55, memantul], akhir: 1.68}
+            putar: -0.04
+            tempat: rumah
+            lebar: 380
+            tinggi: 380
+            isi:
+              - {karakter: nala, id: nala, kaki: tidak, posisi: [0, 222], skala: 1.12, ekspresi: senang}
+      - {properti: pojok, tanggal: {0: 21 NOV 2025, 1.5: 21 NOV 2015}, jam: '', gulir: {0: ya, 1.5: tidak}, nyala: {1.499: 0, 1.5: 1, 2.2: 1, 2.5: 0}}
+    efek_suara:
+      - {nama: whoosh, mulai: 0, keras: 0.45}
+      - {nama: detak, mulai: 0.35, keras: 0.3}
+      - {nama: detak, mulai: 0.465, keras: 0.3}
+      - {nama: detak, mulai: 0.58, keras: 0.3}
+      - {nama: detak, mulai: 0.695, keras: 0.3}
+      - {nama: detak, mulai: 0.81, keras: 0.3}
+      - {nama: detak, mulai: 0.925, keras: 0.3}
+      - {nama: detak, mulai: 1.04, keras: 0.3}
+      - {nama: detak, mulai: 1.155, keras: 0.3}
+      - {nama: detak, mulai: 1.27, keras: 0.3}
+      - {nama: pop, mulai: 1.5, keras: 0.4, nada: 700}
+      - {nama: pop, mulai: b1@38%, keras: 0.2, nada: 420}
+      - {nama: pop, mulai: b1@47%, keras: 0.2, nada: 460}
+      - {nama: pop, mulai: b1@56%, keras: 0.2, nada: 500}
+      - {nama: pop, mulai: b1@65%, keras: 0.2, nada: 540}
+      - {nama: whoosh, mulai: b1@82%, keras: 0.3}
+      - {nama: whoosh, mulai: b2-0.2, keras: 0.35}
+      - {nama: pop, mulai: b2-0.05, keras: 0.3}
+
+  - id: kenalan
+    catatan: >
+      Mata: b1 kartu karyawan di tangan kiri kita: ARGA, 32 TAHUN, KARYAWAN (tanpa wajah). b2 dan b3 HP di tangan kanan, fotonya memenuhi layar:
+      Nala berseragam SD di depan sekolah, lalu Nala memegang gambarnya sendiri, "OM TERKEREN". Ratih belum diperlihatkan; dia baru dikenalkan di `telepon`.
+      Tangan: kemeja kantor. Agak gelap, tapi hangat dari layar HP. Pojok: 21 NOV 2025, 09.10.
+    latar: {nama: kantor_2025, waktu: siang}
+    awal: 0.2
+    akhir: 0.3
+    naskah:
+      - narasi: Ini aku di 2025. Arga, 32 tahun, karyawan biasa.
+        ucap: Ini aku di dua ribu dua puluh lima. Arga, tiga puluh dua tahun, karyawan biasa.
+        emosi: tenang
+      - narasi: Tiap pagi aku antar Nala sekolah. Keponakanku, enam tahun.
+        teks: "Tiap pagi,,,, aku antar Nala sekolah. Keponakanku,, enam tahun."
+        ucap: Tiap pagi aku antar Nala sekolah. Keponakanku, ennam tahun.
+        emosi: hangat
+      - narasi: Kata dia, aku om terkeren. Ya om-nya cuma aku.
+        teks: "Kata dia,,,,, aku om terkeren. Ya om-nya cuma aku."
+        emosi: bercanda
+        jeda: 0.3
+    kamera:
+      zoom: {0: 1.0, b2-0.1: 1.08}
+      y: 560
+    isi:
+      - {properti: gelap, kuat: 0.5, warna: '#1A2038', lampu: [[960, 560, 820, 1]]}
+      - properti: layar
+        id: kartu
+        goyang: 5
+        hilang: b2-0.1
+        isi:
+          - {properti: tangan, pose: telapak, posisi: {0: [540, 1535], 0.35: [540, 1095]}, skala: 2.2, id: k_t, arah: kiri, lebar_lengan: 150, lengan: '#C3D3E2', manset: '#E4EDF5'}
+          - {properti: kartu_nama, posisi: {0: [540, 1140], 0.35: [540, 700]}, skala: 2.35}
+          - {properti: tangan, pose: jari, posisi: {0: [540, 1535], 0.35: [540, 1095]}, skala: 2.2, id: k_j, arah: kiri}
+      - properti: layar
+        id: hp
+        goyang: 5
+        muncul: b2-0.1
+        isi:
+          - {properti: cahaya, posisi: [540, 960], jari: 950, warna: '#FFE9C4', kuat: 0.5}
+          - {properti: tangan, pose: telapak, posisi: [545, 1700], skala: 3.3, id: h_t, arah: kanan, lebar_lengan: 150, lengan: '#C3D3E2', manset: '#E4EDF5'}
+          - properti: ponsel
+            tahun: 2025
+            layar: foto
+            posisi: [545, 1010]
+            skala: 7.2
+            isi:
+              - properti: foto
+                id: f1
+                tempat: sekolah
+                bingkai: tidak
+                lebar: 104
+                tinggi: 204
+                posisi: {b3-0.15: [0, 0], '+0.3': [-106, 0]}
+                isi:
+                  - {karakter: nala, id: nala, kaki: ya, varian: sekolah, posisi: [0, 50], skala: 0.29, ekspresi: {0: senyum, b2@55%: senang}, miring: {b2: 0, b2@50%: -0.08, b2.akhir: 0.06}, tangan: {b2: [[-74, 120], [74, 120]], '+0.3': [[-74, 120], [120, -40]], '+0.25': [[-74, 120], [150, -80]], '+0.250': [[-74, 120], [118, -50]], '+0.2500': [[-74, 120], [150, -80]], '+0.3000': [[-74, 120], [74, 120]]}}
+              - properti: foto
+                id: f2
+                tempat: rumah
+                bingkai: tidak
+                lebar: 104
+                tinggi: 204
+                posisi: {b3-0.15: [106, 0], '+0.3': [0, 0]}
+                isi:
+                  - {karakter: nala, id: nala2, kaki: tidak, posisi: {b3: [0, 42], b3@20%: [0, 38], b3@28%: [0, 42], b3@72%: [0, 42], b3@78%: [0, 36], b3@86%: [0, 42]}, skala: 0.29, ekspresi: tawa, miring: {b3: -0.1, b3@50%: 0.1, b3.akhir: -0.06}, tangan: [[-102, 88], [102, 88]]}
+                  - {properti: gambar_anak, posisi: [0, 26], skala: 0.18, putar: -0.05}
+          - {properti: tangan, pose: jari, posisi: [545, 1700], skala: 3.3, id: h_j, arah: kanan}
+      - {properti: pojok, tanggal: 21 NOV 2025, jam: '09.10'}
+    efek_suara:
+      - {nama: whoosh, mulai: 0, keras: 0.2}
+      - {nama: pop, mulai: b2-0.1, keras: 0.25}
+      - {nama: whoosh, mulai: b3-0.15, keras: 0.25}
+      - {nama: pop, mulai: b3@22%, keras: 0.15, nada: 620}
+
+  - id: dipecat
+    catatan: >
+      Mata: staf HRD di seberang meja, matanya ke kertas. Di "naik gaji" uang muncul di gelembung pikiran kita.
+      Sesudah b2 satu detik sunyi: surat berstempel DIPECAT di meja, tangan kita mengepal di dekatnya.
+      Tangan: dua tangan di atas meja, kemeja kantor. GELAP, kebiruan. Pojok: 21 NOV 2025, 09.20.
+      b2 KALIMAT USER, KEMBALI KATA PER KATA DI EP 23.
+    latar: ruang_rapat
+    musik: pelan
+    awal: 0.2
+    akhir: 1.5
+    naskah:
+      - narasi: Pagi itu aku dipanggil. Kirain naik gaji.
+        emosi: bercanda
+        jeda: 0.3
+      - dialog: Per hari ini, Anda kami pecat.
+        oleh: staf_hrd
+        balon: [975, 280]
+        ukuran: 44
+        sampai: b2.akhir+0.3
+        emosi: datar
+        jeda: 1.0
+    kamera:
+      zoom: {0: 1.0, b2-0.1: 1.06, b2-0.099: 1.4, b2.akhir+0.3: 1.45, b2.akhir+0.301: 1.0}
+      y: {0: 645, b2-0.1: 645, b2-0.099: 640, b2.akhir+0.3: 640, b2.akhir+0.301: 1560}
+    isi:
+      - {karakter: staf_hrd, posisi: [960, 1040], skala: 1.35, lirik: [0, 2.0], kepala: [0, 16], kelopak: 0.55, kaki: tidak, tangan: [[-66, 118], [66, 118]]}
+      - {properti: surat, posisi: [960, 915], skala: 0.4, judul: PEMBERITAHUAN, capnya: 0}
+      - {properti: meja_kita, posisi: [960, 985], lebar: 900, tinggi: 1700}
+      - {properti: gelap, kuat: 0.78, warna: '#0A1236', lampu: [[960, 330, 560, 1], [960, 720, 520, 0.85], [960, 1330, 520, 0.6], [960, 1560, 620, 0.9]]}
+      - properti: layar
+        id: harap
+        goyang: 5
+        hilang: b2-0.099
+        isi:
+          - properti: gelembung_pikir
+            posisi: [775, 470]
+            jari: 205
+            ekor: [95, 935]
+            muncul: b1@52%
+            cara_muncul: pop
+            isi:
+              - {properti: uang, jumlah: {b1@52%: 1, b1.akhir: 6}, posisi: [0, 95], skala: 1.05}
+      - properti: layar
+        id: tangan2
+        goyang: 3
+        hilang: b2-0.099
+        isi:
+          - {properti: tangan, pose: punggung, posisi: [270, 1885], skala: 1.0, id: ki, putar: 0.16, lengan: '#C3D3E2', manset: '#E4EDF5'}
+          - {properti: tangan, pose: punggung, posisi: [810, 1885], skala: 1.0, id: ka, arah: kanan, putar: -0.16, lengan: '#C3D3E2', manset: '#E4EDF5'}
+      - properti: layar
+        id: kepal
+        goyang: 3
+        muncul: b2.akhir+0.301
+        isi:
+          - {properti: surat, posisi: {b2.akhir+0.301: [540, 780], '+0.2': [540, 850]}, skala: 1.0, judul: PEMBERITAHUAN, cap: DIPECAT, capnya: {b2.akhir+0.45: 0, '+0.13': 1}}
+          - {properti: tangan, pose: punggung, posisi: [190, 1400], skala: 1.25, id: ki2, putar: 0.12, tekuk: {b2.akhir+0.6: 0, '+0.35': 0.95}, lengan: '#C3D3E2', manset: '#E4EDF5'}
+          - {properti: tangan, pose: punggung, posisi: [890, 1400], skala: 1.25, id: ka2, arah: kanan, putar: -0.12, tekuk: {b2.akhir+0.6: 0, '+0.35': 0.95}, lengan: '#C3D3E2', manset: '#E4EDF5'}
+      - {properti: pojok, tanggal: 21 NOV 2025, jam: '09.20'}
+    efek_suara:
+      - {nama: pop, mulai: b1@52%, keras: 0.3}
+      - {nama: ting, mulai: b1@70%, keras: 0.12}
+      - {nama: kertas_geser, mulai: b2-0.25, keras: 0.2}
+      - {nama: kertas_geser, mulai: b2.akhir+0.3, keras: 0.2}
+      - {nama: detak, mulai: b2.akhir+0.57, keras: 0.3}
+
+  - id: lift
+    catatan: >
+      Mata: Pak Wira di depan kita di dalam lift, menyodorkan jam tangan emas. Di b3 jamnya sudah di pergelangan kiri kita, terang, kelihatan jelas (pakai lagi `lift` dan `arloji` lama).
+      Tidak ada mug, lubang kunci, bunyi kertas, atau jempol di tombol. Angka tahun di jamnya jangan disorot: baru dipakai di ep 2.
+      Tangan: kemeja kantor. GELAP, satu lampu di atas Pak Wira. Pojok: 21 NOV 2025, 09.38.
+    latar: lift
+    musik: pelan
+    awal: 0.2
+    akhir: 0.3
+    naskah:
+      - narasi: Di lift, bos besarku, Pak Wira, ngasih aku jam tangan. Kayaknya dia kasihan.
+        teks: "Di lift, bos besarku, Pak Wira,,,,, ngasih aku jam tangan. Kayaknya dia kasihan."
+        emosi: bingung
+        jeda: 0.3
+      - dialog: Jam ini bawa Anda ke sepuluh tahun lalu. Tapi tidak bisa pulang.
+        oleh: pak_wira
+        ukuran: 46
+        balon: [975, 160]
+        sampai: b3-0.1
+        emosi: tenang
+        jeda: 0.5
+      - narasi: Aku kira bercanda. Ya aku pakai, lumayan, gratis.
+        potong: [1.8, 2.99]
+        emosi: bercanda
+        jeda: 0.2
+    kamera:
+      zoom: {0: 1.0, b1@46%: 1.06, b1@74%: 1.12, '+0.001': 1.55, b2-0.15: 1.68, b2-0.149: 1.05, b3-0.1: 1.12, b3-0.099: 1.6, b3@34%: 1.75, '+0.0010': 1.0}
+      y: {0: 470, b1@46%: 470, '+0.0005': 1400, b1@74%: 1400, '+0.001': 560, b2-0.15: 560, b2-0.149: 450, b3-0.1: 450, b3-0.099: 560, b3@34%: 560, '+0.0010': 1400}
+    isi:
+      - {properti: pintu_lift, posisi: [960, 1060], lapis: 1}
+      - {properti: panel_lift, posisi: [960, -70], lantai: {0: 12, akhir: 2}, jam: '09.38'}
+      - {properti: tombol_lift, posisi: [1385, 640]}
+      - {properti: bayangan, posisi: [960, 1245], lebar: 230}
+      - {karakter: pak_wira, posisi: [960, 940], skala: 1.5, ekspresi: {0: netral, b1@74%: sedih, b2-0.15: netral, b2@62%: ragu, b3-0.1: netral}, alis: {0: 0, b1@74%: -0.9, b2-0.15: -0.9, b2: 0, b2@62%: 0, b2@66%: 0.6, b3-0.1: 0.6, b3: 0}, gerak: [{nama: goyang_kepala, mulai: b2@64%, sampai: b2.akhir}], tangan: {0: [[-112, 193], [72, 48]], b3@34%: [[-112, 193], [72, 48]], '+0.001': [[-112, 193], [112, 193]]}}
+      - {properti: arloji, id: sodor, jam: '09.38', tahun: '', nempel: pak_wira.tangan_kanan, posisi: [-6, 0], skala: 0.62, tali: tidak, gores: ya, hilang: b3@34%}
+      - {properti: tangan, id: sodorj, pose: jari, nempel: pak_wira.tangan_kanan, posisi: [-6, 0], skala: 0.82, kulit: '#D8A47C', bayang: '#BA8560', lengan: '#474D5E', manset: '#FFFFFF', hilang: b3@34%}
+      - {properti: gelap, kuat: 0.8, lampu: {0: [[960, 560, 620, 1]], b3@34%: [[960, 560, 620, 1]]}, hilang: b3@34%}
+      - properti: layar
+        id: kasih
+        goyang: 4
+        muncul: b1@46%
+        hilang: b1@74%
+        isi:
+          - {properti: gelap, kuat: 0.85, lampu: [[540, 860, 760, 1]]}
+          - {properti: tangan, pose: telapak, posisi: {b1@46%: [540, 820], b1@74%: [540, 900]}, skala: 2.1, id: w_t, arah: kiri, lebar_lengan: 150, kulit: '#D8A47C', bayang: '#BA8560', lengan: '#474D5E', manset: '#FFFFFF', putar: 3.1416}
+          - {properti: arloji, jam: '09.38', tahun: '', posisi: {b1@46%: [540, 820], b1@74%: [540, 900]}, skala: 1.55, tali: tidak, gores: ya}
+          - {properti: tangan, pose: jari, posisi: {b1@46%: [540, 820], b1@74%: [540, 900]}, skala: 2.1, id: w_j, arah: kiri, putar: 3.1416}
+      - properti: layar
+        id: pakai
+        goyang: 4
+        muncul: b3@34%
+        isi:
+          - {properti: gelap, kuat: 0.82, lampu: [[500, 940, 820, 1]]}
+          - {properti: cahaya, posisi: [430, 960], jari: 620, warna: '#FFE9A8', kuat: {b3@55%: 0, b3@70%: 0.5}}
+          - {properti: tangan, pose: punggung, posisi: {b3@34%: [330, 1080], '+0.35': [420, 960]}, skala: 2.0, id: kt, putar: {b3@55%: 1.12, b3@66%: 1.0, b3@80%: 1.2, b3.akhir: 1.08}, tekuk: {b3@34%: 0.7, b3@60%: 0.1}, tali: ya, lengan: '#C3D3E2', manset: '#E4EDF5'}
+          - {properti: arloji, jam: '09.38', tahun: '', posisi: {b3@34%: [330, 1080], '+0.35': [420, 960]}, skala: 0.95, tali: tidak, gores: ya, putar: {b3@55%: -0.12, b3@66%: -0.24, b3@80%: -0.04, b3.akhir: -0.16}}
+      - {properti: pojok, tanggal: 21 NOV 2025, jam: '09.38'}
+    efek_suara:
+      - {nama: whoosh, mulai: b1@44%, keras: 0.25}
+      - {nama: pop, mulai: b3@44%, keras: 0.3, nada: 620}
+      - {nama: ting, mulai: b3@66%, keras: 0.15}
+
+  - id: pintu
+    catatan: >
+      Tanpa kata. "Ting", pintu lift terbuka, cahaya hangat memenuhi gambar, tangan berjam tangan terangkat menahan silau (pakai lagi paruh kedua `jam_0940` lama, tanpa jempol dan mug).
+      GELAP jadi SILAU. Pojok: 21 NOV 2025, 09.40.
+    latar: {nama: lift, luar: silau}
+    durasi: 1.5
+    musik: mati
+    kamera:
+      y: 440
+      zoom: {0: 1.05, 1.5: 1.25}
+    isi:
+      - {properti: pintu_lift, posisi: [960, 1060], lapis: 1, buka: {0.15: 0, 0.75: 1}}
+      - {properti: panel_lift, posisi: [960, -70], lantai: 1, jam: '09.40', arah: diam}
+      - {properti: tombol_lift, posisi: [1385, 640]}
+      - {karakter: pak_wira, posisi: [1235, 910], skala: 1.35, ekspresi: senyum, lirik: [-0.6, 0]}
+      - properti: layar
+        id: redup
+        isi:
+          - {properti: gelap, kuat: {0.15: 0.82, 0.7: 0}, lampu: [[540, 960, 720, 1]]}
+      - {properti: silau, kuat: {0.15: 0, 0.6: 0.45, 1.2: 0.95}, y: 1000}
+      - properti: layar
+        id: tahan
+        goyang: 5
+        isi:
+          - {properti: tangan, pose: punggung, posisi: {0.3: [330, 2350], 0.85: [450, 1380]}, skala: 1.75, putar: 0.14, tekuk: 0.05, tali: ya, lengan: '#C3D3E2', manset: '#E4EDF5'}
+          - {properti: arloji, jam: '09.40', tahun: '', posisi: {0.3: [330, 2350], 0.85: [450, 1380]}, skala: 0.82, tali: tidak, gores: ya}
+      - {properti: silau, id: putih, kuat: {1.05: 0, 1.45: 1}, sinar: 0}
+      - {properti: pojok, tanggal: 21 NOV 2025, jam: '09.40'}
+    efek_suara:
+      - {nama: ting, mulai: 0, keras: 0.4}
+      - {nama: whoosh, mulai: 0.25, keras: 0.4}
+      - {nama: whoosh, mulai: 0.95, keras: 0.35}
+
+  - id: wisuda
+    catatan: >
+      Mata: silaunya hilang, aula wisuda penuh warna, spanduk WISUDA SARJANA 2015 terbaca jelas, wisudawan bersorak. Di b2 menunduk: lengan toga, tangan sendiri dibolak-balik, jam tangannya masih di pergelangan kiri.
+      TERANG. Tahun di pojok berputar di akhir b1, lalu berhenti di 21 NOV 2015, 09.41, dan menyala tepat di b2.
+    latar: {nama: aula_wisuda, spanduk_y: -55, besar: ya, cerah: ya}
+    awal: 0.2
+    akhir: 0.3
+    naskah:
+      - narasi: Pintunya kebuka, kok aku di wisudaanku?
+        emosi: bingung
+        jeda: 0.3
+      - dialog: Ini 2015. Umurku 22 lagi!
+        ucap: Ini dua ribu lima belas. Umurku dua puluh dua lagi!
+        oleh: arga
+        balon: [960, 1140]
+        ekor: [960, 1900]
+        emosi: kaget
+        jeda: 0.3
+    kamera:
+      zoom: {0: 1.18, 0.9: 1.0, b2-0.1: 1.05, b2-0.099: 1.0}
+      x: {0: 960}
+      y: {0: 540, b2-0.1: 540, b2-0.099: 1640}
+    isi:
+      - {karakter: figuran, id: f1, posisi: [690, 960], skala: 0.95, ekspresi: tawa, gerak: [{nama: sorak}]}
+      - {karakter: figuran, id: f2, varian: wisudawati, posisi: [1235, 980], skala: 0.95, ekspresi: tawa, gerak: [{nama: sorak, tinggi: 34}]}
+      - {properti: wisudawan, id: g1, posisi: {0: [900, 1010], 2.6: [430, 1150]}, skala: {0: 0.8, 2.6: 1.4}, kulit: '#A9714A'}
+      - {properti: wisudawan, id: g2, panjang: ya, posisi: {0.3: [1040, 1010], 3.0: [1500, 1170]}, skala: {0.3: 0.8, 3.0: 1.5}}
+      - {properti: konfeti, posisi: [960, -250]}
+      - {properti: silau, kuat: {0: 1, 0.25: 0.95, 1.0: 0}}
+      - properti: layar
+        id: toga
+        goyang: 4
+        muncul: b2-0.1
+        isi:
+          - {properti: tangan, pose: punggung, posisi: [270, 1150], skala: 1.2, id: ki, arah: {b2-0.1: kiri, b2@36%: kanan, b2@66%: kiri}, dalam: {b2-0.1: '', b2@36%: ya, b2@66%: ''}, tekuk: {b2@70%: 0, b2@80%: 0.5, b2@92%: 0}, putar: {b2: 0.1, b2@30%: 0.02, b2@36%: 0.2, b2@50%: 0.08, b2@66%: 0.18, b2.akhir: 0.06}, tali: ya, lengan: '#2B2E42', manset: '#454A68', lebar_lengan: 250}
+          - {properti: arloji, jam: '09.41', tahun: '', posisi: [270, 1150], skala: 0.55, tali: tidak, gores: ya, id: jam0, putar: {b2: 0.05, b2@30%: -0.03}, muncul: b2-0.1, hilang: b2@36%}
+          - {properti: arloji, jam: '09.41', tahun: '', posisi: [270, 1150], skala: 0.55, tali: tidak, gores: ya, id: jam1, putar: {b2@66%: 0.13, b2.akhir: 0.01}, muncul: b2@66%, hilang: akhir}
+          - {properti: tangan, pose: punggung, posisi: [810, 1150], skala: 1.2, id: ka, arah: {b2-0.1: kanan, b2@36%: kiri, b2@66%: kanan}, dalam: {b2-0.1: '', b2@36%: ya, b2@66%: ''}, tekuk: {b2@70%: 0, b2@80%: 0.5, b2@92%: 0}, putar: {b2: -0.1, b2@30%: -0.02, b2@36%: -0.2, b2@50%: -0.08, b2@66%: -0.18, b2.akhir: -0.06}, lengan: '#2B2E42', manset: '#454A68', lebar_lengan: 250}
+      - {properti: pojok, tanggal: {0: 21 NOV 2025, b2: 21 NOV 2015}, jam: '09.41', gulir: {0: tidak, b2-0.8: ya, b2: tidak}, nyala: {b2-0.001: 0, b2: 1, '+1.3': 1, '+0.3': 0}}
+    efek_suara:
+      - {nama: masak, mulai: 0.1, sampai: b2, keras: 0.03}
+      - {nama: whoosh, mulai: b2-0.8, keras: 0.25}
+      - {nama: pop, mulai: b2, keras: 0.5, nada: 700}
+      - {nama: pop, mulai: b2@36%, keras: 0.12}
+      - {nama: pop, mulai: b2@66%, keras: 0.12}
+
+  - id: contekan
+    catatan: >
+      Mata: dua wisudawan berdiri kaku memegang HP lama. Di b1 logo TikTuk lalu Kopi Kenalan muncul satu-satu, abu-abu, berlabel BELUM ADA.
+      Di b2 gelembung berisi orang joget di depan HP, berlabel BELUM ADA juga.
+      TERANG. Pojok: 21 NOV 2015, 09.42.
+      Fakta (riset.md §2): TikTok ke luar Tiongkok Sep 2017, Kopi Kenangan berdiri 2017. Ojek online sengaja tidak disebut: Gojek sudah jalan sejak Jan 2015. b2 itu candaan.
+    latar: {nama: aula_wisuda, spanduk_y: -700, besar: ya, cerah: ya}
+    awal: 0.2
+    akhir: 0.3
+    naskah:
+      - narasi: Di sini TikTuk belum ada. Kopi Kenalan juga belum.
+        potong: [2.27]
+        emosi: penasaran
+      - narasi: Orang-orang belum joget di depan HP.
+        ucap: Orang-orang belum joget di depan hape.
+        emosi: bercanda
+        jeda: 0.3
+    kamera:
+      zoom: {0: 1.0, b2-0.1: 1.04, b2-0.099: 1.2, akhir: 1.24}
+      y: {0: 540, b2-0.1: 540, b2-0.099: 575}
+    isi:
+      - {karakter: figuran, id: f1, posisi: [770, 960], skala: 1.05, ekspresi: netral, lirik: [0.1, 0.9], gerak: [{nama: main_ponsel}]}
+      - {properti: ponsel, id: p1, tahun: 2015, sisi: belakang, nempel: f1.tangan_kiri, posisi: [34, -26], skala: 0.85}
+      - {karakter: figuran, id: f2, varian: wisudawati, posisi: [1150, 975], skala: 1.05, ekspresi: netral, lirik: [-0.1, 0.9], gerak: [{nama: main_ponsel}]}
+      - {properti: ponsel, id: p2, tahun: 2015, sisi: belakang, nempel: f2.tangan_kiri, posisi: [34, -26], skala: 0.85}
+      - properti: layar
+        id: belum
+        goyang: 4
+        hilang: b2-0.1
+        isi:
+          - {properti: logo, id: tt, bentuk: putar, nama: TikTuk, warna: '#9A9AA6', posisi: [290, 520], skala: 1.2, muncul: b1@8%, cara_muncul: pop}
+          - {properti: label, id: la, posisi: [290, 530], ukuran: 48, putar: -0.12, muncul: b1@34%, cara_muncul: pop}
+          - {properti: logo, id: kk, bentuk: kopi, nama: Kopi Kenalan, warna: '#9A9AA6', posisi: [790, 520], skala: 1.2, muncul: b1@69%, cara_muncul: pop}
+          - {properti: label, id: lb, posisi: [790, 530], ukuran: 48, putar: -0.12, muncul: b1@86%, cara_muncul: pop}
+      - properti: layar
+        id: joget
+        goyang: 4
+        muncul: b2-0.1
+        isi:
+          - properti: gelembung_pikir
+            posisi: [540, 480]
+            jari: 255
+            isi:
+              - {karakter: figuran, id: penari, varian: wisudawati, posisi: [-30, 128], skala: 0.62, ekspresi: tawa, gerak: [{nama: joget}]}
+              - {properti: ponsel, id: rekam, tahun: 2025, sisi: belakang, posisi: [160, 70], skala: 0.7}
+          - {properti: label, id: lc, posisi: [540, 650], ukuran: 56, putar: -0.08, muncul: b2@26%, cara_muncul: pop}
+      - {properti: pojok, tanggal: 21 NOV 2015, jam: '09.42'}
+    efek_suara:
+      - {nama: pop, mulai: b1@8%, keras: 0.25}
+      - {nama: detak, mulai: b1@34%, keras: 0.3}
+      - {nama: pop, mulai: b1@69%, keras: 0.25, nada: 480}
+      - {nama: detak, mulai: b1@86%, keras: 0.3}
+      - {nama: pop, mulai: b2-0.05, keras: 0.25}
+      - {nama: detak, mulai: b2@26%, keras: 0.3}
+
+  - id: ajakan
+    catatan: >
+      Mata: Dito datang melompat dengan tangan di atas, lalu tangannya terulur ke kita. Di b3 tangan kita terangkat, hampir menyambut. Tanpa spanduk.
+      TERANG. Pojok: 21 NOV 2015, 09.43.
+    latar: {nama: aula_wisuda, spanduk_y: -700, besar: ya, cerah: ya}
+    awal: 0.2
+    akhir: 0.2
+    naskah:
+      - narasi: Terus sahabatku datang, Dito.
+        emosi: hangat
+      - dialog: Arga! Bikin perusahaan, yuk. Berdua.
+        oleh: dito
+        ukuran: 46
+        balon: [975, 93]
+        sampai: b3-0.3
+        emosi: semangat
+        jeda: 0.3
+      - narasi: Dulu aku tolak, dan nyesel sepuluh tahun. Kali ini pasti aku terima!
+        teks: "Dulu aku tolak, dan nyesel sepuluh tahun. Kali ini,,,,, pasti aku terima!"
+        emosi: semangat
+    kamera:
+      zoom: {0: 1.05, b2-0.1: 1.1, b2-0.099: 1.25, b3-0.1: 1.25, b3-0.099: 1.08, akhir: 1.16}
+      x: {0: 960, b2-0.1: 960, b2-0.099: 975, b3-0.1: 975, b3-0.099: 970}
+      y: {0: 520, b2-0.1: 520, b2-0.099: 455, b3-0.1: 455, b3-0.099: 580}
+    isi:
+      - {karakter: dito, id: datang, posisi: {0: [1400, 760], 0.45: [960, 760]}, skala: 1.3, ekspresi: tawa, gerak: [{nama: langkah, sampai: 0.45, tinggi: 34}, {nama: sorak, mulai: 0.45}], hilang: b2-0.1}
+      - {karakter: dito, posisi: [1134, 760], skala: 1.3, ekspresi: {0: senyum, b3: senyum, b3@38%: ragu, b3@62%: tawa}, tangan: [[-83, 38], [106, 176]], muncul: b2-0.1}
+      - {properti: tangan, id: ajak, pose: salam, posisi: [838, 690], skala: 0.82, bahu: [227, -185], condong: 0.45, kulit: '#A9714A', bayang: '#8E5A38', lengan: '#A53F49', muncul: b2-0.1}
+      - properti: layar
+        id: sambut
+        goyang: 4
+        muncul: b3
+        isi:
+          - {properti: tangan, pose: punggung, posisi: {b3@56%: [840, 2500], b3@74%: [640, 1960], b3.akhir: [610, 1915]}, skala: 1.1, arah: kanan, putar: -0.35, lengan: '#2B2E42', manset: '#454A68', lebar_lengan: 250}
+      - {properti: pojok, tanggal: 21 NOV 2015, jam: '09.43'}
+    efek_suara:
+      - {nama: whoosh, mulai: 0, keras: 0.3}
+      - {nama: pop, mulai: 0.45, keras: 0.2}
+      - {nama: whoosh, mulai: b2-0.2, keras: 0.2}
+      - {nama: whoosh, mulai: b3@54%, keras: 0.25}
+
+  - id: telepon
+    catatan: >
+      Mata: Dito menunggu; kita menoleh ke HP lama 2015 di tangan kanan, Dito keluar dari gambar. Di layarnya Kak Ratih (muda). Di "ibunya Nala" foto Nala muncul di gelembung pikiran kita.
+      Adegan ini berhenti sesudah b2; b3 dan b4 ada di `nala_siapa`.
+      Dia menelepon karena kesenangan sampai lupa tahunnya, bukan karena belum tahu ini 2015.
+      TERANG. Pojok: 21 NOV 2015, 09.44.
+    latar: {nama: aula_wisuda, spanduk_y: -700, besar: ya, cerah: ya}
+    awal: 0.2
+    akhir: 0.05
+    naskah:
+      - narasi: Sebelum jawab, aku telepon kakakku, ibunya Nala. Mau pamer.
+        teks: "Sebelum jawab, aku telepon kakakku, ibunya Nala., Mau pamer."
+        emosi: senang
+      - dialog: Kak, bilangin Nala, om-nya bakal kaya!
+        oleh: arga
+        ukuran: 50
+        balon: [1286, 1105]
+        ekor: [1290, 1900]
+        emosi: semangat
+        jeda: 0
+    kamera:
+      zoom: 1.0
+      x: {0: 960, b1@34%: 960, b1@50%: 1370, akhir: 1390}
+    isi:
+      - {karakter: dito, posisi: [745, 900], skala: 1.0, ekspresi: {0: senyum, b1@14%: netral, b1@30%: ragu}, lirik: [0.7, -0.2], hilang: b1@55%}
+      - properti: layar
+        id: hp
+        goyang: 4
+        isi:
+          - {properti: tangan, pose: telapak, posisi: {0: [1420, 1215], 0.45: [775, 1055]}, skala: 1.85, id: h_t, arah: kanan, lebar_lengan: 250, lengan: '#2B2E42', manset: '#454A68'}
+          - properti: ponsel
+            tahun: 2015
+            layar: telepon
+            nama: Kak Ratih
+            posisi: {0: [1420, 1010], 0.45: [775, 850]}
+            skala: 3.9
+            isi:
+              - {karakter: ratih, varian: muda, posisi: [0, 82], skala: 0.28, kaki: tidak, ekspresi: senyum}
+          - {properti: tangan, pose: jari, posisi: {0: [1420, 1215], 0.45: [775, 1055]}, skala: 1.85, id: h_j, arah: kanan}
+          - properti: gelembung_pikir
+            id: awan
+            posisi: [272, 610]
+            jari: 195
+            ekor: [70, 690]
+            muncul: b1@56%
+            cara_muncul: pop
+            isi:
+              - properti: foto
+                id: fn
+                posisi: [0, -14]
+                skala: 0.74
+                tempat: rumah
+                lebar: 340
+                tinggi: 300
+                isi:
+                  - {karakter: nala, id: nala, kaki: tidak, posisi: [0, 185], skala: 1.0, ekspresi: senang, alfa: 1}
+      - {properti: pojok, tanggal: 21 NOV 2015, jam: '09.44'}
+    efek_suara:
+      - {nama: whoosh, mulai: 0, keras: 0.25}
+      - {nama: pop, mulai: 0.55, keras: 0.2, nada: 620}
+      - {nama: pop, mulai: b1@56%, keras: 0.3}
+      - {nama: masak, mulai: 0, keras: 0.012}
+
+  - id: nala_siapa
+    catatan: >
+      Lanjutan `telepon` (b3 dan b4). Musik berhenti di sini, sesudah b3 sunyi.
+      Mata: di b3 HP dari dekat, Ratih bingung. Di b4 layar HP menunjukkan 21 NOV 2015, foto Nala di gelembung pikiran memudar, berlabel BELUM LAHIR. Pojok: 21 NOV 2015, 09.44.
+    latar: {nama: aula_wisuda, spanduk_y: -700, besar: ya, cerah: ya}
+    musik: mati
+    awal: 0.3
+    akhir: 0.5
+    naskah:
+      - dialog: Nala siapa?
+        id: b3
+        oleh: ratih
+        ukuran: 60
+        balon: [1477, 53]
+        ekor: [1407, 262]
+        sampai: b4-0.3
+        emosi: bingung
+        jeda: 1.2
+      - narasi: Oh iya. Di sini, Nala belum lahir.
+        id: b4
+        potong: [2.49]
+        emosi: sedih
+        jeda: 0.6
+    kamera:
+      zoom: 1.0
+      x: 1390
+    isi:
+      - properti: layar
+        id: dekat
+        goyang: 3
+        hilang: b4-0.25
+        isi:
+          - {properti: tangan, pose: telapak, posisi: [540, 1700], skala: 2.9, id: h_t, arah: kanan, lebar_lengan: 250, lengan: '#2B2E42', manset: '#454A68'}
+          - properti: ponsel
+            tahun: 2015
+            layar: telepon
+            nama: Kak Ratih
+            posisi: [540, 1110]
+            skala: {0: 6.0, b4-0.25: 6.3}
+            isi:
+              - {karakter: ratih, varian: muda, posisi: [0, 82], skala: 0.28, kaki: tidak, ekspresi: ragu, miring: {0: 0, b3@50%: 0.12}}
+          - {properti: tangan, pose: jari, posisi: [540, 1700], skala: 2.9, id: h_j, arah: kanan}
+      - properti: layar
+        id: sepi
+        goyang: 3
+        muncul: b4-0.25
+        isi:
+          - {properti: tangan, pose: telapak, posisi: [775, 1055], skala: 1.85, id: s_t, arah: kanan, lebar_lengan: 250, lengan: '#2B2E42', manset: '#454A68'}
+          - {properti: ponsel, tahun: 2015, layar: tanggal, tanggal: '21 NOV
+
+    2015', jam: '09.44', posisi: [775, 850], skala: 3.9}
+          - {properti: tangan, pose: jari, posisi: [775, 1055], skala: 1.85, id: s_j, arah: kanan}
+          - properti: gelembung_pikir
+            id: awan
+            posisi: [272, 610]
+            jari: 195
+            ekor: [70, 690]
+            isi:
+              - properti: foto
+                id: fn
+                posisi: [0, -14]
+                skala: 0.74
+                tempat: rumah
+                lebar: 340
+                tinggi: 300
+                isi:
+                  - {karakter: nala, id: nala, kaki: tidak, posisi: [0, 185], skala: 1.0, ekspresi: {0: senyum}, alfa: {b4@72%: 1, b4@92%: 0.28}}
+              - {properti: label, id: lh, teks: BELUM LAHIR, posisi: [0, 72], ukuran: 46, putar: -0.1, muncul: b4@74%, cara_muncul: pop}
+      - {properti: pojok, tanggal: 21 NOV 2015, jam: '09.44'}
+    efek_suara:
+      - {nama: detak, mulai: b4@74%, keras: 0.3}
+
+  - id: pilihan
+    catatan: >
+      Mata: b1 foto Ratih dan suaminya di kantor lama. b2 dan b3 layar terbelah: kiri TOLAK, kanan IKUT DITO. Baris atas hidupnya Arga, baris bawah foto Nala; yang tidak sedang dibicarakan redup.
+      b2 (kanan terang): logo dan uang di dekat Dito; di "kerja di sana" foto kantor, suaminya hilang dari foto; lalu foto Nala, dan dia hilang di "nggak bakal lahir".
+      b3 (kiri terang): foto Nala utuh sejak kata pertama; di "dipecat lagi" surat berstempel DIPECAT. Nala cuma ada di foto, jangan digambar di aula.
+      b4 kembali ke Dito, tangannya masih terulur, tangan kita belum bergerak. Itu gambar terakhir.
+      TERANG. Pojok: 21 NOV 2015, 09.45.
+    latar: {nama: aula_wisuda, spanduk_y: -700, besar: ya, cerah: ya}
+    musik: pelan
+    awal: 0.3
+    akhir: 1.0
+    naskah:
+      - narasi: "Aku baru ingat: kakakku ketemu suaminya di kantorku dulu."
+        teks: "Aku baru ingat:, kakakku ketemu suaminya, di kantorku dulu."
+        emosi: takut
+        jeda: 0.4
+      - narasi: Kalau aku ikut Dito, aku nggak pernah kerja di sana. Nala nggak bakal lahir.
+        teks: "Kalau aku ikut Dito, aku nggak pernah, kerja di sana. Nala nggak bakal lahir."
+        potong: [1.48, 2.0, 3.24]
+        emosi: takut
+        jeda: 0.6
+      - narasi: Kalau aku tolak, Nala lahir. Tapi aku dipecat lagi.
+        teks: "Kalau aku tolak, Nala lahir.,, Tapi aku dipecat lagi."
+        emosi: tenang
+        jeda: 0.5
+      - dialog: Jadi, mau nggak?
+        oleh: dito
+        balon: [1110, 238]
+        sampai: akhir
+        emosi: bercanda
+    kamera:
+      zoom: {0: 1.0, b4-0.25: 1.0}
+      y: {0: 540, b4-0.25: 540, b4-0.249: 760}
+    isi:
+      - {karakter: dito, posisi: [1138, 847], skala: 1.3, ekspresi: {b4: senyum, b4.akhir: senyum}, alis: {b4: 0, b4.akhir: -0.6}, tangan: [[-83, 38], [106, 176]], muncul: b4-0.249}
+      - {properti: tangan, id: ajak, pose: salam, posisi: [830, 790], skala: 0.98, bahu: [202, -168], condong: 0.45, kulit: '#A9714A', bayang: '#8E5A38', lengan: '#A53F49', muncul: b4-0.249}
+      - properti: layar
+        id: ingat
+        goyang: 4
+        hilang: b2-0.1
+        isi:
+          - {properti: gelap, kuat: 0.55, warna: '#2A1B1E', lampu: [[540, 820, 700, 1]]}
+          - properti: foto
+            id: jodoh
+            posisi: [540, 820]
+            skala: {0: 0.5, 0.35: [1.0, memantul], b2-0.1: 1.06}
+            putar: -0.03
+            tempat: kantor
+            lebar: 680
+            tinggi: 700
+            hati: {b1@62%: 0, '+0.25': [1.5, memantul]}
+            isi:
+              - {karakter: ratih, id: r2, varian: muda, posisi: [-165, 360], skala: 1.2, kaki: tidak, ekspresi: {0: senyum, b1@62%: senang}, lirik: {0: [0, 0], b1@55%: [0.9, 0]}}
+              - {karakter: suami_ratih, posisi: {b1@38%: [620, 360], b1@60%: [165, 360]}, skala: 1.2, kaki: tidak, ekspresi: senyum, lirik: [-0.9, 0]}
+      - properti: layar
+        id: dua
+        goyang: 0
+        muncul: b2-0.1
+        hilang: b4-0.249
+        isi:
+          - properti: belah
+            id: kiri
+            sisi: kiri
+            warna: '#8FC7D8'
+            redup: {b3-0.2: 1, b3: 0}
+            isi:
+              - {properti: label, id: h1, teks: TOLAK, posisi: [250, 325], ukuran: 62, warna: '#3F7FBF'}
+              - {properti: surat, id: pecat, posisi: [262, 650], skala: 0.86, putar: 0.05, judul: PEMBERITAHUAN, cap: DIPECAT, capnya: {b3@80%: 0, '+0.13': 1}, muncul: b3@58%, cara_muncul: pop}
+              - properti: foto
+                id: nl
+                posisi: [262, 1135]
+                skala: {b3@30%: 0.9, b3@36%: [0.98, memantul], b3@50%: 0.9}
+                putar: -0.03
+                tempat: rumah
+                lebar: 380
+                tinggi: 380
+                isi:
+                  - {karakter: nala, id: nala, kaki: tidak, posisi: [0, 222], skala: 1.12, ekspresi: {0: senang, b3@30%: tawa, b3@80%: senang}}
+          - properti: belah
+            id: kanan
+            sisi: kanan
+            warna: '#F2B45C'
+            redup: {b3-0.2: 0, b3: 1}
+            isi:
+              - {properti: label, id: h2, teks: IKUT DITO, posisi: [815, 325], ukuran: 62}
+              - {properti: logo, id: o1, bentuk: putar, warna: '#7D5A9B', posisi: [630, 470], skala: 0.56, muncul: b2@4%, cara_muncul: pop}
+              - {properti: logo, id: o2, bentuk: kopi, warna: '#8A4B2E', posisi: [752, 470], skala: 0.56, muncul: b2@10%, cara_muncul: pop}
+              - {karakter: dito, id: d2, posisi: [925, 800], skala: 0.72, ekspresi: {0: tawa, b3: ragu}, tangan: [[-83, 38], [106, 176]]}
+              - {properti: tangan, id: a2, pose: salam, posisi: [761, 761], skala: 0.454, bahu: [227, -185], condong: 0.45, kulit: '#A9714A', bayang: '#8E5A38', lengan: '#A53F49'}
+              - {properti: uang, id: u1, jumlah: {b2@6%: 0, b2@26%: 4}, posisi: [990, 938], skala: 0.68}
+              - {properti: uang, id: u2, jumlah: {b2@10%: 0, b2@26%: 3}, posisi: [655, 938], skala: 0.68}
+              - properti: foto
+                id: jodoh2
+                posisi: [800, 1135]
+                skala: 0.52
+                putar: 0.03
+                tempat: kantor
+                lebar: 680
+                tinggi: 640
+                muncul: b2@28%
+                hilang: b2@66%
+                cara_muncul: pop
+                hati: {b2@44%: 1.5, b2@52%: 0}
+                isi:
+                  - {karakter: ratih, id: r3, varian: muda, posisi: [-165, 340], skala: 1.2, kaki: tidak, ekspresi: {0: senang, b2@50%: ragu}}
+                  - {karakter: suami_ratih, id: s3, posisi: [165, 340], skala: 1.2, kaki: tidak, ekspresi: senyum, alfa: {b2@44%: 1, b2@58%: 0}}
+              - properti: foto
+                id: nl2
+                posisi: [800, 1135]
+                skala: 0.9
+                putar: 0.03
+                tempat: rumah
+                lebar: 380
+                tinggi: 380
+                muncul: b2@66%
+                cara_muncul: pop
+                isi:
+                  - {karakter: nala, id: nala2, kaki: tidak, posisi: [0, 222], skala: 1.12, ekspresi: {0: senang, b2@80%: ragu}, alfa: {b2@80%: 1, b2.akhir: 0}}
+      - properti: layar
+        id: diam
+        goyang: 0
+        muncul: b4-0.249
+        isi:
+          - {properti: tangan, pose: punggung, posisi: [620, 2010], skala: 1.15, id: kita, arah: kanan, putar: -0.3, lengan: '#2B2E42', manset: '#454A68', lebar_lengan: 250}
+      - {properti: pojok, tanggal: 21 NOV 2015, jam: '09.45'}
+    efek_suara:
+      - {nama: pop, mulai: b1@62%, keras: 0.3, nada: 620}
+      - {nama: whoosh, mulai: b2-0.2, keras: 0.3}
+      - {nama: pop, mulai: b2@4%, keras: 0.2}
+      - {nama: pop, mulai: b2@10%, keras: 0.2, nada: 480}
+      - {nama: pop, mulai: b2@28%, keras: 0.2}
+      - {nama: pop, mulai: b2@66%, keras: 0.2, nada: 620}
+      - {nama: whoosh, mulai: b2@82%, keras: 0.3}
+      - {nama: whoosh, mulai: b3-0.25, keras: 0.25}
+      - {nama: pop, mulai: b3@32%, keras: 0.3, nada: 700}
+      - {nama: kertas_geser, mulai: b3@58%, keras: 0.3}
+      - {nama: detak, mulai: b3@80%, keras: 0.3}
+      - {nama: whoosh, mulai: b4-0.3, keras: 0.2}
+
+  - id: part
+    catatan: Kartu gelap, tulisan "PART 1". Tanpa suara, tanpa narator. Pojoknya kosong.
+    latar: {nama: aula_wisuda, spanduk_y: -250, besar: ya}
+    transisi: {masuk: gelap}
+    durasi: 1.2
+    musik: mati
+    isi:
+      - {properti: gelap, kuat: 0.97, warna: "#0B0A12", lampu: []}
+      - {properti: tulisan, teks: PART 1, posisi: [960, 540], ukuran: 120}

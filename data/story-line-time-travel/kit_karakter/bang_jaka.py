@@ -1,4 +1,11 @@
+import importlib.util
+import os
+
 from engine.gambar import *
+
+_s = importlib.util.spec_from_file_location("kit_helm", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_property", "helm.py"))
+_helm_kit = importlib.util.module_from_spec(_s)
+_s.loader.exec_module(_helm_kit)
 
 JAKET, GELAP = "#E8743B", "#C95A26"
 
@@ -33,6 +40,13 @@ def _peci_rambut(c, belakang):
     c.fill()
 
 
+def _helm_gojag(c, belakang):
+    if not belakang:
+        for q in (-1, 1):
+            line(c, [(q * 88, 20), (q * 62, 74)], "#3A2A2A", 8)
+    _helm_kit.cangkang(c, JAKET, GELAP, "GOJAG", "#FFFFFF", belakang=belakang, strip="#FFF3DB" if belakang else "")
+
+
 def jaket(c, belakang):
     box(c, -140, 92, 280, 26, "#FFF3DB")
     if belakang:
@@ -45,5 +59,6 @@ def jaket(c, belakang):
 
 _D = dict(kulit="#9A6542", bayang="#7E4F31", baju=JAKET, baju2=GELAP, celana="#3A3F52", T=208, w=88, kaki=190,
           dewasa=True, motif=jaket)
-VARIAN = {"helm": dict(_D, rambut=_helm), "biasa": dict(_D, rambut=_peci_rambut)}
+VARIAN = {"helm": dict(_D, rambut=_helm), "biasa": dict(_D, rambut=_peci_rambut),
+          "gojag": dict(_D, rambut=_helm_gojag)}
 SUARA = {"piper": dict(nada=-1.5, tempo=1.06), "gemini": dict(voice="Algenib")}

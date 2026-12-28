@@ -1,0 +1,18 @@
+# Thumbnail ep 2. Gambar: `cerita.py thumbnail thumbnail.yaml`. Janjinya: bikin ojek sendiri, kok nol penumpang?
+# TikTok memotong sampul jadi 3:4 di halaman profil: yang penting ada di y 300-1620.
+judul: Helm
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: jalan_kota, waktu: hujan}
+    durasi: 1.0
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - {properti: hujan}
+          - {karakter: arga, posisi: [400, 1740], skala: 2.2, ekspresi: kaget, tangan: [[-60, 128], [130, 60]]}
+          - {properti: helm, tulisan: DITOJEK, cat: ya, posisi: [800, 1370], skala: 2.0, putar: 0.08}
+          - {properti: tulisan, id: t1, teks: '0', posisi: [540, 465], ukuran: 270, tebal: 48, warna: '#FFD84D'}
+          - {properti: tulisan, id: t2, teks: PENUMPANG, posisi: [540, 690], ukuran: 145, tebal: 36, warna: '#FFFFFF'}
+          - {properti: label, id: p, teks: PART 2, posisi: [540, 1600], ukuran: 60}

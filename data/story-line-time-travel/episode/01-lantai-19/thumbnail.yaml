@@ -1,0 +1,37 @@
+# Thumbnail ep 1. Gambar: `cerita.py thumbnail thumbnail.yaml`. Janjinya: jadi kaya, atau Nala tetap ada.
+# TikTok memotong sampul jadi 3:4 di halaman profil: yang penting ada di y 240-1680.
+judul: Lantai 19
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: aula_wisuda, spanduk_y: -700, besar: ya, cerah: ya}
+    durasi: 1.0
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - properti: belah
+            id: kiri
+            sisi: kiri
+            warna: '#5B7FA6'
+            isi:
+              - properti: foto
+                id: nl
+                posisi: [262, 1220]
+                putar: -0.05
+                tempat: rumah
+                lebar: 440
+                tinggi: 620
+                isi:
+                  - {karakter: nala, kaki: tidak, posisi: [0, 400], skala: 1.75, ekspresi: sedih, alfa: 0.6}
+          - properti: belah
+            id: kanan
+            sisi: kanan
+            warna: '#F7B733'
+            isi:
+              - {karakter: dito, posisi: [815, 1360], skala: 1.3, ekspresi: tawa}
+              - {properti: uang, id: u1, jumlah: 5, posisi: [680, 1610], skala: 1.25}
+              - {properti: uang, id: u2, jumlah: 7, posisi: [930, 1610], skala: 1.25}
+          - {properti: tulisan, id: t1, teks: KAYA, posisi: [540, 520], ukuran: 250, tebal: 44, warna: '#FFD84D'}
+          - {properti: tulisan, id: t2, teks: 'ATAU DIA?', posisi: [540, 725], ukuran: 170, tebal: 38, warna: '#FFFFFF'}
+          - {properti: label, id: p, teks: PART 1, posisi: [540, 1640], ukuran: 60}

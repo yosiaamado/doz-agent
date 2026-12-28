@@ -41,7 +41,7 @@ episode/NN-judul/    dibuat saat episodenya mulai ditulis
   script.md          naskah versi terbaru
   revise.md          semua revisi kamu, bahan rekomendasi upgrade agent
   naskah.yaml        naskah yang sama untuk mesin gambar
-  Judul_9x16.mp4     video jadi, masuk git setelah lolos QC
+  Judul_9x16.mp4     video jadi, tidak masuk git; dikirim ke user
 ```
 
 `pamer/naskah.yaml` memajang part-part itu. Itu bukan episode dan bukan naskah.
