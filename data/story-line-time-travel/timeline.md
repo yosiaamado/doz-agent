@@ -185,6 +185,7 @@ Aturan dari revisi yang sudah disetujui.
   - Arahannya disalin dari kit, tidak ditulis baru. Emosi per baris dari `emosi` di naskah.
   - Sesudah direkam, ukur: nada (median) dekat acuan, dan suaranya bersuara, bukan bisikan (HNR sekitar 9 ke atas; ep 7 pertama 1-2). Meleset: rekam ulang.
   - Jatah gratisnya 10 permintaan sehari. Habis: tunggu besok, jangan ganti model di tengah episode.
+- G-11 Badan tokoh tidak pernah ngambang: kalau lantai kelihatan di bawahnya, kakinya juga kelihatan, termasuk di bawah meja dan waktu mejanya hilang di close-up. (ep 8: "arga ga ada kakinya")
 - G-7 Acuannya cuma cara bercerita, dari satu video ternyataid.official. Kalimat, adegan, tokoh, saldo dan saham mereka tidak dipakai.
 
 ## 9. Sudah terjadi
