@@ -1,0 +1,213 @@
+# Lift Macet · episode 10 dari 30 · lucu, lalu lega · pola naskah.md §11 dan §12
+# Siapa: Arga, yang harus bikin kakaknya jadian dengan Mas Bayu sebelum Nala waktunya lahir.
+# Yang berubah: lift-nya dibikin macet, persis seperti dulu mereka kenalan. Yang dikira: Ratih dan Mas Bayu yang kejebak.
+# Yang ternyata: yang kejebak Arga sendiri, dan justru karena dia tidak ada, mereka cocok: dua-duanya ketawa karena dia kena jebakannya sendiri.
+# Yang tersisa: "Janji." diucapkan dengan muka yang sama waktu dia bohong "Nggak." Di ep 13 dia ikut campur lagi, dan mereka putus.
+# Benda yang diikuti: rantang Ibu. Diminta Arga lewat telepon, dimakan berdua di tangga, sampai ke Arga kosong.
+# Di dalam lift ada Dito: tidak ada kalimat ke dia yang membuka 2025. Soal 2025 cuma di narasi.
+# Kerjaan Mas Bayu: nulis iklan Kopi Kenalan. Orang yang jago kata-kata: itu alasan dia dikirim ke Manila di ep 13.
+# Baru naskah. Kamera dan isi belum disusun.
+judul: Lift Macet
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: ceria, tempo: 104, geser: 2}
+penutup: ../../penutup/naskah.yaml
+
+adegan:
+
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 10 · LIFT MACET" sejak detik nol. Frame pertama jadi sampul: di dalam lift, lampunya merah, layar lantai mati di antara 5 dan 6; Dito dekat ke kita, melotot ke Arga; Arga merapat ke dinding, senyum bersalah. Di b2 muka Arga dekat. G-11: Dito berdiri di kiri, Arga di kanan, dua-duanya di lantai lift; waktu gambarnya lebar, kakinya kelihatan. Pojok: 10 JUL 2017, 12.03.
+    latar: {nama: lift}
+    awal: 0.15
+    akhir: 0.5
+    musik: pelan
+    naskah:
+      - dialog: "Jadi lu yang bikin lift ini macet?"
+        oleh: dito
+        emosi: marah
+        jeda: 0.5
+      - dialog: "Iya. Tapi bukan buat kita."
+        oleh: arga
+        emosi: datar
+
+  - id: kantor
+    catatan: >
+      Label PAGINYA. Di b1 dua foto bertepi putih muncul waktu namanya disebut, Ratih dan Mas Bayu, nama di bawahnya; di "kejebak di lift" gambar dari ep 4: lift dibelah, mereka berdua di dalamnya, tertawa. Lalu Mas Bayu yang sekarang, hari pertama kerja, tasnya masih dipeluk, laptopnya bertulisan IKLAN KOPI KENALAN. Di "jodohin" kilas ep 4: warkop, Arga berdiri mengangkat dua tangan di antara Ratih dan Mas Bayu, Mas Bayu lari. Di b3 foto Nala di antara dua foto itu memudar, lalu mengecil ke pojok kanan dan ada terus sampai adegan terakhir. Di b4 Arga menelepon di dekat jendela, jauh dari Mas Bayu; Ratih di lingkaran telepon. Di b6 muka Arga dekat, matanya melirik ke samping, ke Mas Bayu. G-11: Mas Bayu di kiri di samping mejanya, Arga di kanan, dua-duanya berdiri, badan utuh sampai kaki. Pojok: 10 JUL 2017, 09.00, lalu 10.30.
+    latar: {nama: kantor_startup}
+    awal: 0.2
+    akhir: 0.4
+    naskah:
+      - narasi: "Aku dari 2025. Di sana, kakakku Ratih nikah sama Mas Bayu, karena kejebak di lift."
+        emosi: tenang
+        jeda: 0.3
+      - dialog: "Mas yang dulu jodohin saya sama Mbak Ratih, kan? Untung gajinya bagus."
+        oleh: suami_ratih
+        emosi: takut
+        jeda: 0.5
+      - narasi: "Sekarang mereka belum jadian. Kalau gagal lagi, keponakanku, Nala, nggak bakal lahir."
+        emosi: takut
+        jeda: 0.3
+      - dialog: "Kak, anterin makan siang ke kantor, dong."
+        oleh: arga
+        emosi: hangat
+        jeda: 0.3
+      - dialog: "Kamu nggak lagi jodohin aku, kan?"
+        oleh: ratih
+        emosi: penasaran
+        jeda: 0.6
+      - dialog: "Nggak."
+        oleh: arga
+        emosi: datar
+
+  - id: jebakan
+    catatan: >
+      Lobi gedung. Bang Jaka, jaket dan helm ojek, duduk di samping teknisi gedung (tidak bicara), di depan mereka layar kamera lift, kosong. Label BANG JAKA, OJEK LANGGANAN dan TEKNISI LIFT. Di b1 gelembung: Ratih dan Mas Bayu di dalam lift, sama dengan gambar di adegan kantor. Di b3 Bang Jaka mengangkat dua jari. Di b4 kantor di lantai 10: Mas Bayu menutup laptopnya dan jalan ke lift, tidak tahu tamunya siapa; pintunya menutup. Di b5 lift-nya sudah naik lagi, Arga menarik Dito masuk lift, pintunya menutup di depan muka mereka. Gambar terakhir layar kamera: dua kepala dari atas, Arga dan Dito, dan jempol Bang Jaka ke teknisi. G-11: Bang Jaka dan teknisi duduk di kursi, kaki mereka kelihatan di bawah meja; Arga berdiri di kanan meja. Pojok: 10 JUL 2017, 11.30, lalu 11.55.
+    latar: {nama: lobi, foto: tidak}
+    awal: 0.2
+    akhir: 0.6
+    naskah:
+      - dialog: "Bang Jaka, kalau kakakku sama Mas Bayu naik lift, suruh teknisinya macetin."
+        oleh: arga
+        emosi: bisik
+        jeda: 0.3
+      - dialog: "Saya nggak kenal mereka."
+        oleh: bang_jaka
+        emosi: bingung
+        jeda: 0.3
+      - dialog: "Pokoknya dua orang."
+        oleh: arga
+        emosi: tegas
+        jeda: 0.3
+      - dialog: "Mas Bayu, nulis iklannya nanti. Jemput tamu di lobi."
+        oleh: arga
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Dito, ikut. Kita ngintip."
+        oleh: arga
+        emosi: bisik
+
+  - id: macet
+    catatan: >
+      Di dalam lift. Lift tersentak, lampunya jadi merah, layar lantai berhenti di antara 5 dan 6. Di b1 Arga menempel ke interkom di dinding. Di b2 muka Bang Jaka di lingkaran telepon, menunjukkan dua jari; di belakangnya teknisi memencet tombol berkali-kali, tidak terjadi apa-apa. Dito pelan-pelan menoleh ke Arga: sambungan gambar pembuka. Sesudah b2 perut Arga bunyi. G-11: berdiri di tempat yang sama dengan pembuka, Dito kiri, Arga kanan. Pojok: 10 JUL 2017, 12.01.
+    latar: {nama: lift}
+    awal: 0.5
+    akhir: 0.4
+    naskah:
+      - dialog: "Bang, ini aku! Nyalain lagi!"
+        oleh: arga
+        emosi: takut
+        jeda: 0.5
+      - dialog: "Kan udah dua orang, Mas. Sekarang macet beneran."
+        oleh: bang_jaka
+        emosi: datar
+
+  - id: lobi
+    catatan: >
+      Pintu lift dari luar, tertutup, kertas LIFT RUSAK. Ratih datang membawa rantang bunga-bunga milik Ibu; Mas Bayu menunggu tamunya di situ. Mereka saling melihat, kikuk: ternyata tamunya dia. Di b2 Bang Jaka menunjuk Ratih, lalu Mas Bayu, lalu sadar sudah kelepasan. Ratih dan Mas Bayu pelan-pelan menoleh ke pintu lift. Sesudah b4 mereka ketawa bareng, pertama kali sejak warkop di ep 4. Di b5 Ratih membuka pintu bertulisan TANGGA di sebelah lift. Teknisi tetap mengutak-atik panelnya. G-11: Ratih berdiri di kiri, Mas Bayu di kanan, Bang Jaka di belakang meja di antara mereka dengan kaki kelihatan di bawah meja, badan yang lain utuh sampai kaki. Pojok: 10 JUL 2017, 12.05.
+    latar: {nama: lobi, foto: tidak}
+    awal: 0.3
+    akhir: 0.4
+    naskah:
+      - dialog: "Lho, Mas Bayu? Adik saya mana?"
+        oleh: ratih
+        emosi: tenang
+        jeda: 0.3
+      - dialog: "Kejebak di lift. Harusnya Mbak, sama Mas ini."
+        oleh: bang_jaka
+        emosi: bingung
+        jeda: 0.9
+      - dialog: "Kita dijodohin lagi, Mas."
+        oleh: ratih
+        emosi: datar
+        jeda: 0.4
+      - dialog: "Malah kejebak sendiri."
+        oleh: suami_ratih
+        emosi: datar
+        jeda: 0.7
+      - dialog: "Biarin. Kita tunggu di atas."
+        oleh: ratih
+        emosi: senang
+
+  - id: tangga
+    catatan: >
+      Tangga kantor, sepi, cahaya siang dari jendela, angka LANTAI 5 besar di dinding. Musik pelan. Dua-duanya ngos-ngosan; Mas Bayu duduk duluan di anak tangga, Ratih ikut duduk. Di b3 Mas Bayu bicara ke sepatunya. Jeda b3: Ratih menatapnya, menunggu dia kabur. Di b4 dia baru melihat Ratih, untuk pertama kalinya tidak takut. Sesudah b4 Ratih menahan ketawa, lalu membuka rantang bunga-bunga itu, makan siang Arga, dan menyodorkan sendok. Gambar terakhir mereka makan berdua, sama-sama ketawa, foto Nala di pojok kanan berwarna sedikit. G-11: duduk di anak tangga yang sama, Ratih kiri, Mas Bayu kanan, rantang di tengah, kaki di anak tangga bawahnya dan kelihatan. Pojok: 10 JUL 2017, 12.20.
+    latar: {nama: lobi, foto: tidak}   # sementara; diganti tangga_kantor (latar baru) waktu produksi
+    awal: 0.5
+    akhir: 1.3
+    musik: pelan
+    naskah:
+      - dialog: "Kali ini nggak kabur, Mas?"
+        oleh: ratih
+        emosi: bercanda
+        jeda: 0.5
+      - dialog: "Capek, Mbak."
+        oleh: suami_ratih
+        emosi: datar
+        jeda: 0.9
+      - dialog: "Kata Arga dulu, kita bakal nikah."
+        oleh: suami_ratih
+        emosi: bingung
+        jeda: 1.0
+      - dialog: "Makan siang dulu aja, gimana?"
+        oleh: suami_ratih
+        emosi: hangat
+
+  - id: dua_jam
+    catatan: >
+      Label DUA JAM KEMUDIAN. Arga dan Dito duduk di lantai lift, punggung ke dinding. Sesudah b3 bunyi ting, pintunya terbuka, silau: Ratih dan Mas Bayu berdiri berdampingan, masih tertawa berdua, rantang di tangan Ratih. Di b5 rantang dibuka dan dibalik: kosong. Di b6 ada nasi di pipi Mas Bayu. Muka Arga: lapar, lalu melihat mereka berdua, lalu pelan-pelan senyum. G-11: Dito duduk di kiri, Arga di kanan, kaki selonjor di lantai lift; Ratih dan Mas Bayu berdiri di lantai kantor di balik pintu, badan utuh. Pojok: 10 JUL 2017, 14.00.
+    latar: {nama: lift, luar: silau}
+    awal: 0.4
+    akhir: 0.6
+    naskah:
+      - dialog: "Kenapa lu ngotot jodohin mereka?"
+        oleh: dito
+        emosi: datar
+        jeda: 0.4
+      - dialog: "Pengen punya keponakan."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.5
+      - dialog: "Pelihara kucing aja."
+        oleh: dito
+        emosi: datar
+        jeda: 1.0
+      - dialog: "Kak! Makan siangku mana?"
+        oleh: arga
+        emosi: semangat
+        jeda: 0.5
+      - dialog: "Habis."
+        oleh: ratih
+        emosi: datar
+        jeda: 0.4
+      - dialog: "Enak, Mas."
+        oleh: suami_ratih
+        emosi: senang
+
+  - id: jadian
+    catatan: >
+      Label TIGA MINGGU KEMUDIAN. Lobi, pintu lift terbuka dan terang, kertas LIFT RUSAK sudah dicoret jadi LIFT BAGUS. Arga menahan pintu lift dengan badannya, Dito di sebelahnya. Ratih dan Mas Bayu lewat membawa rantang, bergandengan (kelihatan mulai b2), ke pintu tangga. Di b3 Ratih menoleh, menunjuk Arga. Di b4 muka Arga persis gambar waktu dia bilang "Nggak." di telepon, matanya melirik; Dito melihat dia, tidak percaya. Di b5 foto Nala di pojok kanan membesar dan berwarna lagi, tapi satu sudutnya tetap pudar; di belakangnya Arga tersenyum, matanya basah. Berhenti di situ, langsung ke penutup follow dan lonceng. G-11: Arga dan Dito berdiri di kanan di depan lift, Ratih dan Mas Bayu di kiri di depan pintu tangga, badan utuh sampai kaki. Pojok: 31 JUL 2017, 12.00.
+    latar: {nama: lobi, foto: tidak}
+    awal: 0.3
+    akhir: 0.9
+    naskah:
+      - dialog: "Kak, lift-nya udah bener!"
+        oleh: arga
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Kami naik tangga aja."
+        oleh: ratih
+        emosi: senang
+        jeda: 0.6
+      - dialog: "Jangan ikut campur lagi, ya."
+        oleh: ratih
+        emosi: bercanda
+        jeda: 0.4
+      - dialog: "Janji."
+        oleh: arga
+        emosi: datar
+        jeda: 0.8
+      - narasi: "Dua tahun lagi, Nala lahir."
+        emosi: haru
