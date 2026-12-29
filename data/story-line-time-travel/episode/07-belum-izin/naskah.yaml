@@ -1,0 +1,222 @@
+# Belum Izin · episode 7 dari 30 · takut, lalu terharu · Ronde 2, pola naskah.md §11 dan §12
+# Satu pertanyaan: siapa yang mengisi tiga amplop gaji itu? Kuncinya angka: temannya dua, amplopnya tiga.
+# Benda: mesin jahit Ibu dari ep 3. Kelihatan dan berbunyi di adegan ibu, hilang di adegan mesin.
+# Baru naskah: kamera dan gambar disusun sesudah user setuju.
+judul: Belum Izin
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: hangat, tempo: 84, geser: 0}
+
+adegan:
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 7 · BELUM IZIN" sejak detik nol. Frame pertama jadi sampul: tiga amplop dari kain daster bermotif bunga berjajar di meja, Arga, Dito, Sari memandanginya, bingung. Papan UANG KITA Rp0 di pojok kanan. Tulisan di amplop belum terlihat. Pojok: 3 OKT 2016, 07.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Pagi itu ada tiga amplop gaji di meja. Padahal uang kami habis."
+        emosi: bisik
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+
+  - id: tutup
+    catatan: >
+      Label DUA BULAN SEBELUMNYA. Di b1 Sari memegang surat PERIZINAN, HP berlogo SANGU dicap TUTUP. Di b2 gelembung: Arga 2025 dan jam tangannya. Label DITO, BIKIN APLIKASINYA dan SARI, NGATUR UANG waktu mereka pertama bicara. Papan UANG TITIPAN Rp1 MILIAR. Di b4 Dito berbisik sambil menunjuk angka itu, matanya berbinar; di jeda Arga juga menatapnya, tergoda. Di b6 angkanya turun sampai 0, ribuan HP menyala satu-satu; yang terakhir Bang Jaka memeluk HP-nya. Pojok: 6 AGU ke 20 AGU 2016.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Dua bulan sebelumnya, Sangu ditutup pemerintah. Itu aplikasi bayar buatan kami."
+        emosi: tenang
+      - narasi: "Izinnya belum ada. Padahal aku dari 2025. Harusnya aku tahu."
+        emosi: sedih
+        jeda: 0.2
+      - dialog: "Uang orang yang dititip di kita, satu miliar."
+        oleh: sari
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Ambil dikit buat gaji kita? Nggak bakal ketahuan."
+        oleh: dito
+        emosi: bisik
+        jeda: 1.0
+      - dialog: "Itu uang orang. Balikin semuanya."
+        oleh: arga
+        emosi: tegas
+        jeda: 0.3
+      - narasi: "Dua minggu, satu miliar balik ke pemiliknya."
+        emosi: tenang
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+
+  - id: habis
+    catatan: >
+      Label SEBULAN KEMUDIAN. Papan jadi UANG KITA Rp0. Sari menutup buku kasnya. Di b2 dompet Dito kosong; di b4 mi instan sebungkus. Di b5 Sari menunduk, tidak pernah begini sebelumnya. Shot terakhir Arga melihat mereka berdua. Pojok: 30 SEP 2016.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Izinnya belum keluar. Uang kita udah habis."
+        oleh: sari
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Berarti... bulan ini nggak gajian?"
+        oleh: dito
+        emosi: takut
+        jeda: 0.4
+      - dialog: "Nggak ada yang gajian."
+        oleh: sari
+        emosi: sedih
+        jeda: 0.5
+      - dialog: "Santai. Aku masih punya mi."
+        oleh: dito
+        emosi: bercanda
+        jeda: 0.4
+      - dialog: "Aku udah nunggak kos."
+        oleh: sari
+        emosi: sedih
+        jeda: 0.9
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+
+  - id: ibu
+    catatan: >
+      Malam. Ibu di mesin jahitnya, menjahit daster bermotif bunga; mesinnya berbunyi dan terlihat jelas. Di b2 Ibu menepuk mesin itu seperti teman; di dinding foto Arga dan Ratih berseragam sekolah. Di b4 mesinnya berhenti. Di b5 Ibu menghitung dengan jarinya: dua, lalu melihat Arga lama. Di b6 sepiring nasi digeser ke depan Arga. Pojok: 30 SEP 2016, 20.00.
+    latar: {nama: rumah_ibu}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Masih jahit, Bu? Udah malam."
+        oleh: arga
+        emosi: hangat
+        jeda: 0.3
+      - dialog: "Mesin ini yang nyekolahin kamu sama kakakmu. Masa disuruh istirahat?"
+        oleh: ibu
+        emosi: bercanda
+        jeda: 0.5
+      - dialog: "Kok kurusan?"
+        oleh: ibu
+        emosi: tenang
+        jeda: 0.4
+      - dialog: "Aku nggak bisa gaji dua temanku, Bu."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.5
+      - dialog: "Dua orang, ya?"
+        oleh: ibu
+        emosi: tenang
+        jeda: 0.7
+      - dialog: "Makan dulu."
+        oleh: ibu
+        emosi: hangat
+    isi:
+      - {karakter: ibu, varian: rumah}
+      - {karakter: arga}
+
+  - id: amplop
+    catatan: >
+      Kembali ke gambar pembuka, amplopnya di samping rantang Ibu. Dito membuka amplop pertama: lembaran uang. Di b2 Arga meraba kainnya: motif bunga yang sama dengan daster di adegan ibu, kilas mesin jahitnya. Di b3 tulisan tangan di amplop: DITO, SARI; yang ketiga dibolak-balik, kosong. Sesudah b4 Arga lari keluar membawa amplop ketiga. Pojok: 3 OKT 2016, 07.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Gaji! Dari kamu, Ga?"
+        oleh: dito
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Bukan. Ini... kain daster Ibu."
+        oleh: arga
+        emosi: kaget
+        jeda: 0.4
+      - dialog: "Punyaku. Punya Sari. Satu lagi buat siapa?"
+        oleh: dito
+        emosi: penasaran
+        jeda: 0.4
+      - dialog: "Nggak tahu. Aku bilangnya cuma dua orang."
+        oleh: arga
+        emosi: bingung
+        jeda: 0.6
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+
+  - id: mesin
+    catatan: >
+      Arga di pintu, terengah, amplop ketiga di tangan. Ibu menjahit kancing pakai tangan, ada plester di jarinya. Di b2 dia tersenyum. Sesudah b2 Arga melihat sudut mesin jahit: kosong, bekas kaki mesinnya di lantai, benang tercecer. Shot lama. Di b5 dia mengangkat amplop ketiga. Sesudah b6 Ibu merapikan rambut Arga, mata Arga basah. Tanpa musik dari jeda b2 sampai b5. Pojok: 3 OKT 2016, 07.40.
+    latar: {nama: rumah_ibu}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Ibu yang naruh amplopnya?"
+        oleh: arga
+        emosi: penasaran
+        jeda: 0.3
+      - dialog: "Subuh-subuh. Kamu sama Dito ngoroknya kenceng banget."
+        oleh: ibu
+        emosi: bercanda
+        jeda: 1.0
+      - dialog: "Bu... mesin jahitnya mana?"
+        oleh: arga
+        emosi: takut
+        jeda: 0.6
+      - dialog: "Dijual. Kan buat gaji temanmu."
+        oleh: ibu
+        emosi: tenang
+        jeda: 0.6
+      - dialog: "Temanku cuma dua, Bu. Amplopnya tiga."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.7
+      - dialog: "Yang satu lagi anak Ibu."
+        oleh: ibu
+        emosi: hangat
+        jeda: 1.6
+    isi:
+      - {karakter: ibu, varian: rumah}
+      - {karakter: arga}
+
+  - id: modal
+    catatan: >
+      Label TIGA MINGGU KEMUDIAN. Dito masuk sambil mengangkat HP. Di b2 HP-nya: berita SANGU BALIKIN UANG 10.000 ORANG. Di b4 kartu nama: PAK WIRA. Senyum Arga hilang. Di b5 kilas 2025: Arga membawa kardus, Pak Wira berjas abu-abu di lift menyerahkan jam tangan; lalu jam itu di pergelangan Arga sekarang. Shot terakhir muka Arga. Langsung kartu. Pojok: 28 OKT 2016.
+    latar: {nama: kamar_kos}
+    awal: 0.3
+    akhir: 1.0
+    naskah:
+      - dialog: "Ga! Ada yang mau modalin kita!"
+        oleh: dito
+        emosi: semangat
+        jeda: 0.2
+      - dialog: "Katanya, jarang ada yang balikin uang orang sampai habis."
+        oleh: dito
+        emosi: senang
+        jeda: 0.3
+      - dialog: "Siapa?"
+        oleh: arga
+        emosi: semangat
+        jeda: 0.3
+      - dialog: "Namanya Pak Wira. Mesin Ibu bisa kita beli lagi!"
+        oleh: dito
+        emosi: senang
+        jeda: 0.8
+      - narasi: "Pak Wira. Di 2025, kantornya yang mecat aku."
+        emosi: bisik
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+
+  - id: part
+    catatan: >
+      Kartu gelap, tulisan "PART 7". Tanpa suara. Pojoknya kosong.
+    latar: {nama: kamar_kos}
+    musik: mati
+    durasi: 2.0
+    naskah: []
