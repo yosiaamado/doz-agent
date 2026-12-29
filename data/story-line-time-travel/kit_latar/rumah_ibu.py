@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(buka=True, waktu="siang", jam="10.00")
+OPSI = dict(buka=True, waktu="siang", jam="10.00", gagang="kiri")
 
 
 def _jarum(c, jam):
@@ -81,7 +81,7 @@ def lapis(o):
             box(c, x, y, w, h, "#A96B42", 4)
             for i in (0, 1):
                 box(c, x + 34, y + 44 + i * 300, w - 68, 250, "#8E5836", 6)
-            el(c, x + 34, y + 330, 12, 15, "#F0B429")
+            el(c, x + (34 if o["gagang"] == "kiri" else w - 34), y + 330, 12, 15, "#F0B429")
         if malam:  # dark outside the lamp over her table
             c.rectangle(-600, -700, 3200, 2600)
             col(c, "#1B1E3C", .5)

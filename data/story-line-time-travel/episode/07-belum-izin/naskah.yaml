@@ -193,7 +193,7 @@ adegan:
 
   - id: habis
     catatan: >
-      Label SEBULAN KEMUDIAN. Papan jadi UANG KITA Rp0. Sari menutup buku kasnya. Di b2 dompet Dito kosong; di b4 mi instan sebungkus. Di b5 Sari menunduk, tidak pernah begini sebelumnya. Shot terakhir Arga melihat mereka berdua. Pojok: 30 SEP 2016.
+      Label HARI GAJIAN. Papan jadi UANG KITA Rp0. Sari menutup buku kasnya. Di b2 dompet Dito kosong; di b4 mi instan sebungkus. Di b5 Sari menunduk, tidak pernah begini sebelumnya. Shot terakhir Arga melihat mereka berdua. Pojok: 30 SEP 2016.
     latar: {nama: kamar_kos, waktu: sore, kalender: tidak}
     awal: 0.15
     akhir: 1.9
@@ -225,9 +225,9 @@ adegan:
       x: {0: 975, b1+1.4499: 975, b1+1.45: 975, b2-0.1201: 975, b2-0.12: 1300, b3-0.1201: 1300, b3-0.12: 975, b4-0.1201: 975, b4-0.12: 1310, b5-0.1201: 1310, b5-0.12: 975, b5.akhir+0.6499: 975, b5.akhir+0.65: 1003, akhir: 1003}
       y: {0: 600, b1+1.4499: 600, b1+1.45: 690, b2-0.1201: 690, b2-0.12: 660, b3-0.1201: 660, b3-0.12: 640, b4-0.1201: 640, b4-0.12: 650, b5-0.1201: 650, b5-0.12: 650, b5.akhir+0.6499: 655, b5.akhir+0.65: 610, akhir: 610}
     isi:
-      - {karakter: sari, id: s, alfa: {0: 1, b2-0.1201: 1, b2-0.12: 0, b3-0.1201: 0, b3-0.12: 1, b4-0.1201: 1, b4-0.12: 0, b5-0.1201: 0, b5-0.12: 1}, posisi: [975, 1010], skala: 1.1, ekspresi: {0: netral, b3-0.12: sedih, b5-0.12: sedih}, mata: {0: buka, b5-0.12: basah, b5.akhir+0.25: tutup}, lirik: {0: [0, 0.8], b1+1.45: [0, 0.8], b1+1.8: [0, 0.8], b1+1.9: [0, 0], b2-0.12: [0.8, 0], b3-0.12: [0.7, 0], b3@60%: [0, 0.8], b4: [0.7, 0.2], b5-0.12: [0, 0.8]}, kepala: {b5-0.12: [0, 0], b5.akhir+0.3: [0, 20]}, miring: {b5-0.12: 0, b5.akhir+0.3: 0.1}, tangan: {0: [[-136, 154], [136, 154]], b1.akhir+0.0699: [[-136, 154], [136, 154]], b1.akhir+0.07: [[-86, 120], [86, 120]]}}
-      - {properti: buku_kas, id: k2, terbuka: ya, baris: [[MASUK, "Rp0"], [SISA, "Rp0"]], posisi: [975, 852], skala: 0.49, jari: "#E3A877", hilang: b1.akhir+0.07}
-      - {properti: buku_kas, id: k3, alfa: {0: 1, b2-0.1201: 1, b2-0.12: 0, b3-0.1201: 0, b3-0.12: 1, b4-0.1201: 1, b4-0.12: 0, b5-0.1201: 0, b5-0.12: 1}, posisi: [975, 795], skala: 0.5, jari: "#E3A877", muncul: b1.akhir+0.07}
+      - {karakter: sari, id: s, alfa: {0: 1, b2-0.1201: 1, b2-0.12: 0, b3-0.1201: 0, b3-0.12: 1, b4-0.1201: 1, b4-0.12: 0, b5-0.1201: 0, b5-0.12: 1}, posisi: [975, 1010], skala: 1.1, ekspresi: {0: netral, b3-0.12: sedih, b5-0.12: sedih}, mata: {0: buka, b5-0.12: basah, b5.akhir+0.25: tutup}, lirik: {0: [0, 0.8], b1+1.45: [0, 0.8], b1+1.8: [0, 0.8], b1+1.9: [0, 0], b2-0.12: [0.8, 0], b3-0.12: [0.7, 0], b3@60%: [0, 0.8], b4: [0.7, 0.2], b5-0.12: [0, 0.8]}, kepala: {b5-0.12: [0, 0], b5.akhir+0.3: [0, 20]}, miring: {b5-0.12: 0, b5.akhir+0.3: 0.1}, tangan: {0: [[-136, 154], [136, 154]], b2-0.1201: [[-136, 154], [136, 154]], b2-0.12: [[-86, 120], [86, 120]]}}
+      - {properti: buku_kas, id: k2, terbuka: ya, baris: [[MASUK, "Rp0"], [SISA, "Rp0"]], posisi: [975, 852], skala: 0.49, jari: "#E3A877", hilang: b2-0.12}
+      - {properti: buku_kas, id: k3, alfa: {0: 1, b2-0.1201: 1, b2-0.12: 0, b3-0.1201: 0, b3-0.12: 1, b4-0.1201: 1, b4-0.12: 0, b5-0.1201: 0, b5-0.12: 1}, posisi: [975, 795], skala: 0.5, jari: "#E3A877", muncul: b2-0.12}
       - {karakter: dito, id: d, alfa: {0: 1, b1+1.4499: 1, b1+1.45: 0, b2-0.1201: 0, b2-0.12: 1, b3-0.1201: 1, b3-0.12: 0, b4-0.1201: 0, b4-0.12: 1, b5-0.1201: 1, b5-0.12: 0, b5.akhir+0.6499: 0, b5.akhir+0.65: 1}, posisi: [1300, 945], skala: 1.15, kaki: tidak, ekspresi: {0: netral, b2-0.12: ragu, b4-0.12: senyum, b4+0.6: tawa, b5-0.12: ragu, b5.akhir+0.65: sedih}, lirik: {0: [-0.8, 0], b2-0.12: [0, 0.9], b2@45%: [0, 0.9], b2@55%: [-0.8, 0], b4-0.12: [-0.7, 0], b5.akhir+0.65: [-0.3, 0.8]}, kepala: {b5.akhir+0.64: [0, 0], b5.akhir+0.65: [0, 14]}, tangan: {0: [[-90, 150], [90, 150]], b2-0.1201: [[-90, 150], [90, 150]], b2-0.12: [[-104, 100], [104, 100]], b4-0.1201: [[-104, 100], [104, 100]], b4-0.12: [[-90, 150], [96, 160]], b4+0.35: [[-90, 150], [96, 160]], b4+0.7: [[-90, 150], [134, 62]]}}
       - {properti: dompet, id: do, uang: 0, debu: {b2@30%: 0, b2.akhir: 1}, debu_x: 215, posisi: [1300, 800], skala: 0.82, jari: "#A9714A", muncul: b2-0.12, hilang: b3-0.12}
       - {properti: mi_instan, id: mi, alfa: {0: 1, b1+1.4499: 1, b1+1.45: 0, b2-0.1201: 0, b2-0.12: 1, b3-0.1201: 1, b3-0.12: 0, b4-0.1201: 0, b4-0.12: 1, b5-0.1201: 1, b5-0.12: 0, b5.akhir+0.6499: 0, b5.akhir+0.65: 1}, nempel: d.tangan_kanan, posisi: [-74, 4], skala: 0.82, putar: {b4+0.35: 0.1, b4+0.75: -0.06, b4+1.2: 0.08, b4+1.8: -0.04}, jari: "#A9714A", muncul: b4-0.12}
@@ -237,7 +237,7 @@ adegan:
         id: label1
         goyang: 0
         isi:
-          - {properti: label, id: l0, teks: "1 BULAN KEMUDIAN", posisi: [540, 392], ukuran: 76, putar: -0.03, warna: "#24304F", muncul: 0.1, hilang: b1+1.45, cara_muncul: pop}
+          - {properti: label, id: l0, teks: "HARI GAJIAN", posisi: [540, 392], ukuran: 76, putar: -0.03, warna: "#24304F", muncul: 0.1, hilang: b1+1.45, cara_muncul: pop}
       - properti: layar
         id: papan
         goyang: 0
@@ -254,7 +254,7 @@ adegan:
   - id: ibu
     catatan: >
       Malam. Ibu di mesin jahitnya, menjahit daster bermotif bunga; mesinnya berbunyi dan terlihat jelas. Di b2 Ibu menepuk mesin itu seperti teman; di dinding foto Arga dan Ratih berseragam sekolah. Di b4 mesinnya berhenti. Di b5 Ibu menghitung dengan jarinya: dua, lalu melihat Arga lama. Di b6 sepiring nasi digeser ke depan Arga. Pojok: 30 SEP 2016, 20.00.
-    latar: {nama: rumah_ibu, waktu: malam, buka: tidak, jam: "20.00"}
+    latar: {nama: rumah_ibu, waktu: malam, buka: tidak, jam: "20.00", gagang: kanan}
     awal: 1.0
     akhir: 1.6
     musik: pelan
@@ -288,15 +288,7 @@ adegan:
       x: {0: 690, 0.8499: 700, 0.85: 900, b2-0.1201: 900, b2-0.12: 715, b2+0.8499: 715, b2+0.85: 975, b2+2.8499: 975, b2+2.85: 705, b3-0.1201: 705, b3-0.12: 905, b4-0.1201: 905, b4-0.12: 1190, b5-0.1201: 1190, b5-0.12: 625, b6-0.1201: 625, b6-0.12: 905, b6.akhir+0.3499: 905, b6.akhir+0.35: 1190, akhir: 1190}
       y: {0: 945, 0.8499: 935, 0.85: 690, b2-0.1201: 690, b2-0.12: 640, b2+0.8499: 640, b2+0.85: 352, b2+2.8499: 352, b2+2.85: 620, b3-0.1201: 620, b3-0.12: 680, b4-0.1201: 680, b4-0.12: 565, b5-0.1201: 560, b5-0.12: 560, b6-0.1201: 555, b6-0.12: 680, b6.akhir+0.3499: 680, b6.akhir+0.35: 640, akhir: 635}
     isi:
-      - properti: foto
-        id: seragam
-        tempat: sekolah
-        posisi: [975, 340]
-        lebar: 150
-        tinggi: 140
-        isi:
-          - {karakter: ratih, id: fr, varian: sekolah, kaki: tidak, posisi: [-34, 146], skala: 0.42, ekspresi: senyum}
-          - {karakter: arga, id: fa, varian: sekolah, kaki: tidak, posisi: [38, 150], skala: 0.38, ekspresi: senang}
+      - {properti: foto_sekolah, id: seragam, posisi: [975, 340]}
       - {karakter: ibu, id: i, varian: rumah, posisi: [620, 900], skala: 1.3, kaki: tidak, ekspresi: {0: netral, b1.akhir: senyum, b2+2.85: senang, b3-0.12: ragu, b5-0.12: netral, b5.akhir+0.3: ragu, b6-0.12: senyum}, lirik: {0: [0.2, 0.9], b1@70%: [0.2, 0.9], b1@82%: [0.9, 0], b2@8%: [0.9, 0], b2@14%: [0.5, 0.8], b2+2.85: [0.8, 0], b3-0.12: [0.9, 0], b3@40%: [0.9, 0], b3@60%: [0.9, 0.5], b4-0.12: [0.9, 0], b5-0.12: [-0.8, 0.1], b5@80%: [-0.8, 0.1], b5.akhir+0.1: [-0.8, 0.1], b5.akhir+0.28: [0.9, 0.1], b6-0.12: [0.9, 0.2]}, miring: {b2+2.85: 0.06, b3-0.1201: 0.02, b3-0.12: 0, b3.akhir: 0.1, b4-0.12: 0}, tangan: {0: [[-60, 184], [66, 184]], b2-0.1201: [[-60, 184], [66, 184]], b2-0.12: [[-60, 184], [96, 30]], b3-0.1201: [[-60, 184], [96, 30]], b3-0.12: [[-60, 184], [66, 184]], b5-0.1201: [[-60, 184], [66, 184]], b5-0.12: [[-148, 62], [66, 184]], b6-0.1201: [[-148, 62], [66, 184]], b6-0.12: [[-60, 184], [78, 52]]}}
       - {properti: tangan, id: dua, pose: dua, nempel: i.tangan_kiri, posisi: [0, 0], skala: 0.85, putar: {b5-0.12: -0.12, b5.akhir: 0}, kulit: "#E3A877", bayang: "#C98A5B", muncul: b5-0.12, hilang: b6-0.12}
       - {karakter: arga, id: a, alfa: {0: 1, b2-0.1201: 1, b2-0.12: 0, b3-0.1201: 0, b3-0.12: 1, b5-0.1201: 1, b5-0.12: 0, b6-0.1201: 0, b6-0.12: 1}, posisi: [1200, 880], skala: 1.25, kaki: tidak, ekspresi: {0: senyum, b3-0.12: ragu, b4-0.12: sedih, b6-0.12: ragu, b6.akhir+0.35: haru}, mulut: {0: senyum, b3-0.12: datar, b4-0.12: gemetar, b6-0.12: datar, b6.akhir+0.6: senyum}, lirik: {0: [-0.9, 0.1], b3@50%: [-0.9, 0.1], b3@80%: [-0.2, 0.9], b4-0.12: [-0.8, 0.2], b4@40%: [-0.8, 0.2], b4@52%: [0, 0.9], b6-0.12: [-0.8, 0.5], b6.akhir+0.35: [-0.2, 0.9], b6.akhir+0.9: [-0.2, 0.9], b6.akhir+1.05: [-0.8, 0]}, miring: {b4-0.12: 0, b4.akhir: 0.08}, tangan: [[-70, 206], [70, 206]]}
@@ -417,7 +409,8 @@ adegan:
       - {properti: amplop_kain, id: a1, alfa: {0: 1, b3-0.1201: 1, b3-0.12: 0, b3+1.7499: 0, b3+1.75: 1}, posisi: [680, 765], skala: 0.47, jari: "#D99A68", muncul: b2-0.12, hilang: b3+1.75}
       - {properti: amplop_kain, id: a2, sisi: depan, sisi_jari: {0: dua, b4+1.0: kiri, b4.akhir+0.38: dua}, posisi: {b4-0.12: [680, 765], b4.akhir+0.98: [680, 765], b4.akhir+1.48: [250, 765]}, skala: 0.47, jari: "#D99A68", muncul: b3+1.75}
       - {properti: tangan, id: td, pose: dua, nempel: a.tangan_kanan, posisi: [0, -4], skala: 0.78, putar: 0.06, kulit: "#D99A68", bayang: "#BC7D4E", muncul: b4+1.15, hilang: b4.akhir+0.38}
-      - {properti: tempat_lain, id: rumah, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "20.00"]], muncul: b2+1.3, hilang: b2.akhir+0.37}
+      - {properti: tempat_lain, id: rumah, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "20.00"], [gagang, kanan]], muncul: b2+1.3, hilang: b2.akhir+0.37}
+      - {properti: foto_sekolah, id: seragam, posisi: [975, 340], muncul: b2+1.3, hilang: b2.akhir+0.37}
       - {karakter: ibu, id: i, varian: rumah, posisi: [620, 900], skala: 1.3, kaki: tidak, ekspresi: senyum, lirik: [0.2, 0.9], tangan: [[-60, 184], [66, 184]], muncul: b2+1.3, hilang: b2.akhir+0.37}
       - {properti: meja, id: mj2, posisi: [850, 860], lebar: 900, tinggi: 330, muncul: b2+1.3, hilang: b2.akhir+0.37}
       - {properti: kain_daster, id: kd, posisi: [660, 860], lebar: 440, jalan: 1, muncul: b2+1.3, hilang: b2.akhir+0.37}
@@ -463,7 +456,7 @@ adegan:
       Arga di pintu, terengah, amplop ketiga di tangan. Ibu menjahit kancing pakai tangan, ada plester di jarinya. Di b2 dia tersenyum. Sesudah b2 Arga melihat sudut mesin jahit: kosong, bekas kaki mesinnya di lantai, benang tercecer. Shot lama. Di b5 dia mengangkat amplop ketiga. Sesudah b6 Ibu merapikan rambut Arga, mata Arga basah. Tanpa musik dari jeda b2 sampai b5. Pojok: 3 OKT 2016, 07.40.
     latar: {nama: rumah_ibu, jam: "07.40"}
     awal: 1.55
-    akhir: 3.1
+    akhir: 1.9
     musik: mati
     naskah:
       - dialog: "Ibu yang naruh amplopnya?"
@@ -500,19 +493,21 @@ adegan:
       x: {0: 1640, b2-0.1201: 1640, b2-0.12: 1790, b2.akhir+0.2999: 1790, b2.akhir+0.3: 1450, b2.akhir+1.1499: 1450, b2.akhir+1.15: 900, b3+0.4999: 900, b3+0.5: 1450, b4-0.1201: 1450, b4-0.12: 1790, b5-0.1201: 1790, b5-0.12: 1455, b5.akhir+0.2499: 1455, b5.akhir+0.25: 1700, b6-0.1201: 1700, b6-0.12: 1682, akhir: 1674}
       y: {0: 690, b2-0.1201: 690, b2-0.12: 650, b2.akhir+0.2999: 645, b2.akhir+0.3: 500, b2.akhir+1.1499: 500, b2.akhir+1.15: 690, b3+0.4999: 700, b3+0.5: 562, b4-0.1201: 558, b4-0.12: 660, b5-0.1201: 660, b5-0.12: 560, b5.akhir+0.2499: 560, b5.akhir+0.25: 660, b6-0.1201: 660, b6-0.12: 650, akhir: 625}
     isi:
+      - {properti: foto_sekolah, id: seragam, posisi: [975, 340]}
       - {properti: bekas_mesin, id: bm, posisi: [850, 1190]}
       - {properti: meja, id: g1, posisi: [850, 860], lebar: 900, tinggi: 330, alfa: {b2.akhir+1.15: 0.85, b2.akhir+1.35: 0.75, b2.akhir+2.0: 0}, muncul: b2.akhir+1.15, hilang: b2.akhir+2.0}
       - {properti: kain_daster, id: g2, posisi: [660, 860], lebar: 440, alfa: {b2.akhir+1.15: 0.85, b2.akhir+1.35: 0.75, b2.akhir+2.0: 0}, muncul: b2.akhir+1.15, hilang: b2.akhir+2.0}
       - {properti: mesin_jahit, id: g3, posisi: [830, 862], skala: 1.1, kain: tidak, alfa: {b2.akhir+1.15: 0.9, b2.akhir+1.35: 0.8, b2.akhir+2.0: 0}, muncul: b2.akhir+1.15, hilang: b2.akhir+2.0}
       - {karakter: arga, id: a, alfa: {0: 0, 1.049: 0, 1.05: 1, b2-0.1201: 1, b2-0.12: 0, b2.akhir+0.2999: 0, b2.akhir+0.3: 1, b2.akhir+1.1499: 1, b2.akhir+1.15: 0, b3+0.4999: 0, b3+0.5: 1, b4-0.1201: 1, b4-0.12: 0, b5-0.1201: 0, b5-0.12: 1}, posisi: {0: [1450, 770], 1.3: [1450, 762], 1.55: [1450, 772], 1.8: [1450, 763], 2.05: [1450, 772], 2.35: [1450, 765], 2.7: [1450, 770]}, skala: 1.2, ekspresi: {0: ragu, b2.akhir+0.3: senyum, b2.akhir+0.65: ragu, b3+0.5: sedih, b5-0.12: haru}, mulut: {0: datar, 1.05: o, b1.akhir+0.3: datar, b2.akhir+0.3: senyum, b2.akhir+0.65: datar, b3+0.5: datar, b5-0.12: gemetar}, lirik: {0: [0.9, 0.2], b2.akhir+0.3: [0.8, 0], b2.akhir+0.6: [0.8, 0], b2.akhir+0.75: [-0.9, 0.2], b3+0.5: [-0.9, 0.2], b3+1.0: [-0.9, 0.2], b3+1.15: [0.9, 0.2], b5-0.12: [0.9, 0.2], b5+1.4: [0.9, 0.2], b5+1.55: [0.1, 0.9]}, tangan: {0: [[-104, 132], [104, 132]], b5+1.35: [[-104, 132], [104, 132]], b5+1.65: [[-104, 104], [104, 104]]}, hilang: b5.akhir+0.25}
       - {properti: amplop_kain, id: a3, alfa: {0: 0, 1.049: 0, 1.05: 1, b2-0.1201: 1, b2-0.12: 0, b2.akhir+0.2999: 0, b2.akhir+0.3: 1, b2.akhir+1.1499: 1, b2.akhir+1.15: 0, b3+0.4999: 0, b3+0.5: 1, b4-0.1201: 1, b4-0.12: 0, b5-0.1201: 0, b5-0.12: 1}, sisi: depan, posisi: {0: [1450, 658], 1.3: [1450, 650], 1.55: [1450, 660], 1.8: [1450, 651], 2.05: [1450, 660], 2.35: [1450, 653], 2.7: [1450, 658], b5+1.35: [1450, 658], b5+1.65: [1450, 624]}, skala: {0: 0.47, b5+1.35: 0.47, b5+1.65: 0.5}, jari: "#D99A68", hilang: b5.akhir+0.25}
-      - {karakter: arga, id: a2, posisi: {b5.akhir+0.25: [1540, 900], b5.akhir+0.75: [1556, 985]}, skala: 1.2, kaki: tidak, ekspresi: haru, mulut: {b5.akhir+0.25: gemetar, b6.akhir+1.6: senyum}, air_mata: {b6.akhir+0.5: 0, b6.akhir+2.2: 0.75}, lirik: {b5.akhir+0.25: [0.8, -0.3], b6.akhir+0.3: [0.8, -0.3], b6.akhir+0.5: [0.5, 0.2]}, miring: {b6.akhir+0.3: 0, b6.akhir+1.0: 0.07}, tangan: [[-60, 150], [60, 150]], muncul: b5.akhir+0.25}
+      - {karakter: arga, id: a2, posisi: {b5.akhir+0.25: [1540, 900], b5.akhir+0.75: [1556, 985]}, skala: 1.2, kaki: tidak, ekspresi: haru, mulut: {b5.akhir+0.25: gemetar, b6.akhir+0.8: senyum}, air_mata: {b6.akhir+0.1: 0, b6.akhir+0.95: 1}, lirik: {b5.akhir+0.25: [0.8, -0.3], b6.akhir+0.1: [0.8, -0.3], b6.akhir+0.3: [0.5, 0.2]}, miring: {b6+0.4: 0, b6+1.1: 0.07}, tangan: [[-92, 210], [92, 210]], muncul: b5.akhir+0.25}
       - {properti: kaki_jongkok, id: kj, posisi: {b5.akhir+0.25: [1540, 900], b5.akhir+0.75: [1556, 985]}, skala: 1.2, muncul: b5.akhir+0.25}
+      - {properti: amplop_kain, id: a4, sisi: depan, posisi: {b5.akhir+0.25: [1540, 893], b5.akhir+0.75: [1556, 978]}, skala: 0.42, jari: "#D99A68", muncul: b5.akhir+0.25}
       - {properti: kursi_plastik, id: kp, alfa: {0: 1, b2.akhir+0.2999: 1, b2.akhir+0.3: 0, b4-0.1201: 0, b4-0.12: 1, b5-0.1201: 1, b5-0.12: 0, b5.akhir+0.2499: 0, b5.akhir+0.25: 1}, posisi: [1810, 960], skala: 1.2, warna: "#C98F5C", gelap: "#A9713F"}
-      - {karakter: ibu, id: i, alfa: {0: 1, b2.akhir+0.2999: 1, b2.akhir+0.3: 0, b4-0.1201: 0, b4-0.12: 1, b5-0.1201: 1, b5-0.12: 0, b5.akhir+0.2499: 0, b5.akhir+0.25: 1}, varian: rumah, posisi: [1810, 960], skala: 1.2, kaki: tidak, ekspresi: {0: senyum, b2-0.12: senyum, b2@70%: senang, b4-0.12: netral, b4@50%: senyum, b5.akhir+0.25: netral, b6-0.12: senyum}, mata: {0: buka, b2@70%: senang, b4-0.12: buka, b5.akhir+0.25: basah, b6.akhir+1.7: senang}, lirik: {0: [0, 0.9], 1.6: [0, 0.9], 1.75: [-0.9, 0], b2-0.12: [-0.8, 0], b4-0.12: [0, 0.9], b4@42%: [0, 0.9], b4@52%: [-0.8, 0], b5.akhir+0.25: [-0.8, 0.2], b6-0.12: [-0.8, 0.4]}, miring: {b2@40%: 0, b2.akhir: 0.07, b4-0.12: 0, b6-0.12: 0, b6.akhir: -0.08}, tangan: {0: [[-86, 194], [86, 194]], b6-0.1201: [[-86, 194], [86, 194]], b6-0.12: [[-160, -130], [86, 194]], b6.akhir+0.3: [[-168, -134], [86, 194]], b6.akhir+1.1: [[-146, -126], [86, 194]], b6.akhir+1.6: [[-172, -132], [86, 194]], b6.akhir+2.1: [[-148, -126], [86, 194]], akhir: [[-166, -132], [86, 194]]}}
+      - {karakter: ibu, id: i, alfa: {0: 1, b2.akhir+0.2999: 1, b2.akhir+0.3: 0, b4-0.1201: 0, b4-0.12: 1, b5-0.1201: 1, b5-0.12: 0, b5.akhir+0.2499: 0, b5.akhir+0.25: 1}, varian: rumah, posisi: [1810, 960], skala: 1.2, kaki: tidak, ekspresi: {0: senyum, b2-0.12: senyum, b2@70%: senang, b4-0.12: netral, b4@50%: senyum, b5.akhir+0.25: netral, b6-0.12: senyum}, mata: {0: buka, b2@70%: senang, b4-0.12: buka, b5.akhir+0.25: basah, b6.akhir+1.0: senang}, lirik: {0: [0, 0.9], 1.6: [0, 0.9], 1.75: [-0.9, 0], b2-0.12: [-0.8, 0], b4-0.12: [0, 0.9], b4@42%: [0, 0.9], b4@52%: [-0.8, 0], b5.akhir+0.25: [-0.8, 0.2], b6-0.12: [-0.8, 0.4]}, miring: {b2@40%: 0, b2.akhir: 0.07, b4-0.12: 0, b6-0.12: 0, b6.akhir: -0.08}, tangan: {0: [[-86, 194], [86, 194]], b6-0.1201: [[-86, 194], [86, 194]], b6-0.12: [[-86, 194], [86, 194]], b6+0.12: [[-100, 70], [86, 194]], b6+0.38: [[-104, -140], [86, 194]], b6+0.56: [[-160, -136], [86, 194]], b6+1.1: [[-160, -130], [86, 194]], b6.akhir+0.1: [[-170, -134], [86, 194]], b6.akhir+0.6: [[-146, -126], [86, 194]], b6.akhir+1.1: [[-172, -132], [86, 194]], b6.akhir+1.6: [[-150, -126], [86, 194]], akhir: [[-160, -130], [86, 194]]}}
       - {properti: kaki_samping, id: ks, alfa: {0: 1, b2.akhir+0.2999: 1, b2.akhir+0.3: 0, b4-0.1201: 0, b4-0.12: 1, b5-0.1201: 1, b5-0.12: 0, b5.akhir+0.2499: 0, b5.akhir+0.25: 1}, posisi: [1810, 960], skala: 1.2, ayun: 0}
       - {properti: jahit_tangan, id: jt, alfa: {0: 1, b2.akhir+0.2999: 1, b2.akhir+0.3: 0, b4-0.1201: 0, b4-0.12: 1, b5-0.1201: 1, b5-0.12: 0, b5.akhir+0.2499: 0, b5.akhir+0.25: 1}, posisi: [1810, 910], skala: 1.0, jalan: {0: 1, b1: 1, b1+0.001: 0, b2: 0, b2+0.001: 1, b2.akhir: 1, b2.akhir+0.001: 0, b4-0.12: 1, b4@50%: 0}, tangan: {0: ya, b6-0.12: tidak}}
-      - {properti: tangan, id: bl, pose: belai, arah: kanan, nempel: i.tangan_kiri, posisi: [-26, -6], skala: 0.95, plester: ya, kulit: "#E3A877", bayang: "#C98A5B", muncul: b6-0.12}
+      - {properti: tangan, id: bl, pose: belai, arah: kanan, nempel: i.tangan_kiri, posisi: {b6-0.12: [-26, -6], b6+0.1: [2, -28], b6+0.38: [2, -28], b6+0.56: [-26, -6]}, putar: {b6-0.12: 0, b6+0.1: 1.25, b6+0.38: 1.25, b6+0.56: 0}, skala: 0.95, plester: ya, kulit: "#E3A877", bayang: "#C98A5B", muncul: b6-0.12}
       - properti: layar
         id: jahit
         goyang: 3
