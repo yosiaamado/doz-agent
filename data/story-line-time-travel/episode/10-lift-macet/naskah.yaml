@@ -35,26 +35,47 @@ adegan:
 
   - id: kantor
     catatan: >
-      Label PAGINYA. Di b1 dua foto bertepi putih muncul waktu namanya disebut, Ratih dan Mas Bayu, nama di bawahnya; di "kejebak di lift" gambar dari ep 4: lift dibelah, mereka berdua di dalamnya, tertawa. Lalu Mas Bayu yang sekarang, hari pertama kerja, tasnya masih dipeluk, laptopnya bertulisan IKLAN KOPI KENALAN. Di "jodohin" kilas ep 4: warkop, Arga berdiri mengangkat dua tangan di antara Ratih dan Mas Bayu, Mas Bayu lari. Di b3 foto Nala di antara dua foto itu memudar, lalu mengecil ke pojok kanan dan ada terus sampai adegan terakhir. Di b4 Arga menelepon di dekat jendela, jauh dari Mas Bayu; Ratih di lingkaran telepon. Di b6 muka Arga dekat, matanya melirik ke samping, ke Mas Bayu. G-11: Mas Bayu di kiri di samping mejanya, Arga di kanan, dua-duanya berdiri, badan utuh sampai kaki. Pojok: 10 JUL 2017, 09.00, lalu 10.30.
+      Label PAGINYA. Sambungan ep 9: di b1 antrean Kopi Kenalan sampai jalan, lalu gedung tinggi dengan papan KOPI KENALAN, LANTAI 10, lalu kantornya: beberapa karyawan baru membawa kardus. Di b2 Mas Bayu masuk, tasnya dipeluk, label MAS BAYU, KARYAWAN BARU. Dia melihat Arga dan mundur selangkah. Di b3 kilas ep 4: warkop, Arga di antara Ratih dan Mas Bayu, dua tangan terangkat, Mas Bayu lari. Di b5 dia mengangkat surat kontraknya, tersenyum kecil. Di laptopnya: IKLAN KOPI KENALAN. G-11: Mas Bayu di kiri di samping mejanya, Arga di kanan, badan utuh sampai kaki. Pojok: 10 JUL 2017, 09.00.
     latar: {nama: kantor_startup}
     awal: 0.2
     akhir: 0.4
     naskah:
-      - narasi: "Aku dari 2025. Di sana, kakakku Ratih nikah sama Mas Bayu, karena kejebak di lift."
+      - narasi: "Kopi Kenalan laku keras, jadi kantor kami nambah orang."
+        emosi: semangat
+        jeda: 0.2
+      - narasi: "Yang baru masuk, Mas Bayu."
         emosi: tenang
         jeda: 0.3
-      - dialog: "Mas yang dulu jodohin saya sama Mbak Ratih, kan? Untung gajinya bagus."
+      - dialog: "Dulu Mas maksa jodohin saya sama Mbak Ratih. Saya masih takut."
         oleh: suami_ratih
         emosi: takut
-        jeda: 0.5
-      - narasi: "Sekarang mereka belum jadian. Kalau gagal lagi, keponakanku, Nala, nggak bakal lahir."
-        emosi: takut
         jeda: 0.3
+      - dialog: "Terus kok mau kerja di sini?"
+        oleh: arga
+        emosi: penasaran
+        jeda: 0.4
+      - dialog: "Gajinya gede."
+        oleh: suami_ratih
+        emosi: datar
+
+  - id: rencana
+    catatan: >
+      Di b1 dua foto bertepi putih muncul waktu disebut, KAK RATIH dan MAS BAYU; di "kejebak di lift" label 2025 dan gambar dari ep 4: lift dibelah, mereka berdua di dalamnya, tertawa. Di b2 foto Nala di antara dua foto itu memudar, lalu mengecil ke pojok kanan dan ada terus sampai adegan terakhir. Di akhir b2 Arga menoleh ke pintu lift kantornya: dapat ide. Di b3 Arga menelepon di dekat jendela, jauh dari Mas Bayu; Ratih di lingkaran telepon. Di b5 muka Arga dekat, matanya melirik ke Mas Bayu. G-11: Arga berdiri, badan utuh sampai kaki. Pojok: 10 JUL 2017, 10.30.
+    latar: {nama: kantor_startup}
+    awal: 0.2
+    akhir: 0.4
+    naskah:
+      - narasi: "Aku dari 2025. Di sana, kakakku Ratih nikah sama Mas Bayu, gara-gara kejebak di lift."
+        emosi: tenang
+        jeda: 0.3
+      - narasi: "Kalau di sini nggak jadian, anaknya, Nala, nggak bakal lahir."
+        emosi: takut
+        jeda: 0.4
       - dialog: "Kak, anterin makan siang ke kantor, dong."
         oleh: arga
         emosi: hangat
         jeda: 0.3
-      - dialog: "Kamu nggak lagi jodohin aku, kan?"
+      - dialog: "Kamu nggak mau jodohin aku lagi, kan?"
         oleh: ratih
         emosi: penasaran
         jeda: 0.6
@@ -64,12 +85,12 @@ adegan:
 
   - id: jebakan
     catatan: >
-      Lobi gedung. Bang Jaka, jaket dan helm ojek, duduk di samping teknisi gedung (tidak bicara), di depan mereka layar kamera lift, kosong. Label BANG JAKA, OJEK LANGGANAN dan TEKNISI LIFT. Di b1 gelembung: Ratih dan Mas Bayu di dalam lift, sama dengan gambar di adegan kantor. Di b3 Bang Jaka mengangkat dua jari. Di b4 kantor di lantai 10: Mas Bayu menutup laptopnya dan jalan ke lift, tidak tahu tamunya siapa; pintunya menutup. Di b5 lift-nya sudah naik lagi, Arga menarik Dito masuk lift, pintunya menutup di depan muka mereka. Gambar terakhir layar kamera: dua kepala dari atas, Arga dan Dito, dan jempol Bang Jaka ke teknisi. G-11: Bang Jaka dan teknisi duduk di kursi, kaki mereka kelihatan di bawah meja; Arga berdiri di kanan meja. Pojok: 10 JUL 2017, 11.30, lalu 11.55.
+      Lobi gedung. Bang Jaka, jaket dan helm ojek, duduk di samping teknisi gedung (tidak bicara), di depan mereka layar kamera lift, kosong. Label BANG JAKA, OJEK LANGGANAN dan TEKNISI LIFT. Di b1 gelembung: Ratih dan Mas Bayu di dalam lift, sama dengan gambar di adegan rencana. Di b3 layar kamera lift memperlihatkan contohnya: kosong, lalu dua kepala; Bang Jaka mengangkat dua jari. Di b4 kantor di lantai 10: Mas Bayu menutup laptopnya, label LANTAI 10, dan jalan ke lift, tidak tahu tamunya siapa; pintunya menutup. Di b5 lift-nya sudah naik lagi, Arga menarik Dito masuk lift, pintunya menutup di depan muka mereka. Gambar terakhir layar kamera: dua kepala dari atas, Arga dan Dito, dan jempol Bang Jaka ke teknisi. G-11: Bang Jaka dan teknisi duduk di kursi, kaki mereka kelihatan di bawah meja; Arga berdiri di kanan meja. Pojok: 10 JUL 2017, 11.30, lalu 11.55.
     latar: {nama: lobi, foto: tidak}
     awal: 0.2
     akhir: 0.6
     naskah:
-      - dialog: "Bang Jaka, kalau kakakku sama Mas Bayu naik lift, suruh teknisinya macetin."
+      - dialog: "Bang Jaka, nanti kakakku sama Mas Bayu naik lift berdua. Suruh teknisinya macetin."
         oleh: arga
         emosi: bisik
         jeda: 0.3
@@ -77,15 +98,15 @@ adegan:
         oleh: bang_jaka
         emosi: bingung
         jeda: 0.3
-      - dialog: "Pokoknya dua orang."
+      - dialog: "Pokoknya kalau ada dua orang di dalam lift, macetin."
         oleh: arga
         emosi: tegas
-        jeda: 0.3
-      - dialog: "Mas Bayu, nulis iklannya nanti. Jemput tamu di lobi."
+        jeda: 0.4
+      - dialog: "Mas Bayu, jemput tamu di lobi, ya. Naiknya bareng."
         oleh: arga
         emosi: semangat
         jeda: 0.4
-      - dialog: "Dito, ikut. Kita ngintip."
+      - dialog: "Dito, ikut turun. Kita ngintip."
         oleh: arga
         emosi: bisik
 
