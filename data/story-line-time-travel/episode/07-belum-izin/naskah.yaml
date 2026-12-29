@@ -623,7 +623,7 @@ adegan:
         isi:
           - {properti: gelap, id: g3, kuat: 0.9, warna: "#1B1420", lampu: [[500, 900, 760, 1]]}
           - {properti: tangan, id: kt, pose: punggung, posisi: [430, 980], skala: {b5+3.0: 1.9, b5.akhir+0.8: 2.05}, putar: 1.1, tekuk: 0.1, tali: ya, lengan: "#2F8078", manset: "#276D66"}
-          - {properti: arloji, id: aj, jam: "10.00", tahun: "", gores: ya, tali: tidak, posisi: [430, 980], skala: {b5+3.0: 0.9, b5.akhir+0.8: 0.97}, putar: -0.14}
+          - {properti: arloji, id: aj, jam: "09.41", tahun: "", gores: ya, tali: tidak, posisi: [430, 980], skala: {b5+3.0: 0.9, b5.akhir+0.8: 0.97}, putar: -0.14}
       - properti: layar
         id: papan
         goyang: 0

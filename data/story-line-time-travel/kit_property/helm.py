@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(tulisan="", warna="#FFF3DB", gelap="#D9C49C", strip="", warna_tulisan="#2F6FB5", cat=False)
+OPSI = dict(tulisan="", warna="#FFF3DB", gelap="#D9C49C", strip="", warna_tulisan="#2F6FB5", cat=False, kosong=True)
 
 
 def _tulis(c, s, warna, cat):
@@ -62,6 +62,8 @@ def cangkang(c, warna, gelap, tulisan="", warna_tulisan="#FFFFFF", strip="", cat
 
 
 def gambar(c, t, o):
+    if not o["kosong"]:  # on a head: only the shell, the face stays visible
+        return cangkang(c, o["warna"], o["gelap"], o["tulisan"], o["warna_tulisan"], o["strip"], o["cat"])
     c.new_path()  # the lining, seen through the opening
     c.move_to(-96, 20)
     c.curve_to(-92, -70, 92, -70, 96, 20)

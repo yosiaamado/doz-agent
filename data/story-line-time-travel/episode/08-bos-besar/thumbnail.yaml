@@ -1,0 +1,22 @@
+# Thumbnail ep 8. Gambar: `cerita.py thumbnail thumbnail.yaml`. Janjinya: Arga ditawari lima miliar oleh orang yang membuat dia takut.
+# Jamnya tidak ditampilkan: itu akhir videonya. TikTok memotong sampul jadi 3:4 di halaman profil: yang penting ada di y 300-1620.
+judul: Bos Besar
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: teras_kos, celah: 0}
+    durasi: 1.0
+    kamera: {zoom: 1.15, x: 820, y: 560}
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - {properti: gelap, id: g, kuat: 0.4, warna: "#2A1B3E", lampu: []}
+          - {karakter: arga, id: a, posisi: [262, 1395], skala: 1.72, ekspresi: kaget, mulut: gemetar, alis: -1, lirik: [0.5, 0.9], tangan: [[-96, 182], [96, 182]]}
+          - {karakter: pak_wira, id: wira, posisi: [800, 1395], skala: 1.78, ekspresi: senyum, lirik: [-0.8, 0.1], tangan: [[-112, 193], [112, 193]]}
+          - {properti: lengan_panjang, id: la, posisi: [262, 1395], skala: 1.72}
+          - {properti: koper, id: k, posisi: [540, 1345], skala: 1.45, buka: 1}
+          - {properti: tulisan, id: t1, teks: TERIMA, posisi: [540, 415], ukuran: 175, tebal: 38, warna: '#FFFFFF'}
+          - {properti: tulisan, id: t2, teks: "5 MILIAR?", posisi: [540, 610], ukuran: 190, tebal: 40, warna: '#FFD84D'}
+          - {properti: label, id: seri, teks: NALA BELUM LAHIR, posisi: [540, 1478], ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}
+          - {properti: label, id: p, teks: "PART 8: BOS BESAR", posisi: [540, 1600], ukuran: 62}
