@@ -47,7 +47,7 @@ Aturan platform:
 | GoTo masuk bursa | 11 Apr 2022 | tidak dipakai; GoTong ke New York, Juni 2022, karangan | hari dan bulan cocok, tahun dari konteks |
 | GoTo mem-PHK 1.300 orang, 12% | 18 Nov 2022 | tidak dipakai; PHK GoTong Feb 2023, karangan | cocok: [Tempo](https://en.tempo.co/amp/1658284/indonesias-tech-giant-goto-cuts-1300-workers) |
 | OpenAI berdiri | Des 2015 | 20 | cocok: [TechRadar](https://www.techradar.com/pro/10-years-of-openai) |
-| ChatGPT keluar | 30 Nov 2022 | 20, baris 40 yang meleset | cocok: [Decrypt](https://decrypt.co/resources/what-is-chatgpt) |
+| ChatGPT keluar | 30 Nov 2022 | 16, contekan yang meleset | cocok: [Decrypt](https://decrypt.co/resources/what-is-chatgpt) |
 | TikTok Shop Indonesia tutup | 4 Okt 2023, 17.00 WIB | tidak dipakai lagi | cocok: [Liputan6](https://www.liputan6.com/bisnis/read/5413654/tiktok-shop-resmi-tutup-besok-4-oktober-2023-pukul-1700-wib) |
 
 Hari dihitung dengan kalender: 21 Nov 2015 Sabtu, 21 Nov 2025 Jumat, 1 Des 2015 Selasa, 30 Nov 2022 Rabu.

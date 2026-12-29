@@ -35,7 +35,7 @@ Atau bilang ke Claude: "bikin video cerita, kit-nya di `data/story-line-time-tra
 
 ```
 kit_karakter/ kit_latar/ kit_property/ kit_move/
-timeline.md          rencana 30 episode, gaya yang disetujui, dan yang sudah terjadi di cerita
+timeline.md          rencana 20 episode, gaya yang disetujui, dan yang sudah terjadi di cerita
 riset.md             sumber fakta
 episode/NN-judul/    dibuat saat episodenya mulai ditulis
   script.md          naskah versi terbaru

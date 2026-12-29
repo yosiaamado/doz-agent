@@ -1,58 +1,59 @@
-# Timeline 30 episode: "Nala Belum Lahir" (judul seri)
+# Timeline 20 episode: "Nala Belum Lahir" (judul seri)
 
 Rencana seri, belum naskah. Sumber fakta: [riset.md](riset.md). Semua tokoh karangan, nama perusahaan plesetan.
 
 ## 1. Format
 
-**Vertikal 9:16, 80-105 detik per episode, 6 babak isi 5 episode. Penontonnya 13-30 tahun** (§8, G-0). Diceritakan "aku", urutannya lurus dari awal ke akhir.
+**Vertikal 9:16, 90-115 detik per episode, 4 babak isi 5 episode. Ep 13 lebih panjang: sekitar 150 detik, di bawah 3 menit. Penontonnya 13-30 tahun** (§8, G-0). Diceritakan "aku", urutannya lurus dari awal ke akhir.
 
 Tiap episode punya satu kejadian, satu hal lucu atau mengejutkan, satu perasaan, dan satu gantungan. Kalau tidak bisa diceritakan ulang dalam satu napas, barisnya belum jadi.
 
-Menunggu jawaban user: G-2 dan G-5 di §8 masih menyebut hal dari rencana lama (tiga pencerita lain; angka tahun di jam). Di rencana ini cuma ep 21 yang diceritakan orang lain, dan angka tahun di jam tidak dipakai.
+Dipendekkan dari 30 ke 20 pada 29 Des 2026, sesudah ep 12 (user: "Gas, 20 episode"; "digabung tapi dipanjangin"; "cak gpt tetep ada dalam cerita"). Ep 1-12 tidak berubah. Yang dibuang: Nanti Dulu, Zumpa, dan kasus polisi Pak Wira. GoTong dan Rantang cukup dikenalkan satu kalimat.
+
+Menunggu jawaban user: G-5 di §8 masih menyebut angka tahun di jam, yang tidak dipakai.
 
 ## 2. Tulang cerita
 
 **Lompatannya.** Jumat, 21 November 2025. Arga, 32, dipecat. Di lift, bos besarnya, Pak Wira, memberinya jam tangan: jamnya membawa dia ke sepuluh tahun lalu, dan tidak bisa pulang. Pintu lift terbuka ke wisudanya, 2015. Dito mengajak bikin perusahaan. Dulu Arga menolak, dan menyesal.
 
-**Pertanyaan yang diikuti penonton dari 1 sampai 30: Nala lahir atau nggak?** Kakaknya, Ratih, ketemu suaminya, Mas Bayu, di kantor lama Arga. Kalau Arga ikut Dito, dia tidak pernah kerja di sana, jadi Nala tidak lahir. Arga tetap terima, dan janji mempertemukan mereka sendiri.
+**Pertanyaan yang diikuti penonton dari 1 sampai 20: Nala lahir atau nggak?** Kakaknya, Ratih, ketemu suaminya, Mas Bayu, di kantor lama Arga. Kalau Arga ikut Dito, dia tidak pernah kerja di sana, jadi Nala tidak lahir. Arga tetap terima, dan janji mempertemukan mereka sendiri.
 
 | Ep | Langkahnya |
 |---|---|
 | 2 | "Tenang, Nala. Nanti Om urus." |
 | 4 | Dikenalkan langsung. Gagal total: Arga terlalu maksa. Rencana baru: bikin lagi kantornya, persis |
 | 10 | Mas Bayu kerja di kantor Arga. Mereka jadian |
-| 13 | Arga mengirim Mas Bayu ke Manila. Mereka putus |
-| 15 | Hari Nala harusnya lahir. Tidak ada yang lahir |
-| 17 | Harapan baru: jamnya nyala lagi 21 November 2025 |
-| 26 | Ratih dan Mas Bayu ketemu lagi, gara-gara Arga salah antar makanan |
-| 28 | Ratih hamil. Bayinya laki-laki, jadi bukan Nala |
-| 30 | Balik demi Nala, atau tinggal demi bayi ini? Arga tinggal |
+| 13 | Arga mengirim Mas Bayu ke Manila. Mereka putus. Hari Nala harusnya lahir, tidak ada yang lahir |
+| 15 | Harapan baru: jamnya nyala lagi 21 November 2025 |
+| 18 | Ratih dan Mas Bayu ketemu lagi, gara-gara Arga salah antar makanan |
+| 19 | Ratih hamil. Bayinya laki-laki, jadi bukan Nala |
+| 20 | Balik demi Nala, atau tinggal demi bayi ini? Arga tinggal |
 
 **Aturan jam.** Masing-masing diucapkan satu kali, satu kalimat.
 
 1. Jamnya membawa ke sepuluh tahun lalu. (1)
 2. Tidak bisa pulang. (1)
 3. Makin banyak yang Arga ubah, makin sering ingatannya salah. (11)
-4. Jamnya cuma nyala sepuluh tahun sekali, di tanggal yang sama. (17)
+4. Jamnya cuma nyala sepuluh tahun sekali, di tanggal yang sama. (15)
 
-Jam di tangan Arga mati sejak dia mendarat dan jalan lagi di ep 29. Jam yang sama di 2015 masih punya Pak Wira. Itu cukup satu kalimat di ep 17: "Punya saya sudah saya buang." Tidak diperlihatkan.
+Jam di tangan Arga mati sejak dia mendarat dan jalan lagi di ep 19. Jam yang sama di 2015 masih punya Pak Wira. Itu cukup satu kalimat di ep 15: "Punya saya sudah saya buang." Tidak diperlihatkan.
 
 **Kantor lama.** Namanya Sangu, aplikasi bayar pakai HP. Yang punya ide: Laras, bosnya Arga. Bos besarnya: Pak Wira. Di dunia baru Arga membuat Sangu duluan, waktu Laras masih kasir konter pulsa.
 
-**Yang dirugikan: Laras.** Idenya keduluan dua kali: Sangu (5), kopi (9). Yang ketiga, Rantang, tidak ada di ingatan Arga, jadi itu murni punya dia (21).
+**Yang dirugikan: Laras.** Idenya keduluan dua kali: Sangu (5), kopi (9). Yang ketiga, Rantang (masakan tetangga, diantar pakai rantang), tidak ada di ingatan Arga, jadi itu murni punya dia (18).
 
 **Lawannya: Pak Wira.** Dia juga pernah balik dari masa depan. Di 2025 dia memberi jam ke orang yang ingat banyak, supaya dirinya yang di masa lalu punya mesin uang. Begitu melihat jam itu di tangan Arga, dia tahu harus memodali siapa. Waktu ingatan Arga habis, Arga dibuang.
 
-**Teman.** Dito pergi akhir 2019 karena dibohongi, kembali 2023 sesudah Arga jujur. Sari pergi 2020, kembali 2024. Bang Jaka, pemakai pertama, selalu kena akibatnya duluan.
+**Teman.** Dito pergi akhir 2019 karena dibohongi, kembali 2023 sesudah Arga jujur. Sari pergi di ep 16, kembali waktu Arga sudah dipecat. Bang Jaka, pemakai pertama, selalu kena akibatnya duluan.
 
-**Akhirnya.** Sejak ep 20 Arga tidak punya contekan. Dia jujur ke Dito (24), Ratih (28), lalu Laras (29). Laras boleh memakai jamnya, tapi memilih tinggal, dan tidak memaafkan. Besoknya Arga punya pilihan yang sama seperti ep 1, dan kali ini dia memilih tanpa tahu masa depannya. Nala tidak kembali.
+**Akhirnya.** Sejak ep 16 Arga tidak punya contekan. Dia jujur ke Dito (17), Ratih, lalu Laras (19). Laras boleh memakai jamnya, tapi memilih tinggal, dan tidak memaafkan. Besoknya Arga punya pilihan yang sama seperti ep 1, dan kali ini dia memilih tanpa tahu masa depannya. Nala tidak kembali.
 
 **Bedanya dari cerita sejenis**
 
 - *Reborn Rich*: jadi cucu konglomerat, balas dendam. Di sini badan sendiri, tanpa warisan, bukan mimpi.
 - *Yesterday* (2019): penyanyi memakai lagu yang cuma dia ingat, mengaku, lalu bahagia. Di sini pemilik idenya ada, dirugikan, dan tidak memaafkan.
 
-## 3. Timeline 30 episode
+## 3. Timeline 20 episode
 
 Miring = rasanya.
 
@@ -82,55 +83,39 @@ Miring = rasanya.
 |---|---|---|---|---|---|
 | **11. TikTuk** · *panik, lalu ngakak* | Agu 2017 - Jul 2018 | Arga bikin TikTuk. Tampilannya persis, tapi orang bosan dalam dua menit. Dia nggak tahu cara kerja di baliknya. Dito yang bikin: aplikasinya nebak video kesukaan kita. Video pertama yang meledak: Bang Jaka joget pakai helm. | Niru tampilan gampang. Yang di baliknya, susah. | Arga sadar: makin banyak yang dia ubah, makin sering ingatannya salah. | Sejuta orang, lalu layarnya hitam: diblokir pemerintah, setahun lebih cepat dari yang Arga ingat. "Kalau ingatanku salah, keponakanku Nala jadi lahir nggak?" |
 | **12. Diblokir** · *bersalah* | 3-10 Jul 2018 | (Blokirnya sudah terjadi di akhir ep 11; mulai dari akibatnya.) TikTuk diblokir pemerintah karena banyak video nggak pantas. Hari itu adik Dito nikah, dan Dito harus gantiin ayahnya. Dia malah di kantor, ngehapus video. | Bikin tempat ramai, harus ada yang jaga. | Di foto keluarga, kursi Dito kosong. | Manila telepon: "Kami mau juga." |
-| **13. Manila** · *lucu, lalu nyesek* | Sep - Des 2018 | TikTuk buka di Manila, terjemahannya ngaco semua, dan orang-orang ketawa. Cuma Mas Bayu yang bisa beresin. Padahal dia mau nikah sama Ratih. "Cuma sebulan," kata Arga. Jadinya setengah tahun. | "Cuma sebentar" sering bohong. | Ratih dan Mas Bayu putus. | Ratih: "Jangan sebut nama dia lagi." |
-| **14. Nanti Dulu** · *malu* | Feb - Jul 2019 | Ide Pak Wira: belanja sekarang, bayar nanti. Semua orang pakai, angkanya terbang. Bang Jaka ngutang buat sekolah anak, terus ngutang lagi buat bayar yang pertama. | Laku belum tentu nolong. | Motor Bang Jaka diambil. | Bang Jaka: "Nggak apa-apa, Mas. Saya jalan kaki." |
-| **15. Ulang Tahun Nala** · *sedih* | Agu 2019 | TikTuk jadi nomor satu di Amerika. Di tengah pesta, alarm HP Arga bunyi: "Nala lahir". Dia lari keluar dan nelepon kakaknya. | Menang nggak ada gunanya kalau salah yang dikejar. | Nala nggak lahir. | "Kak, hari ini ngapain?" "Nggak ngapa-ngapain. Kenapa?" |
+| **13. Ulang Tahun Nala** · *lucu, lalu sedih* · sekitar 150 detik | Sep 2018 - Agu 2019 | Alarm "Nala lahir" di HP Arga kelihatan dari awal. TikTuk buka di Manila, terjemahannya ngaco, orang-orang ketawa. Cuma Mas Bayu yang bisa beresin, padahal dia mau nikah sama Ratih. "Cuma sebulan," kata Arga; jadinya setengah tahun, dan mereka putus. Agustus 2019, kantor lagi pesta, alarmnya bunyi. Arga lari keluar dan nelepon kakaknya. | "Cuma sebentar" sering bohong. | Ratih dan Mas Bayu putus. Nala nggak lahir. | "Kak, hari ini ngapain?" "Nggak ngapa-ngapain. Kenapa?" |
+| **14. Gudang Masker** · *tegang* | Des 2019 | Arga ingat bakal ada wabah. Dia beli masker segudang dan nggak bilang siapa-siapa. Dito nemu gudangnya: "Kok lu tahu?" Arga bohong lagi: "Feeling aja." Dito menepati kata-katanya di ep 12. | Tahu dan diam itu juga pilihan. | Dito pergi. | Dito: "Lu nggak percaya gue. Ya udah." |
+| **15. Dia Juga** · *merinding* | Feb - Mar 2020 | Wabahnya datang. Rumah sakit tempat Bang Jaka dirawat kehabisan masker, dan Arga buka gudangnya, gratis. Bang Jaka sembuh. Pak Wira curiga dari situ, lalu nunjuk jam Arga: "Itu jam saya. Saya juga pernah balik." Akhirnya ada yang ngerti, dan Arga cerita soal Nala. | Yang paling ngerti kamu belum tentu temanmu. | Pak Wira sekarang tahu semuanya. | "Jamnya nyala sepuluh tahun sekali. Mau Nala? Tunggu 2025." |
 
-### Babak 4 · Yang Dia Tahu (2019-2021)
-
-| # | Waktu | Yang terjadi | Pelajaran | Harga | Gantungan |
-|---|---|---|---|---|---|
-| **16. Gudang Masker** · *tegang* | Des 2019 | Arga ingat bakal ada wabah. Dia beli masker segudang dan nggak bilang siapa-siapa. Dito nemu gudangnya: "Kok lu tahu?" Arga bohong: "Feeling aja." | Tahu dan diam itu juga pilihan. | Dito pergi. | Dito: "Lu nggak percaya gue. Ya udah." |
-| **17. Dia Juga** · *merinding* | Feb - 2 Mar 2020 | Pak Wira nunjuk jam Arga: "Itu jam saya. Saya juga pernah balik." Akhirnya ada yang ngerti. Arga cerita soal Nala. | Yang paling ngerti kamu belum tentu temanmu. | Pak Wira sekarang tahu semuanya. | Pak Wira: "Jamnya nyala sepuluh tahun sekali. Mau Nala? Tunggu 2025." |
-| **18. Semua di Kotak** · *lucu, lalu takut* | Mar - Jul 2020 | Semua orang di rumah, sekolah dan kerja lewat Zumpa buatan Arga. Ibu lupa matiin mik dan ngomelin satu kantor. Satu kotak nyala dari rumah sakit: Bang Jaka, dan perawatnya kehabisan masker. Arga buka gudangnya, gratis. | Yang kamu simpan, mungkin orang lain butuh. | Bang Jaka hampir telat ditolong. Dia sembuh. | Koran: "Pahlawan Masker." Arga nggak sanggup bacanya. |
-| **19. GoTong** · *ragu* | Okt - Des 2020 | Pak Wira mau semua perusahaan digabung jadi satu raksasa: GoTong. Sari numpuk tiga ember bocor: "Digabung juga tetap bocor." Arga tetap setuju. | Besar belum tentu kuat. | Sari pergi. | Tinggal Arga dan Pak Wira. |
-| **20. Contekan Habis** · *panik* | Jan - Feb 2021 | Tim Arga punya AI yang bisa diajak ngobrol. "Santai," kata Arga, "itu baru ramai akhir 2022." Bulan depannya OpenAja ngeluarin duluan. Ingatannya udah nggak berlaku. | Contekan bisa basi. | Mulai sekarang Arga nggak tahu apa-apa. | "Besok bakal gimana? Aku nggak tahu." |
-
-### Babak 5 · Tanpa Contekan (2021-2024)
+### Babak 4 · Tanpa Contekan (2021-2025)
 
 | # | Waktu | Yang terjadi | Pelajaran | Harga | Gantungan |
 |---|---|---|---|---|---|
-| **21. Rantang** · *hangat; diceritakan Ibu* | 2021 | Laras kehilangan kerja di Kopi Kenalan. Ibu ngajak dia masak. Jadilah Rantang: masakan tetangga, diantar pakai rantang. Meledak. Arga datang mau beli. Ibu sendiri yang ngusir. | Ide bagus kadang dari dapur sendiri. | Ibu pilih kerja sama Laras. | Laras: "Sangu, kebetulan. Kopi, kebetulan. Yang ini jangan diambil juga, ya, Mas." |
-| **22. Orang Terkaya** · *bangga, lalu sepi* | Jun 2022 | GoTong dijual ke umum di New York. Arga mencet bel, dan dalam semenit dia kaya raya. Dia noleh mau tos. Nggak ada temannya di panggung. | Menang sendirian itu sepi. | Dito dan Sari nonton dari rumah. | Besok paginya, harganya jatuh. |
-| **23. Seribu Nama** · *berat* | Feb 2023 | GoTong kehabisan uang. Arga harus mecat seribu orang, dan kertasnya bertuliskan: "Per hari ini, Anda kami pecat." Kalimat yang dulu buat dia. | Yang salah hitung bosnya, yang bayar karyawannya. | Nama terakhir: Mas Bayu. | Ibu: "Dito ngajar di SMK. Sana, minta maaf." |
-| **24. Jujur** · *lega* | Mar - Sep 2023 | Murid Dito bikin AI yang ngerti bahasa daerah: Cak GPT. Dito mau bantu asal Arga jujur. Arga cerita semuanya. Dito diam lama: "Pantesan. Gudang masker." Di pasar, seorang nenek ngobrol sama Cak GPT pakai bahasa Jawa, dan malah curhat. | Teman balik karena jujur, bukan karena uang. | Dito tahu Arga bohong delapan tahun. | Cak GPT meledak. Terus dia salah jawab. |
-| **25. Dipecat Lagi** · *marah* | Jan 2024 | Cak GPT salah ngasih takaran pupuk, dan sawah orang rusak. Arga matiin dulu dan minta maaf. Pak Wira nggak mau rugi. Suaranya paling banyak, jadi Arga dipecat pakai kalimat yang sama. | Salah itu diakui, bukan ditutupi. | Jabatan dan uangnya habis. | Pak Wira: "Saya nggak pernah kasihan. Saya butuh ingatan Anda. Sekarang habis." |
+| **16. Orang Terkaya** · *bangga, lalu sepi* | 2021 - Jun 2022 | Pak Wira menggabung semua perusahaan Arga jadi satu: GoTong. Sari nggak setuju, dan pergi. GoTong dijual ke umum, Arga mencet bel, dan dalam semenit dia kaya raya. Dia noleh mau tos: nggak ada temannya. Lalu ada kejadian besar yang sama sekali beda dari ingatannya. | Menang sendirian itu sepi. | Dito dan Sari nonton dari rumah. Contekannya habis. | "Besok bakal gimana? Aku nggak tahu." |
+| **17. Cak GPT** · *lega, lalu lucu* | 2023 | Dito sekarang ngajar di SMK. Muridnya bikin AI yang ngerti bahasa daerah: Cak GPT. Dito mau bantu asal Arga jujur, jadi Arga cerita semuanya. Dito diam lama: "Pantesan. Gudang masker." Di pasar, seorang nenek ngobrol sama Cak GPT pakai bahasa Jawa, dan malah curhat. Cak GPT meledak. | Teman balik karena jujur, bukan karena uang. | Dito tahu Arga bohong delapan tahun. | Cak GPT salah jawab. |
+| **18. Dipecat Lagi** · *marah, lalu hangat* | 2024 | Cak GPT salah ngasih takaran pupuk, dan sawah orang rusak. Arga mau matiin dulu dan minta maaf; Pak Wira nggak mau rugi, dan mecat Arga pakai kalimat yang sama. Arga jadi kurir di Rantang, usaha masakan tetangga punya Laras; seniornya Bang Jaka. Dia salah antar: makanan Ratih nyampe ke Mas Bayu, dan mereka ketemu buat tukeran. | Salah itu diakui, bukan ditutupi. | Jabatan dan uangnya habis. | Ratih senyum-senyum lihat HP. |
+| **19. Punya Laras** · *hangat, lalu tegang* | Jul - 20 Nov 2025 | Ratih dan Mas Bayu udah nikah, dan Ratih hamil. Arga yakin itu Nala; kata dokter: laki-laki. Arga cerita soal Nala ke Ratih. Lalu jamnya jalan lagi. Arga ngaku ke Laras: Sangu dan kopi itu idenya. Dia kasih jamnya: "Kamu bisa balik dan jadi duluan." Laras lihat dapurnya, dan nolak. | Minta maaf nggak berarti pasti dimaafin. | "Aku nggak maafin kamu." | Laras balikin jamnya: "Besok pagi. Kamu sendiri gimana?" |
+| **20. 09.40** · *deg-degan, lalu lega* | 21 Nov 2025 | Arga di lift yang sama. Pintunya kebuka ke 2015. Kalau masuk, Nala lahir, tapi bayi Ratih nggak pernah ada. HP bunyi: Ratih mau lahiran. Arga biarin pintunya nutup, dan lari. | Pilih, walau nggak tahu ujungnya. | Nala nggak kembali. | Dia gendong keponakannya. "Dia bakal jadi apa? Aku nggak tahu." Lalu ke penonton: "Kalau kamu, masuk nggak?" |
 
-### Babak 6 · Pilihan (2024-2025)
-
-| # | Waktu | Yang terjadi | Pelajaran | Harga | Gantungan |
-|---|---|---|---|---|---|
-| **26. Salah Antar** · *lucu, lalu hangat* | Mar - Jun 2024 | Arga ngelamar jadi kurir Rantang. Bosnya Laras lagi, seniornya Bang Jaka. Hari pertama dia salah antar: makanan Ratih nyampe ke Mas Bayu. Mereka ketemu buat tukeran. | Yang nggak direncanain kadang malah jadi. | Dari orang terkaya jadi kurir baru. | Ratih senyum-senyum lihat HP. |
-| **27. Bohongnya Pak Wira** · *berani* | Sep - Des 2024 | Sari balik bawa bukti: Pak Wira bohong soal uang GoTong, biar kelihatan untung. Ada tanda tangan Arga juga, yang nggak pernah dia baca. Arga tetap ngaku ke polisi. | Baca dulu, baru tanda tangan. | Arga ikut diperiksa. Dito nemenin. | Pak Wira ditangkap: "Jaga jamnya. Setahun lagi nyala." |
-| **28. Bayinya** · *bahagia, lalu nangis* | Jul 2025 | Ratih dan Mas Bayu udah nikah, dan Ratih hamil. Arga yakin itu Nala, dan udah beli bando merah. Kata dokter: laki-laki. Arga nangis, lalu cerita soal Nala. | Yang hilang nggak selalu bisa diganti. | Nala benar-benar nggak kembali. | Ratih: "Dia anaknya gimana?" "Kata dia, aku om terkeren." |
-| **29. Punya Laras** · *tegang* | 20 Nov 2025 | Jamnya jalan lagi. Arga ngaku ke Laras: Sangu dan kopi itu idenya. Dia kasih jamnya: "Kamu bisa balik dan jadi duluan." Laras lihat dapurnya, dan nolak. | Minta maaf nggak berarti pasti dimaafin. | "Aku nggak maafin kamu." | Laras balikin jamnya: "Besok pagi. Kamu sendiri gimana?" |
-| **30. 09.40** · *deg-degan, lalu lega* | 21 Nov 2025 | Arga di lift yang sama. Pintunya kebuka ke 2015. Kalau masuk, Nala lahir, tapi bayi Ratih nggak pernah ada. HP bunyi: Ratih mau lahiran. Arga biarin pintunya nutup, dan lari. | Pilih, walau nggak tahu ujungnya. | Nala nggak kembali. | Dia gendong keponakannya. "Dia bakal jadi apa? Aku nggak tahu." Lalu ke penonton: "Kalau kamu, masuk nggak?" |
+Yang paling padat: ep 18. Kalau tidak muat, bagian salah antar pindah ke awal ep 19. Nasib Pak Wira sesudah ep 18 belum diputuskan; cukup satu kalimat di ep 19.
 
 ## 4. Tanam dan petik
 
 | Ditanam | Dipetik |
 |---|---|
-| Ratih ketemu suaminya di kantor lama Arga (1) | Dikenalkan (4), lift (10), Manila (13), salah antar (26) |
-| "Jadi, mau nggak?" dan pintu lift 09.40 (1) | Pilihan yang sama (30) |
-| "Kata dia, aku om terkeren" (1) | Diceritakan ke Ratih (28) |
-| "Kayaknya dia kasihan" (1) | "Saya nggak pernah kasihan" (25) |
-| Jam dari Pak Wira (1), dilihat lama (8) | "Itu jam saya" (17), nyala lagi (29-30) |
-| "Per hari ini, Anda kami pecat." (1) | Dibaca Arga (23), kena Arga lagi (25) |
-| "Kok lu tahu?" (3, 16) | Dijawab jujur (24) |
-| Laras: "Yah. Keduluan." (5, 9) | "Kebetulan lagi?" (9), "Yang ini jangan diambil juga" (21), diakui (29) |
-| Bang Jaka pemakai pertama (6) | Motor (14), masker (18), senior Arga (26) |
-| Suara Pak Wira paling banyak (8) | Arga dipecat (25) |
-| "Ingatanku makin sering salah" (11) | Contekan habis (20) |
+| Ratih ketemu suaminya di kantor lama Arga (1) | Dikenalkan (4), lift (10), Manila (13), salah antar (18) |
+| "Jadi, mau nggak?" dan pintu lift 09.40 (1) | Pilihan yang sama (20) |
+| "Kata dia, aku om terkeren" (1) | Diceritakan ke Ratih (19) |
+| "Kayaknya dia kasihan" (1) | "Saya nggak pernah kasihan. Saya butuh ingatan Anda." (18) |
+| Jam dari Pak Wira (1), dilihat lama (8) | "Itu jam saya" (15), nyala lagi (19-20) |
+| "Per hari ini, Anda kami pecat." (1) | Kena Arga lagi (18) |
+| "Kok lu tahu?" (3, 14) | Dijawab jujur (17) |
+| "Janji" tidak ikut campur (10) | Dilanggar (13) |
+| "Sekali lagi lu bohong, gue pergi." (12) | Dito pergi (14) |
+| Laras: "Yah. Keduluan." (5, 9) | "Kebetulan lagi?" (9), diakui (19) |
+| Bang Jaka pemakai pertama (6) | Masker (15), senior Arga (18) |
+| Suara Pak Wira paling banyak (8) | Arga dipecat (18) |
+| "Ingatanku makin sering salah" (11) | Contekan habis (16) |
 
 ## 5. Daftar perusahaan
 
@@ -138,40 +123,36 @@ Miring = rasanya.
 |---|---|---|---|---|---|
 | GoJag (saingan) | ojek online | Gojek, Jan 2015 | sudah ada | 2 | **Tinggi** |
 | Syopi (tempat jualan) | toko online | Shopee, 1 Des 2015 | Des 2015 | 2-3 | **Tinggi** |
-| Sangu | bayar pakai HP | DANA, 2018 | 2016 (dunia lama: 2017, punya Laras) | 5-8, 10, 29 | Rendah |
-| Kopi Kenalan | kopi | Kopi Kenangan, 2017 | 2017 | 1, 9, 21, 29 | Sedang |
-| TikTuk | video pendek | TikTok, Sep 2017 | Agu 2017 | 1, 11-13, 15 | **Tinggi** |
-| Nanti Dulu | bayar belakangan | tidak ada | 2019 | 14 | Rendah |
-| Zumpa | rapat video | Zoom, sudah lebih dulu ada | 2020 | 18 | Rendah |
-| GoTong | gabungan semuanya | GoTo, 2021 | awal 2021 | 19, 22-23, 25, 27 | Sedang |
-| OpenAja (saingan) | AI | OpenAI | sudah ada | 20 | Sedang |
-| Rantang (punya Laras) | masakan tetangga | tidak ada | 2021 | 21, 26, 29 | Rendah |
-| Cak GPT | AI bahasa daerah | ChatGPT, Nov 2022 | 2023 | 24-25 | Sedang |
+| Sangu | bayar pakai HP | DANA, 2018 | 2016 (dunia lama: 2017, punya Laras) | 5-8, 10, 19 | Rendah |
+| Kopi Kenalan | kopi | Kopi Kenangan, 2017 | 2017 | 1, 9, 19 | Sedang |
+| TikTuk | video pendek | TikTok, Sep 2017 | Agu 2017 | 1, 11-13 | **Tinggi** |
+| GoTong | gabungan semuanya | GoTo, 2021 | awal 2021 | 16, 18 | Sedang |
+| Rantang (punya Laras) | masakan tetangga | tidak ada | 2021 | 18-19 | Rendah |
+| Cak GPT | AI bahasa daerah | ChatGPT, Nov 2022 | 2023 | 17-18 | Sedang |
 
 HaloDong dibuang.
 
 ## 6. Kit yang belum ada
 
 - **Sudah ada, dipakai lagi di tiap episode "aku":** `pojok`, `layar`, `tangan`, `gelap`, `silau`, `melesat`, `meja_kita`, `wisudawan`, `logo`, `ponsel`.
-- **Tokoh:** Mas Bayu, suami Ratih (fotonya di ep 1; utuh di 4, 10, 13, 23, 26, 28) · Laras kasir (5), barista (9), pemilik Rantang (21, 26, 29) · Ratih utuh, muda dan 2025, juga hamil (4, 10, 28, 30) · Dito guru (24) · murid SMK, nenek (24) · Arga kurir (26-30) · perawat (18) · dokter (28) · polisi (27) · bayi (30).
-- **Ibu:** gambarnya 32 tahun, perlu sekitar 48-58.
-- **Latar:** konter pulsa (5) · gerai kopi (9) · tangga kantor (10) · pelaminan (12) · Manila (13) · pesta di Amerika (15) · gudang (16) · bangsal (18) · bursa (22) · SMK, pasar (24) · sawah (25) · dapur (21, 29) · ruang dokter (28) · rumah sakit (30).
-- **Benda:** helm (2, 11) · sarung HP, paket (3) · struk bergambar (5) · amplop gaji, mesin jahit (7) · kursi kosong (12) · alarm HP (15) · masker (16, 18) · kotak Zumpa (18) · ember bocor (19) · rantang (21, 26, 29) · bel (22) · bando merah (28).
-- **Jam:** jarum berhenti (2-28) dan jalan lagi (29-30).
+- **Tokoh:** Laras pemilik Rantang (18, 19) · Ratih hamil (19, 20) · Dito guru, murid SMK, nenek (17) · Arga kurir (18-20) · perawat (15) · dokter (19) · bayi (20).
+- **Latar:** Manila (13) · gudang (14) · bangsal (15) · panggung bursa (16) · SMK, pasar (17) · sawah (18) · dapur Rantang (19) · ruang dokter (19) · rumah sakit (20).
+- **Benda:** alarm HP (13) · masker (14, 15) · bel (16) · rantang (18, 19).
+- **Jam:** jarum berhenti (2-18) dan jalan lagi (19-20).
 
 ## 7. Sudah diputuskan
 
 1. Format seperti §1.
 2. Dompet digitalnya bernama Sangu. GoJag, Syopi, TikTuk untuk draf; cek merek sebelum tayang.
 3. Laras tidak lompat dan tidak memaafkan.
-4. Pandemi dan utang tetap ada, tanpa adegan kematian atau saran keuangan.
+4. Pandemi tetap ada, tanpa adegan kematian atau saran keuangan.
 
 ## 8. Gaya
 
 Aturan dari revisi yang sudah disetujui.
 
 - G-1 Diceritakan "aku" langsung ke penonton, kalimat pendek, satu pikiran per baris. Mulai ep 2 minimal separuh barisnya percakapan; "aku" cuma menyambung. (ep 1: "pembawaan cerita, scriptnya kalo di buat konsep kayak gini")
-- G-2 "Aku" biasanya Arga. Episode dari mata orang lain (5 Laras, 21 Ibu, 28 Pak Wira) diceritakan orang itu, dan penonton tahu dari baris pertama.
+- G-2 "Aku" selalu Arga.
 - G-3 Pembuka memberi hasil atau janjinya dulu, baru mundur ke awal.
 - G-4 Latar dilihat dari mata "aku": tangannya, HP-nya, orang di depannya. Masa yang ditinggalkan gelap, 2015 terang. (ep 1: "liat latarnya")
 - G-5 Pojok atas selalu memuat tanggal, dan mulai ep 2 tahun di arloji: itu taruhan seri ini. Bukan saldo.
@@ -196,14 +177,14 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 
 - ep 1 · Jumat 21 Nov 2025: dipecat 09.20, pintu lift terbuka 09.40. Lalu 21 Nov 2015, 09.41, aula wisuda Arga. Dia langsung tahu: "Ini 2015. Umurku 22 lagi!"
 - ep 1 · Arga di 2025: 32 tahun, "karyawan biasa". Nama kantornya, Sangu dan Laras belum disebut.
-- ep 1 · Kalimat pemecatan, kembali kata per kata di ep 23: "Per hari ini, Anda kami pecat."
+- ep 1 · Kalimat pemecatan, kembali kata per kata di ep 18: "Per hari ini, Anda kami pecat."
 - ep 1 · Pak Wira, "bos besarku", di lift: "Jam ini bawa Anda ke sepuluh tahun lalu. Tapi tidak bisa pulang." Arga: "Kayaknya dia kasihan." Dia kira itu bercanda. Cara kerja jamnya tidak dijelaskan lebih jauh.
 - ep 1 · Jamnya emas, di pergelangan kiri Arga, ikut ke 2015.
 - ep 1 · Nala, keponakannya, 6 tahun. Tiap pagi Arga antar dia sekolah. "Kata dia, aku om terkeren. Ya om-nya cuma aku."
 - ep 1 · Di 2015 TikTuk dan Kopi Kenalan belum ada.
 - ep 1 · Dito, sahabatnya: "Arga! Bikin perusahaan, yuk. Berdua." Arga: "Dulu aku tolak, dan nyesel sepuluh tahun." Ratih di telepon: "Nala siapa?" Dia belum tahu apa-apa soal masa depan.
 - ep 1 · "Kakakku ketemu suaminya di kantorku dulu." Ikut Dito: Arga tidak pernah kerja di sana, "Nala nggak bakal lahir." Tolak: "Nala lahir. Tapi aku dipecat lagi." Nama suaminya belum disebut.
-- ep 1 · Belum terjawab: Dito, "Jadi, mau nggak?" (2), kenapa tidak dikenalkan saja (4), kenapa Pak Wira memberi jamnya (17, 25), Nala lahir atau tidak (15, 28, 30).
+- ep 1 · Belum terjawab: Dito, "Jadi, mau nggak?" (2), kenapa tidak dikenalkan saja (4), kenapa Pak Wira memberi jamnya (15, 18), Nala lahir atau tidak (13, 19, 20).
 - ep 2 · 21 Nov 2015, siang sampai 18.00: DitoJek, cari satu penumpang, dapat nol. GoJag sudah ada sejak awal 2015; Arga: "Aku kira baru ada tahun depan."
 - ep 2 · Arga ke Nala: "Nanti Om urus." Dito tidak tahu apa-apa soal masa depan.
 - ep 2 · Bang Jaka, sopir GoJag, menjemput Arga dan beli helm DITOJEK, dua puluh ribu. Itu seluruh modal mereka.
@@ -217,7 +198,7 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 4 · Rencana Arga dan Dito: bikin kantor, "buat jodohin kakak lu". Dito belum tahu itu kantor yang memecat Arga di 2025.
 - ep 5 · 6 Feb 2016: Sangu sudah jadi, buatan Dito. Sari, teman kuliah, mengatur uangnya. Sepuluh toko memasang stikernya; yang kesepuluh konter Laras.
 - ep 5 · Arga ke penonton: "Ini demi Nala, keponakanku yang belum lahir." Penonton tahu dia nyolong idenya; Dito dan Sari tidak.
-- ep 5 · Laras menggambar ide yang sama tiap malam di struk, dengan nama SANGU, dan sedang menabung. "Bagus namanya." "Yah. Keduluan." Arga memegang struknya. Laras sudah curiga namanya sama: "Kebetulan?" Di ep 9 dan 21 dia sudah punya alasan buat curiga.
+- ep 5 · Laras menggambar ide yang sama tiap malam di struk, dengan nama SANGU, dan sedang menabung. "Bagus namanya." "Yah. Keduluan." Arga memegang struknya. Laras sudah curiga namanya sama: "Kebetulan?" Di ep 9 dan 19 dia sudah punya alasan buat curiga.
 - ep 5 · Belum terjawab: "Namanya sama, ya, Mas. Kebetulan?" (6).
 - ep 6 · "Iya. Kebetulan." Laras tidak percaya, diam, dan mengambil lagi struknya.
 - ep 6 · Kantong rahasia (pakai kode) lahir dari Bang Jaka yang menyembunyikan uang bakso dari istrinya. Stiker ayam joget buatan Dito dihapus. Istri Bang Jaka juga minta kantong, buat beliin dia HP baru; Bang Jaka mendengarnya.
@@ -226,16 +207,16 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 7 · Ibu menjual mesin jahit yang menyekolahkan Arga dan Ratih, buat gaji Dito, Sari, dan amplop ketiga tanpa nama: "Yang satu lagi anak Ibu."
 - ep 7 · 28 Okt 2016: Pak Wira mau memodali, karena "jarang ada yang balikin uang orang sampai habis". Arga ingat kantornya yang memecat dia di 2025. Dito: "Mesin Ibu bisa kita beli lagi!" Belum terjawab: diterima atau tidak (8), mesinnya kembali atau tidak.
 - ep 8 · 7 Nov 2016: Pak Wira datang ke kosan, modal Rp5 miliar, syaratnya 6 dari 10 suara; Arga, Dito, Sari punya 4. Alasannya: Sangu ditutup tapi uang semua orang dibalikin. Arga setuju walau Sari bilang "Nanti dia yang berkuasa". 8 Nov: mesin jahit Ibu ditebus.
-- ep 8 · 14 Nov 2016, kantor baru: Dito kalah voting pertama soal logo ayam joget ("Orangnya satu, suaranya enam"). Pak Wira lihat jam Arga: "Dapat dari mana?" Belum dijawab (17). Jamnya mati di 09.41 sejak ep 1.
+- ep 8 · 14 Nov 2016, kantor baru: Dito kalah voting pertama soal logo ayam joget ("Orangnya satu, suaranya enam"). Pak Wira lihat jam Arga: "Dapat dari mana?" Belum dijawab (15). Jamnya mati di 09.41 sejak ep 1.
 - ep 8 · Bang Jaka pura-pura jadi Direktur Transportasi, cuma hari itu.
-- ep 9 · 14 Nov 2016: Arga ke Pak Wira soal jamnya: "Dari... kakek saya, Pak." Pak Wira: "Dijaga baik-baik." Dia tidak bertanya lagi. Jawaban yang benar: ep 17.
+- ep 9 · 14 Nov 2016: Arga ke Pak Wira soal jamnya: "Dari... kakek saya, Pak." Pak Wira: "Dijaga baik-baik." Dia tidak bertanya lagi. Jawaban yang benar: ep 15.
 - ep 9 · Lima miliar itu modal perusahaan, bukan khusus Sangu. Sangu belum dapat izin, jadi Pak Wira setuju jualan kopi: "Boleh. Asal laku."
 - ep 9 · 6 Mar 2017: Kopi Kenalan buka, laku tiga (dua dibeli Ibu, satu Bang Jaka biar boleh numpang toilet). Resep Arga ngarang. "Kucingnya pindah rumah."
 - ep 9 · 8 Mar 2017: Laras jadi barista karena tempat kerjanya tutup dan dia butuh uang. Es kopi susu gula merah itu resep dia. Juni 2017: 500 gelas sehari.
-- ep 9 · 9 Jun 2017: Laras bilang resep itu tadinya buat kedainya sendiri, "Keduluan kamu lagi." Di bukunya: BUKA MARET 2017. "Kok kamu selalu duluan, Mas?" "Kebetulan, Mbak." "Kebetulan lagi?" Arga belum mengaku (29). Laras tetap kerja di sana sampai ep 21.
+- ep 9 · 9 Jun 2017: Laras bilang resep itu tadinya buat kedainya sendiri, "Keduluan kamu lagi." Di bukunya: BUKA MARET 2017. "Kok kamu selalu duluan, Mas?" "Kebetulan, Mbak." "Kebetulan lagi?" Arga belum mengaku (19). Sesudah itu dia bikin Rantang (disebut di ep 18).
 - ep 10 · 10 Jul 2017: Mas Bayu mulai kerja di kantor Kopi Kenalan, lantai 10, sebagai penulis iklan. Dia masih takut sama Arga, tapi "Gajinya gede." Itu alasan dia yang dikirim ke Manila (13).
 - ep 10 · Arga minta Bang Jaka dan teknisi gedung memacetkan lift waktu ada dua orang di dalamnya. Yang kejebak Arga dan Dito, dua jam. Ratih dan Mas Bayu tahu mereka mau dijodohkan lagi, naik tangga, dan makan siang Arga dihabiskan berdua.
-- ep 10 · Dito tahu Arga ngotot menjodohkan karena "Pengen punya keponakan." Soal 2025 dia belum tahu (24).
+- ep 10 · Dito tahu Arga ngotot menjodohkan karena "Pengen punya keponakan." Soal 2025 dia belum tahu (17).
 - ep 10 · 31 Jul 2017: Ratih dan Mas Bayu jadian. Ratih: "Jangan ikut campur lagi, ya." Arga: "Janji.", dengan muka waktu dia bohong. Dilanggar di ep 13. "Dua tahun lagi, Nala lahir."
 - ep 11 · 7 Agu 2017: untung Kopi Kenalan habis buat bikin TikTuk. Dito yang bikin aplikasinya, Sari ngatur uangnya. 6 Nov 2017: dicoba Ibu dan Bang Jaka, bosan dalam dua menit; Dito sadar aplikasinya harus nebak orang sukanya apa.
 - ep 11 · 12-13 Mar 2018: Arga pesan seribu kaus kambing karena di ingatannya video kambing yang viral pertama. Yang viral Bang Jaka joget pakai helm DITOJEK; istrinya tahu dari sandal pink bunganya. Arga, Dito, dan Sari memakai kaus kambing itu.
@@ -243,5 +224,5 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 11 · 3 Jul 2018: sejuta pemakai, lalu TikTuk diblokir pemerintah. Alasannya belum disebut (12).
 - ep 12 · 3 Jul 2018: TikTuk diblokir karena banyak video nggak pantas dan nggak ada yang ngecek; Arga, Sari, dan Dito masing-masing mengira yang lain. Syaratnya semua dihapus sebelum Minggu 8 Juli jam 20.00, jam yang sama dengan foto keluarga di nikahan Rian, adik Dito. Ayah mereka sudah meninggal; Dito yang harusnya duduk di kursinya.
 - ep 12 · 8 Jul 2018: Arga janji mengingatkan Dito jam tujuh, lalu diam. Ke Rian dia bilang "udah di jalan", ke Dito "Belum." Videonya habis tepat jam 20.00, Dito sampai 21.30, fotonya sudah diambil dengan kursi kosong. Foto itu sekarang ada di meja Dito.
-- ep 12 · 10 Jul 2018: TikTuk dibuka lagi. Dito: "Sekali lagi lu bohong, gue pergi." Jadi di ep 13-15 Dito tidak boleh memergoki Arga bohong; itu bahan ep 16.
+- ep 12 · 10 Jul 2018: TikTuk dibuka lagi. Dito: "Sekali lagi lu bohong, gue pergi." Jadi di ep 13 Dito tidak boleh memergoki Arga bohong; itu bahan ep 14.
 - ep 12 · Tiap malam ada yang ngecek video, malam itu Arga. Liza dari Manila menelepon minta TikTuk dibuka di Filipina. "Harusnya aku tolak." Arga: "Bisa." (13)
