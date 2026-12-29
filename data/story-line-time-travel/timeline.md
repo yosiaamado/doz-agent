@@ -73,7 +73,7 @@ Miring = rasanya.
 | **6. Bang Jaka** · *lucu* | Mei - Agu 2016 | Dibuka dengan jawaban Arga ke Laras: "Kebetulan." Laras nggak percaya, tapi nggak ngejar. Sangu sepi. Arga ikut Bang Jaka narik seharian. Ternyata dia pakai Sangu buat nyembunyiin uang jajan dari istrinya. Arga bikin fitur kantong rahasia, dan semua sopir ikut. Istrinya juga. | Lihat orang makainya buat apa. | Fitur buatan Dito tiga bulan dibuang. | Surat datang: Sangu harus berhenti. |
 | **7. Belum Izin** · *takut, lalu terharu* | Agu - Okt 2016 | Sangu ditutup sementara karena belum punya izin. Uang habis, gaji belum dibayar. Pagi-pagi, amplop gaji udah ada di meja. Ibu yang ngisi. | Izin dulu, baru jalan. | Ibu jual mesin jahitnya. | Ada yang mau kasih modal. Orangnya Pak Wira. |
 | **8. Bos Besar** · *curiga* | Nov 2016 | Pak Wira, yang ngasih jam di 2025, datang bawa modal. Dia belum kenal Arga. Arga merasa menang, dan setuju waktu Pak Wira minta suara paling banyak. | Siapa yang punya suara paling banyak, dia bosnya. | Perusahaan itu bukan sepenuhnya punya Arga lagi. | Pak Wira lihat pergelangan Arga: "Jam bagus. Dapat dari mana?" |
-| **9. Kopi Kenalan** · *senang, lalu nggak enak hati* | Mar - Jun 2017 | Arga buka Kopi Kenalan: es kopi susu gula aren. Hari pertama cuma laku tiga, dua dibeli Ibu. Sebulan kemudian antre sampai jalan. Barista barunya: Laras. | Benerin satu toko dulu, baru buka banyak. | Ide Laras keduluan lagi. | Laras: "Aku pernah punya ide kayak gini, Mas." |
+| **9. Kopi Kenalan** · *lucu, lalu nggak enak hati* | Nov 2016 - Jun 2017 | Pak Wira tanya jamnya, Arga bohong: "Dari kakek saya." Sangu belum dapat izin, jadi modalnya dipakai jualan es kopi susu. Hari pertama laku tiga: Arga cuma pernah beli, resepnya ngarang. Yang ngelamar jadi barista: Laras, dan resep dia yang bikin antre sampai jalan. | Tahu apa yang laku belum tentu bisa bikinnya. | Laras lagi nabung buat kedai kopi sendiri. Keduluan lagi. | "Kebetulan, Mbak." "Kebetulan lagi?" |
 | **10. Lift Macet** · *lucu, lalu lega* | Jul 2017 | Dulu Ratih dan Mas Bayu kenalan karena kejebak di lift. Mas Bayu sekarang kerja di kantor Arga, jadi Arga sengaja macetin liftnya. Yang kejebak malah Arga sama Dito. Ratih naik tangga, bareng Mas Bayu. Mereka jadian. | Rencana boleh gagal, asal hasilnya dapat. | Dua jam di lift sama Dito. | "Dua tahun lagi, Nala lahir." |
 
 ### Babak 3 · Dunia (Jakarta, Manila, Amerika, 2017-2019)
@@ -100,7 +100,7 @@ Miring = rasanya.
 
 | # | Waktu | Yang terjadi | Pelajaran | Harga | Gantungan |
 |---|---|---|---|---|---|
-| **21. Rantang** · *hangat; diceritakan Ibu* | 2021 | Laras kehilangan kerja di Kopi Kenalan. Ibu ngajak dia masak. Jadilah Rantang: masakan tetangga, diantar pakai rantang. Meledak. Arga datang mau beli. Ibu sendiri yang ngusir. | Ide bagus kadang dari dapur sendiri. | Ibu pilih kerja sama Laras. | Laras: "Dua kali ideku keduluan kamu. Kok bisa?" |
+| **21. Rantang** · *hangat; diceritakan Ibu* | 2021 | Laras kehilangan kerja di Kopi Kenalan. Ibu ngajak dia masak. Jadilah Rantang: masakan tetangga, diantar pakai rantang. Meledak. Arga datang mau beli. Ibu sendiri yang ngusir. | Ide bagus kadang dari dapur sendiri. | Ibu pilih kerja sama Laras. | Laras: "Sangu, kebetulan. Kopi, kebetulan. Yang ini jangan diambil juga, ya, Mas." |
 | **22. Orang Terkaya** · *bangga, lalu sepi* | Jun 2022 | GoTong dijual ke umum di New York. Arga mencet bel, dan dalam semenit dia kaya raya. Dia noleh mau tos. Nggak ada temannya di panggung. | Menang sendirian itu sepi. | Dito dan Sari nonton dari rumah. | Besok paginya, harganya jatuh. |
 | **23. Seribu Nama** · *berat* | Feb 2023 | GoTong kehabisan uang. Arga harus mecat seribu orang, dan kertasnya bertuliskan: "Per hari ini, Anda kami pecat." Kalimat yang dulu buat dia. | Yang salah hitung bosnya, yang bayar karyawannya. | Nama terakhir: Mas Bayu. | Ibu: "Dito ngajar di SMK. Sana, minta maaf." |
 | **24. Jujur** · *lega* | Mar - Sep 2023 | Murid Dito bikin AI yang ngerti bahasa daerah: Cak GPT. Dito mau bantu asal Arga jujur. Arga cerita semuanya. Dito diam lama: "Pantesan. Gudang masker." Di pasar, seorang nenek ngobrol sama Cak GPT pakai bahasa Jawa, dan malah curhat. | Teman balik karena jujur, bukan karena uang. | Dito tahu Arga bohong delapan tahun. | Cak GPT meledak. Terus dia salah jawab. |
@@ -127,7 +127,7 @@ Miring = rasanya.
 | Jam dari Pak Wira (1), dilihat lama (8) | "Itu jam saya" (17), nyala lagi (29-30) |
 | "Per hari ini, Anda kami pecat." (1) | Dibaca Arga (23), kena Arga lagi (25) |
 | "Kok lu tahu?" (3, 16) | Dijawab jujur (24) |
-| Laras: "Yah. Keduluan." (5, 9) | "Kok bisa?" (21), diakui (29) |
+| Laras: "Yah. Keduluan." (5, 9) | "Kebetulan lagi?" (9), "Yang ini jangan diambil juga" (21), diakui (29) |
 | Bang Jaka pemakai pertama (6) | Motor (14), masker (18), senior Arga (26) |
 | Suara Pak Wira paling banyak (8) | Arga dipecat (25) |
 | "Ingatanku makin sering salah" (11) | Contekan habis (20) |
@@ -215,7 +215,7 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 4 · Rencana Arga dan Dito: bikin kantor, "buat jodohin kakak lu". Dito belum tahu itu kantor yang memecat Arga di 2025.
 - ep 5 · 6 Feb 2016: Sangu sudah jadi, buatan Dito. Sari, teman kuliah, mengatur uangnya. Sepuluh toko memasang stikernya; yang kesepuluh konter Laras.
 - ep 5 · Arga ke penonton: "Ini demi Nala, keponakanku yang belum lahir." Penonton tahu dia nyolong idenya; Dito dan Sari tidak.
-- ep 5 · Laras menggambar ide yang sama tiap malam di struk, dengan nama SANGU, dan sedang menabung. "Bagus namanya." "Yah. Keduluan." Arga memegang struknya. Laras sudah curiga namanya sama: "Kebetulan?" Di ep 9 dan 21 dia sudah punya alasan buat bertanya "Kok bisa?".
+- ep 5 · Laras menggambar ide yang sama tiap malam di struk, dengan nama SANGU, dan sedang menabung. "Bagus namanya." "Yah. Keduluan." Arga memegang struknya. Laras sudah curiga namanya sama: "Kebetulan?" Di ep 9 dan 21 dia sudah punya alasan buat curiga.
 - ep 5 · Belum terjawab: "Namanya sama, ya, Mas. Kebetulan?" (6).
 - ep 6 · "Iya. Kebetulan." Laras tidak percaya, diam, dan mengambil lagi struknya.
 - ep 6 · Kantong rahasia (pakai kode) lahir dari Bang Jaka yang menyembunyikan uang bakso dari istrinya. Stiker ayam joget buatan Dito dihapus. Istri Bang Jaka juga minta kantong, buat beliin dia HP baru; Bang Jaka mendengarnya.
@@ -226,3 +226,8 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 8 · 7 Nov 2016: Pak Wira datang ke kosan, modal Rp5 miliar, syaratnya 6 dari 10 suara; Arga, Dito, Sari punya 4. Alasannya: Sangu ditutup tapi uang semua orang dibalikin. Arga setuju walau Sari bilang "Nanti dia yang berkuasa". 8 Nov: mesin jahit Ibu ditebus.
 - ep 8 · 14 Nov 2016, kantor baru: Dito kalah voting pertama soal logo ayam joget ("Orangnya satu, suaranya enam"). Pak Wira lihat jam Arga: "Dapat dari mana?" Belum dijawab (17). Jamnya mati di 09.41 sejak ep 1.
 - ep 8 · Bang Jaka pura-pura jadi Direktur Transportasi, cuma hari itu.
+- ep 9 · 14 Nov 2016: Arga ke Pak Wira soal jamnya: "Dari... kakek saya, Pak." Pak Wira: "Dijaga baik-baik." Dia tidak bertanya lagi. Jawaban yang benar: ep 17.
+- ep 9 · Lima miliar itu modal perusahaan, bukan khusus Sangu. Sangu belum dapat izin, jadi Pak Wira setuju jualan kopi: "Boleh. Asal laku."
+- ep 9 · 6 Mar 2017: Kopi Kenalan buka, laku tiga (dua dibeli Ibu, satu Bang Jaka biar boleh numpang toilet). Resep Arga ngarang. "Kucingnya pindah rumah."
+- ep 9 · 8 Mar 2017: Laras jadi barista karena tempat kerjanya tutup dan dia butuh uang. Es kopi susu gula merah itu resep dia. Juni 2017: 500 gelas sehari.
+- ep 9 · 9 Jun 2017: Laras bilang resep itu tadinya buat kedainya sendiri, "Keduluan kamu lagi." Di bukunya: BUKA MARET 2017. "Kok kamu selalu duluan, Mas?" "Kebetulan, Mbak." "Kebetulan lagi?" Arga belum mengaku (29). Laras tetap kerja di sana sampai ep 21.
