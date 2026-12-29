@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(buka=True, waktu="siang", jam="10.00", gagang="kiri")
+OPSI = dict(buka=True, waktu="siang", jam="10.00", gagang="kiri", luar="siang")
 
 
 def _jarum(c, jam):
@@ -73,10 +73,17 @@ def lapis(o):
             box(c, x + 140, y + 320, 90, 100, "#8FC7D8")
             el(c, x + 40, y + 500, 90, 110, "#3E8E57")
             box(c, x, y + 540, w, 120, "#C9A878")
+            if o["luar"] == "malam":
+                grad(c, 0, y, 0, y + h, [(0, ("#0B1230", .96)), (.6, ("#1B2450", .84)), (1, ("#22305A", .8))])
+                c.rectangle(x, y, w, h)
+                c.fill()
+                el(c, x + 250, y + 74, 24, 24, "#F3EBCB")
+                box(c, x + 140, y + 320, 90, 100, "#F5C35B", 0, .8)
             c.restore()
             poly(c, [(x + w, y), (x + w + 110, y - 34), (x + w + 110, y + h + 52), (x + w, y + h)], "#A96B42")
             el(c, x + w + 92, y + 340, 10, 13, "#F0B429")
-            poly(c, [(x, 876), (x + w, 876), (x + w - 200, 1330), (x - 480, 1330)], "#FFF1B8", .34)
+            if o["luar"] != "malam":
+                poly(c, [(x, 876), (x + w, 876), (x + w - 200, 1330), (x - 480, 1330)], "#FFF1B8", .34)
         else:
             box(c, x, y, w, h, "#A96B42", 4)
             for i in (0, 1):

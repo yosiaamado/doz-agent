@@ -1,0 +1,24 @@
+# Thumbnail ep 9. Gambar: `cerita.py thumbnail thumbnail.yaml`. Janjinya: Arga tahu kopinya bakal laku, tapi hari pertama cuma tiga gelas.
+# Laras tidak ditampilkan: itu akhir videonya. TikTok memotong sampul jadi 3:4 di halaman profil: yang penting ada di y 300-1620.
+judul: Kopi Kenalan
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: gerai_kopi, pesta: ya}
+    durasi: 1.0
+    kamera: {zoom: 1.0, x: 780, y: 560}
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - {properti: gelap, id: g, kuat: 0.42, warna: "#2A1B3E", lampu: []}
+          - {karakter: arga, id: a, posisi: [540, 1400], skala: 1.76, ekspresi: sedih, mulut: gemetar, alis: -1, lirik: [0, 0.6], tangan: [[-118, 176], [118, 176]]}
+          - {properti: lengan_panjang, id: la, posisi: [540, 1400], skala: 1.76, tangan: [[-118, 176], [118, 176]]}
+          - {properti: meja, id: mj, posisi: [540, 1385], lebar: 1240, tinggi: 700, papan: 1, warna: "#A9683E"}
+          - {properti: es_kopi, id: k1, posisi: [190, 1396], skala: 1.32, gula: 0, warna: "#A98A6C"}
+          - {properti: es_kopi, id: k2, posisi: [540, 1396], skala: 1.32, gula: 0, warna: "#A98A6C"}
+          - {properti: es_kopi, id: k3, posisi: [890, 1396], skala: 1.32, gula: 0, warna: "#A98A6C"}
+          - {properti: tulisan, id: t1, teks: CUMA LAKU, posisi: [540, 415], ukuran: 160, tebal: 38, warna: '#FFFFFF'}
+          - {properti: tulisan, id: t2, teks: "3 GELAS?", posisi: [540, 600], ukuran: 190, tebal: 40, warna: '#FFD84D'}
+          - {properti: label, id: seri, teks: NALA BELUM LAHIR, posisi: [540, 1478], ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}
+          - {properti: label, id: p, teks: "PART 9: KOPI KENALAN", posisi: [540, 1600], ukuran: 62}

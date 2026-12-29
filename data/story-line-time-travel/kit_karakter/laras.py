@@ -53,9 +53,26 @@ def polo(c, belakang):
     text(c, "LARAS", 23, 67, 17.5, "#2B3450")
 
 
+def barista(c, belakang):
+    """Brown apron over a cream shirt, the name tag on its bib."""
+    if belakang:
+        line(c, [(-46, 0), (40, 200)], "#8A4B2E", 13)
+        line(c, [(46, 0), (-40, 200)], "#8A4B2E", 13)
+        return
+    for q in (-1, 1):
+        poly(c, [(q * 6, 6), (q * 40, 0), (q * 32, 34)], "#FFFFFF")
+        line(c, [(q * 48, 0), (q * 42, 60)], "#74401F", 13)
+    box(c, -54, 52, 108, 90, "#8A4B2E", 10)
+    box(c, -74, 128, 148, 110, "#8A4B2E", 8)
+    box(c, -44, 152, 88, 44, "#74401F", 8)
+    box(c, -36, 66, 72, 32, "#FFF9EC", 5)
+    text(c, "LARAS", 0, 89, 20, "#2B3450")
+
+
 _D = dict(kulit=KULIT, bayang=BAYANG, w=76, T=205, kaki=185, dewasa=True, bulu_mata=True, rambut=rambut, sanggul=rambut_belakang)
 VARIAN = {
     "pendiri": dict(_D, baju="#23655F", baju2="#1C534E", celana="#23303A", motif=blazer),
     "kasir": dict(_D, baju="#E8743B", baju2="#CB5F2B", celana="#3E5077", motif=polo),
+    "barista": dict(_D, baju="#F6E7C8", baju2="#DCC69B", celana="#3B3F52", motif=barista),
 }
 SUARA = {"piper": dict(nada=4, tempo=1.0), "gemini": dict(voice="Kore")}
