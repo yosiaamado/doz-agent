@@ -16,3 +16,8 @@
 ## Approve
 
 "Approve naskah ep 10".
+
+## Suara (29 Des 2026)
+
+- "ga bisa pake model yang dibawahnya?"
+  - Ratih, Dito, dan Bang Jaka direkam dengan Gemini 3.8 Flash Lite; Arga dan Mas Bayu dengan 3.8 Flash. Sesudah dengar contohnya: "Pakai suara Lite".

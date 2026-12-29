@@ -184,7 +184,7 @@ Aturan dari revisi yang sudah disetujui.
   - Satu tokoh, satu rekaman per episode. Rekaman ulang juga bisa beda nada, jadi kalau satu baris gagal, ulang semua baris tokoh itu.
   - Arahannya disalin dari kit, tidak ditulis baru. Emosi per baris dari `emosi` di naskah.
   - Sesudah direkam, ukur: nada (median) dekat acuan, dan suaranya bersuara, bukan bisikan (HNR sekitar 9 ke atas; ep 7 pertama 1-2). Meleset: rekam ulang.
-  - Jatah gratisnya 10 permintaan sehari. Habis: tunggu besok, jangan ganti model di tengah episode.
+  - Jatah gratisnya sekitar 10 permintaan sehari per model, kembali penuh jam 15.00 WIB. Habis: tokoh sisanya boleh pakai `gemini-3.8-flash-lite-tts` (suara dan arahan sama), tapi contohnya dikirim ke user dulu. Satu tokoh tetap satu model dalam satu episode. (ep 10: "ga bisa pake model yang dibawahnya?", "Pakai suara Lite")
 - G-11 Badan tokoh tidak pernah ngambang: kalau lantai kelihatan di bawahnya, kakinya juga kelihatan, termasuk di bawah meja dan waktu mejanya hilang di close-up. (ep 8: "arga ga ada kakinya")
 - G-7 Acuannya cuma cara bercerita, dari satu video ternyataid.official. Kalimat, adegan, tokoh, saldo dan saham mereka tidak dipakai.
 
