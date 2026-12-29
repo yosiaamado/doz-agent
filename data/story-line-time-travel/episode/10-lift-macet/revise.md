@@ -12,3 +12,7 @@
 3. "pokoknya dua orang? kurang jelas, maksudnya, ga lebih baik pokoknya 2 orang dalam lift"
    - sebelum: Pokoknya dua orang.
    - sesudah: Pokoknya kalau ada dua orang di dalam lift, macetin.
+
+## Approve
+
+"Approve naskah ep 10".
