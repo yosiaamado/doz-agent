@@ -11,3 +11,7 @@
 
 2. "coba buat suaranya dlu pake model lu dari data data sebelumnya bisa ga?"
    - Dibuat dengan Chatterbox Indonesia, meniru rekaman lama. Jawaban user: "Tunggu Gemini 3.8". Suara tiruannya dibuang.
+
+## Video (29 Des 2026)
+
+"Approve ep 9, push main". Tidak ada revisi video.
