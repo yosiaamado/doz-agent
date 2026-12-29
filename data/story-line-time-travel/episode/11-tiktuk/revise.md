@@ -8,3 +8,7 @@
 ## Naskah (29 Des 2026)
 
 "Approve naskah ep 11". Tidak ada revisi dari user.
+
+## Suara (29 Des 2026)
+
+Arga dan Bang Jaka: Gemini 3.8 Flash. Dito, Sari, Ibu: 3.8 Flash Lite. Sesudah dengar contohnya: "Pakai suara Lite".
