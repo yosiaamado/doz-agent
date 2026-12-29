@@ -118,12 +118,13 @@ adegan:
     akhir: 0.4
     naskah:
       - narasi: "Program penghapus buatan Dito error terus. Hari Minggu pun belum selesai."
+        ucap: "Program penghapus buatan Dito eror terus. Hari Minggu pun belum selesai."
         emosi: tenang
       - dialog: "Gue berangkat, ya. Jam delapan foto keluarga."
         oleh: dito
         emosi: semangat
       - dialog: "Dito! Error lagi!"
-        ucap: "Program penghapusnya eror lagi!"
+        ucap: "Dito! Eror lagi!"
         oleh: sari
         emosi: takut
       - dialog: "Cuma kamu yang bisa benerin. Sebentar aja."
