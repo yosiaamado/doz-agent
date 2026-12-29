@@ -130,6 +130,7 @@ VARIAN = {
     "berdiri": dict(_DASAR, T=430),
     "kebaya": dict(_WISUDA, rambut=rambut_wisuda, sanggul=sanggul_wisuda),
     "rumah": dict(_WISUDA, T=250, rambut=rambut_wisuda, sanggul=sanggul, motif=blus_rumah),
+    "rumah_berdiri": dict(_WISUDA, T=250, kaki=190, celana="#BC6480", rambut=rambut_wisuda, sanggul=sanggul, motif=blus_rumah),
     "kebaya_helm": dict(_WISUDA, rambut=rambut_helm),
     "kebaya_duduk": dict(_WISUDA, T=200, rambut=rambut_helm),
 }

@@ -27,7 +27,7 @@ adegan:
       - dialog: "Dari... kakek saya, Pak."
         oleh: arga
         emosi: takut
-        jeda: 1.8
+        jeda: 1.45
       - dialog: "Dijaga baik-baik."
         oleh: pak_wira
         emosi: datar
@@ -225,12 +225,13 @@ adegan:
       Label EMPAT BULAN KEMUDIAN. Toko kecil yang bagus, papan nama KOPI KENALAN besar di awal b1, balon, kursi kosong semua. Papan LAKU di pojok kanan: 0, lalu 3; ada terus sampai akhir. "Dibeli Ibu": Ibu membawa pulang dua gelas. Di b2 pintu toilet terbuka, Bang Jaka keluar memegang gelas ketiga, masih penuh. Pojok: 6 MAR 2017, 15.00.
     latar: {nama: gerai_kopi, pesta: ya}
     awal: 0.5
-    akhir: 0.9
+    akhir: 0.75
     naskah:
       - narasi: "Kopi Kenalan, hari pertama. Laku tiga, yang dua dibeli Ibu."
         emosi: datar
         jeda: 0.3
       - dialog: "Saya beli satu, Mas. Biar boleh numpang toilet."
+        potong: [0.95, 2.63]
         oleh: bang_jaka
         emosi: senang
     kamera:
@@ -285,7 +286,7 @@ adegan:
       Malamnya, rumah Ibu, mesin jahitnya di sudut. Satu gelas kopi masih penuh di meja, satu mangkuk kucing di lantai. Ibu bicara pelan, tidak tega. Sesudah b4 mangkuk itu dan pintu yang terbuka, lalu muka Arga. Pojok: 6 MAR 2017, 19.00.
     latar: {nama: rumah_ibu, waktu: malam, jam: "19.00", luar: malam}
     awal: 0.15
-    akhir: 2.4
+    akhir: 2.1
     naskah:
       - dialog: "Kopiku enak, Bu?"
         oleh: arga
@@ -310,7 +311,7 @@ adegan:
       - {properti: foto_sekolah, id: s1fs, posisi: [975, 340], hilang: "b2-0.35"}
       - {properti: meja, id: s1mj, posisi: [450, 850], lebar: 340, tinggi: 300, papan: 0.3, hilang: "b2-0.35"}
       - {properti: mesin_jahit, id: s1ms, posisi: [450, 852], skala: 0.72, kain: tidak, jalan: 0, hilang: "b2-0.35"}
-      - {karakter: ibu, id: s1i, posisi: [780, 905], skala: 1.2, varian: rumah, tangan: [[-60, 176], [60, 176]], ekspresi: ragu, lirik: {0: [0.6, 0.7], "b1@60%": [0.6, 0.7], b1.akhir: [0.8, 0]}, hilang: "b2-0.35"}
+      - {karakter: ibu, id: s1ib, posisi: [780, 905], skala: 1.2, varian: rumah_berdiri, tangan: [[-60, 176], [60, 176]], ekspresi: ragu, lirik: {0: [0.6, 0.7], "b1@60%": [0.6, 0.7], b1.akhir: [0.8, 0]}, hilang: "b2-0.35"}
       - {karakter: arga, id: s1a, posisi: [1120, 880], skala: 1.25, tangan: [[-96, 160], [96, 160]], ekspresi: senyum, alis: -0.35, lirik: [-0.8, 0], hilang: "b2-0.35"}
       - {properti: lengan_panjang, id: s1al, posisi: [1120, 880], skala: 1.25, tangan: [[-96, 160], [96, 160]], hilang: "b2-0.35"}
       - {properti: meja, id: s1mk, posisi: [950, 860], lebar: 620, tinggi: 330, papan: 0.3, hilang: "b2-0.35"}
@@ -319,7 +320,7 @@ adegan:
       - {properti: foto_sekolah, id: s2fs, posisi: [975, 340], muncul: "b2-0.35", hilang: "b3-0.12"}
       - {properti: meja, id: s2mj, posisi: [450, 850], lebar: 340, tinggi: 300, papan: 0.3, muncul: "b2-0.35", hilang: "b3-0.12"}
       - {properti: mesin_jahit, id: s2ms, posisi: [450, 852], skala: 0.72, kain: tidak, jalan: 0, muncul: "b2-0.35", hilang: "b3-0.12"}
-      - {karakter: ibu, id: s2i, posisi: [780, 905], skala: 1.2, varian: rumah, tangan: [[-60, 176], [60, 176]], ekspresi: ragu, mulut: senyum, lirik: {"b2-0.35": [0.6, 0.8], "b2@40%": [0.6, 0.8], "b2@52%": [0.8, 0]}, muncul: "b2-0.35", hilang: "b3-0.12"}
+      - {karakter: ibu, id: s2i, posisi: [780, 905], skala: 1.2, varian: rumah_berdiri, tangan: [[-60, 176], [60, 176]], ekspresi: ragu, mulut: senyum, lirik: {"b2-0.35": [0.6, 0.8], "b2@40%": [0.6, 0.8], "b2@52%": [0.8, 0]}, muncul: "b2-0.35", hilang: "b3-0.12"}
       - {karakter: arga, id: s2a, posisi: [1120, 880], skala: 1.25, tangan: [[-96, 160], [96, 160]], ekspresi: senyum, lirik: [-0.8, 0], muncul: "b2-0.35", hilang: "b3-0.12"}
       - {properti: lengan_panjang, id: s2al, posisi: [1120, 880], skala: 1.25, tangan: [[-96, 160], [96, 160]], muncul: "b2-0.35", hilang: "b3-0.12"}
       - {properti: meja, id: s2mk, posisi: [950, 860], lebar: 620, tinggi: 330, papan: 0.3, muncul: "b2-0.35", hilang: "b3-0.12"}
@@ -327,7 +328,7 @@ adegan:
       - {properti: foto_sekolah, id: s3fs, posisi: [975, 340], muncul: "b3-0.12", hilang: "b4-0.12"}
       - {properti: meja, id: s3mj, posisi: [450, 850], lebar: 340, tinggi: 300, papan: 0.3, muncul: "b3-0.12", hilang: "b4-0.12"}
       - {properti: mesin_jahit, id: s3ms, posisi: [450, 852], skala: 0.72, kain: tidak, jalan: 0, muncul: "b3-0.12", hilang: "b4-0.12"}
-      - {karakter: ibu, id: s3i, posisi: [780, 905], skala: 1.2, varian: rumah, tangan: [[-60, 176], [60, 176]], ekspresi: ragu, lirik: [0.8, 0], muncul: "b3-0.12", hilang: "b4-0.12"}
+      - {karakter: ibu, id: s3i, posisi: [780, 905], skala: 1.2, varian: rumah_berdiri, tangan: [[-60, 176], [60, 176]], ekspresi: ragu, lirik: [0.8, 0], muncul: "b3-0.12", hilang: "b4-0.12"}
       - {karakter: arga, id: s3a, posisi: [1120, 880], skala: 1.25, tangan: [[-96, 160], [96, 160]], ekspresi: senyum, alis: -0.35, lirik: [-0.8, 0], miring: {"b3-0.12": 0, b3.akhir: 0.07}, muncul: "b3-0.12", hilang: "b4-0.12"}
       - {properti: lengan_panjang, id: s3al, posisi: [1120, 880], skala: 1.25, tangan: [[-96, 160], [96, 160]], muncul: "b3-0.12", hilang: "b4-0.12"}
       - {properti: meja, id: s3mk, posisi: [950, 860], lebar: 620, tinggi: 330, papan: 0.3, muncul: "b3-0.12", hilang: "b4-0.12"}
@@ -335,7 +336,7 @@ adegan:
       - {properti: foto_sekolah, id: s4fs, posisi: [975, 340], muncul: "b4-0.12", hilang: "b4.akhir+0.15"}
       - {properti: meja, id: s4mj, posisi: [450, 850], lebar: 340, tinggi: 300, papan: 0.3, muncul: "b4-0.12", hilang: "b4.akhir+0.15"}
       - {properti: mesin_jahit, id: s4ms, posisi: [450, 852], skala: 0.72, kain: tidak, jalan: 0, muncul: "b4-0.12", hilang: "b4.akhir+0.15"}
-      - {karakter: ibu, id: s4i, posisi: [780, 905], skala: 1.2, varian: rumah, tangan: [[-60, 176], [60, 176]], ekspresi: ragu, lirik: {"b4-0.12": [0.8, 0], "b4@60%": [0.8, 0], b4.akhir: [0.5, 0.8]}, muncul: "b4-0.12", hilang: "b4.akhir+0.15"}
+      - {karakter: ibu, id: s4i, posisi: [780, 905], skala: 1.2, varian: rumah_berdiri, tangan: [[-60, 176], [60, 176]], ekspresi: ragu, lirik: {"b4-0.12": [0.8, 0], "b4@60%": [0.8, 0], b4.akhir: [0.5, 0.8]}, muncul: "b4-0.12", hilang: "b4.akhir+0.15"}
       - {karakter: arga, id: s4a, posisi: [1120, 880], skala: 1.25, tangan: [[-96, 160], [96, 160]], ekspresi: ragu, lirik: [-0.8, 0], muncul: "b4-0.12", hilang: "b4.akhir+0.15"}
       - {properti: lengan_panjang, id: s4al, posisi: [1120, 880], skala: 1.25, tangan: [[-96, 160], [96, 160]], muncul: "b4-0.12", hilang: "b4.akhir+0.15"}
       - {properti: meja, id: s4mk, posisi: [950, 860], lebar: 620, tinggi: 330, papan: 0.3, muncul: "b4-0.12", hilang: "b4.akhir+0.15"}
@@ -344,7 +345,7 @@ adegan:
       - {properti: foto_sekolah, id: s6fs, posisi: [975, 340], muncul: "b4.akhir+1.35"}
       - {properti: meja, id: s6mj, posisi: [450, 850], lebar: 340, tinggi: 300, papan: 0.3, muncul: "b4.akhir+1.35"}
       - {properti: mesin_jahit, id: s6ms, posisi: [450, 852], skala: 0.72, kain: tidak, jalan: 0, muncul: "b4.akhir+1.35"}
-      - {karakter: ibu, id: s6i, posisi: [780, 905], skala: 1.2, varian: rumah, tangan: [[-60, 176], [60, 176]], ekspresi: ragu, lirik: [0.4, 0.9], muncul: "b4.akhir+1.35"}
+      - {karakter: ibu, id: s6i, posisi: [780, 905], skala: 1.2, varian: rumah_berdiri, tangan: [[-60, 176], [60, 176]], ekspresi: ragu, lirik: [0.4, 0.9], muncul: "b4.akhir+1.35"}
       - {karakter: arga, id: s6a, posisi: [1120, 880], skala: 1.25, tangan: [[-96, 160], [96, 160]], ekspresi: sedih, mulut: gemetar, lirik: {"b4.akhir+1.35": [0.8, 0.3], "b4.akhir+1.75": [0.8, 0.3], "b4.akhir+1.9": [-0.8, 0.8]}, muncul: "b4.akhir+1.35"}
       - {properti: lengan_panjang, id: s6al, posisi: [1120, 880], skala: 1.25, tangan: [[-96, 160], [96, 160]], muncul: "b4.akhir+1.35"}
       - {properti: meja, id: s6mk, posisi: [950, 860], lebar: 620, tinggi: 330, papan: 0.3, muncul: "b4.akhir+1.35"}
@@ -358,10 +359,11 @@ adegan:
     catatan: >
       Besok paginya, toko kosong. Dito mencicipi, mukanya mengerut, gelasnya diturunkan pelan-pelan. Di b2 kilas 2025: Arga di kasir menerima gelas jadi; dapurnya tertutup tirai. Di b3 Sari menempel kertas di kaca: DICARI, YANG BISA BIKIN KOPI. Papan LAKU 3. Pojok: 7 MAR 2017, 08.00.
     latar: {nama: gerai_kopi}
-    awal: 1.9
-    akhir: 1.1
+    awal: 1.5
+    akhir: 0.9
     naskah:
       - dialog: "Pas gue cobain, lu bilang emang gini rasanya!"
+        potong: [1.7, 2.65]
         oleh: dito
         emosi: marah
         jeda: 0.3
@@ -378,7 +380,7 @@ adegan:
     isi:
       - {karakter: arga, id: s1a, posisi: [1230, 880], skala: 1.3, lapis: 1, tangan: [[-96, 146], [96, 146]], ekspresi: {0: senyum, 0.8: ragu}, lirik: [-0.8, 0], hilang: "b1@55%"}
       - {properti: lengan_panjang, id: s1al, posisi: [1230, 880], skala: 1.3, tangan: [[-96, 146], [96, 146]], lapis: 1, hilang: "b1@55%"}
-      - {karakter: dito, id: s1d, posisi: [880, 880], skala: 1.3, ekspresi: {0: netral, 0.75: sedih, "b1-0.1": marah}, mata: {0: buka, 0.75: tutup, 1.75: buka}, mulut: {0: datar, 0.75: gemetar}, alis: {0: 0, 0.7: 0, 0.78: 1, 1.7: 1, 1.8: 0.7}, lirik: {0: [0.2, 0.6], 0.7: [0.2, 0.6], 1.75: [0.8, 0]}, tangan: {0: [[-100, 180], [16, 56]], 0.75: [[-100, 180], [16, 56]], 0.8: [[-100, 180], [60, 70]], 1.7: [[-100, 180], [110, 150]]}, hilang: "b1@55%"}
+      - {karakter: dito, id: s1d, posisi: [880, 880], skala: 1.3, ekspresi: {0: netral, 0.75: sedih, "b1-0.1": marah}, mata: {0: buka, 0.75: tutup, 1.4: buka}, mulut: {0: datar, 0.75: gemetar}, alis: {0: 0, 0.7: 0, 0.78: 1, 1.7: 1, 1.8: 0.7}, lirik: {0: [0.2, 0.6], 0.7: [0.2, 0.6], 1.75: [0.8, 0]}, tangan: {0: [[-100, 180], [16, 56]], 0.75: [[-100, 180], [16, 56]], 0.8: [[-100, 180], [60, 70]], 1.7: [[-100, 180], [110, 150]]}, hilang: "b1@55%"}
       - {properti: es_kopi, id: s1g1, nempel: s1d.mulut, posisi: [-14, 160], skala: 0.55, jari: "#A9714A", bayang: "#8E5A38", hilang: 0.75, penuh: {0: 1, 0.7: 0.8}, gula: 0, warna: "#A98A6C"}
       - {properti: es_kopi, id: s1g2, nempel: s1d.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#A9714A", bayang: "#8E5A38", muncul: 0.75, penuh: 0.8, gula: 0, warna: "#A98A6C", hilang: "b1@55%"}
       - {properti: meja_kedai, id: s1k0, posisi: [900, 1350], hilang: "b1@55%"}
@@ -424,11 +426,11 @@ adegan:
       Pintu toko terbuka, Laras masuk membawa sebuah kantong, menunjuk kertas lowongan di kaca. Di b1 mukanya dekat, label LARAS; kilas ep 5: struk bergambar masuk tempat sampah, lalu HP berlogo SANGU. Arga pelan-pelan jongkok di balik meja. Di b2 Laras melongok ke balik meja. Di b4 dia mengeluarkan gula merah dari kantongnya. Pojok: 8 MAR 2017, 08.00.
     latar: {nama: gerai_kopi}
     awal: 0.15
-    akhir: 1.1
+    akhir: 0.9
     naskah:
       - narasi: "Yang datang Laras. Aplikasi kami, Sangu, itu ide dia. Dulu aku curi."
         emosi: kaget
-        jeda: 1.3
+        jeda: 1.0
       - dialog: "Ketemu lagi, Mas. Tempat kerjaku tutup. Aku butuh uang."
         oleh: laras
         emosi: datar
@@ -441,9 +443,9 @@ adegan:
         oleh: laras
         emosi: tenang
     kamera:
-      zoom: {0: 1.15, "b1@20%-0.001": 1.2, "b1@20%": 1.75, "b1@37%-0.001": 1.85, "b1@37%": 1.75, "b1@57%-0.001": 1.75, "b1@57%": 1.75, "b1@78%-0.001": 1.75, "b1@78%": 1.4, "b2-0.151": 1.5, "b2-0.15": 1.3, "b2@34%-0.001": 1.36, "b2@34%": 1.75, "b3-0.121": 1.88, "b3-0.12": 1.6, "b4-0.121": 1.7, "b4-0.12": 1.25, akhir: 1.31}
-      x: {0: 600, "b1@20%-0.001": 600, "b1@20%": 805, "b1@37%-0.001": 805, "b1@37%": 740, "b1@57%-0.001": 740, "b1@57%": 740, "b1@78%-0.001": 740, "b1@78%": 1250, "b2-0.151": 1250, "b2-0.15": 1090, "b2@34%-0.001": 1090, "b2@34%": 930, "b3-0.121": 930, "b3-0.12": 1250, "b4-0.121": 1250, "b4-0.12": 1110, akhir: 1110}
-      y: {0: 610, "b1@20%-0.001": 610, "b1@20%": 590, "b1@37%-0.001": 590, "b1@37%": 590, "b1@57%-0.001": 590, "b1@57%": 590, "b1@78%-0.001": 590, "b1@78%": 640, "b2-0.151": 640, "b2-0.15": 620, "b2@34%-0.001": 620, "b2@34%": 590, "b3-0.121": 590, "b3-0.12": 700, "b4-0.121": 700, "b4-0.12": 620, akhir: 620}
+      zoom: {0: 1.15, "b1@20%-0.001": 1.2, "b1@20%": 1.75, "b1@37%-0.001": 1.85, "b1@37%": 1.75, "b1@57%-0.001": 1.75, "b1@57%": 1.75, "b1@78%-0.001": 1.75, "b1@78%": 1.4, "b2-0.141": 1.5, "b2-0.14": 1.3, "b2@34%-0.001": 1.36, "b2@34%": 1.75, "b3-0.121": 1.88, "b3-0.12": 1.6, "b4-0.121": 1.7, "b4-0.12": 1.25, akhir: 1.31}
+      x: {0: 600, "b1@20%-0.001": 600, "b1@20%": 805, "b1@37%-0.001": 805, "b1@37%": 740, "b1@57%-0.001": 740, "b1@57%": 740, "b1@78%-0.001": 740, "b1@78%": 1250, "b2-0.141": 1250, "b2-0.14": 1090, "b2@34%-0.001": 1090, "b2@34%": 930, "b3-0.121": 930, "b3-0.12": 1250, "b4-0.121": 1250, "b4-0.12": 1110, akhir: 1110}
+      y: {0: 610, "b1@20%-0.001": 610, "b1@20%": 590, "b1@37%-0.001": 590, "b1@37%": 590, "b1@57%-0.001": 590, "b1@57%": 590, "b1@78%-0.001": 590, "b1@78%": 640, "b2-0.141": 640, "b2-0.14": 620, "b2@34%-0.001": 620, "b2@34%": 590, "b3-0.121": 590, "b3-0.12": 700, "b4-0.121": 700, "b4-0.12": 620, akhir: 620}
     isi:
       - {properti: tempat_lain, id: s1dlb, nama: gerai_kopi, opsi: [[pintu, ya]], bagian: belakang, lapis: 1, hilang: "b1@20%"}
       - {properti: lowongan, id: s1nt, posisi: [385, 420], skala: 0.75, hilang: "b1@20%"}
@@ -477,13 +479,13 @@ adegan:
         isi:
           - {properti: gelap, id: s4g, kuat: 0.86, warna: "#24304F", lampu: []}
           - {properti: ponsel, id: s4hp, posisi: [540, 830], layar: sangu, warna: "#3F7FBF", skala: {"b1@57%": 3.8, "b1@78%": 4.1}, putar: 0.03}
-      - {properti: kaki_jongkok, id: s5kj, posisi: [1290, 1000], skala: 1.3, lapis: 1, muncul: "b1@78%", hilang: "b2-0.15"}
-      - {karakter: arga, id: s5a, posisi: {"b1@76%": [1290, 880], "b1.akhir+0.3": [1290, 880], "b2-0.25": [1290, 1350]}, skala: 1.3, lapis: 1, tangan: [[-96, 170], [96, 170]], ekspresi: kaget, mulut: gemetar, lirik: [-0.9, 0], klip: [960, 0, 860, 1148, 0], muncul: "b1@78%", hilang: "b2-0.15"}
-      - {properti: lengan_panjang, id: s5al, posisi: {"b1@76%": [1290, 880], "b1.akhir+0.3": [1290, 880], "b2-0.25": [1290, 1350]}, skala: 1.3, tangan: [[-96, 170], [96, 170]], lapis: 1, klip: [960, 0, 860, 1148, 0], muncul: "b1@78%", hilang: "b2-0.15"}
-      - {properti: es_kopi, id: s5m0, posisi: [1100, 806], skala: 0.5, gula: 0, warna: "#A98A6C", muncul: "b1@78%", hilang: "b2-0.15"}
-      - {karakter: laras, id: s6l, posisi: [930, 872], skala: 1.25, varian: kasir, tangan: [[-90, 176], [120, 116]], ekspresi: netral, lirik: [0.8, 0.9], kepala: [34, 10], miring: 0.14, muncul: "b2-0.15", hilang: "b2@34%"}
-      - {properti: es_kopi, id: s6m0, posisi: [1100, 806], skala: 0.5, gula: 0, warna: "#A98A6C", muncul: "b2-0.15", hilang: "b2@34%"}
-      - {properti: meja_kedai, id: s6k0, posisi: [1330, 1350], muncul: "b2-0.15", hilang: "b2@34%"}
+      - {properti: kaki_jongkok, id: s5kj, posisi: [1290, 1000], skala: 1.3, lapis: 1, muncul: "b1@78%", hilang: "b2-0.14"}
+      - {karakter: arga, id: s5a, posisi: {"b1@76%": [1290, 880], "b1.akhir+0.3": [1290, 880], "b2-0.25": [1290, 1350]}, skala: 1.3, lapis: 1, tangan: [[-96, 170], [96, 170]], ekspresi: kaget, mulut: gemetar, lirik: [-0.9, 0], klip: [960, 0, 860, 1148, 0], muncul: "b1@78%", hilang: "b2-0.14"}
+      - {properti: lengan_panjang, id: s5al, posisi: {"b1@76%": [1290, 880], "b1.akhir+0.3": [1290, 880], "b2-0.25": [1290, 1350]}, skala: 1.3, tangan: [[-96, 170], [96, 170]], lapis: 1, klip: [960, 0, 860, 1148, 0], muncul: "b1@78%", hilang: "b2-0.14"}
+      - {properti: es_kopi, id: s5m0, posisi: [1100, 806], skala: 0.5, gula: 0, warna: "#A98A6C", muncul: "b1@78%", hilang: "b2-0.14"}
+      - {karakter: laras, id: s6l, posisi: [930, 872], skala: 1.25, varian: kasir, tangan: [[-90, 176], [120, 116]], ekspresi: netral, lirik: [0.8, 0.9], kepala: [34, 10], miring: 0.14, muncul: "b2-0.14", hilang: "b2@34%"}
+      - {properti: es_kopi, id: s6m0, posisi: [1100, 806], skala: 0.5, gula: 0, warna: "#A98A6C", muncul: "b2-0.14", hilang: "b2@34%"}
+      - {properti: meja_kedai, id: s6k0, posisi: [1330, 1350], muncul: "b2-0.14", hilang: "b2@34%"}
       - {karakter: laras, id: s7l, posisi: [930, 872], skala: 1.25, varian: kasir, tangan: [[-90, 176], [90, 176]], ekspresi: {"b2@34%": netral, "b2@68%": sedih}, mulut: datar, lirik: [0.8, 0.5], muncul: "b2@34%", hilang: "b3-0.12"}
       - {properti: kaki_jongkok, id: s8kj, posisi: [1290, 1000], skala: 1.3, lapis: 1, muncul: "b3-0.12", hilang: "b4-0.12"}
       - {karakter: arga, id: s8a, posisi: {"b3-0.12": [1290, 1240], "b3+0.2": [1290, 1096]}, skala: 1.3, lapis: 1, tangan: [[-60, 210], [60, 210]], ekspresi: kaget, mulut: datar, alis: -1, lirik: [-0.7, -0.7], klip: [960, 0, 860, 1148, 0], muncul: "b3-0.12", hilang: "b4-0.12"}
@@ -516,10 +518,12 @@ adegan:
     catatan: >
       Empat gelas es kopi susu, gula merahnya meleleh di dinding gelas. Dito, Sari, dan Arga minum bersamaan. Diam sedetik lebih, mata mereka membesar. Di b2 Sari menurunkan kertas lowongan dari kaca. Pojok: 8 MAR 2017, 08.20.
     latar: {nama: gerai_kopi}
-    awal: 2.9
-    akhir: 1.2
+    awal: 2.4
+    akhir: 1.0
     naskah:
       - dialog: "Enak banget! Terus yang kemarin kita jual apa?"
+        teks: "Enak banget!! Terus yang kemarin kita jual apa?"
+        potong: [1.28, 2.08]
         oleh: dito
         emosi: kaget
         jeda: 0.4
@@ -527,9 +531,9 @@ adegan:
         oleh: sari
         emosi: datar
     kamera:
-      zoom: {0: 2, 0.949: 2.15, 0.95: 1.1, "b1-0.101": 1.16, "b1-0.1": 1.65, "b1@44%-0.001": 1.75, "b1@44%": 1.06, "b2-0.151": 1.1, "b2-0.15": 1.12, akhir: 1.18}
-      x: {0: 1240, 0.949: 1240, 0.95: 980, "b1-0.101": 980, "b1-0.1": 720, "b1@44%-0.001": 720, "b1@44%": 975, "b2-0.151": 975, "b2-0.15": 640, akhir: 640}
-      y: {0: 740, 0.949: 740, 0.95: 610, "b1-0.101": 610, "b1-0.1": 590, "b1@44%-0.001": 590, "b1@44%": 610, "b2-0.151": 610, "b2-0.15": 610, akhir: 610}
+      zoom: {0: 2, 0.949: 2.15, 0.95: 1.1, "b1-0.101": 1.16, "b1-0.1": 1.65, "b1@46%-0.001": 1.75, "b1@46%": 1.06, "b2-0.151": 1.1, "b2-0.15": 1.12, akhir: 1.18}
+      x: {0: 1240, 0.949: 1240, 0.95: 980, "b1-0.101": 980, "b1-0.1": 720, "b1@46%-0.001": 720, "b1@46%": 975, "b2-0.151": 975, "b2-0.15": 640, akhir: 640}
+      y: {0: 740, 0.949: 740, 0.95: 610, "b1-0.101": 610, "b1-0.1": 590, "b1@46%-0.001": 590, "b1@46%": 610, "b2-0.151": 610, "b2-0.15": 610, akhir: 610}
     isi:
       - {properti: es_kopi, id: s1m0, posisi: [1087, 812], skala: 0.7, gula: {0: 0.15, 0.95: 1}, hilang: 0.95}
       - {properti: es_kopi, id: s1m1, posisi: [1189, 812], skala: 0.7, gula: {0: 0.25, 0.95: 1}, hilang: 0.95}
@@ -546,22 +550,22 @@ adegan:
       - {properti: es_kopi, id: s2ga1, nempel: s2a.mulut, posisi: [-14, 160], skala: 0.55, jari: "#D99A68", bayang: "#BC7D4E", hilang: 1.9, penuh: {0.95: 1, 1.9: 0.75}, muncul: 0.95}
       - {properti: es_kopi, id: s2ga2, nempel: s2a.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#D99A68", bayang: "#BC7D4E", muncul: 1.9, penuh: 0.75, hilang: "b1-0.1"}
       - {properti: meja_kedai, id: s2k0, posisi: [960, 1370], muncul: 0.95, hilang: "b1-0.1"}
-      - {karakter: dito, id: s3d, posisi: [700, 880], skala: 1.2, tangan: [[-100, 178], [92, 120]], ekspresi: tawa, mata: lebar, lirik: [0, 0], muncul: "b1-0.1", hilang: "b1@44%"}
-      - {karakter: sari, id: s3s, posisi: [960, 1018], skala: 1.02, tangan: [[-84, 250], [70, 150]], ekspresi: senang, lirik: [-0.6, 0], muncul: "b1-0.1", hilang: "b1@44%"}
-      - {karakter: arga, id: s3a, posisi: [1220, 880], skala: 1.2, tangan: [[-96, 184], [92, 120]], ekspresi: kaget, muncul: "b1-0.1", hilang: "b1@44%"}
-      - {properti: lengan_panjang, id: s3al, posisi: [1220, 880], skala: 1.2, tangan: [[-96, 184], [92, 120]], muncul: "b1-0.1", hilang: "b1@44%"}
-      - {properti: es_kopi, id: s3g1, nempel: s3d.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#A9714A", bayang: "#8E5A38", penuh: 0.7, muncul: "b1-0.1", hilang: "b1@44%"}
-      - {properti: es_kopi, id: s3g2, nempel: s3s.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#E3A877", bayang: "#C98A5B", penuh: 0.7, muncul: "b1-0.1", hilang: "b1@44%"}
-      - {properti: es_kopi, id: s3g3, nempel: s3a.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#D99A68", bayang: "#BC7D4E", penuh: 0.7, muncul: "b1-0.1", hilang: "b1@44%"}
-      - {karakter: dito, id: s4d, posisi: [700, 880], skala: 1.2, tangan: [[-100, 178], [92, 120]], ekspresi: curiga, lirik: [0.9, 0], muncul: "b1@44%", hilang: "b2-0.15"}
-      - {karakter: sari, id: s4s, posisi: [960, 1018], skala: 1.02, tangan: [[-84, 250], [70, 150]], ekspresi: netral, lirik: {"b1@44%": [-0.6, 0], "b1@70%": [-0.6, 0], "b1@76%": [0.9, 0]}, muncul: "b1@44%", hilang: "b2-0.15"}
-      - {karakter: arga, id: s4a, posisi: [1220, 880], skala: 1.2, tangan: [[-96, 184], [92, 120]], ekspresi: ragu, mulut: gemetar, alis: -1, lirik: {"b1@44%": [-0.8, 0], "b1@80%": [-0.8, 0], "b1@86%": [0.8, -0.7]}, muncul: "b1@44%", hilang: "b2-0.15"}
-      - {properti: lengan_panjang, id: s4al, posisi: [1220, 880], skala: 1.2, tangan: [[-96, 184], [92, 120]], muncul: "b1@44%", hilang: "b2-0.15"}
-      - {properti: es_kopi, id: s4g1, nempel: s4d.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#A9714A", bayang: "#8E5A38", penuh: 0.7, muncul: "b1@44%", hilang: "b2-0.15"}
-      - {properti: es_kopi, id: s4g2, nempel: s4s.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#E3A877", bayang: "#C98A5B", penuh: 0.7, muncul: "b1@44%", hilang: "b2-0.15"}
-      - {properti: es_kopi, id: s4g3, nempel: s4a.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#D99A68", bayang: "#BC7D4E", penuh: 0.7, muncul: "b1@44%", hilang: "b2-0.15"}
-      - {properti: meja_kedai, id: s4k0, posisi: [960, 1370], muncul: "b1@44%", hilang: "b2-0.15"}
-      - {karakter: sari, id: s5s, posisi: [620, 1018], skala: 1.05, ekspresi: senyum, lirik: {"b2-0.15": [-0.9, -0.4], "b2+0.1": [-0.9, -0.4], "b2+0.25": [0.9, 0]}, tangan: {"b2-0.15": [[-172, -200], [84, 250]], "b2+0.05": [[-172, -200], [84, 250]], "b2@60%": [[-150, 60], [84, 250]]}, muncul: "b2-0.15"}
+      - {karakter: dito, id: s3d, posisi: [700, 880], skala: 1.2, tangan: [[-100, 178], [92, 120]], ekspresi: tawa, mata: lebar, lirik: [0, 0], muncul: "b1-0.1", hilang: "b1@46%"}
+      - {karakter: sari, id: s3s, posisi: [960, 1018], skala: 1.02, tangan: [[-84, 250], [70, 150]], ekspresi: senang, lirik: [-0.6, 0], muncul: "b1-0.1", hilang: "b1@46%"}
+      - {karakter: arga, id: s3a, posisi: [1220, 880], skala: 1.2, tangan: [[-96, 184], [92, 120]], ekspresi: kaget, muncul: "b1-0.1", hilang: "b1@46%"}
+      - {properti: lengan_panjang, id: s3al, posisi: [1220, 880], skala: 1.2, tangan: [[-96, 184], [92, 120]], muncul: "b1-0.1", hilang: "b1@46%"}
+      - {properti: es_kopi, id: s3g1, nempel: s3d.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#A9714A", bayang: "#8E5A38", penuh: 0.7, muncul: "b1-0.1", hilang: "b1@46%"}
+      - {properti: es_kopi, id: s3g2, nempel: s3s.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#E3A877", bayang: "#C98A5B", penuh: 0.7, muncul: "b1-0.1", hilang: "b1@46%"}
+      - {properti: es_kopi, id: s3g3, nempel: s3a.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#D99A68", bayang: "#BC7D4E", penuh: 0.7, muncul: "b1-0.1", hilang: "b1@46%"}
+      - {karakter: dito, id: s4d, posisi: [700, 880], skala: 1.2, tangan: [[-100, 178], [92, 120]], ekspresi: curiga, lirik: [0.9, 0], muncul: "b1@46%", hilang: "b2-0.15"}
+      - {karakter: sari, id: s4s, posisi: [960, 1018], skala: 1.02, tangan: [[-84, 250], [70, 150]], ekspresi: netral, lirik: {"b1@46%": [-0.6, 0], "b1@70%": [-0.6, 0], "b1@76%": [0.9, 0]}, muncul: "b1@46%", hilang: "b2-0.15"}
+      - {karakter: arga, id: s4a, posisi: [1220, 880], skala: 1.2, tangan: [[-96, 184], [92, 120]], ekspresi: ragu, mulut: gemetar, alis: -1, lirik: {"b1@46%": [-0.8, 0], "b1@80%": [-0.8, 0], "b1@86%": [0.8, -0.7]}, muncul: "b1@46%", hilang: "b2-0.15"}
+      - {properti: lengan_panjang, id: s4al, posisi: [1220, 880], skala: 1.2, tangan: [[-96, 184], [92, 120]], muncul: "b1@46%", hilang: "b2-0.15"}
+      - {properti: es_kopi, id: s4g1, nempel: s4d.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#A9714A", bayang: "#8E5A38", penuh: 0.7, muncul: "b1@46%", hilang: "b2-0.15"}
+      - {properti: es_kopi, id: s4g2, nempel: s4s.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#E3A877", bayang: "#C98A5B", penuh: 0.7, muncul: "b1@46%", hilang: "b2-0.15"}
+      - {properti: es_kopi, id: s4g3, nempel: s4a.tangan_kanan, posisi: [0, 51], skala: 0.55, jari: "#D99A68", bayang: "#BC7D4E", penuh: 0.7, muncul: "b1@46%", hilang: "b2-0.15"}
+      - {properti: meja_kedai, id: s4k0, posisi: [960, 1370], muncul: "b1@46%", hilang: "b2-0.15"}
+      - {karakter: sari, id: s5sr, posisi: [620, 1018], skala: 1.05, ekspresi: senyum, lirik: {"b2-0.15": [-0.9, -0.4], "b2+0.1": [-0.9, -0.4], "b2+0.25": [0.9, 0]}, tangan: {"b2-0.15": [[-172, -200], [84, 250]], "b2+0.05": [[-172, -200], [84, 250]], "b2@60%": [[-150, 60], [84, 250]]}, muncul: "b2-0.15"}
       - {properti: lowongan, id: s5nt, posisi: {"b2-0.15": [385, 420], "b2+0.05": [385, 420], "b2@60%": [398, 700]}, skala: 0.75, lepas: 1, putar: {"b2+0.05": 0, "b2@60%": 0.12}, jari: {"b2-0.15": "", "b2+0.05": "#E3A877"}, muncul: "b2-0.15"}
       - {karakter: laras, id: s5l, posisi: [860, 872], skala: 1.25, varian: kasir, tangan: [[-90, 176], [90, 176]], ekspresi: {"b2-0.15": netral, b2.akhir: senyum}, lirik: {"b2-0.15": [-0.8, 0], "b2.akhir+0.3": [-0.8, 0], "b2.akhir+0.4": [0, 0]}, muncul: "b2-0.15"}
       - {properti: meja_kedai, id: s5k0, posisi: [420, 1370], muncul: "b2-0.15"}
@@ -582,7 +586,7 @@ adegan:
       Label TIGA BULAN KEMUDIAN. Papan LAKU berputar naik sampai 500 SEHARI. Antrean keluar pintu sampai jalan. Laras di balik meja, cepat, tersenyum. Di b2 Bang Jaka di ujung antrean, kakinya menyilang menahan pipis. Pojok: 9 JUN 2017, 12.00.
     latar: {nama: gerai_kopi_luar}
     awal: 0.4
-    akhir: 1.1
+    akhir: 0.9
     naskah:
       - narasi: "Tiga bulan kemudian, antrenya sampai jalan. Semua karena resep Laras."
         emosi: senang
@@ -643,18 +647,18 @@ adegan:
       - dialog: "Latihan tiap malam. Tadinya mau buka kedai kopi sendiri."
         oleh: laras
         emosi: hangat
-        jeda: 1.6
+        jeda: 1.25
       - dialog: "Terus?"
         oleh: arga
         emosi: takut
-        jeda: 1.0
+        jeda: 0.85
       - dialog: "Keduluan kamu lagi."
         oleh: laras
         emosi: datar
     kamera:
-      zoom: {0: 1.1, "b2-0.121": 1.16, "b2-0.12": 1.7, "b2@38%-0.001": 1.78, "b2@38%": 1.7, "b2.akhir+0.449": 1.7, "b2.akhir+0.45": 1.7, "b4-0.751": 1.85, "b4-0.75": 1.7, "b4@36%-0.001": 1.7, "b4@36%": 1.8, akhir: 1.95}
-      x: {0: 1060, "b2-0.121": 1060, "b2-0.12": 1250, "b2@38%-0.001": 1250, "b2@38%": 1250, "b2.akhir+0.449": 1250, "b2.akhir+0.45": 870, "b4-0.751": 870, "b4-0.75": 1250, "b4@36%-0.001": 1250, "b4@36%": 1250, akhir: 1250}
-      y: {0: 620, "b2-0.121": 620, "b2-0.12": 590, "b2@38%-0.001": 590, "b2@38%": 590, "b2.akhir+0.449": 590, "b2.akhir+0.45": 585, "b4-0.751": 585, "b4-0.75": 590, "b4@36%-0.001": 590, "b4@36%": 585, akhir: 585}
+      zoom: {0: 1.1, "b2-0.121": 1.16, "b2-0.12": 1.7, "b2@38%-0.001": 1.78, "b2@38%": 1.7, "b2.akhir+0.449": 1.7, "b2.akhir+0.45": 1.7, "b4-0.741": 1.85, "b4-0.74": 1.7, "b4@36%-0.001": 1.7, "b4@36%": 1.8, akhir: 1.95}
+      x: {0: 1060, "b2-0.121": 1060, "b2-0.12": 1250, "b2@38%-0.001": 1250, "b2@38%": 1250, "b2.akhir+0.449": 1250, "b2.akhir+0.45": 870, "b4-0.741": 870, "b4-0.74": 1250, "b4@36%-0.001": 1250, "b4@36%": 1250, akhir: 1250}
+      y: {0: 620, "b2-0.121": 620, "b2-0.12": 590, "b2@38%-0.001": 590, "b2@38%": 590, "b2.akhir+0.449": 590, "b2.akhir+0.45": 585, "b4-0.741": 585, "b4-0.74": 590, "b4@36%-0.001": 590, "b4@36%": 585, akhir: 585}
     isi:
       - {karakter: laras, id: s1l, posisi: [1260, 880], skala: 1.3, lapis: 1, varian: barista, tangan: [[-96, 146], [96, 146]], ekspresi: senyum, lirik: [-0.8, 0], hilang: "b2-0.12"}
       - {karakter: arga, id: s1a, posisi: [860, 880], skala: 1.3, tangan: [[-96, 184], [128, 130]], ekspresi: senang, lirik: [0.8, 0], hilang: "b2-0.12"}
@@ -676,19 +680,19 @@ adegan:
         isi:
           - {properti: gelap, id: s3g, kuat: 0.86, warna: "#1B1E3C", lampu: [[540, 900, 900, 0.5]]}
           - {properti: buku_laras, id: s3bk, posisi: [540, 900], skala: {"b2@38%": 1.32, "b2.akhir+0.45": 1.42}, jari: "#C88A5C", lengan: "#DCC69B"}
-      - {karakter: laras, id: s4l, posisi: [1260, 880], skala: 1.3, lapis: 1, varian: barista, tangan: [[-96, 146], [96, 146]], ekspresi: senyum, lirik: [-0.8, 0], muncul: "b2.akhir+0.45", hilang: "b4-0.75"}
-      - {karakter: arga, id: s4a, posisi: [860, 880], skala: 1.3, tangan: [[-96, 184], [128, 130]], ekspresi: {"b2.akhir+0.45": senyum, "b2.akhir+0.8": ragu}, mulut: {"b2.akhir+0.45": senyum, "b2.akhir+0.8": datar}, lirik: {"b2.akhir+0.45": [0.7, 0.8], "b3-0.2": [0.7, 0.8], "b3-0.05": [0.8, 0]}, muncul: "b2.akhir+0.45", hilang: "b4-0.75"}
-      - {properti: lengan_panjang, id: s4al, posisi: [860, 880], skala: 1.3, tangan: [[-96, 184], [128, 130]], muncul: "b2.akhir+0.45", hilang: "b4-0.75"}
-      - {properti: es_kopi, id: s4m0, posisi: [1070, 806], skala: 0.5, muncul: "b2.akhir+0.45", hilang: "b4-0.75"}
-      - {properti: es_kopi, id: s4m1, posisi: [1390, 806], skala: 0.5, muncul: "b2.akhir+0.45", hilang: "b4-0.75"}
+      - {karakter: laras, id: s4l, posisi: [1260, 880], skala: 1.3, lapis: 1, varian: barista, tangan: [[-96, 146], [96, 146]], ekspresi: senyum, lirik: [-0.8, 0], muncul: "b2.akhir+0.45", hilang: "b4-0.74"}
+      - {karakter: arga, id: s4a, posisi: [860, 880], skala: 1.3, tangan: [[-96, 184], [128, 130]], ekspresi: {"b2.akhir+0.45": senyum, "b2.akhir+0.8": ragu}, mulut: {"b2.akhir+0.45": senyum, "b2.akhir+0.8": datar}, lirik: {"b2.akhir+0.45": [0.7, 0.8], "b3-0.2": [0.7, 0.8], "b3-0.05": [0.8, 0]}, muncul: "b2.akhir+0.45", hilang: "b4-0.74"}
+      - {properti: lengan_panjang, id: s4al, posisi: [860, 880], skala: 1.3, tangan: [[-96, 184], [128, 130]], muncul: "b2.akhir+0.45", hilang: "b4-0.74"}
+      - {properti: es_kopi, id: s4m0, posisi: [1070, 806], skala: 0.5, muncul: "b2.akhir+0.45", hilang: "b4-0.74"}
+      - {properti: es_kopi, id: s4m1, posisi: [1390, 806], skala: 0.5, muncul: "b2.akhir+0.45", hilang: "b4-0.74"}
       - properti: layar
         id: s5bl
         goyang: 4
-        muncul: "b4-0.75"
+        muncul: "b4-0.74"
         hilang: "b4@36%"
         isi:
           - {properti: gelap, id: s5g, kuat: 0.86, warna: "#1B1E3C", lampu: [[540, 900, 900, 0.5]]}
-          - {properti: buku_laras, id: s5bk, posisi: [540, 900], skala: 1.42, balik: {"b4-0.75": 0, "b4-0.6": 0, "b4-0.1": 1}, jari: "#C88A5C", lengan: "#DCC69B"}
+          - {properti: buku_laras, id: s5bk, posisi: [540, 900], skala: 1.42, balik: {"b4-0.74": 0, "b4-0.6": 0, "b4-0.1": 1}, jari: "#C88A5C", lengan: "#DCC69B"}
       - {karakter: laras, id: s6l, posisi: [1260, 880], skala: 1.3, lapis: 1, varian: barista, tangan: [[-96, 146], [96, 146]], ekspresi: netral, lirik: {"b4@36%": [0, 0.8], "b4@50%": [0, 0.8], "b4@64%": [-0.8, 0]}, muncul: "b4@36%"}
       - {karakter: arga, id: s6a, posisi: [860, 880], skala: 1.3, tangan: [[-96, 184], [128, 130]], ekspresi: ragu, lirik: [0.8, 0], muncul: "b4@36%"}
       - {properti: lengan_panjang, id: s6al, posisi: [860, 880], skala: 1.3, tangan: [[-96, 184], [128, 130]], muncul: "b4@36%"}
@@ -716,7 +720,7 @@ adegan:
       - dialog: "Dulu Sangu, sekarang kopi. Kok kamu selalu duluan, Mas?"
         oleh: laras
         emosi: penasaran
-        jeda: 1.6
+        jeda: 1.35
       - dialog: "Kebetulan, Mbak."
         oleh: arga
         emosi: takut
@@ -758,7 +762,7 @@ adegan:
       - {properti: lengan_panjang, id: s4al, posisi: [860, 880], skala: 1.3, tangan: [[60, 128], [70, 122]], muncul: "b1.akhir+1.1", hilang: "b3-0.12"}
       - {properti: es_kopi, id: s4m0, posisi: [1070, 806], skala: 0.5, muncul: "b1.akhir+1.1", hilang: "b3-0.12"}
       - {properti: es_kopi, id: s4m1, posisi: [1390, 806], skala: 0.5, muncul: "b1.akhir+1.1", hilang: "b3-0.12"}
-      - {karakter: laras, id: s5e, posisi: [1260, 880], skala: 1.3, lapis: 1, varian: barista, tangan: [[-96, 146], [96, 146]], ekspresi: netral, lirik: [-0.5, 0], muncul: "b3-0.12"}
+      - {karakter: laras, id: s5l, posisi: [1260, 880], skala: 1.3, lapis: 1, varian: barista, tangan: [[-96, 146], [96, 146]], ekspresi: netral, lirik: [-0.5, 0], muncul: "b3-0.12"}
       - {karakter: arga, id: s5a, posisi: [860, 880], skala: 1.3, tangan: [[-96, 184], [128, 130]], ekspresi: ragu, lirik: [0.8, 0], muncul: "b3-0.12"}
       - {properti: lengan_panjang, id: s5al, posisi: [860, 880], skala: 1.3, tangan: [[-96, 184], [128, 130]], muncul: "b3-0.12"}
       - {properti: es_kopi, id: s5m0, posisi: [1070, 806], skala: 0.5, muncul: "b3-0.12"}

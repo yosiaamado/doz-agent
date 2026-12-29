@@ -13,6 +13,7 @@ Ibu, Raka's mother in her early thirties: warmth, and the emotional turn of a st
 | `berdiri` | same dress, full length | 430 |
 | `kebaya` | 2015, Arga's graduation day, about 50: grey streaks, pink kebaya, batik cloth to the ankles | 330 |
 | `rumah` | the `kebaya` face at home: pink dotted blouse, plain bun. Behind a table (`kaki: tidak`), at her `mesin_jahit` | 250 |
+| `rumah_berdiri` | `rumah` with legs as long as the others': for standing at a table when the floor shows under it | 250 |
 | `kebaya_helm` | the same, with a GOJAG helmet, standing | 330 |
 | `kebaya_duduk` | the same with the helmet, sitting: `kaki: tidak` and the property `kaki_samping` after her | 200 |
 
