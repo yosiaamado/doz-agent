@@ -1,7 +1,7 @@
 from engine.gambar import *
 
 OPSI = dict(pose="ulur", kulit="#D99A68", bayang="#BC7D4E", lengan="", manset="", arah="kiri",
-            bahu=None, kulit2="#A9714A", bayang2="#8E5A38", tekuk=0, tali=False, lebar_lengan=0, condong=0, dalam=False)
+            bahu=None, kulit2="#A9714A", bayang2="#8E5A38", tekuk=0, tali=False, lebar_lengan=0, condong=0, dalam=False, plester=False, jumlah=2)
 
 
 def _jari(c, titik, w, warna, bayang):
@@ -294,8 +294,91 @@ def sst(c, o):
     _jari(c, [(34, 82), (18, 60), (0, 54)], 18, k, b)  # thumb over them
 
 
+def _plester(c, o, x, y, r, w=30):
+    """A plaster round a finger, across the direction r."""
+    if o["plester"]:
+        c.save()
+        c.translate(x, y)
+        c.rotate(r)
+        box(c, -13, -w / 2, 26, w, "#F6D9B8", 5)
+        box(c, -13, -w / 2, 26, w, "#B98F5C", 5, .25)
+        box(c, -7, -w / 2 + 4, 14, w - 8, "#FFF3DB", 3)
+        c.restore()
+
+
+def dua(c, o):
+    """Two fingers up, palm to us: "two". The wrist is at the origin, the fingers rise to -150."""
+    k, b = o["kulit"], o["bayang"]
+    _jari(c, [(-16, -66), (-34 if o["jumlah"] > 1 else -20, -150)], 29, k, b)
+    if o["jumlah"] > 1:
+        _jari(c, [(14, -66), (30, -152)], 29, k, b)
+    box(c, -42, -82, 84, 86, k, 32)
+    if o["jumlah"] < 2:
+        _jari(c, [(16, -72), (4, -48)], 24, k, b)
+    for i, x in enumerate((-2, 26)):  # ring and little finger folded on the palm
+        _jari(c, [(x + 12, -62 + i * 12), (x - 4, -34 + i * 8)], 23, k, b)
+    _jari(c, [(-38, -28), (-10, -36), (16, -30)], 25, k, b)  # thumb over them
+    if o["jumlah"] > 1:
+        _plester(c, o, 25, -118, -1.4, 32)
+
+
+def kepal(c, o):
+    """A raised fist, fingers to us: "yes!". Origin: the wrist."""
+    k, b = o["kulit"], o["bayang"]
+    box(c, -46, -88, 92, 92, k, 34)
+    for i in range(4):
+        x = -34 + i * 23
+        _jari(c, [(x, -78), (x, -46)], 23, k, b)
+    _jari(c, [(-44, -30), (-14, -28), (16, -34)], 25, k, b)  # thumb across
+
+
+def datar(c, o):
+    """A hand resting flat on something, fingers to the right, seen from the side and a little from above. Origin: the knuckles."""
+    k, b = o["kulit"], o["bayang"]
+    if o["bahu"]:  # the whole arm in front of what is on the table
+        x, y = o["bahu"]
+        sx, sy = x * .52, y * .52 + 34
+        line(c, [(-70, -22), (sx, sy), (x, y)], k, 48)
+        line(c, [(lerp(x, sx, .62), lerp(y, sy, .62)), (x, y)], o["lengan"] or k, 66)
+    line(c, [(-96, -34), (-30, -6)], k, 50)
+    _jari(c, [(-24, 10), (6, 28), (34, 30)], 23, k, b)  # thumb, towards us
+    for y0, xt, yt in ((-26, 66, -20), (-14, 78, -5), (0, 74, 10)):
+        _jari(c, [(0, y0 + 2), (xt * .6, y0), (xt, yt)], 22, k, b)
+    c.new_path()
+    c.move_to(-58, -36)
+    c.curve_to(-26, -46, 6, -42, 18, -28)
+    c.curve_to(24, -6, 14, 14, -8, 18)
+    c.curve_to(-34, 20, -54, 8, -64, -6)
+    c.close_path()
+    col(c, k)
+    c.fill()
+    for y in (-26, -11, 4):
+        c.new_path()
+        c.arc(14, y, 6, pi * .6, pi * 1.4)
+        garis(c, b, 3, .7)
+    _plester(c, o, 48, -11, .1, 25)
+
+
+def belai(c, o):
+    """A hand laid on someone's hair from the left, fingers bending down over it. Origin: the knuckles."""
+    k, b = o["kulit"], o["bayang"]
+    line(c, [(-88, 22), (-26, -4)], k, 46)
+    for x, xt, yt in ((44, 92, 30), (30, 74, 44), (14, 52, 50), (-4, 28, 48)):
+        _jari(c, [(x, -8), (lerp(x, xt, .7), 6), (xt, yt)], 24, k, b)
+    c.new_path()
+    c.move_to(-54, -20)
+    c.curve_to(-26, -40, 26, -40, 52, -14)
+    c.curve_to(48, 8, 8, 16, -30, 22)
+    c.close_path()
+    col(c, k)
+    c.fill()
+    _jari(c, [(-34, 14), (-20, 42), (0, 58)], 23, k, b)  # thumb
+    line(c, [(-40, 2), (-32, 20)], k, 24)
+    _plester(c, o, 73, 22, .9, 28)
+
+
 def gambar(c, t, o):
     if o["arah"] == "kanan":
         c.scale(-1, 1)
     {"ulur": ulur, "telapak": telapak, "jari": jari, "jempol": jempol, "pergelangan": pergelangan,
-     "jabat": jabat, "lengan_dekat": lengan_dekat, "punggung": punggung, "cubit": cubit, "salam": salam, "tunjuk": tunjuk, "bekap": bekap, "sst": sst}[o["pose"]](c, o)
+     "jabat": jabat, "lengan_dekat": lengan_dekat, "punggung": punggung, "cubit": cubit, "salam": salam, "tunjuk": tunjuk, "bekap": bekap, "sst": sst, "dua": dua, "kepal": kepal, "datar": datar, "belai": belai}[o["pose"]](c, o)

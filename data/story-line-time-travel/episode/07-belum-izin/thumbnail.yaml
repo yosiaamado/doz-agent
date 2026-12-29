@@ -1,0 +1,25 @@
+# Thumbnail ep 7. Gambar: `cerita.py thumbnail thumbnail.yaml`. Janjinya: tiga amplop gaji dari kain bunga, tidak ada yang tahu dari siapa.
+# Ibu tidak ditampilkan. TikTok memotong sampul jadi 3:4 di halaman profil: yang penting ada di y 300-1620.
+judul: Belum Izin
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: kamar_kos, waktu: pagi, kalender: tidak}
+    durasi: 1.0
+    kamera: {zoom: 1.25, x: 900, y: 560}
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - {properti: gelap, id: g, kuat: 0.28, warna: "#2A1B3E", lampu: []}
+          - {karakter: sari, id: s, posisi: [540, 1440], skala: 1.5, ekspresi: ragu, lirik: [0, 0.9], tangan: [[-86, 220], [86, 220]]}
+          - {karakter: arga, id: a, posisi: [235, 1410], skala: 1.62, ekspresi: kaget, lirik: [0.4, 0.9], tangan: [[-96, 182], [96, 182]]}
+          - {karakter: dito, id: d, posisi: [850, 1410], skala: 1.62, ekspresi: kaget, lirik: [-0.4, 0.9], tangan: [[-96, 172], [96, 172]]}
+          - {properti: meja_kita, id: mj, posisi: [540, 1160], lebar: 1500, tinggi: 900, warna: "#B57B52", tepi: "#8E5836"}
+          - {properti: amplop_kain, id: e1, posisi: [205, 1290], skala: 0.68, putar: -0.05}
+          - {properti: amplop_kain, id: e3, posisi: [875, 1290], skala: 0.68, putar: 0.05}
+          - {properti: amplop_kain, id: e2, posisi: [540, 1295], skala: 0.7}
+          - {properti: tulisan, id: t1, teks: GAJI DARI, posisi: [540, 400], ukuran: 158, tebal: 38, warna: '#FFFFFF'}
+          - {properti: tulisan, id: t2, teks: "SIAPA?", posisi: [540, 610], ukuran: 215, tebal: 40, warna: '#FFD84D'}
+          - {properti: label, id: seri, teks: NALA BELUM LAHIR, posisi: [540, 1478], ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}
+          - {properti: label, id: p, teks: "PART 7: BELUM IZIN", posisi: [540, 1600], ukuran: 62}

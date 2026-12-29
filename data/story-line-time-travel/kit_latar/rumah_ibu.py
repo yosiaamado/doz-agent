@@ -1,9 +1,19 @@
 from engine.gambar import *
 
-OPSI = dict(buka=True)
+OPSI = dict(buka=True, waktu="siang", jam="10.00")
+
+
+def _jarum(c, jam):
+    """Hands of the wall clock at `jam`."""
+    j, m = (int(x) for x in str(jam).replace(":", ".").split("."))
+    a, b = (j % 12 + m / 60) * pi / 6, m * pi / 30
+    line(c, [(940, 176), (940 + 34 * sin(b), 176 - 34 * cos(b))], TINTA, 6)
+    line(c, [(940, 176), (940 + 23 * sin(a), 176 - 23 * cos(a))], TINTA, 7)
 
 
 def lapis(o):
+    malam = o["waktu"] == "malam"
+
     def ruang(c):
         penuh(c, "#F2D9A8")
         box(c, -600, 560, 3200, 320, "#8DBBA6")
@@ -18,11 +28,13 @@ def lapis(o):
         box(c, -600, 852, 3200, 22, "#5F927D")
         # window with curtains
         box(c, 500, 150, 330, 310, "#8E5836", 6)
-        grad(c, 0, 166, 0, 444, [(0, "#8FD3EC"), (1, "#E9F6E4")])
+        grad(c, 0, 166, 0, 444, [(0, "#101938"), (1, "#33406F")] if malam else [(0, "#8FD3EC"), (1, "#E9F6E4")])
         c.rectangle(516, 166, 298, 278)
         c.fill()
-        el(c, 560, 450, 90, 70, "#57A96C")
-        el(c, 760, 460, 110, 90, "#3E8E57")
+        if malam:
+            el(c, 742, 226, 22, 22, "#F3EBCB")
+        el(c, 560, 450, 90, 70, "#22413F" if malam else "#57A96C")
+        el(c, 760, 460, 110, 90, "#1B3436" if malam else "#3E8E57")
         box(c, 516, 420, 298, 24, "#F2D9A8")
         box(c, 660, 160, 10, 290, "#8E5836")
         for x, q in ((504, 1), (826, -1)):
@@ -37,11 +49,10 @@ def lapis(o):
             for i in range(3):
                 line(c, [(x + q * (18 + i * 24), 162), (x + q * (10 + i * 9), 440)], "#E3CFA4", 4)
         box(c, 480, 140, 370, 16, "#7A4B34", 8)
-        # wall clock, ten o'clock; a framed cap
+        # wall clock; a framed cap
         el(c, 940, 176, 52, 52, "#7A4B34")
         el(c, 940, 176, 43, 43, "#FFF9EC")
-        line(c, [(940, 176), (940, 142)], TINTA, 6)
-        line(c, [(940, 176), (921, 163)], TINTA, 7)
+        _jarum(c, o["jam"])
         box(c, 1090, 240, 150, 180, "#8E5836", 6)
         box(c, 1102, 252, 126, 156, "#CDE3EE")
         el(c, 1165, 348, 34, 36, "#D99A68")
@@ -68,5 +79,16 @@ def lapis(o):
             poly(c, [(x, 876), (x + w, 876), (x + w - 200, 1330), (x - 480, 1330)], "#FFF1B8", .34)
         else:
             box(c, x, y, w, h, "#A96B42", 4)
+            for i in (0, 1):
+                box(c, x + 34, y + 44 + i * 300, w - 68, 250, "#8E5836", 6)
+            el(c, x + 34, y + 330, 12, 15, "#F0B429")
+        if malam:  # dark outside the lamp over her table
+            c.rectangle(-600, -700, 3200, 2600)
+            col(c, "#1B1E3C", .5)
+            c.fill()
+            glow(c, 860, 520, 980, "#FFD08A", .5)
+            line(c, [(860, -700), (860, 20)], "#2A2230", 6)
+            poly(c, [(800, 74), (920, 74), (890, 14), (830, 14)], "#2F8078")
+            el(c, 860, 76, 58, 12, "#FFF1C4")
 
     return [dict(gambar=ruang)]

@@ -64,9 +64,19 @@ def kaus(c, belakang):
             box(c, -140, 50 + i * 44, 280, 16, "#FFF3DB", 0, .8)
 
 
+def seragam(c, belakang):
+    if belakang:
+        return
+    for q in (-1, 1):
+        poly(c, [(0, 22), (q * 42, 0), (q * 36, 42)], "#E4EAF0")
+    poly(c, [(-10, 24), (10, 24), (15, 126), (0, 146), (-15, 126)], "#6F7787")
+    box(c, 28, 72, 32, 36, "#F0B429", 5)
+
+
 _D = dict(kulit=KULIT, bayang=BAYANG, w=76, T=215, kaki=185, dewasa=True, bulu_mata=True, celana="#4B4038")
 VARIAN = {
     "ibu_nala": dict(_D, baju="#C46A86", baju2="#A8536F", rambut=ikat, sanggul=kuncir, motif=kardigan),
+    "sekolah": dict(_D, baju="#FFFFFF", baju2="#D5DDE6", celana="#7B8494", rambut=gerai, sanggul=gerai_belakang, motif=seragam),
     "muda": dict(_D, baju="#4E8FB8", baju2="#3F789C", rambut=gerai, sanggul=gerai_belakang, motif=kaus),
 }
 SUARA = {"piper": dict(nada=4, tempo=1.02), "gemini": dict(voice="Aoede"),

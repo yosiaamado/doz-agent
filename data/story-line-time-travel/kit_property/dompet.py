@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(uang=0, nilai="50.000", debu=0, jari="", warna="#7A4B34", gelap="#5A3525")
+OPSI = dict(uang=0, nilai="50.000", debu=0, debu_x=0, jari="", warna="#7A4B34", gelap="#5A3525")
 
 
 def gambar(c, t, o):
@@ -35,7 +35,7 @@ def gambar(c, t, o):
     line(c, [(0, -18), (0, 86)], b, 5, .7)
     if o["debu"] > 0:  # nothing in it but a moth
         u = o["debu"]
-        x, y = 30 + 70 * sin(o["_t"] * 2.4), -120 - 70 * u + 12 * sin(o["_t"] * 5)
+        x, y = o["debu_x"] + 30 + 70 * sin(o["_t"] * 2.4), -120 - 70 * u + 12 * sin(o["_t"] * 5)
         k = abs(sin(o["_t"] * 16))
         for q in (-1, 1):
             el(c, x + q * 13 * (.4 + .6 * k), y, 14 * (.4 + .6 * k), 18, "#B9A98C", min(1, u * 3))

@@ -11,5 +11,6 @@ Arga's older sister and Nala's mother: teases him, relies on him, notices when h
 |---|---|
 | `ibu_nala` (default) | 2025: side ponytail with a red band, one grey strand, pink cardigan |
 | `muda` | 2015: loose hair, yellow hair band, striped T-shirt |
+| `sekolah` | white shirt, grey tie: only in the school photo on Ibu's wall (episode 7) |
 
 On the phone: place her in `panggilan`.

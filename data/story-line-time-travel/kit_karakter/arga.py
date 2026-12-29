@@ -131,6 +131,17 @@ def blazer(c, belakang):
     el(c, 11, 166, 5, 5, "#F0B429")
 
 
+def seragam(c, belakang):
+    """School uniform: white shirt, grey tie, badge."""
+    if belakang:
+        return
+    for q in (-1, 1):
+        poly(c, [(0, 22), (q * 46, 0), (q * 38, 44)], "#E4EAF0")
+    poly(c, [(-11, 24), (11, 24), (16, 130), (0, 150), (-16, 130)], "#6F7787")
+    box(c, 30, 74, 34, 38, "#F0B429", 5)
+    box(c, -90, 196, 180, 16, "#23233A")
+
+
 _D = dict(kulit=KULIT, bayang=BAYANG, w=82, T=212, kaki=205, dewasa=True)
 VARIAN = {
     "lulusan": dict(_D, baju="#2F8078", baju2="#276D66", celana="#3E5077", rambut=rambut_muda, motif=hoodie),
@@ -138,6 +149,7 @@ VARIAN = {
     "wisuda": dict(_D, baju="#2B2E42", baju2="#1F2232", celana="#1F2232", T=330, kaki=85, gaun=True,
                    rambut=rambut_wisuda, motif=toga),
     "kaos": dict(_D, baju="#F6E7C8", baju2="#2F8078", celana="#3E5077", rambut=rambut_muda, motif=raglan),
+    "sekolah": dict(_D, baju="#FFFFFF", baju2="#D5DDE6", celana="#7B8494", rambut=rambut_muda, motif=seragam),
     "bos": dict(_D, baju="#2B3450", baju2="#222A42", celana="#222A42", rambut=rambut_muda, motif=blazer),
     "tua": dict(_D, baju="#C3D3E2", baju2="#A9BDD0", celana="#3B3F52", rambut=rambut_lelah, motif=kemeja_kantor),
 }

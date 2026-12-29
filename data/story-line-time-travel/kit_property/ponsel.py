@@ -30,7 +30,7 @@ def gambar(c, t, o):
     rr(c, x, y, w, h, 3 if lama else 18)
     c.clip()
     jenis = o["layar"]
-    box(c, x, y, w, h, {"peta": "#DDEBD0", "chat": "#F3EAD9", "toko": "#FFF9EC", "mati": "#15151F", "suara": "#1D2B3A", "foto": "#FFF3DB", "telepon": "#2F6F8F", "tanggal": "#3F7FBF", "ojek": "#DDEBD0", "bintang": "#FFF9EC", "launching": o["warna"], "pesanan": "#FFF9EC", "grup": "#F3EAD9", "sangu": o["warna"], "saldo": "#FFF9EC", "kantong": "#FFF9EC"}.get(jenis, "#4FA8D8"))
+    box(c, x, y, w, h, {"peta": "#DDEBD0", "chat": "#F3EAD9", "toko": "#FFF9EC", "mati": "#15151F", "suara": "#1D2B3A", "foto": "#FFF3DB", "telepon": "#2F6F8F", "tanggal": "#3F7FBF", "ojek": "#DDEBD0", "bintang": "#FFF9EC", "launching": o["warna"], "pesanan": "#FFF9EC", "grup": "#F3EAD9", "sangu": o["warna"], "saldo": "#FFF9EC", "kantong": "#FFF9EC", "berita": "#FFFDF6"}.get(jenis, "#4FA8D8"))
     if jenis == "ikon":
         for i in range(12):
             box(c, x + 12 + i % 3 * 28, y + 18 + i // 3 * 32, 21, 21, _IKON[(i * 2) % 5], 5)
@@ -175,6 +175,17 @@ def gambar(c, t, o):
             c.restore()
             box(c, -38, y + 130, 76, 24, "#D9432F", 9)
             text(c, "KODE", 0, y + 148, 17, "#FFF9EC")
+    elif jenis == "berita":  # a news page: red header, the headline (`nama`, line breaks allowed), a picture
+        box(c, x, y, w, 24, "#D9432F")
+        text(c, "BERITA", 0, y + 18, 17, "#FFF9EC")
+        br = str(o["nama"]).split("\n")
+        for i, s in enumerate(br):
+            text(c, s, 0, y + 45 + i * 20, min(20, 20 * 92 / lebar_teks(c, s or "-", 20)), "#23233A" if i % 2 == 0 else "#2E8453")
+        yb = y + 34 + len(br) * 20
+        box(c, x + 6, yb, w - 12, h - (yb - y) - 7, o["warna"], 5)
+        box(c, -14, yb + 7, 28, 20, "#FFF9EC", 4)
+        box(c, 3, yb + 13, 14, 8, o["warna"], 3)
+        text(c, "SANGU", 0, yb + 42, 15, "#FFE08A")
     elif jenis == "tanggal":  # lock screen
         el(c, x + w, y + h, 92, 80, "#6FA8DC")
         el(c, x, y + h, 60, 44, "#8FC7D8")

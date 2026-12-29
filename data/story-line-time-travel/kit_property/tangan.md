@@ -19,6 +19,12 @@ A hand with real fingers, for close-ups and for the moments when the round hands
 | `tunjuk` | pointing straight at the viewer, the finger grows towards us; on a character: `nempel: arga.tangan_kanan`, `skala` 1-1.3 | the fist's centre |
 | `bekap` | a hand held flat over a mouth: `nempel: arga.mulut`, `skala` a little above the character's. Give the character's own arm on that side a hand just below the shoulder, and `lengan` the sleeve colour | the mouth |
 | `sst` | index finger upright on the lips: `nempel: bang_jaka.mulut`, the character's `skala`; his own arm on that side a hand just below the shoulder, `lengan` the sleeve colour | the lips |
+| `dua` | two fingers up, the others folded: "two"; `jumlah: 1`: only the index finger, pointing up. `nempel: ibu.tangan_kiri`, `skala` 0.7-0.9 | the wrist |
+| `kepal` | a raised fist with its fingers to us: joy; `nempel` to both hands, `arah: kanan` for the right one, `skala` 0.7 | the wrist |
+| `datar` | a hand resting flat, fingers to the right: on cloth, patting a machine, pushing a plate; `nempel` to the hand that reaches there, listed after the thing it lies on. `bahu`: the shoulder from the origin in own units: the whole arm, for reaching across a table (her own arm: a hand just below the shoulder) | the knuckles |
+| `belai` | a hand laid on someone's hair from the left, fingers bending over it; the arm belongs to a character listed after the one who is stroked | the knuckles |
 | `jempol` | fist with the thumb on a button | the thumb's tip |
 
-Skins: Arga `#D99A68`/`#BC7D4E`, Dito `#A9714A`/`#8E5A38`, Pak Wira `#D8A47C`/`#BA8560`.
+`plester: ya` (with `dua`, `datar`, `belai`): a plaster round one finger: Ibu from 3 October 2016 (episode 7).
+
+Skins: Ibu `#E3A877`/`#C98A5B`, Arga `#D99A68`/`#BC7D4E`, Dito `#A9714A`/`#8E5A38`, Pak Wira `#D8A47C`/`#BA8560`.
