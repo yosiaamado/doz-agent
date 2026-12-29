@@ -222,3 +222,6 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 7 · 6-20 Agu 2016: Sangu ditutup pemerintah, satu miliar uang titipan dibalikin semua. Dito sempat mengusulkan ambil dikit; Arga tergoda, lalu menolak. Izinnya belum keluar.
 - ep 7 · Ibu menjual mesin jahit yang menyekolahkan Arga dan Ratih, buat gaji Dito, Sari, dan amplop ketiga tanpa nama: "Yang satu lagi anak Ibu."
 - ep 7 · 28 Okt 2016: Pak Wira mau memodali, karena "jarang ada yang balikin uang orang sampai habis". Arga ingat kantornya yang memecat dia di 2025. Dito: "Mesin Ibu bisa kita beli lagi!" Belum terjawab: diterima atau tidak (8), mesinnya kembali atau tidak.
+- ep 8 · 7 Nov 2016: Pak Wira datang ke kosan, modal Rp5 miliar, syaratnya 6 dari 10 suara; Arga, Dito, Sari punya 4. Alasannya: Sangu ditutup tapi uang semua orang dibalikin. Arga setuju walau Sari bilang "Nanti dia yang berkuasa". 8 Nov: mesin jahit Ibu ditebus.
+- ep 8 · 14 Nov 2016, kantor baru: Dito kalah voting pertama soal logo ayam joget ("Orangnya satu, suaranya enam"). Pak Wira lihat jam Arga: "Dapat dari mana?" Belum dijawab (17). Jamnya mati di 09.41 sejak ep 1.
+- ep 8 · Bang Jaka pura-pura jadi Direktur Transportasi, cuma hari itu.

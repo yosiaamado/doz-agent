@@ -1,6 +1,6 @@
 # Bos Besar
 
-Perkiraan panjang: 106 detik.
+Perkiraan panjang: 110 detik.
 
 ## pembuka · teras_kos · 0-17 dtk
 
@@ -19,14 +19,14 @@ Perkiraan panjang: 106 detik.
 - `b3` **BANG JAKA** (bingung): Saya kan tukang ojek. Saya jadi apa, Mas?
 - `b4` **DITO** (datar): Direktur Transportasi.
 
-## datang · kamar_kos_pintu · 32-41 dtk
+## datang · kamar_kos_pintu · 32-42 dtk
 
 *Pintu terbuka, Pak Wira masuk. Bang Jaka membungkuk, helmnya melorot. Sesudah b1 papan RUANG RAPAT jatuh pelan-pelan, lalu kasurnya ikut jatuh, terbuka di depan Pak Wira. Semua diam. Pak Wira duduk di kursi plastik. Label PAK WIRA. Pojok: 7 NOV 2016, 10.00.*
 
 - `b1` **BANG JAKA** (semangat): Selamat datang, Pak. Mau diantar ke mana?
 - `b2` **PAK WIRA** (datar): Kantor yang menarik.
 
-## syarat · kamar_kos · 41-63 dtk
+## syarat · kamar_kos · 42-64 dtk
 
 *Pak Wira di kursi plastik, mereka bertiga duduk di kasur. Di b1 HP-nya: berita SANGU BALIKIN UANG 10.000 ORANG. Di b2 koper dibuka, label Rp5 MILIAR. Di b3 papan SUARA: sepuluh kursi kecil, enam berubah abu-abu PAK WIRA 6, empat hijau KAMI 4. Di b5 enam kursi menindih empat kursi. Pojok: 10.10.*
 
@@ -37,7 +37,7 @@ Perkiraan panjang: 106 detik.
 - `b5` **SARI** (datar): Berarti Bapak selalu menang.
 - `b6` **PAK WIRA** (datar): Anda cepat.
 
-## jawab · kamar_kos · 63-78 dtk
+## jawab · kamar_kos · 64-80 dtk
 
 *Pena disodorkan ke Arga. Di b1 kilas 2025: Pak Wira lewat di kantor, tidak menoleh ke Arga. Lalu sekarang: Pak Wira menunggu, matanya di Arga. Di b2 Sari berbisik di kiri, di b3 Dito di kanan; gelembung: sudut rumah Ibu yang kosong. Di b4 Arga tanda tangan, tangan kirinya disembunyikan di bawah meja. Sari memejamkan mata. Pojok: 10.20.*
 
@@ -46,14 +46,14 @@ Perkiraan panjang: 106 detik.
 - `b3` **DITO** (bisik): Mesin jahit Ibu, Ga. Ibu jual itu buat gaji kita.
 - `b4` **ARGA** (tegas): Saya setuju, Pak.
 
-## mesin · rumah_ibu · 78-86 dtk
+## mesin · rumah_ibu · 80-88 dtk
 
 *Label BESOKNYA. Dito dan Bang Jaka menaruh mesin jahit di sudut yang kemarin kosong. Ibu menutup mulutnya, lalu mengelus mesinnya. Pojok: 8 NOV 2016.*
 
 - `b1` **IBU** (haru): Mesin Ibu... kok bisa, Nak?
 - `b2` **ARGA** (senang): Ada yang percaya sama aku, Bu.
 
-## kalah · kantor_startup · 86-99 dtk
+## kalah · kantor_startup · 88-103 dtk
 
 *Label SEMINGGU KEMUDIAN, KANTOR BARU. Rapat pertama. Di b1 laptop Dito: stiker ayam joget. Arga, Dito, Sari mengangkat tangan; papan SUARA: KAMI 4 (kursi milik mereka bertiga). Di b2 tangan Pak Wira tetap di meja; papannya: PAK WIRA 6, ayamnya dicoret. Di b4 Sari menunjuk papan enam kursi itu. Pojok: 14 NOV 2016.*
 
@@ -62,7 +62,7 @@ Perkiraan panjang: 106 detik.
 - `b3` **DITO** (bingung): Kok kalah? Kita bertiga, dia sendirian!
 - `b4` **SARI** (datar): Orangnya satu, suaranya enam.
 
-## jam · kantor_startup · 99-106 dtk
+## jam · kantor_startup · 103-110 dtk
 
 *Sambungan. Semua menurunkan tangan; tangan kiri Arga masih terangkat, lengan bajunya melorot, jam emasnya kelihatan. Arga belum sadar. Pak Wira menoleh, berhenti, jamnya memenuhi layar. Di b2 muka Pak Wira dekat, senyumnya hilang. Shot terakhir muka Arga, tangannya cepat menutupi jam. Tidak ada jawaban. Langsung ke penutup follow dan lonceng. Tanpa musik. Pojok: 14 NOV 2016.*
 
