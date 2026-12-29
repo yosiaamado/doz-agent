@@ -8,3 +8,8 @@
 ## Naskah (29 Des 2026)
 
 "Approve naskah ep 12". Tidak ada revisi dari user. Disetujui juga: "Sekali lagi lu bohong, gue pergi", Rian, dan ayah Dito yang sudah meninggal.
+
+## Suara (29 Des 2026)
+
+- "pake model adeknya yang persis dibawahnya lagi bisa?"
+  - Arga, Rian, Liza: Gemini 3.8 Flash Lite. Dito dan Sari: Gemini 3.1 Flash. Sesudah dengar contohnya: "Pakai suara 3.1".
