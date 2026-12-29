@@ -21,3 +21,7 @@
 
 - "ga bisa pake model yang dibawahnya?"
   - Ratih, Dito, dan Bang Jaka direkam dengan Gemini 3.8 Flash Lite; Arga dan Mas Bayu dengan 3.8 Flash. Sesudah dengar contohnya: "Pakai suara Lite".
+
+## Video (29 Des 2026)
+
+"Approve ep 10, push main". Tidak ada revisi video.
