@@ -40,7 +40,7 @@ adegan:
     awal: 0.15
     akhir: 0.4
     naskah:
-      - dialog: "Aplikasi Anda, Sangu, masih ditutup. Ada ide lain?"
+      - dialog: "Aplikasi Sangu belum dapat izin, dan lima miliar saya nganggur. Ada ide lain?"
         oleh: pak_wira
         emosi: datar
         jeda: 0.3
