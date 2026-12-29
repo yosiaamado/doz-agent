@@ -179,6 +179,12 @@ Aturan dari revisi yang sudah disetujui.
 - G-0 **Penontonnya 13-30 tahun, dan sekali dengar harus paham. Ini menang atas semua aturan lain di sini.** Alurnya lurus, tiap kejadian disebut apa adanya, satu hal aneh per episode, dan yang belum dijelaskan tidak ditampilkan. Kejutan boleh, menebak-nebak tidak. (ep 1: "ceritanya terlalu absurd, susah dimengerti orang orang, alurnya juga kurang gampang dimengerti")
 - G-8 Nggak ada yang tiba-tiba: tokoh baru disebut siapa dia, orang ditawari dulu baru menjawab, hal aneh ada alasannya dulu, dan yang diketahui tokoh jelas sumbernya. (ep 4: "kok tiba tiba arga tau mas bayu dimana"; ep 5: "sari siapa ga dijelasin")
 - G-9 Narator itu Arga: suaranya sama persis dengan dialog Arga, direkam dengan model yang sama supaya warnanya tidak beda. (ep 7: "narator itu suara arga aja")
+- G-10 Suara konsisten mulai ep 8. Jenis suara, arahan, dan nada acuan tiap tokoh ada di baris Voice di `kit_karakter/<tokoh>.md`. (user: "biar konsisten")
+  - Satu model buat semua tokoh: `gemini-3.8-flash-tts`. Nama suara yang sama terdengar beda di model lain: Arga (Puck) sekitar 95 Hz di 2.5 Flash, 125-180 Hz di 3.8.
+  - Satu tokoh, satu rekaman per episode. Rekaman ulang juga bisa beda nada, jadi kalau satu baris gagal, ulang semua baris tokoh itu.
+  - Arahannya disalin dari kit, tidak ditulis baru. Emosi per baris dari `emosi` di naskah.
+  - Sesudah direkam, ukur: nada (median) dekat acuan, dan suaranya bersuara, bukan bisikan (HNR sekitar 9 ke atas; ep 7 pertama 1-2). Meleset: rekam ulang.
+  - Jatah gratisnya 10 permintaan sehari. Habis: tunggu besok, jangan ganti model di tengah episode.
 - G-7 Acuannya cuma cara bercerita, dari satu video ternyataid.official. Kalimat, adegan, tokoh, saldo dan saham mereka tidak dipakai.
 
 ## 9. Sudah terjadi

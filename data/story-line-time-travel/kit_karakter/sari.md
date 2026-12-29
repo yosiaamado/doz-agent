@@ -5,7 +5,7 @@ Co-founder who runs the business side: hijab, long tunic, always one step ahead.
 - **Personality:** calm, sharp, counts before she dreams. Trusts Arga's guesses less each time they come true too neatly.
 - **Age:** 23 in 2015.
 - **Speaks:** complete sentences, "aku/kamu". Asks one question that stops the room.
-- **Voice:** piper raised 5 semitones. For a real cast: a clear, low-key woman's voice.
+- **Voice:** Gemini `Leda`. Direction, always the same words: "a sharp young woman in her early twenties, light clear voice, quick, matter-of-fact, never deep". Reference pitch (median): 240-275 Hz (episodes 5, 6).
 
 | varian | Look |
 |---|---|

@@ -5,6 +5,6 @@ Arga's best friend from campus and first programmer: curly hair, red glasses, fl
 - **Personality:** loyal, sarcastic, codes better than Arga and knows it. The first to ask "lu tau dari mana?"
 - **Age:** 22 in 2015.
 - **Speaks:** fast, "gue/lu", jokes when he is worried.
-- **Voice:** piper a little higher and faster than the narrator. For a real cast: a light, quick voice.
+- **Voice:** Gemini `Fenrir`. Direction, always the same words: "an energetic cheerful young Jakarta man in his early twenties, light bright voice, quick, never deep". Reference pitch (median): 150-180 Hz (episodes 1 to 4).
 
 One varian, `biasa`. The glasses leave room for every `mata`, `lebar` included.

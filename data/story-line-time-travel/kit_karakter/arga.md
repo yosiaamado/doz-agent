@@ -5,7 +5,7 @@ The lead: an IT worker from 2025 who wakes up in 2015, just graduated, with ten 
 - **Personality:** clever, impatient, talks himself into things. Knows what will succeed, not how hard it is to build.
 - **Age:** 32 in 2025 (`tua`), 22 in 2015 (the others). The side-swept fringe stays the same, so viewers read one person.
 - **Speaks:** "gue/lu" with friends, "aku" with Ibu, stiff "saya" with investors. Lets slip things that don't exist yet, then covers it up.
-- **Voice:** piper is higher when young, lower for `tua`. For a real cast: one actor, lighter when young, tired in 2025.
+- **Voice:** Gemini `Puck`. Direction, always the same words: "a young Jakarta man in his early twenties, normal full speaking voice, bright and natural, quick, a little nervous". Reference pitch (median): 125-180 Hz (episodes 2 to 4). The narrator is him: record his `narasi` and dialogue lines together, in one take.
 
 | varian | Look | T |
 |---|---|---|

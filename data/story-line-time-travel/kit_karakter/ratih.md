@@ -5,7 +5,7 @@ Arga's older sister and Nala's mother: teases him, relies on him, notices when h
 - **Personality:** practical, quick to joke, never says "aku kecewa"; says "dia nungguin kamu sejam".
 - **Age:** late thirties in 2025, late twenties in 2015.
 - **Speaks:** "aku/kamu", calls him "Ga".
-- **Voice:** piper raised 4 semitones, 5 and faster when `muda`. For a real cast: a warm, slightly tired alto.
+- **Voice:** Gemini `Aoede`. Direction, always the same words: "a warm, slightly tired young woman, quick and teasing with her brother". Reference pitch (median): about 240 Hz (episodes 1, 4).
 
 | varian | Look |
 |---|---|

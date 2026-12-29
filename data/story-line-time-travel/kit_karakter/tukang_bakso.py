@@ -53,4 +53,4 @@ VARIAN = {
     "biasa": dict(kulit=KULIT, bayang=BAYANG, baju="#7D8A4C", baju2="#667139", celana="#3A3F52", w=92, T=205, kaki=190,
                   dewasa=True, rambut=topi, motif=kaus),
 }
-SUARA = {"piper": dict(nada=-1, tempo=1.0), "gemini": dict(voice="Algieba")}
+SUARA = {"piper": dict(nada=-1, tempo=1.0), "gemini": dict(voice="Orus")}

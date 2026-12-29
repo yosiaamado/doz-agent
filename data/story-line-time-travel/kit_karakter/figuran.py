@@ -198,4 +198,4 @@ for _n, _j, _k, _b, _w1, _w2, _c in (("penjual_laundry", "bando", "#D99A68", "#B
                                      ("penjual_sayur", "topi", "#E3A877", "#C4885A", "#C79BB0", "#A97C93", "#3FA66B")):
     VARIAN[_n] = dict(kulit=_k, bayang=_b, baju=_w1, baju2=_w2, celana="#3A3F52", w=84, T=205, kaki=190, bulu_mata=_j == "bando",
                       rambut=_toko_rambut(_j, _k), motif=_toko_baju(_c))
-SUARA = {"piper": dict(nada=2, tempo=1.05), "gemini": dict(voice="Puck"), "varian": {"mbak": {"gemini": dict(voice="Kore")}}}
+SUARA = {"piper": dict(nada=2, tempo=1.05), "gemini": dict(voice="Puck"), "varian": {"mbak": {"gemini": dict(voice="Leda")}, "sopir": {"gemini": dict(voice="Iapetus")}}}

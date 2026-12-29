@@ -5,7 +5,7 @@ The one who had the idea first: founder of Sangu in 2025, cashier at a phone-cre
 - **Recognised by:** black bob with a straight fringe, yellow hair clip, round gold earrings, a mole under her left eye. All four stay in every varian and every year.
 - **Personality:** observant, dry, right more often than anyone admits. Writes things down on whatever paper is nearest.
 - **Speaks:** "aku/kamu", "Mas" to strangers; short sentences.
-- **Voice:** piper raised 4 semitones. For a real cast: warm and direct, no sweetness.
+- **Voice:** Gemini `Kore`. Direction, always the same words: "a direct young woman, warm underneath, no sweetness, quick". Reference pitch (median): 200-210 Hz (episodes 5, 6).
 
 | varian | Look |
 |---|---|

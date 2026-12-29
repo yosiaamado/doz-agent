@@ -5,7 +5,7 @@ Motorcycle-taxi driver at the corner: the first user, and the first person a new
 - **Personality:** warm, blunt, has no use for the word "startup". Tells Arga what customers actually do.
 - **Age:** about 40 in 2015.
 - **Speaks:** relaxed Jakarta talk, "gue/ente", calls Arga "Tong".
-- **Voice:** piper slightly lower than the narrator. For a real cast: hoarse and friendly.
+- **Voice:** Gemini `Algenib`. Direction, always the same words: "a warm hoarse ojek driver around forty, funny, quick". Reference pitch (median): 120-140 Hz (episodes 2, 3).
 
 | varian | Look |
 |---|---|
