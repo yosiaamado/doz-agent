@@ -1,0 +1,235 @@
+# Kopi Kenalan · episode 9 dari 30 · lucu, lalu nggak enak hati · pola naskah.md §11 dan §12
+# Satu pertanyaan: Arga tahu kopinya bakal laku, tapi siapa yang bisa bikin, dan apa yang dia ambil dari orang itu?
+# Angka yang diikuti: papan LAKU. 0, 3, 500. Yang bikin 500 itu resep Laras, bukan ingatan Arga.
+# Dua kali Arga ditanya hal yang jawabannya "aku dari 2025", dua kali dia bohong: Pak Wira (jam, yang benar ep 17), Laras (kok duluan, ep 21 dan 29).
+# Baru naskah: kamera dan gambar disusun sesudah user setuju. Latar gerai kopi belum ada; sementara ditulis warung.
+judul: Kopi Kenalan
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: ceria, tempo: 100, geser: 0}
+penutup: ../../penutup/naskah.yaml
+
+adegan:
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 9 · KOPI KENALAN" sejak detik nol. Frame pertama jadi sampul: jam emas di pergelangan Arga besar di depan, muka Pak Wira dekat di belakangnya, muka Arga panik. Di b1 kilas lift 2025: Pak Wira menyerahkan jam itu. Sesudah b2 semua diam; Pak Wira melihat Arga lama, baru bicara. Dito dan Sari saling lirik. Pojok: 14 NOV 2016, 11.05.
+    latar: {nama: kantor_startup}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Bosku nanya jamku dari mana. Padahal jam ini dari dia, di 2025."
+        emosi: bisik
+        jeda: 0.3
+      - dialog: "Dari... kakek saya, Pak."
+        oleh: arga
+        emosi: takut
+        jeda: 0.9
+      - dialog: "Dijaga baik-baik."
+        oleh: pak_wira
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: pak_wira}
+
+  - id: ide
+    catatan: >
+      Sambungan rapat. Di b1 HP berlogo SANGU dicap TUTUP. Di b2 kilas 2025, mata Arga berbinar: antrean panjang, semua orang memegang gelas es kopi susu; lalu kalender mundur ke 2016, antreannya hilang satu-satu. Di b3 Arga berdiri. Di b4 muka Pak Wira dekat, matanya sempat turun ke pergelangan Arga. Pojok: 14 NOV 2016, 11.10.
+    latar: {nama: kantor_startup}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Aplikasi Anda, Sangu, masih ditutup. Ada ide lain?"
+        oleh: pak_wira
+        emosi: datar
+        jeda: 0.3
+      - narasi: "Aku kan dari 2025. Nanti orang antre es kopi susu tiap pagi. Sekarang belum."
+        emosi: semangat
+        jeda: 0.3
+      - dialog: "Kita jualan kopi, Pak!"
+        oleh: arga
+        emosi: semangat
+        jeda: 0.6
+      - dialog: "Boleh. Asal laku."
+        oleh: pak_wira
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: pak_wira}
+      - {karakter: dito}
+
+  - id: tiga
+    catatan: >
+      Label EMPAT BULAN KEMUDIAN. Toko kecil yang bagus, papan nama KOPI KENALAN besar di awal b1, balon, kursi kosong semua. Papan LAKU di pojok kanan: 0, lalu 3; ada terus sampai akhir. "Dibeli Ibu": Ibu membawa pulang dua gelas. Di b2 pintu toilet terbuka, Bang Jaka keluar memegang gelas ketiga, masih penuh. Pojok: 6 MAR 2017, 15.00.
+    latar: {nama: warung}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Kopi Kenalan, hari pertama. Laku tiga, yang dua dibeli Ibu."
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Saya beli satu, Mas. Biar boleh numpang toilet."
+        oleh: bang_jaka
+        emosi: senang
+    isi:
+      - {karakter: arga}
+      - {karakter: ibu, varian: rumah}
+      - {karakter: bang_jaka, varian: gojag}
+
+  - id: kucing
+    catatan: >
+      Malamnya, rumah Ibu, mesin jahitnya di sudut. Satu gelas kopi masih penuh di meja, satu mangkuk kucing di lantai. Ibu bicara pelan, tidak tega. Sesudah b4 mangkuk itu dan pintu yang terbuka, lalu muka Arga. Pojok: 6 MAR 2017, 19.00.
+    latar: {nama: rumah_ibu}
+    awal: 0.15
+    akhir: 0.6
+    naskah:
+      - dialog: "Kopiku enak, Bu?"
+        oleh: arga
+        emosi: semangat
+        jeda: 0.6
+      - dialog: "Yang satu Ibu kasih ke kucing."
+        oleh: ibu
+        emosi: tenang
+        jeda: 0.3
+      - dialog: "Kucingnya suka?"
+        oleh: arga
+        emosi: penasaran
+        jeda: 0.5
+      - dialog: "Kucingnya pindah rumah."
+        oleh: ibu
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: ibu, varian: rumah}
+
+  - id: resep
+    catatan: >
+      Besok paginya, toko kosong. Dito mencicipi, mukanya mengerut, gelasnya diturunkan pelan-pelan. Di b2 kilas 2025: Arga di kasir menerima gelas jadi; dapurnya tertutup tirai. Di b3 Sari menempel kertas di kaca: DICARI, YANG BISA BIKIN KOPI. Papan LAKU 3. Pojok: 7 MAR 2017, 08.00.
+    latar: {nama: warung}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Pas gue cobain, lu bilang emang gini rasanya!"
+        oleh: dito
+        emosi: marah
+        jeda: 0.3
+      - narasi: "Resepnya aku ngarang. Di 2025 aku cuma beli, nggak pernah bikin."
+        emosi: sedih
+        jeda: 0.3
+      - dialog: "Kita cari orang yang bisa."
+        oleh: sari
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+
+  - id: laras
+    catatan: >
+      Pintu toko terbuka, Laras masuk membawa sebuah kantong, menunjuk kertas lowongan di kaca. Di b1 mukanya dekat, label LARAS; kilas ep 5: struk bergambar masuk tempat sampah, lalu HP berlogo SANGU. Arga pelan-pelan jongkok di balik meja. Di b2 Laras melongok ke balik meja. Di b4 dia mengeluarkan gula merah dari kantongnya. Pojok: 8 MAR 2017, 08.00.
+    latar: {nama: warung}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Yang datang Laras. Aplikasi kami, Sangu, itu ide dia. Dulu aku curi."
+        emosi: kaget
+        jeda: 0.3
+      - dialog: "Ketemu lagi, Mas. Tempat kerjaku tutup. Aku butuh uang."
+        oleh: laras
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Mbak... bisa bikin kopi?"
+        oleh: arga
+        emosi: takut
+        jeda: 0.3
+      - dialog: "Aku punya resep sendiri. Cobain."
+        oleh: laras
+        emosi: tenang
+    isi:
+      - {karakter: laras}
+      - {karakter: arga}
+
+  - id: cobain
+    catatan: >
+      Empat gelas es kopi susu, gula merahnya meleleh di dinding gelas. Dito, Sari, dan Arga minum bersamaan. Diam sedetik lebih, mata mereka membesar. Di b2 Sari menurunkan kertas lowongan dari kaca. Pojok: 8 MAR 2017, 08.20.
+    latar: {nama: warung}
+    awal: 0.9
+    akhir: 0.4
+    naskah:
+      - dialog: "Enak banget! Terus yang kemarin kita jual apa?"
+        oleh: dito
+        emosi: kaget
+        jeda: 0.4
+      - dialog: "Mbak diterima."
+        oleh: sari
+        emosi: datar
+    isi:
+      - {karakter: dito}
+      - {karakter: sari}
+      - {karakter: laras}
+
+  - id: antre
+    catatan: >
+      Label TIGA BULAN KEMUDIAN. Papan LAKU berputar naik sampai 500 SEHARI. Antrean keluar pintu sampai jalan. Laras di balik meja, cepat, tersenyum. Di b2 Bang Jaka di ujung antrean, kakinya menyilang menahan pipis. Pojok: 9 JUN 2017, 12.00.
+    latar: {nama: jalan_kota}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Tiga bulan kemudian, antrenya sampai jalan. Semua karena resep Laras."
+        emosi: senang
+        jeda: 0.3
+      - dialog: "Mas! Saya cuma mau numpang toilet!"
+        oleh: bang_jaka
+        emosi: takut
+    isi:
+      - {karakter: laras}
+      - {karakter: bang_jaka, varian: gojag}
+
+  - id: tabungan
+    catatan: >
+      Malam, toko tutup, kursi sudah naik ke meja. Tinggal Arga dan Laras, dua gelas kopi. Di b2 Laras membuka buku tulis lama: gambar kedai kecil, resep, tulisan BUKA MARET 2017: bulan yang sama dengan toko Arga. Di jeda b2 senyum Arga hilang. Di b4 dia membalik ke halaman depannya: gambar HP dan uang, dicoret (idenya di ep 5). Tanpa musik dari b4. Pojok: 9 JUN 2017, 21.00.
+    latar: {nama: warung}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Kok jago banget, Mbak?"
+        oleh: arga
+        emosi: senang
+        jeda: 0.3
+      - dialog: "Latihan tiap malam. Tadinya mau buka kedai kopi sendiri."
+        oleh: laras
+        emosi: hangat
+        jeda: 0.7
+      - dialog: "Terus?"
+        oleh: arga
+        emosi: takut
+        jeda: 0.5
+      - dialog: "Keduluan kamu lagi."
+        oleh: laras
+        emosi: datar
+    isi:
+      - {karakter: laras}
+      - {karakter: arga}
+
+  - id: kebetulan
+    catatan: >
+      Sambungan, muka mereka dekat bergantian. Di b1 Laras meletakkan dua benda berdampingan: buku tulisnya dan gelas KOPI KENALAN. Dia tidak marah, dia penasaran. Sesudah b1 Arga menarik lengan bajunya menutupi jam. b2 kata yang sama dengan jawabannya di ep 6. Shot terakhir muka Laras, tidak berkedip. Tanpa musik. Langsung ke penutup follow dan lonceng. Pojok: 9 JUN 2017, 21.05.
+    latar: {nama: warung}
+    awal: 0.3
+    akhir: 0.8
+    naskah:
+      - dialog: "Dulu Sangu, sekarang kopi. Kok kamu selalu duluan, Mas?"
+        oleh: laras
+        emosi: penasaran
+        jeda: 1.0
+      - dialog: "Kebetulan, Mbak."
+        oleh: arga
+        emosi: takut
+        jeda: 0.6
+      - dialog: "Kebetulan lagi?"
+        oleh: laras
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: laras}
