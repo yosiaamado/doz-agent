@@ -25,3 +25,7 @@
 ## Video (29 Des 2026)
 
 "Approve ep 10, push main". Tidak ada revisi video.
+
+## Aturan baru
+
+G-12 dan G-13 di `timeline.md` ("Pakai, lanjut ep 11").

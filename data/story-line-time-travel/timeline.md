@@ -186,6 +186,8 @@ Aturan dari revisi yang sudah disetujui.
   - Sesudah direkam, ukur: nada (median) dekat acuan, dan suaranya bersuara, bukan bisikan (HNR sekitar 9 ke atas; ep 7 pertama 1-2). Meleset: rekam ulang.
   - Jatah gratisnya sekitar 10 permintaan sehari per model, kembali penuh jam 15.00 WIB. Habis: tokoh sisanya boleh pakai `gemini-3.8-flash-lite-tts` (suara dan arahan sama), tapi contohnya dikirim ke user dulu. Satu tokoh tetap satu model dalam satu episode. (ep 10: "ga bisa pake model yang dibawahnya?", "Pakai suara Lite")
 - G-11 Badan tokoh tidak pernah ngambang: kalau lantai kelihatan di bawahnya, kakinya juga kelihatan, termasuk di bawah meja dan waktu mejanya hilang di close-up. (ep 8: "arga ga ada kakinya")
+- G-12 Awal episode disambungkan dari episode sebelumnya. Kalau tempat, orang, atau keadaannya berubah, satu kalimat menjelaskan kenapa. Contoh: "Kopi Kenalan laku keras, jadi kantor kami nambah orang." (ep 10: "kok bisa tiba tiba kantor?")
+- G-13 Satu kalimat buat satu hal, dan perintah atau syarat disebut lengkap. Alasan yang lucu dipisah jadi tanya jawab. Contoh: "Pokoknya kalau ada dua orang di dalam lift, macetin." (ep 10: "pokoknya dua orang? kurang jelas")
 - G-7 Acuannya cuma cara bercerita, dari satu video ternyataid.official. Kalimat, adegan, tokoh, saldo dan saham mereka tidak dipakai.
 
 ## 9. Sudah terjadi
