@@ -12,3 +12,7 @@
 ## Suara (29 Des 2026)
 
 Arga dan Bang Jaka: Gemini 3.8 Flash. Dito, Sari, Ibu: 3.8 Flash Lite. Sesudah dengar contohnya: "Pakai suara Lite".
+
+## Video (29 Des 2026)
+
+"Approve ep 11, push main". Tidak ada revisi video.
