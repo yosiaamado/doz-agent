@@ -1,0 +1,270 @@
+# Diblokir · episode 12 dari 30 · bersalah · pola naskah.md §11 dan §12
+# Satu garis: TikTuk harus bersih Minggu jam delapan malam; di jam yang sama Dito harus duduk di kursi ayahnya.
+# Siapa: Arga, yang tidak mau TikTuk hilang, dan Dito, yang percaya sama dia.
+# Yang berubah: Dito minta diingatkan jam tujuh. Jam tujuh lewat, dan Arga bilang "Belum." Cuma bohong itu yang menahan Dito.
+# Yang dikira: "Santai. Sabtu juga beres."
+# Yang ternyata: TikTuk selamat, dan kursi yang diminta jangan kosong itu kosong, karena keluarganya percaya kata Arga dan menunggu.
+# Yang tersisa: Arga tahu harusnya menolak, dan tetap bilang "Bisa."
+# "Udah jam tujuh": janji di `berangkat`, bohong di `telepon`, dibayar di `dibuka`: Arga bilang jamnya dengan benar, dan Dito tetap mengecek jam dinding.
+# "Sekali lagi lu bohong, gue pergi." Dipetik di ep 16.
+# Pelajaran (tempat ramai harus ada yang jaga): lucu di `pembuka` (tiga orang saling tunjuk), dibayar di `jaga` (Arga menunjuk dirinya sendiri dan mengecek videonya).
+# Kursi: disebut di `latihan`, kosong di foto (`pelaminan`), lalu kursi kantor Dito yang kosong (`jaga`).
+# Papan hitung VIDEO NGGAK PANTAS di pojok kanan: 30.000 (syarat), 2.000 (berangkat), 900 (telepon), 0 (nol).
+# Isi video yang dihapus tidak pernah kelihatan atau disebut: cuma kotak abu-abu bertanda silang.
+# Kejadian nyata cuma tanggalnya: TikTok diblokir 3 Juli dan dibuka lagi 10 Juli 2018 (riset.md §2). Tenggat, angka video, dan ancaman ditutup selamanya itu karangan.
+# Adik Dito laki-laki, dan Dito cuma duduk di kursi ayahnya: soal wali nikah tidak tersentuh (riset.md §2).
+# Belum ada di kit, dibuat di langkah 7: karakter `rian` dan `liza` (sementara gambarnya figuran), latar pelaminan (sementara aula_wisuda).
+# `isi` baru berisi pembicaranya; kamera, potongan, dan properti diisi di langkah 7.
+judul: Diblokir
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: sendu, tempo: 84, geser: 2}
+penutup: ../../penutup/naskah.yaml
+
+adegan:
+
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 12 · DIBLOKIR" sejak detik nol. Frame pertama jadi sampul: HP besar berlogo TIKTUK dengan cap merah DIBLOKIR, di belakangnya Arga, Sari, dan Dito saling tunjuk. Sambungan ep 11: hari yang sama, kaus kambingnya masih dipakai, konfeti sudah di lantai. Di b2 layar berisi kotak-kotak abu-abu bertanda silang, isinya tidak kelihatan. Mulai b3 telunjuknya satu-satu: Arga ke Sari, Sari ke Dito, Dito ke Arga. Sesudah b5 mereka bertiga diam, telunjuk masih terangkat. G-11: Arga kiri, Sari tengah, Dito kanan, berdiri, badan utuh sampai kaki. Pojok: 3 JUL 2018, 14.10.
+    latar: {nama: kantor_startup}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "TikTuk, aplikasi video kami, diblokir pemerintah."
+        emosi: takut
+      - dialog: "Banyak video nggak pantas. Nggak ada yang ngecek."
+        oleh: sari
+        emosi: datar
+        jeda: 0.2
+      - dialog: "Bukannya kamu yang ngecek?"
+        oleh: arga
+        emosi: bingung
+        jeda: 0.12
+      - dialog: "Aku kira Dito."
+        oleh: sari
+        emosi: datar
+        jeda: 0.12
+      - dialog: "Gue kira Arga!"
+        oleh: dito
+        emosi: kaget
+    isi:
+      - {karakter: arga, varian: kambing, posisi: [600, 905], skala: 1.1}
+      - {karakter: sari, varian: kambing, posisi: [960, 905], skala: 1.1}
+      - {karakter: dito, varian: kambing, posisi: [1320, 905], skala: 1.1}
+
+  - id: syarat
+    catatan: >
+      Sambungan, meja kantor. Di b1 Sari membaca surat PEMERINTAH; tulisannya besar: HAPUS SEMUA VIDEO NGGAK PANTAS. Di b2 kalender: MINGGU, 8 JULI, 20.00 dilingkari merah. Di b3 Dito mengangkat undangan: RIAN, ADIK DITO, tanggal dan jamnya sama; dua lingkaran merah itu berdampingan. Di b5 papan VIDEO NGGAK PANTAS muncul di pojok kanan: 30.000, tinggal di situ sampai adegan `nol`. Senyum Arga hilang. Sesudah b5 Dito menarik laptopnya: program penghapus videonya jalan, kotak abu-abu jatuh satu-satu ke tempat sampah. G-11: Sari kiri, Arga tengah, Dito kanan, kaki kelihatan di bawah meja. Pojok: 3 JUL 2018, 14.20.
+    latar: {nama: kantor_startup}
+    awal: 0.2
+    akhir: 0.3
+    naskah:
+      - dialog: "Biar dibuka lagi, semua video nggak pantas harus dihapus."
+        oleh: sari
+        emosi: tenang
+      - dialog: "Paling lambat Minggu, jam delapan malam."
+        oleh: sari
+        emosi: tegas
+        jeda: 0.2
+      - dialog: "Minggu jam delapan? Itu nikahan Rian, adik gue!"
+        oleh: dito
+        emosi: kaget
+      - dialog: "Santai. Sabtu juga beres."
+        oleh: arga
+        emosi: tenang
+      - dialog: "Videonya tiga puluh ribu. Kalau telat, ditutup selamanya."
+        oleh: sari
+        emosi: datar
+    isi:
+      - {karakter: sari, varian: kambing, posisi: [600, 905], skala: 1.1}
+      - {karakter: arga, varian: kambing, posisi: [960, 905], skala: 1.1}
+      - {karakter: dito, varian: kambing, posisi: [1320, 905], skala: 1.1}
+
+  - id: latihan
+    catatan: >
+      Label TIGA HARI KEMUDIAN. Malam, gerai Kopi Kenalan milik mereka, sudah tutup, kursi lain naik ke meja; mereka bertiga istirahat, laptop Dito terbuka di sampingnya. Musik pelan. Di b1 Dito mencoba batik untuk nikahan di depan kaca; di dompetnya foto kecil dia, Rian, dan ayahnya. Di b2 gambar satu layar penuh: pelaminan, pengantin berdua, ibu Dito, dan satu kursi emas; Dito masuk dan duduk di situ. Di b3 dia berdiri membaca kertas, serius, ke Sari dan Arga. Sesudah b4 Dito melihat Sari, tersinggung, sedetik. Di b5 dia melipat kertasnya pelan-pelan, melihat foto ayahnya. Muka Arga mendengar itu. G-11: Sari kiri, Arga tengah, duduk, kaki kelihatan; Dito kanan berdiri, badan utuh. Pojok: 6 JUL 2018, 22.00.
+    latar: {nama: gerai_kopi}
+    awal: 0.2
+    akhir: 0.3
+    naskah:
+      - narasi: "Dito itu sahabatku. Ayahnya udah meninggal."
+        emosi: tenang
+        jeda: 0.2
+      - narasi: "Di nikahan Rian, Dito yang duduk di kursi ayahnya."
+        emosi: tenang
+        jeda: 0.2
+      - dialog: "Pidato gue gini. Rian, kalau istri kamu marah, jangan disuruh sabar."
+        oleh: dito
+        emosi: tegas
+      - dialog: "Kamu kan jomblo."
+        oleh: sari
+        emosi: datar
+        jeda: 0.5
+      - dialog: "Kata Rian, kursi Ayah jangan kosong."
+        oleh: dito
+        emosi: hangat
+    isi:
+      - {karakter: sari, varian: kantor, posisi: [600, 905], skala: 1.1}
+      - {karakter: arga, posisi: [920, 905], skala: 1.0}
+      - {karakter: dito, posisi: [1300, 905], skala: 1.15}
+
+  - id: berangkat
+    catatan: >
+      Label HARI MINGGU. Kantor, sore. Dito berbatik rapi, kertas pidato di saku, tas di bahu; HP-nya dicas di meja Arga, kelihatan sejak awal. Papan 2.000. Di b1 layar laptop Dito merah, ERROR, dia ketik, jalan lagi, merah lagi, sementara kalender lewat Jumat, Sabtu, Minggu. Sesudah b2 layar laptopnya merah lagi, ERROR; papannya berhenti. Di b4 Arga menahan tali tas Dito. Jeda b4: Dito melihat pintu, lalu Arga. Di b5 dia melepas tasnya, duduk, memasang headphone menutup dua telinganya; dia menunjuk jam dinding di belakang punggungnya, lalu Arga: tugas lu. G-11: Sari kiri, Arga tengah, Dito kanan dekat pintu, badan utuh sampai kaki. Pojok: 8 JUL 2018, 18.30.
+    latar: {nama: kantor_startup}
+    awal: 0.2
+    akhir: 0.4
+    naskah:
+      - narasi: "Program penghapus buatan Dito error terus. Hari Minggu pun belum selesai."
+        emosi: tenang
+      - dialog: "Gue berangkat, ya. Jam delapan foto keluarga."
+        oleh: dito
+        emosi: semangat
+      - dialog: "Dito! Error lagi!"
+        ucap: "Program penghapusnya eror lagi!"
+        oleh: sari
+        emosi: takut
+      - dialog: "Cuma kamu yang bisa benerin. Sebentar aja."
+        oleh: arga
+        emosi: takut
+        jeda: 0.5
+      - dialog: "Gue suka lupa jam. Jam tujuh ingetin gue, ya."
+        oleh: dito
+        emosi: datar
+    isi:
+      - {karakter: sari, varian: kantor, posisi: [600, 905], skala: 1.1}
+      - {karakter: arga, posisi: [960, 905], skala: 1.1}
+      - {karakter: dito, posisi: [1320, 905], skala: 1.1}
+
+  - id: telepon
+    catatan: >
+      Di b1 jam dinding besar, 19.15; di depannya punggung Dito, mengetik cepat, tidak menoleh. Laptopnya merah, jalan, merah lagi: tiap kali dia benerin, error lagi. Papan 900, turun pelan. Mulut Arga terbuka, tidak ada suara. Sesudah b1 HP Dito yang dicas di meja Arga bergetar: RIAN. Di b2 dan b4 potong satu layar penuh ke pelaminan yang ramai: Rian memegang HP, baju pengantin, label RIAN, ADIK DITO; di belakangnya kursi emas yang kosong. Sesudah b4 Arga menelungkupkan HP itu. Headphone Dito menutup telinganya dari awal; Arga membelakangi dia waktu menelepon. Di b5 Dito membuka satu sisi headphone, bicara tanpa menoleh. Jeda b5: Arga melihat jam dinding, lalu punggung Dito. Di b6 muka Arga dekat. Tanpa musik dari b3. G-11: Arga berdiri di samping mejanya, kaki kelihatan; kaki Dito kelihatan di bawah mejanya. Pojok: 8 JUL 2018, 19.15.
+    latar: {nama: kantor_startup}
+    awal: 0.3
+    akhir: 0.6
+    naskah:
+      - narasi: "Udah lewat jam tujuh. Tapi kalau Dito pergi, TikTuk tamat."
+        emosi: takut
+        jeda: 0.5
+      - dialog: "Kak, udah di mana? Bentar lagi foto."
+        oleh: rian
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Ini Arga. Dito... udah di jalan."
+        oleh: arga
+        emosi: bisik
+        jeda: 0.15
+      - dialog: "Oke, Mas. Kami tungguin!"
+        oleh: rian
+        emosi: senang
+        jeda: 0.5
+      - dialog: "Ga, udah jam tujuh belum?"
+        oleh: dito
+        emosi: penasaran
+        jeda: 0.5
+      - dialog: "Belum."
+        oleh: arga
+        emosi: datar
+    isi:
+      - {karakter: dito, posisi: [1380, 860], skala: 0.8}
+      - {karakter: arga, posisi: [760, 905], skala: 1.2}
+      - {karakter: figuran, varian: mas, id: rian, posisi: [1200, 500], skala: 0.7}
+
+  - id: nol
+    catatan: >
+      Papan 3, 2, 1, 0. Di b1 Sari melompat, karyawan bersorak. Dito memutar kursinya, dua tangan di atas, lalu melihat jam dinding: 20.00. Tangannya turun. Di b3 Arga menyerahkan HP Dito: RIAN, 19.15, DIJAWAB. Dito sudah lari sebelum kalimatnya habis; pintunya goyang. Arga menyambar dua helm dan ikut lari. Tanpa musik dari b3. G-11: Sari kiri, Arga tengah, Dito kanan, badan utuh sampai kaki. Pojok: 8 JUL 2018, 20.00.
+    latar: {nama: kantor_startup}
+    awal: 0.3
+    akhir: 0.4
+    naskah:
+      - dialog: "Videonya habis!"
+        oleh: sari
+        emosi: semangat
+      - dialog: "Jam delapan? Kata lu belum jam tujuh!"
+        oleh: dito
+        emosi: kaget
+        jeda: 0.4
+      - dialog: "Maaf, Dit. Rian nelepon. Aku bilang kamu udah di jalan."
+        oleh: arga
+        emosi: sedih
+    isi:
+      - {karakter: sari, varian: kantor, posisi: [600, 905], skala: 1.1}
+      - {karakter: arga, posisi: [960, 905], skala: 1.1}
+      - {karakter: dito, posisi: [1320, 905], skala: 1.1}
+
+  - id: pelaminan
+    catatan: >
+      Pelaminan, malam yang sama. Tamu sudah pulang, kursi tamu ditumpuk, satu petugas menyapu. Tanpa musik, cuma bunyi sapu. Dito masuk berlari, batiknya kusut, ngos-ngosan; Arga berhenti di pintu, dua helm di tangan. Rian masih berbaju pengantin, di sebelahnya kursi emas. Di b2 dia tidak marah; dia menyodorkan foto yang baru dicetak. Di jeda b2 potong ke Arga di pintu, menunduk. Di b3 fotonya satu layar penuh, tetap di situ dua detik sesudah b3, sunyi, kamera pelan-pelan mendekat: pengantin berdua, ibu Dito, semua tersenyum, dan di samping ibunya kursi emas, kosong. Gambar terakhir Dito memegang foto itu, kertas pidatonya masih di saku. G-11: Rian kiri, Dito tengah, Arga kecil di pintu di kanan, badan utuh sampai kaki. Pojok: 8 JUL 2018, 21.30.
+    latar: {nama: aula_wisuda}
+    awal: 0.4
+    akhir: 2.2
+    naskah:
+      - dialog: "Rian! Fotonya belum, kan?"
+        oleh: dito
+        emosi: takut
+        jeda: 0.5
+      - dialog: "Kami tungguin sampai jam sembilan, Kak."
+        oleh: rian
+        emosi: tenang
+        jeda: 0.3
+      - dialog: "Akhirnya kami foto tanpa Kakak."
+        oleh: rian
+        emosi: tenang
+    isi:
+      - {karakter: figuran, varian: mas, id: rian, posisi: [640, 905], skala: 1.1}
+      - {karakter: dito, posisi: [1040, 905], skala: 1.1}
+      - {karakter: arga, posisi: [1420, 860], skala: 0.8}
+
+  - id: dibuka
+    catatan: >
+      Label DUA HARI KEMUDIAN. Kantor, sore. Di b1 layar besar menyala, logo TIKTUK kembali, semua orang bersorak dan berpelukan. Dito tidak; dia duduk di mejanya, foto keluarga itu bersandar di laptopnya. Sorakannya jadi jauh. Di b2 Arga mendekat, membawakan tas Dito. Jeda b2: Dito tidak melihat Arga. Dia menoleh ke jam dinding dan mengeceknya sendiri: 19.00, benar. Baru dia ambil tasnya. b3 pelan, tidak marah, capek. Sesudah b3 dia keluar melewati orang-orang yang bersorak. G-11: Arga kiri, Dito kanan, badan utuh sampai kaki. Pojok: 10 JUL 2018, 19.00.
+    latar: {nama: kantor_startup}
+    awal: 0.2
+    akhir: 0.6
+    naskah:
+      - dialog: "TikTuk dibuka lagi!"
+        oleh: sari
+        emosi: semangat
+        jeda: 0.5
+      - dialog: "Dit, udah jam tujuh. Pulang aja."
+        oleh: arga
+        emosi: sedih
+        jeda: 1.0
+      - dialog: "Sekali lagi lu bohong, gue pergi."
+        oleh: dito
+        emosi: datar
+    isi:
+      - {karakter: sari, varian: kantor, posisi: [560, 880], skala: 0.95}
+      - {karakter: arga, posisi: [860, 905], skala: 1.1}
+      - {karakter: dito, posisi: [1280, 905], skala: 1.1}
+
+  - id: jaga
+    catatan: >
+      Malamnya, kantor kosong, lampu tinggal satu. Di b1 Arga menunjuk dirinya sendiri (di pembuka dia menunjuk Sari); Sari mengangguk, pulang. Arga duduk di depan layar berisi kotak-kotak video kecil dan mulai mengecek satu-satu. Sesudah b1 telepon kantor bunyi, layarnya: MANILA, FILIPINA. Di b2 Liza di lingkaran telepon, label LIZA, MANILA; peta kecil: JAKARTA, garis putus-putus, MANILA. Sesudah b3 Arga mulai senyum, lalu matanya sampai ke kursi Dito yang kosong; senyumnya hilang. Di b4 kursi Dito satu layar, bentuknya mirip di foto. Jeda b4 sunyi. Di b5 muka Arga dekat, telepon di telinga. Berhenti di situ, langsung ke penutup follow dan lonceng. G-11: Arga duduk, kaki kelihatan di bawah meja. Pojok: 10 JUL 2018, 21.00.
+    latar: {nama: kantor_startup}
+    awal: 0.2
+    akhir: 0.6
+    naskah:
+      - dialog: "Tiap malam harus ada yang ngecek video. Malam ini aku."
+        oleh: arga
+        emosi: tenang
+        jeda: 0.5
+      - dialog: "Saya Liza, dari Manila, Filipina."
+        oleh: liza
+        emosi: semangat
+      - dialog: "Kami mau TikTuk juga. Bisa dibuka di sini?"
+        oleh: liza
+        emosi: semangat
+        jeda: 0.5
+      - narasi: "Harusnya aku tolak."
+        emosi: sedih
+        jeda: 0.5
+      - dialog: "Bisa."
+        oleh: arga
+        emosi: datar
+    isi:
+      - {karakter: sari, varian: kantor, posisi: [600, 905], skala: 1.1}
+      - {karakter: arga, posisi: [1000, 905], skala: 1.15}
+      - {karakter: figuran, varian: mbak, id: liza, posisi: [1300, 500], skala: 0.7}
