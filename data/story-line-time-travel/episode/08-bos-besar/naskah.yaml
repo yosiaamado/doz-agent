@@ -1,0 +1,213 @@
+# Bos Besar · episode 8 dari 30 · lucu, lalu curiga · sesudah 2 ronde kritik, pola naskah.md §11 dan §12
+# Satu pertanyaan: Arga ambil uang orang yang dulu mecat dia, atau nggak?
+# Suara dijelaskan pakai kursi: sepuluh kursi, enam punya Pak Wira. Ini yang memecat Arga di ep 25.
+# Mesin jahit Ibu pulang (ep 7). Jamnya: tidak boleh dilihat (pembuka), kelihatan waktu angkat tangan (jam). Jawabannya ep 17.
+# Baru naskah: kamera dan gambar disusun sesudah user setuju.
+judul: Bos Besar
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: ceria, tempo: 100, geser: 0}
+
+adegan:
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 8 · BOS BESAR" sejak detik nol. Frame pertama jadi sampul: sepatu mengilap dan koper di depan pintu kos yang jelek, Pak Wira berjas abu-abu; dari celah pintu, mata Arga. Di b2 jam tangan emas yang mati di pergelangan kiri Arga, memenuhi layar; kilas lift 2025: Pak Wira menyerahkan jam itu. Di b3 Arga menarik lengan bajunya sampai jamnya tertutup. Pojok: 7 NOV 2016, 10.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Bos di kantor yang dulu mecat aku, hari ini datang ke kosanku. Bawa lima miliar."
+        emosi: bisik
+        jeda: 0.3
+      - narasi: "Jam ini dari dia, di 2025. Cuma ini buktinya aku datang dari masa depan."
+        emosi: tenang
+        jeda: 0.3
+      - narasi: "Dia belum kenal aku. Kalau dia lihat jamnya, aku harus jawab apa?"
+        emosi: takut
+    isi:
+      - {karakter: pak_wira}
+      - {karakter: arga}
+
+  - id: siap
+    catatan: >
+      Mundur sebentar ke dalam kamar: Dito menutup kasur dengan papan RUANG RAPAT. Label SARI, NGATUR UANG dan DITO, BIKIN APLIKASINYA waktu mereka bicara. Sari memegang buku kas Rp0; HP berlogo SANGU dicap TUTUP. Bang Jaka memakai jas kebesaran, helmnya masih terpasang. Di laptop Dito ada stiker ayam joget. Pojok: 7 NOV 2016, 09.55.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Uang kita nol, aplikasi kita ditutup. Kalau dia nolak, kita selesai."
+        oleh: sari
+        emosi: takut
+        jeda: 0.3
+      - dialog: "Makanya, kosan ini harus kelihatan kayak kantor!"
+        oleh: dito
+        emosi: semangat
+        jeda: 0.3
+      - dialog: "Saya kan tukang ojek. Saya jadi apa, Mas?"
+        oleh: bang_jaka
+        emosi: bingung
+        jeda: 0.3
+      - dialog: "Direktur Transportasi."
+        oleh: dito
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+      - {karakter: bang_jaka, varian: gojag}
+
+  - id: datang
+    catatan: >
+      Pintu terbuka, Pak Wira masuk. Bang Jaka membungkuk, helmnya melorot. Sesudah b1 papan RUANG RAPAT jatuh pelan-pelan, lalu kasurnya ikut jatuh, terbuka di depan Pak Wira. Semua diam. Pak Wira duduk di kursi plastik. Label PAK WIRA. Pojok: 7 NOV 2016, 10.00.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Selamat datang, Pak. Mau diantar ke mana?"
+        oleh: bang_jaka
+        emosi: semangat
+        jeda: 1.3
+      - dialog: "Kantor yang menarik."
+        oleh: pak_wira
+        emosi: datar
+    isi:
+      - {karakter: bang_jaka, varian: gojag}
+      - {karakter: pak_wira}
+      - {karakter: dito}
+
+  - id: syarat
+    catatan: >
+      Pak Wira di kursi plastik, mereka bertiga duduk di kasur. Di b1 HP-nya: berita SANGU BALIKIN UANG 10.000 ORANG. Di b2 koper dibuka, label Rp5 MILIAR. Di b3 papan SUARA: sepuluh kursi kecil, enam berubah abu-abu PAK WIRA 6, empat hijau KAMI 4. Di b5 enam kursi menindih empat kursi. Pojok: 10.10.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Aplikasi Anda ditutup, tapi uang pelanggan Anda balikin semua. Itu langka."
+        oleh: pak_wira
+        emosi: tenang
+        jeda: 0.3
+      - dialog: "Saya modali lima miliar. Syaratnya, dari sepuluh suara, saya pegang enam."
+        oleh: pak_wira
+        emosi: tenang
+        jeda: 0.3
+      - dialog: "Suara buat apa, Pak?"
+        oleh: dito
+        emosi: bingung
+        jeda: 0.3
+      - dialog: "Kalau kita beda pendapat, yang suaranya paling banyak yang menang."
+        oleh: pak_wira
+        emosi: tenang
+        jeda: 0.4
+      - dialog: "Berarti Bapak selalu menang."
+        oleh: sari
+        emosi: datar
+        jeda: 0.4
+      - dialog: "Anda cepat."
+        oleh: pak_wira
+        emosi: datar
+    isi:
+      - {karakter: pak_wira}
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+
+  - id: jawab
+    catatan: >
+      Pena disodorkan ke Arga. Di b1 kilas 2025: Pak Wira lewat di kantor, tidak menoleh ke Arga. Lalu sekarang: Pak Wira menunggu, matanya di Arga. Di b2 Sari berbisik di kiri, di b3 Dito di kanan; gelembung: sudut rumah Ibu yang kosong. Di b4 Arga tanda tangan, tangan kirinya disembunyikan di bawah meja. Sari memejamkan mata. Pojok: 10.20.
+    latar: {nama: kamar_kos}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - narasi: "Di 2025, dia lewat depanku tanpa nengok. Sekarang dia nunggu jawabanku."
+        emosi: tenang
+        jeda: 0.3
+      - dialog: "Jangan, Ga. Nanti dia yang berkuasa."
+        oleh: sari
+        emosi: bisik
+        jeda: 0.3
+      - dialog: "Mesin jahit Ibu, Ga. Ibu jual itu buat gaji kita."
+        oleh: dito
+        emosi: bisik
+        jeda: 0.9
+      - dialog: "Saya setuju, Pak."
+        oleh: arga
+        emosi: tegas
+    isi:
+      - {karakter: pak_wira}
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+
+  - id: mesin
+    catatan: >
+      Label BESOKNYA. Dito dan Bang Jaka menaruh mesin jahit di sudut yang kemarin kosong. Ibu menutup mulutnya, lalu mengelus mesinnya. Pojok: 8 NOV 2016.
+    latar: {nama: rumah_ibu}
+    awal: 0.3
+    akhir: 1.0
+    naskah:
+      - dialog: "Mesin Ibu... kok bisa, Nak?"
+        oleh: ibu
+        emosi: haru
+        jeda: 0.4
+      - dialog: "Ada yang percaya sama aku, Bu."
+        oleh: arga
+        emosi: senang
+    isi:
+      - {karakter: ibu, varian: rumah}
+      - {karakter: arga}
+
+  - id: kalah
+    catatan: >
+      Label SEMINGGU KEMUDIAN, KANTOR BARU. Rapat pertama. Di b1 laptop Dito: stiker ayam joget. Arga, Dito, Sari mengangkat tangan; papan SUARA: KAMI 4 (kursi milik mereka bertiga). Di b2 tangan Pak Wira tetap di meja; papannya: PAK WIRA 6, ayamnya dicoret. Di b4 Sari menunjuk papan enam kursi itu. Pojok: 14 NOV 2016.
+    latar: {nama: kantor_startup}
+    awal: 0.15
+    akhir: 0.4
+    naskah:
+      - dialog: "Ayam joget jadi logo kantor kita! Yang setuju, angkat tangan!"
+        oleh: dito
+        emosi: semangat
+        jeda: 0.6
+      - dialog: "Saya tidak."
+        oleh: pak_wira
+        emosi: datar
+        jeda: 0.4
+      - dialog: "Kok kalah? Kita bertiga, dia sendirian!"
+        oleh: dito
+        emosi: bingung
+        jeda: 0.3
+      - dialog: "Orangnya satu, suaranya enam."
+        oleh: sari
+        emosi: datar
+    isi:
+      - {karakter: arga}
+      - {karakter: dito}
+      - {karakter: sari}
+      - {karakter: pak_wira}
+
+  - id: jam
+    catatan: >
+      Sambungan. Semua menurunkan tangan; tangan kiri Arga masih terangkat, lengan bajunya melorot, jam emasnya kelihatan. Arga belum sadar. Pak Wira menoleh, berhenti, jamnya memenuhi layar. Di b2 muka Pak Wira dekat, senyumnya hilang. Shot terakhir muka Arga, tangannya cepat menutupi jam. Tidak ada jawaban. Langsung kartu. Tanpa musik. Pojok: 14 NOV 2016.
+    latar: {nama: kantor_startup}
+    awal: 1.0
+    akhir: 1.4
+    naskah:
+      - dialog: "Jam bagus."
+        oleh: pak_wira
+        emosi: datar
+        jeda: 0.7
+      - dialog: "Dapat dari mana?"
+        oleh: pak_wira
+        emosi: penasaran
+    isi:
+      - {karakter: pak_wira}
+      - {karakter: arga}
+
+  - id: part
+    catatan: >
+      Kartu gelap, tulisan "PART 8". Tanpa suara. Pojoknya kosong.
+    latar: {nama: kamar_kos}
+    musik: mati
+    durasi: 2.0
+    naskah: []
