@@ -178,6 +178,7 @@ Aturan dari revisi yang sudah disetujui.
 - G-6 Berhenti di satu kalimat yang menggantung, lalu kartu "PART n".
 - G-0 **Penontonnya 13-30 tahun, dan sekali dengar harus paham. Ini menang atas semua aturan lain di sini.** Alurnya lurus, tiap kejadian disebut apa adanya, satu hal aneh per episode, dan yang belum dijelaskan tidak ditampilkan. Kejutan boleh, menebak-nebak tidak. (ep 1: "ceritanya terlalu absurd, susah dimengerti orang orang, alurnya juga kurang gampang dimengerti")
 - G-8 Nggak ada yang tiba-tiba: tokoh baru disebut siapa dia, orang ditawari dulu baru menjawab, hal aneh ada alasannya dulu, dan yang diketahui tokoh jelas sumbernya. (ep 4: "kok tiba tiba arga tau mas bayu dimana"; ep 5: "sari siapa ga dijelasin")
+- G-9 Narator itu Arga: suaranya sama persis dengan dialog Arga, direkam dengan model yang sama supaya warnanya tidak beda. (ep 7: "narator itu suara arga aja")
 - G-7 Acuannya cuma cara bercerita, dari satu video ternyataid.official. Kalimat, adegan, tokoh, saldo dan saham mereka tidak dipakai.
 
 ## 9. Sudah terjadi
