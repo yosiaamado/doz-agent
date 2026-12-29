@@ -237,3 +237,7 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 10 · Arga minta Bang Jaka dan teknisi gedung memacetkan lift waktu ada dua orang di dalamnya. Yang kejebak Arga dan Dito, dua jam. Ratih dan Mas Bayu tahu mereka mau dijodohkan lagi, naik tangga, dan makan siang Arga dihabiskan berdua.
 - ep 10 · Dito tahu Arga ngotot menjodohkan karena "Pengen punya keponakan." Soal 2025 dia belum tahu (24).
 - ep 10 · 31 Jul 2017: Ratih dan Mas Bayu jadian. Ratih: "Jangan ikut campur lagi, ya." Arga: "Janji.", dengan muka waktu dia bohong. Dilanggar di ep 13. "Dua tahun lagi, Nala lahir."
+- ep 11 · 7 Agu 2017: untung Kopi Kenalan habis buat bikin TikTuk. Dito yang bikin aplikasinya, Sari ngatur uangnya. 6 Nov 2017: dicoba Ibu dan Bang Jaka, bosan dalam dua menit; Dito sadar aplikasinya harus nebak orang sukanya apa.
+- ep 11 · 12-13 Mar 2018: Arga pesan seribu kaus kambing karena di ingatannya video kambing yang viral pertama. Yang viral Bang Jaka joget pakai helm DITOJEK; istrinya tahu dari sandal pink bunganya. Arga, Dito, dan Sari memakai kaus kambing itu.
+- ep 11 · Aturan ingatan diucapkan: "Makin banyak yang aku ubah, makin sering ingatanku salah." Buku catatan: VIRAL PERTAMA: KAMBING (dicoret), TIKTUK DIBLOKIR: 2019 (ternyata 2018), NALA LAHIR: 2019.
+- ep 11 · 3 Jul 2018: sejuta pemakai, lalu TikTuk diblokir pemerintah. Alasannya belum disebut (12).

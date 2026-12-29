@@ -15,6 +15,7 @@ The lead: an IT worker from 2025 who wakes up in 2015, just graduated, with ten 
 | `kaos` | cream T-shirt with green sleeves, jeans: at home, another day than the hoodie | 212 |
 | `sekolah` | white shirt, grey tie and trousers: only in the school photo on Ibu's wall (episode 7) | 212 |
 | `bos` | navy blazer: the company has grown | 212 |
+| `kambing` | the yellow goat T-shirt (`kaus_kambing`) with long sleeves from `lengan_panjang`: 13 March and 3 July 2018 (episode 11) | 212 |
 | `tua` | office shirt, lanyard, grey temples, tired eyes | 212 |
 
 The gown is long: place the hip of `wisuda` as usual, its feet end at about the same height.

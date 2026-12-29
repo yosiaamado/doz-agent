@@ -7,4 +7,4 @@ Arga's best friend from campus and first programmer: curly hair, red glasses, fl
 - **Speaks:** fast, "gue/lu", jokes when he is worried.
 - **Voice:** Gemini `Fenrir`. Direction, always the same words: "an energetic cheerful young Jakarta man in his early twenties, light bright voice, quick, never deep". Reference pitch (median): 150-180 Hz (episodes 1 to 4).
 
-One varian, `biasa`. The glasses leave room for every `mata`, `lebar` included.
+Two varian: `biasa`, and `kambing`, the yellow goat T-shirt (`kaus_kambing`, episode 11). The glasses leave room for every `mata`, `lebar` included.

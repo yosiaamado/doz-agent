@@ -1,0 +1,21 @@
+# Thumbnail ep 11. Gambar: `cerita.py thumbnail thumbnail.yaml`. Janjinya: yang viral bukan yang Arga tunggu (adegan helm dan viral).
+# Siapa di balik helm tidak ditulis: itu isi videonya. TikTok memotong sampul jadi 3:4 di halaman profil: yang penting ada di y 300-1620.
+judul: TikTuk
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: gang_kampung}
+    durasi: 1.0
+    kamera: {zoom: 1.0, x: 960, y: 560}
+    isi:
+      - {properti: gelap, id: g, posisi: [960, 560], kuat: 0.5, warna: "#3B1E5C", lampu: [[0, 40, 560, 1]]}
+      - {properti: kambing, id: k, posisi: [706, 965], skala: 0.92}
+      - {karakter: bang_jaka, id: j, varian: sandal_helm, posisi: [1025, 945], skala: 1.5, miring: 0.1, tangan: [[-150, -30], [150, 60]], tangan_depan: true}
+      - {properti: kaca_helm, id: v, nempel: j.mulut, posisi: [7, -69], skala: 1.5, putar: 0.1}
+      - properti: layar
+        goyang: 0
+        isi:
+          - {properti: tulisan, id: h1, teks: SALAH, posisi: [540, 388], ukuran: 176, tebal: 38, warna: '#FFFFFF'}
+          - {properti: tulisan, id: h2, teks: VIRAL, posisi: [540, 610], ukuran: 212, tebal: 42, warna: '#FFD84D'}
+          - {properti: label, id: seri, teks: NALA BELUM LAHIR, posisi: [540, 1478], ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}
+          - {properti: label, id: p, teks: "PART 11: TIKTUK", posisi: [540, 1600], ukuran: 62}

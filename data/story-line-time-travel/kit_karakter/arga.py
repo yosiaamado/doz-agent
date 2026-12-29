@@ -6,6 +6,9 @@ from engine.gambar import *
 _s = importlib.util.spec_from_file_location("kit_helm", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_property", "helm.py"))
 _helm_kit = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(_helm_kit)
+_k = importlib.util.spec_from_file_location("kit_kaus", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_property", "kaus_kambing.py"))
+_kaus = importlib.util.module_from_spec(_k)
+_k.loader.exec_module(_kaus)
 
 KULIT, BAYANG = "#D99A68", "#BC7D4E"
 
@@ -151,6 +154,7 @@ VARIAN = {
     "kaos": dict(_D, baju="#F6E7C8", baju2="#2F8078", celana="#3E5077", rambut=rambut_muda, motif=raglan),
     "sekolah": dict(_D, baju="#FFFFFF", baju2="#D5DDE6", celana="#7B8494", rambut=rambut_muda, motif=seragam),
     "bos": dict(_D, baju="#2B3450", baju2="#222A42", celana="#222A42", rambut=rambut_muda, motif=blazer),
+    "kambing": dict(_D, baju=_kaus.WARNA, baju2=_kaus.GELAP, celana="#3E5077", rambut=rambut_muda, motif=_kaus.di_badan()),
     "tua": dict(_D, baju="#C3D3E2", baju2="#A9BDD0", celana="#3B3F52", rambut=rambut_lelah, motif=kemeja_kantor),
 }
 SUARA = {

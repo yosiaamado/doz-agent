@@ -22,220 +22,588 @@ adegan:
 
   - id: pembuka
     catatan: >
-      Tulisan "EPISODE 11 · TIKTUK" sejak detik nol. Frame pertama jadi sampul: HP besar di tangan Arga, di layarnya orang joget dan logo TIKTUK; Sari di belakangnya melipat tangan, tidak percaya. Di b1 antrean Kopi Kenalan, lalu setumpuk uang masuk ke dalam HP itu sampai habis. Di b2 gambar di papan tulis: orang merekam diri, panah, orang lain nonton sambil rebahan. Di b3 label SARI, NGATUR UANG; dia membalik buku kasnya: Rp0. Di b4 kilas 2025, label 2025: orang di halte, di meja makan, di kasur, semua nonton video di HP. G-11: Arga kiri, Sari kanan, berdiri, badan utuh sampai kaki. Pojok: 7 AGU 2017, 09.00.
+      Tulisan "EPISODE 11 · TIKTUK" sejak detik nol. Frame pertama jadi sampul: HP besar di tangan Arga, di layarnya orang joget dan logo TIKTUK; Sari di belakangnya bertolak pinggang, tidak percaya. Di b1 gelas Kopi Kenalan, tiga tumpuk uang terbang masuk ke dalam HP. Di b2 dua gambar: orang joget di depan HP, label BIKIN; panah; tiga orang lihat HP, label NONTON. Di b3 label SARI, NGATUR UANG; dia memeluk buku kasnya. Di b4 kilas 2025, label 2025: orang-orang di halte, lalu sekeluarga di meja makan, semua nonton video di HP. G-11: Arga kiri, Sari kanan, berdiri, badan utuh sampai kaki. Pojok: 7 AGU 2017, 09.00.
     latar: {nama: kantor_startup}
     awal: 0.15
-    akhir: 0.4
+    akhir: 0.25
     naskah:
       - narasi: "Untung Kopi Kenalan aku habisin buat bikin aplikasi joget."
         emosi: semangat
+        jeda: 0.2
       - dialog: "Namanya TikTuk. Siapa aja bisa bikin video pendek, yang lain nonton."
         oleh: arga
         emosi: semangat
+        jeda: 0.2
       - dialog: "Kalau nggak ada yang nonton, kita bangkrut."
         oleh: sari
         emosi: datar
-        jeda: 0.4
+        jeda: 0.3
       - narasi: "Aku dari 2025. Di sana semua orang nonton ini."
         ucap: "Aku dari dua ribu dua puluh lima. Di sana semua orang nonton ini."
         emosi: tenang
+    kamera:
+      zoom: {0: 1.0, b1@50%-0.00001: 1.04, b1@50%: 1.0, b2-0.12001: 1.05, b2-0.12: 1.45, b2@32%-0.00001: 1.522, b2@32%: 1.0, b3-0.12001: 1.05, b3-0.12: 1.35, b4-0.15001: 1.418, b4-0.15: 1.0, b4@52%-0.00001: 1.0, b4@52%: 1.0, akhir: 1.05}
+      x: {0: 960, b1@50%-0.00001: 960, b1@50%: 960, b2-0.12001: 960, b2-0.12: 760, b2@32%-0.00001: 760, b2@32%: 960, b3-0.12001: 960, b3-0.12: 1200, b4-0.15001: 1200, b4-0.15: 960, b4@52%-0.00001: 970, b4@52%: 960, akhir: 960}
+      y: {0: 520, b1@50%-0.00001: 520, b1@50%: 540, b2-0.12001: 540, b2-0.12: 660, b2@32%-0.00001: 660, b2@32%: 540, b3-0.12001: 540, b3-0.12: 665, b4-0.15001: 665, b4-0.15: 610, b4@52%-0.00001: 610, b4@52%: 640, akhir: 640}
     isi:
-      - {karakter: arga, posisi: [700, 905], skala: 1.15}
-      - {karakter: sari, posisi: [1220, 905], skala: 1.15}
+      - {karakter: sari, id: s1sa0, varian: kantor, posisi: [1275, 1005], skala: 1.05, ekspresi: curiga, lirik: [-0.8, 0.1], tangan: [[-68, 37], [68, 37]], hilang: b1@50%}
+      - {properti: tangan_pinggang, id: s1ta1, posisi: [1275, 1005], skala: 1.05, kulit: '#E3A877', lengan: '#3C4B75', tinggi: 300, lebar: 74, hilang: b1@50%}
+      - {karakter: arga, id: s1ar2, posisi: [745, 930], skala: 1.25, tangan: [[-104, 170], [128, 60]], ekspresi: senang, lirik: [0.4, 0], hilang: b1@50%}
+      - {properti: lengan_panjang, id: s1le3, posisi: [745, 930], skala: 1.25, tangan: [[-104, 170], [128, 60]], hilang: b1@50%}
+      - {properti: hp_tiktuk, id: s1hp4, posisi: [1000, 765], skala: 1.75, video: [joget], hilang: b1@50%}
+      - {properti: bayangan, id: s1ba5, posisi: [745, 1200], skala: 1, lebar: 130, hilang: b1@50%}
+      - {properti: layar, id: s1la6, goyang: 0, isi: [{properti: tulisan, posisi: [540, 395], teks: EPISODE 11, ukuran: 80, tebal: 22, warna: '#FFD84D', id: i0}, {properti: tulisan, posisi: [540, 535], teks: TIKTUK, ukuran: 150, tebal: 30, id: i1}], hilang: b1@50%}
+      - {properti: layar, id: s2la0, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: i0}, {properti: cahaya, posisi: [760, 900], jari: 620, warna: '#FFD84D', kuat: 0.35, id: i1}, {properti: es_kopi, posisi: [250, 1130], skala: 1.9, id: i2}, {properti: label, posisi: [290, 660], teks: KOPI KENALAN, ukuran: 52, warna: '#8A4B2E', cara_muncul: pop, putar: -0.04, id: i3}, {properti: hp_tiktuk, posisi: [770, 900], skala: 3.5, video: [joget], id: i4}, {properti: uang, posisi: {b1@54%: [250, 860], b1@76%: [770, 960]}, skala: {b1@54%: 0.9, b1@66%: 0.9, b1@77%: 0.05}, jumlah: 4, muncul: b1@54%, hilang: b1@77%, id: i5}, {properti: uang, posisi: {b1@63%: [250, 860], b1@85%: [770, 960]}, skala: {b1@63%: 0.9, b1@75%: 0.9, b1@86%: 0.05}, jumlah: 4, muncul: b1@63%, hilang: b1@86%, id: i6}, {properti: uang, posisi: {b1@72%: [250, 860], b1@94%: [770, 960]}, skala: {b1@72%: 0.9, b1@84%: 0.9, b1@95%: 0.05}, jumlah: 4, muncul: b1@72%, hilang: b1@95%, id: i7}], muncul: b1@50%, hilang: b2-0.12}
+      - {karakter: arga, id: s3ar0, posisi: [745, 930], skala: 1.25, tangan: [[-104, 170], [128, 60]], ekspresi: senang, lirik: [0, 0], muncul: b2-0.12, hilang: b2@32%}
+      - {properti: lengan_panjang, id: s3le1, posisi: [745, 930], skala: 1.25, tangan: [[-104, 170], [128, 60]], muncul: b2-0.12, hilang: b2@32%}
+      - {properti: hp_tiktuk, id: s3hp2, nempel: s3ar0.tangan_kanan, posisi: [10, -40], skala: 0.85, video: [joget], muncul: b2-0.12, hilang: b2@32%}
+      - {properti: layar, id: s4la0, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: i0}, {properti: foto, id: f1, posisi: [540, 560], lebar: 620, tinggi: 400, warna: '#F6B8C8', putar: -0.02, isi: [{karakter: figuran, varian: mbak, posisi: [-60, 118], skala: 0.62, ekspresi: senang, gerak: [{nama: joget}], id: ib0}, {properti: ponsel, posisi: [205, 40], skala: 0.9, sisi: belakang, tahun: 2015, id: ib1}]}, {properti: label, posisi: [330, 330], teks: BIKIN, ukuran: 62, warna: '#5F4279', cara_muncul: pop, putar: -0.05, muncul: b2@38%, id: i2}, {properti: panah, posisi: [540, 868], skala: 1.0, panjang: 70, putar: 1.5708, muncul: b2@72%, cara_muncul: pop, id: i3}, {properti: foto, id: f2, posisi: [540, 1150], lebar: 760, tinggi: 360, warna: '#CDE3EE', putar: 0.015, muncul: b2@72%, cara_muncul: pop, isi: [{karakter: figuran, varian: mas, posisi: [-245, 210], skala: 0.68, ekspresi: senang, lirik: [0.2, 0.9], tangan: [[-60, 96], [60, 96]], id: ie0}, {properti: ponsel, posisi: [-245, 128], skala: 0.42, sisi: belakang, tahun: 2015, id: ie1}, {karakter: figuran, varian: penjual_laundry, posisi: [0, 210], skala: 0.68, ekspresi: senang, tangan: [[-60, 96], [60, 96]], id: ie2}, {properti: ponsel, posisi: [0, 128], skala: 0.42, sisi: belakang, tahun: 2015, id: ie3}, {karakter: figuran, varian: penjual_cukur, posisi: [245, 210], skala: 0.68, ekspresi: senang, tangan: [[-60, 96], [60, 96]], id: ie4}, {properti: ponsel, posisi: [245, 128], skala: 0.42, sisi: belakang, tahun: 2015, id: ie5}]}, {properti: label, posisi: [745, 1000], teks: NONTON, ukuran: 62, warna: '#D9432F', cara_muncul: pop, putar: 0.04, muncul: b2@78%, id: i5}], muncul: b2@32%, hilang: b3-0.12}
+      - {karakter: sari, id: s5sa0, varian: kantor, posisi: [1200, 1005], skala: 1.05, ekspresi: curiga, lirik: {b3-0.12: [-0.7, 0], b3@60%: [-0.7, 0], b3@75%: [0, 0]}, tangan: [[-76, 178], [76, 178]], muncul: b3-0.12, hilang: b4-0.15}
+      - {properti: buku_kas, id: s5bu1, posisi: [1200, 872], skala: 0.55, jari: '#E3A877', muncul: b3-0.12, hilang: b4-0.15}
+      - {properti: layar, id: s5la2, goyang: 0, isi: [{properti: label, posisi: [540, 372], teks: SARI, ukuran: 92, warna: '#24304F', cara_muncul: pop, putar: -0.02, id: i0}, {properti: label, posisi: [540, 495], teks: NGATUR UANG, ukuran: 54, warna: '#D9432F', cara_muncul: pop, putar: 0.01, muncul: b3@25%, id: i1}], muncul: b3-0.12, hilang: b4-0.15}
+      - {properti: tempat_lain, id: s6te0, nama: jalan_kota, opsi: [[tahun, 2025], [trotoar, 220], [ruko, 2]], muncul: b4-0.15, hilang: b4@52%}
+      - {properti: halte, id: s6ha1, posisi: [960, 960], skala: 1.0, muncul: b4-0.15, hilang: b4@52%}
+      - {karakter: figuran, id: s6fi2, varian: mbak, posisi: [612, 767], skala: 1.1, lirik: [0, 0.95], tangan: [[-62, 108], [62, 108]], ekspresi: senyum, muncul: b4-0.15, hilang: b4@52%}
+      - {properti: hp_tiktuk, id: s6hp3, posisi: [612, 668], skala: 0.6, video: [joget], tahun: 2025, muncul: b4-0.15, hilang: b4@52%}
+      - {karakter: arga, id: s6ar4, varian: tua, posisi: [845, 754], skala: 1.1, lirik: {b4-0.15: [0, 0], b4@30%: [0, 0], b4@38%: [0.5, 0]}, ekspresi: senyum, tangan: [[-96, 182], [96, 182]], muncul: b4-0.15, hilang: b4@52%}
+      - {karakter: figuran, id: s6fi5, varian: mas, posisi: [1085, 767], skala: 1.1, lirik: [0, 0.95], tangan: [[-62, 108], [62, 108]], ekspresi: senang, muncul: b4-0.15, hilang: b4@52%}
+      - {properti: hp_tiktuk, id: s6hp6, posisi: [1085, 668], skala: 0.6, video: [balap], tahun: 2025, muncul: b4-0.15, hilang: b4@52%}
+      - {karakter: figuran, id: s6fi7, varian: penjual_cukur, posisi: [1315, 767], skala: 1.1, lirik: [0, 0.95], tangan: [[-62, 108], [62, 108]], ekspresi: senang, muncul: b4-0.15, hilang: b4@52%}
+      - {properti: hp_tiktuk, id: s6hp8, posisi: [1315, 668], skala: 0.6, video: [jahit], tahun: 2025, muncul: b4-0.15, hilang: b4@52%}
+      - {properti: layar, id: s6la9, goyang: 0, isi: [{properti: label, posisi: [800, 190], teks: '2025', ukuran: 88, warna: '#D9432F', cara_muncul: pop, putar: -0.02, id: i0}], muncul: b4-0.15, hilang: b4@52%}
+      - {properti: tempat_lain, id: s7te0, nama: ruang_makan, muncul: b4@52%}
+      - {karakter: figuran, id: s7fi1, varian: mas, posisi: [690, 955], skala: 1.15, kaki: false, ekspresi: senang, lirik: [0, 0.95], tangan: [[-62, 96], [62, 96]], muncul: b4@52%}
+      - {properti: hp_tiktuk, id: s7hp2, posisi: [690, 820], skala: 0.6, video: [balap], tahun: 2025, muncul: b4@52%}
+      - {karakter: figuran, id: s7fi3, varian: mbak, posisi: [960, 945], skala: 1.15, kaki: false, ekspresi: senang, lirik: [0, 0.95], tangan: [[-62, 96], [62, 96]], muncul: b4@52%}
+      - {properti: hp_tiktuk, id: s7hp4, posisi: [960, 808], skala: 0.6, video: [joget], tahun: 2025, muncul: b4@52%}
+      - {karakter: figuran, id: s7fi5, varian: penjual_sayur, posisi: [1230, 955], skala: 1.15, kaki: false, ekspresi: senyum, lirik: [0, 0.95], tangan: [[-62, 96], [62, 96]], muncul: b4@52%}
+      - {properti: hp_tiktuk, id: s7hp6, posisi: [1230, 820], skala: 0.6, video: [jahit], tahun: 2025, muncul: b4@52%}
+      - {properti: meja_warkop, id: s7me7, posisi: [960, 965], skala: 1.0, lebar: 1100, tinggi: 290, warna: '#C4515A', muncul: b4@52%}
+      - {properti: hidangan, id: s7hi8, posisi: [960, 965], skala: 0.9, muncul: b4@52%}
+      - {properti: layar, id: s7la9, goyang: 0, isi: [{properti: label, posisi: [800, 190], teks: '2025', ukuran: 88, warna: '#D9432F', cara_muncul: langsung, putar: -0.02, id: i0}], muncul: b4@52%}
+      - {properti: pojok, id: pojok, tanggal: {0: 7 AGU 2017, b4-0.15: '2025'}, jam: {0: '09.00', b4-0.15: ''}, alas: 0.7}
+    efek_suara:
+      - {nama: whoosh, mulai: 0, keras: 0.16}
+      - {nama: pop, mulai: 0.1, keras: 0.2}
+      - {nama: whoosh, mulai: b1@48%, keras: 0.14}
+      - {nama: ting, mulai: b1@77%, keras: 0.1}
+      - {nama: ting, mulai: b1@86%, keras: 0.1}
+      - {nama: ting, mulai: b1@95%, keras: 0.1}
+      - {nama: pop, mulai: b2@38%, keras: 0.16}
+      - {nama: pop, mulai: b2@72%, keras: 0.16, nada: 420}
+      - {nama: pop, mulai: b3-0.05, keras: 0.16}
+      - {nama: pop, mulai: b3@25%, keras: 0.14, nada: 420}
+      - {nama: whoosh, mulai: b4-0.2, keras: 0.12}
 
   - id: dua_menit
     catatan: >
-      Label TIGA BULAN KEMUDIAN. Di b1 Dito menyerahkan HP, label DITO, BIKIN APLIKASINYA; layar TikTuk di sebelah gambar yang sama di ingatan Arga, 2025: persis. Lalu rumah Ibu: Ibu dan Bang Jaka duduk bersebelahan, masing-masing diberi satu HP oleh Arga; label IBU dan BANG JAKA, OJEK LANGGANAN KAMI. Mesin jahit Ibu di sudut; pintu dapur terbuka, uap nasi yang sedang ditanak; lewat pintu depan kelihatan motor Bang Jaka. Sesudah b2 papan hitung waktu berputar cepat 00.00 ke 02.00, muka mereka makin lesu. Di b3 Bang Jaka menaruh HP-nya. Di b5 layar HP-nya: orang menjahit baju, digeser, menjahit lagi. Di b6 layar HP Ibu: balap motor, digeser, balap motor lagi. Sesudah b6 muka Arga panik. G-11: Ibu di kursi kiri, Bang Jaka di kursi kanan, kaki di lantai kelihatan; Arga dan Dito berdiri di belakang, badan utuh. Pojok: 6 NOV 2017, 15.00.
-    latar: {nama: rumah_ibu}
-    awal: 0.3
-    akhir: 0.4
+      Label TIGA BULAN KEMUDIAN. Di b1 di kantor, Dito memperlihatkan HP ke Arga, label DITO, BIKIN APLIKASINYA; layar TikTuk di sebelah gambar yang sama di ingatan Arga, 2025: persis. Lalu rumah Ibu: Ibu dan Bang Jaka duduk bersebelahan, masing-masing diberi satu HP oleh Arga; label BANG JAKA, OJEK LANGGANAN KAMI. Mesin jahit Ibu di sudut; pintu dapur terbuka, uap nasi yang sedang ditanak; helm ojek GOJAG milik Bang Jaka di lantai di sebelah kursinya. Sesudah b2 papan hitung waktu berputar cepat 00.00 ke 02.00, muka mereka makin lesu. Di b3 Bang Jaka lesu, HP-nya masih di tangan. Di b5 layar HP-nya: orang menjahit baju, digeser, menjahit lagi. Di b6 layar HP Ibu: balap motor, digeser, balap motor lagi. G-11: Ibu di kursi kiri, Bang Jaka di kursi kanan, kaki di lantai kelihatan; Arga berdiri di kiri, Dito di kanan, badan utuh. Pojok: 6 NOV 2017, 09.00, lalu 15.00.
+    musik: pelan
+    latar: {nama: rumah_ibu, jam: '15.00'}
+    awal: 0.2
+    akhir: 0.25
     naskah:
       - narasi: "Dito, sahabatku, bikin tampilannya persis kayak yang aku ingat."
         emosi: senang
+        jeda: 0.2
       - dialog: "Ibu, Bang Jaka, cobain!"
         oleh: arga
         emosi: semangat
-        jeda: 1.2
+        jeda: 1.05
       - dialog: "Udah, Mas."
         oleh: bang_jaka
         emosi: datar
-        jeda: 0.3
+        jeda: 0.25
       - dialog: "Baru dua menit, Bang!"
         oleh: arga
         emosi: kaget
+        jeda: 0.2
       - dialog: "Isinya jahit baju semua."
         oleh: bang_jaka
         emosi: datar
+        jeda: 0.2
       - dialog: "Punya Ibu balap motor semua."
         oleh: ibu
         emosi: datar
+    kamera:
+      zoom: {0: 1.15, b1@48%-0.00001: 1.208, b1@48%: 1.0, b2-0.12001: 1.05, b2-0.12: 0.76, b3-0.12001: 0.8, b3-0.12: 1.4, b4-0.12001: 1.47, b4-0.12: 1.45, b5-0.10001: 1.522, b5-0.1: 1.4, b6-0.10001: 1.47, b6-0.1: 1.4, akhir: 1.47}
+      x: {0: 960, b1@48%-0.00001: 960, b1@48%: 960, b2-0.12001: 960, b2-0.12: 935, b3-0.12001: 935, b3-0.12: 1165, b4-0.12001: 1165, b4-0.12: 455, b5-0.10001: 455, b5-0.1: 978, b6-0.10001: 978, b6-0.1: 693, akhir: 693}
+      y: {0: 640, b1@48%-0.00001: 640, b1@48%: 540, b2-0.12001: 540, b2-0.12: 720, b3-0.12001: 720, b3-0.12: 665, b4-0.12001: 665, b4-0.12: 660, b5-0.10001: 660, b5-0.1: 665, b6-0.10001: 665, b6-0.1: 665, akhir: 665}
     isi:
-      - {karakter: dito, posisi: [1420, 905], skala: 1.1}
-      - {karakter: arga, posisi: [560, 905], skala: 1.1}
-      - {karakter: ibu, varian: rumah, posisi: [820, 905], skala: 1.2}
-      - {karakter: bang_jaka, varian: biasa, posisi: [1160, 905], skala: 1.15}
+      - {properti: tempat_lain, id: s1te0, nama: kantor_startup, hilang: b1@48%}
+      - {karakter: dito, id: s1di1a, posisi: [760, 922], skala: 1.15, ekspresi: senang, lirik: [0.8, 0], tangan: {0: [[-104, 170], [100, 120]], b1@14%: [[-104, 170], [150, 96]]}, hilang: b1@48%}
+      - {properti: hp_tiktuk, id: s1hp2, nempel: s1di1a.tangan_kanan, posisi: [0, -30], skala: 0.7, video: [joget], hilang: b1@48%}
+      - {karakter: arga, id: s1ar3, posisi: [1165, 905], skala: 1.15, tangan: [[-120, 110], [96, 182]], ekspresi: senang, lirik: [-0.8, 0], hilang: b1@48%}
+      - {properti: lengan_panjang, id: s1le4, posisi: [1165, 905], skala: 1.15, tangan: [[-120, 110], [96, 182]], hilang: b1@48%}
+      - {properti: layar, id: s1la5, goyang: 0, isi: [{properti: label, posisi: [540, 372], teks: TIGA BULAN KEMUDIAN, ukuran: 62, warna: '#24304F', cara_muncul: pop, putar: -0.02, id: i0}, {properti: label, posisi: [540, 482], teks: 'DITO, BIKIN APLIKASINYA', ukuran: 46, warna: '#D9432F', cara_muncul: pop, putar: 0.01, muncul: b1@10%, id: i1}], hilang: b1@48%}
+      - {properti: layar, id: s2la0, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: i0}, {properti: hp_tiktuk, posisi: [285, 860], skala: 3.9, video: [joget], maju: 0.4, id: i1}, {properti: hp_tiktuk, posisi: [795, 860], skala: 3.9, video: [joget], maju: 0.4, tahun: 2025, id: i2}, {properti: label, posisi: [285, 372], teks: BUATAN DITO, ukuran: 46, warna: '#24304F', cara_muncul: langsung, putar: -0.02, id: i3}, {properti: label, posisi: [795, 372], teks: 'INGATANKU, 2025', ukuran: 46, warna: '#24304F', cara_muncul: langsung, putar: -0.02, id: i4}, {properti: label, posisi: [540, 1235], teks: PERSIS, ukuran: 92, warna: '#2E8453', cara_muncul: pop, putar: -0.05, muncul: b1@62%, id: i5}], muncul: b1@48%, hilang: b2-0.12}
+      - {properti: foto_sekolah, id: s3fo0, posisi: [975, 340], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: pintu_dapur, id: s3pi1, posisi: [300, 872], uap: 1, asap: 0, muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: meja, id: s3me2, posisi: [640, 664], lebar: 270, tinggi: 222, warna: '#A9683E', papan: 0.3, muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: mesin_jahit, id: s3me3, posisi: [640, 666], skala: 0.6, kain: false, jalan: 0, muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: kursi_plastik, id: s3ku4, posisi: [880, 905], skala: 1.1, muncul: b2-0.12, hilang: b3-0.12}
+      - {karakter: ibu, id: s3ib5, varian: rumah, posisi: [880, 905], skala: 1.1, kaki: false, tangan: [[-70, 150], [70, 128]], ekspresi: {b2-0.12: senang, b2.akhir+0.35: netral, b2.akhir+0.7: ngantuk}, lirik: [0.2, 0.9], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: kaki_duduk_rok, id: s3ka6, posisi: [880, 905], skala: 1.1, muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: hp_tiktuk, id: s3hp7, nempel: s3ib5.tangan_kanan, posisi: [0, -20], skala: 0.62, video: [balap, balap, balap], geser: {b2.akhir: 0, b2.akhir+0.3: 1, b2.akhir+0.6: 1, b2.akhir+0.9: 2}, muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: kursi_plastik, id: s3ku8, posisi: [1165, 905], skala: 1.1, muncul: b2-0.12, hilang: b3-0.12}
+      - {karakter: bang_jaka, id: s3ba9, varian: biasa, posisi: [1165, 905], skala: 1.1, kaki: false, tangan: [[-70, 150], [70, 128]], ekspresi: {b2-0.12: senang, b2.akhir+0.3: netral, b2.akhir+0.65: ngantuk}, lirik: [0.2, 0.9], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: kaki_duduk, id: s3ka10, posisi: [1165, 905], skala: 1.1, warna: '#3A3F52', gelap: '#2F3445', sepatu: '#3B2A2A', muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: hp_tiktuk, id: s3hp11, nempel: s3ba9.tangan_kanan, posisi: [0, -20], skala: 0.62, video: [jahit, jahit, jahit], geser: {b2.akhir+0.1: 0, b2.akhir+0.4: 1, b2.akhir+0.65: 1, b2.akhir+0.95: 2}, muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: helm, id: s3he12, posisi: [1322, 1118], skala: 0.62, tulisan: GOJAG, warna: '#E8743B', gelap: '#C95A26', warna_tulisan: '#FFFFFF', muncul: b2-0.12, hilang: b3-0.12}
+      - {karakter: arga, id: s3ar13, posisi: [455, 905], skala: 1.1, tangan: [[-96, 182], [130, 70]], ekspresi: tawa, lirik: [0.7, 0], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: lengan_panjang, id: s3le14, posisi: [455, 905], skala: 1.1, tangan: [[-96, 182], [130, 70]], muncul: b2-0.12, hilang: b3-0.12}
+      - {karakter: dito, id: s3di15, posisi: [1435, 918], skala: 1.1, ekspresi: senyum, lirik: [-0.8, 0], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: layar, id: s3la16, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: WAKTU, angka: {b2-0.12: '00.00', b2.akhir: '00.10', b2.akhir+0.1: '00.25', b2.akhir+0.2: '00.40', b2.akhir+0.3: '00.55', b2.akhir+0.4: '01.10', b2.akhir+0.5: '01.25', b2.akhir+0.6: '01.40', b2.akhir+0.7: '01.50', b2.akhir+0.8: '02.00'}, warna: '#5F4279', id: i0}], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: kursi_plastik, id: s4ku0, posisi: [1165, 905], skala: 1.1, muncul: b3-0.12, hilang: b4-0.12}
+      - {karakter: bang_jaka, id: s4ba1, varian: biasa, posisi: [1165, 905], skala: 1.1, kaki: false, tangan: [[-70, 150], [84, 158]], ekspresi: netral, kelopak: 0.35, lirik: [-0.8, 0], muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: kaki_duduk, id: s4ka2, posisi: [1165, 905], skala: 1.1, warna: '#3A3F52', gelap: '#2F3445', sepatu: '#3B2A2A', muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: hp_tiktuk, id: s4hp3, nempel: s4ba1.tangan_kanan, posisi: [0, 0], skala: 0.62, video: [jahit], muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: helm, id: s4he4, posisi: [1322, 1118], skala: 0.62, tulisan: GOJAG, warna: '#E8743B', gelap: '#C95A26', warna_tulisan: '#FFFFFF', muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: layar, id: s4la5, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: WAKTU, angka: '02.00', warna: '#5F4279', id: i0}, {properti: label, posisi: [540, 372], teks: BANG JAKA, ukuran: 84, warna: '#24304F', cara_muncul: pop, putar: -0.02, id: i1}, {properti: label, posisi: [540, 485], teks: OJEK LANGGANAN KAMI, ukuran: 48, warna: '#D9432F', cara_muncul: pop, putar: 0.01, muncul: b3@30%, id: i2}], muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: foto_sekolah, id: s5fo0, posisi: [975, 340], muncul: b4-0.12, hilang: b5-0.1}
+      - {properti: pintu_dapur, id: s5pi1, posisi: [300, 872], uap: 1, asap: 0, muncul: b4-0.12, hilang: b5-0.1}
+      - {properti: meja, id: s5me2, posisi: [640, 664], lebar: 270, tinggi: 222, warna: '#A9683E', papan: 0.3, muncul: b4-0.12, hilang: b5-0.1}
+      - {properti: mesin_jahit, id: s5me3, posisi: [640, 666], skala: 0.6, kain: false, jalan: 0, muncul: b4-0.12, hilang: b5-0.1}
+      - {karakter: arga, id: s5ar4, posisi: [455, 905], skala: 1.1, tangan: [[-110, 96], [110, 96]], ekspresi: kaget, mulut: datar, lirik: [0.8, 0], muncul: b4-0.12, hilang: b5-0.1}
+      - {properti: lengan_panjang, id: s5le5, posisi: [455, 905], skala: 1.1, tangan: [[-110, 96], [110, 96]], muncul: b4-0.12, hilang: b5-0.1}
+      - {properti: layar, id: s5la6, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: WAKTU, angka: '02.00', warna: '#5F4279', nyala: {b4: 0, '+0.12': 1, '+0.3': 0.3}, id: i0}], muncul: b4-0.12, hilang: b5-0.1}
+      - {properti: foto_sekolah, id: s6fo0, posisi: [975, 340], muncul: b5-0.1, hilang: b6-0.1}
+      - {properti: pintu_dapur, id: s6pi1, posisi: [300, 872], uap: 1, asap: 0, muncul: b5-0.1, hilang: b6-0.1}
+      - {properti: meja, id: s6me2, posisi: [640, 664], lebar: 270, tinggi: 222, warna: '#A9683E', papan: 0.3, muncul: b5-0.1, hilang: b6-0.1}
+      - {properti: mesin_jahit, id: s6me3, posisi: [640, 666], skala: 0.6, kain: false, jalan: 0, muncul: b5-0.1, hilang: b6-0.1}
+      - {properti: kursi_plastik, id: s6ku4, posisi: [1165, 905], skala: 1.1, muncul: b5-0.1, hilang: b6-0.1}
+      - {karakter: bang_jaka, id: s6ba5, varian: biasa, posisi: [1165, 905], skala: 1.1, kaki: false, tangan: [[-70, 160], [70, 160]], ekspresi: netral, kelopak: 0.3, lirik: {b5-0.1: [-0.8, 0.1], b5@50%: [-0.8, 0.1], b5@70%: [0, 0]}, muncul: b5-0.1, hilang: b6-0.1}
+      - {properti: kaki_duduk, id: s6ka6, posisi: [1165, 905], skala: 1.1, warna: '#3A3F52', gelap: '#2F3445', sepatu: '#3B2A2A', muncul: b5-0.1, hilang: b6-0.1}
+      - {properti: helm, id: s6he7, posisi: [1322, 1118], skala: 0.62, tulisan: GOJAG, warna: '#E8743B', gelap: '#C95A26', warna_tulisan: '#FFFFFF', muncul: b5-0.1, hilang: b6-0.1}
+      - {properti: layar, id: s6la8, goyang: 0, isi: [{properti: hp_tiktuk, posisi: [285, 830], skala: 3.9, video: [jahit, jahit], geser: {b5@20%: 0, b5@50%: 1}, id: i0}], muncul: b5-0.1, hilang: b6-0.1}
+      - {properti: foto_sekolah, id: s7fo0, posisi: [975, 340], muncul: b6-0.1}
+      - {properti: pintu_dapur, id: s7pi1, posisi: [300, 872], uap: 1, asap: 0, muncul: b6-0.1}
+      - {properti: meja, id: s7me2, posisi: [640, 664], lebar: 270, tinggi: 222, warna: '#A9683E', papan: 0.3, muncul: b6-0.1}
+      - {properti: mesin_jahit, id: s7me3, posisi: [640, 666], skala: 0.6, kain: false, jalan: 0, muncul: b6-0.1}
+      - {properti: kursi_plastik, id: s7ku4, posisi: [880, 905], skala: 1.1, muncul: b6-0.1}
+      - {karakter: ibu, id: s7ib5, varian: rumah, posisi: [880, 905], skala: 1.1, kaki: false, tangan: [[-70, 160], [70, 160]], ekspresi: netral, alis: -0.4, lirik: {b6-0.1: [-0.8, 0.1], b6@55%: [-0.8, 0.1], b6@70%: [0, 0]}, muncul: b6-0.1}
+      - {properti: kaki_duduk_rok, id: s7ka6, posisi: [880, 905], skala: 1.1, muncul: b6-0.1}
+      - {properti: layar, id: s7la7, goyang: 0, isi: [{properti: hp_tiktuk, posisi: [285, 830], skala: 3.9, video: [balap, balap, balap], geser: {b6@12%: 0, b6@28%: 1, b6@55%: 1, b6@70%: 2}, id: i0}], muncul: b6-0.1}
+      - {properti: pojok, id: pojok, tanggal: 6 NOV 2017, jam: {0: '09.00', b2-0.12: '15.00', b3-0.12: '15.02'}, alas: 0.7}
+    efek_suara:
+      - {nama: pop, mulai: 0.05, keras: 0.2}
+      - {nama: pop, mulai: b1@10%, keras: 0.14, nada: 420}
+      - {nama: whoosh, mulai: b1@46%, keras: 0.12}
+      - {nama: pop, mulai: b1@62%, keras: 0.2, nada: 300}
+      - {nama: detak, mulai: b2.akhir+0.1, keras: 0.16}
+      - {nama: detak, mulai: b2.akhir+0.3, keras: 0.16}
+      - {nama: detak, mulai: b2.akhir+0.5, keras: 0.16}
+      - {nama: detak, mulai: b2.akhir+0.7, keras: 0.16}
+      - {nama: pop, mulai: b3-0.05, keras: 0.16}
+      - {nama: whoosh, mulai: b5@20%, keras: 0.07}
+      - {nama: whoosh, mulai: b6@12%, keras: 0.07}
+      - {nama: whoosh, mulai: b6@55%, keras: 0.07}
 
   - id: tukeran
     catatan: >
-      Sambungan. Di b1 Arga panik, menggosok-gosok layar HP. Dito tidak melihat HP, dia melihat orangnya: Ibu dan mesin jahitnya, Bang Jaka dan motornya; dia dapat ide. Sesudah b2 HP-nya bertukar tangan. Di jeda b2 sunyi: Ibu nonton orang menjahit, tangannya ikut menusuk jarum; Bang Jaka nonton balap motor, badannya ikut miring di tikungan. Papan waktu lewat 02.00, terus sampai 30.00; uap nasi dari pintu dapur jadi asap hitam. Di b3 Arga lari dari dapur membawa panci gosong. Di b4 Ibu mengangkat satu telunjuk, matanya tidak lepas dari layar. Di b5 Dito menunjuk mereka berdua; di sebelahnya muncul dua HP: satu berisi video jahit, satu berisi balap motor, masing-masing ada hatinya. G-11: tempat duduk sama dengan adegan sebelumnya, kaki kelihatan. Pojok: 6 NOV 2017, 15.05, lalu 15.35.
-    latar: {nama: rumah_ibu}
-    awal: 0.2
-    akhir: 0.4
+      Sambungan. Di b1 Arga panik, menggosok-gosok layar HP. Di b2 Dito tidak melihat HP, dia melihat orangnya: Ibu dan mesin jahitnya, Bang Jaka dan helm ojeknya. Sesudah b2 HP-nya bertukar tangan. Di jeda b2 sunyi: Ibu nonton orang menjahit, tangannya ikut menusuk jarum; Bang Jaka nonton balap motor, badannya ikut miring di tikungan. Papan waktu lewat 02.00, terus sampai 30.00; uap nasi dari pintu dapur jadi asap hitam. Di b3 Arga datang dari dapur membawa panci gosong. Di b4 Ibu mengangkat satu telunjuk, matanya tidak lepas dari layar. Di b5 Dito, di atasnya muncul dua HP: satu berisi video jahit, satu berisi balap motor, masing-masing ada hatinya. G-11: tempat duduk sama dengan adegan sebelumnya, kaki kelihatan. Pojok: 6 NOV 2017, 15.03, lalu 15.33.
+    musik: pelan
+    latar: {nama: rumah_ibu, jam: '15.00'}
+    awal: 0.15
+    akhir: 0.3
     naskah:
       - dialog: "Padahal tampilannya udah bagus!"
         oleh: arga
         emosi: takut
+        jeda: 0.2
       - dialog: "Bu, Bang, coba HP-nya tukeran."
         oleh: dito
         emosi: penasaran
-        jeda: 1.2
+        jeda: 1.4
       - dialog: "Bu, nasinya gosong!"
         oleh: arga
         emosi: kaget
-        jeda: 0.3
+        jeda: 0.25
       - dialog: "Sebentar. Satu video lagi."
         oleh: ibu
         emosi: tenang
-        jeda: 0.4
+        jeda: 0.35
       - dialog: "Berarti aplikasinya harus nebak orang sukanya apa."
         oleh: dito
         emosi: semangat
+    kamera:
+      zoom: {0: 1.45, b2-0.12001: 1.522, b2-0.12: 1.4, b2@55%-0.00001: 1.47, b2@55%: 1.12, b3-0.15001: 1.176, b3-0.15: 1.1, b4-0.12001: 1.155, b4-0.12: 1.45, b5-0.12001: 1.522, b5-0.12: 1.2, akhir: 1.26}
+      x: {0: 455, b2-0.12001: 455, b2-0.12: 1400, b2@55%-0.00001: 1400, b2@55%: 1022, b3-0.15001: 1022, b3-0.15: 610, b4-0.12001: 610, b4-0.12: 880, b5-0.12001: 880, b5-0.12: 1300, akhir: 1300}
+      y: {0: 660, b2-0.12001: 660, b2-0.12: 675, b2@55%-0.00001: 675, b2@55%: 690, b3-0.15001: 690, b3-0.15: 690, b4-0.12001: 690, b4-0.12: 655, b5-0.12001: 655, b5-0.12: 560, akhir: 560}
     isi:
-      - {karakter: dito, posisi: [1420, 905], skala: 1.1}
-      - {karakter: arga, posisi: [560, 905], skala: 1.1}
-      - {karakter: ibu, varian: rumah, posisi: [820, 905], skala: 1.2}
-      - {karakter: bang_jaka, varian: biasa, posisi: [1160, 905], skala: 1.15}
+      - {properti: foto_sekolah, id: s1fo0, posisi: [975, 340], hilang: b2-0.12}
+      - {properti: pintu_dapur, id: s1pi1, posisi: [300, 872], uap: 1, asap: 0, hilang: b2-0.12}
+      - {properti: meja, id: s1me2, posisi: [640, 664], lebar: 270, tinggi: 222, warna: '#A9683E', papan: 0.3, hilang: b2-0.12}
+      - {properti: mesin_jahit, id: s1me3, posisi: [640, 666], skala: 0.6, kain: false, jalan: 0, hilang: b2-0.12}
+      - {karakter: arga, id: s1ar4, posisi: [455, 905], skala: 1.1, tangan: {0: [[-20, 140], [76, 132]], 0.3: [[30, 100], [76, 132]], 0.6: [[-6, 146], [76, 132]], 0.9: [[34, 104], [76, 132]], 1.2: [[-6, 146], [76, 132]], 1.5: [[30, 104], [76, 132]]}, ekspresi: ragu, alis: -1, lirik: [0, 0.4], hilang: b2-0.12}
+      - {properti: lengan_panjang, id: s1le5, posisi: [455, 905], skala: 1.1, tangan: {0: [[-20, 140], [76, 132]], 0.3: [[30, 100], [76, 132]], 0.6: [[-6, 146], [76, 132]], 0.9: [[34, 104], [76, 132]], 1.2: [[-6, 146], [76, 132]], 1.5: [[30, 104], [76, 132]]}, hilang: b2-0.12}
+      - {properti: hp_tiktuk, id: s1hp6, nempel: s1ar4.tangan_kanan, posisi: [-24, -10], skala: 0.72, video: [joget], hilang: b2-0.12}
+      - {properti: layar, id: s1la7, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: WAKTU, angka: '02.00', warna: '#5F4279', id: i0}], hilang: b2-0.12}
+      - {properti: foto_sekolah, id: s2fo0, posisi: [975, 340], muncul: b2-0.12, hilang: b2@55%}
+      - {properti: pintu_dapur, id: s2pi1, posisi: [300, 872], uap: 1, asap: 0, muncul: b2-0.12, hilang: b2@55%}
+      - {properti: meja, id: s2me2, posisi: [640, 664], lebar: 270, tinggi: 222, warna: '#A9683E', papan: 0.3, muncul: b2-0.12, hilang: b2@55%}
+      - {properti: mesin_jahit, id: s2me3, posisi: [640, 666], skala: 0.6, kain: false, jalan: 0, muncul: b2-0.12, hilang: b2@55%}
+      - {karakter: dito, id: s2di4, posisi: [1435, 918], skala: 1.1, ekspresi: netral, alis: {b2-0.12: 0, b2: 0.4}, lirik: [-0.9, 0.2], miring: -0.05, tangan: [[-128, 60], [106, 176]], muncul: b2-0.12, hilang: b2@55%}
+      - {properti: foto_sekolah, id: s3fo0, posisi: [975, 340], muncul: b2@55%, hilang: b3-0.15}
+      - {properti: pintu_dapur, id: s3pi1, posisi: [300, 872], uap: {b2@55%: 1, b2.akhir+0.8: 0}, asap: {b2@55%: 0, b2.akhir+0.8: 0, b2.akhir+1.2: 0.6}, muncul: b2@55%, hilang: b3-0.15}
+      - {properti: meja, id: s3me2, posisi: [640, 664], lebar: 270, tinggi: 222, warna: '#A9683E', papan: 0.3, muncul: b2@55%, hilang: b3-0.15}
+      - {properti: mesin_jahit, id: s3me3, posisi: [640, 666], skala: 0.6, kain: false, jalan: 0, muncul: b2@55%, hilang: b3-0.15}
+      - {properti: kursi_plastik, id: s3ku4, posisi: [880, 905], skala: 1.1, muncul: b2@55%, hilang: b3-0.15}
+      - {karakter: ibu, id: s3ib5, varian: rumah, posisi: [880, 905], skala: 1.1, kaki: false, tangan: {b2@55%: [[-70, 150], [70, 128]], b2.akhir+0.5: [[-70, 150], [70, 128]], b2.akhir+0.65: [[-34, 84], [70, 128]], b2.akhir+0.8: [[-60, 140], [70, 128]], b2.akhir+0.95: [[-34, 84], [70, 128]], b2.akhir+1.1: [[-60, 140], [70, 128]]}, ekspresi: {b2@55%: netral, b2.akhir+0.4: senang}, lirik: {b2@55%: [0.8, 0.2], b2.akhir+0.35: [0.2, 0.9]}, muncul: b2@55%, hilang: b3-0.15}
+      - {properti: kaki_duduk_rok, id: s3ka6, posisi: [880, 905], skala: 1.1, muncul: b2@55%, hilang: b3-0.15}
+      - {properti: kursi_plastik, id: s3ku7, posisi: [1165, 905], skala: 1.1, muncul: b2@55%, hilang: b3-0.15}
+      - {karakter: bang_jaka, id: s3ba8a, varian: biasa, posisi: [1165, 905], skala: 1.1, kaki: false, tangan: [[-70, 150], [70, 128]], ekspresi: {b2@55%: netral, b2.akhir+0.4: tawa}, lirik: {b2@55%: [-0.8, 0.2], b2.akhir+0.35: [0.2, 0.9]}, miring: {b2.akhir+0.45: 0, b2.akhir+0.7: 0.2, b2.akhir+1.0: -0.2, b2.akhir+1.25: 0.15}, kepala: {b2.akhir+0.45: [0, 0], b2.akhir+0.7: [22, 0], b2.akhir+1.0: [-22, 0], b2.akhir+1.25: [16, 0]}, muncul: b2@55%, hilang: b3-0.15}
+      - {properti: kaki_duduk, id: s3ka9, posisi: [1165, 905], skala: 1.1, warna: '#3A3F52', gelap: '#2F3445', sepatu: '#3B2A2A', muncul: b2@55%, hilang: b3-0.15}
+      - {properti: helm, id: s3he10, posisi: [1322, 1118], skala: 0.62, tulisan: GOJAG, warna: '#E8743B', gelap: '#C95A26', warna_tulisan: '#FFFFFF', muncul: b2@55%, hilang: b3-0.15}
+      - {properti: hp_tiktuk, id: s3hp11, posisi: {b2@55%: [957, 751], b2.akhir: [1099.5, 561], b2.akhir+0.35: [1242, 797]}, skala: 0.68, video: [balap], muncul: b2@55%, hilang: b3-0.15}
+      - {properti: hp_tiktuk, id: s3hp12, posisi: {b2@55%: [1242, 797], b2.akhir: [1099.5, 737], b2.akhir+0.35: [957, 751]}, skala: 0.68, video: [jahit], muncul: b2@55%, hilang: b3-0.15}
+      - {properti: layar, id: s3la13, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: WAKTU, angka: {b2@55%: '02.00', b2.akhir+0.45: '06.00', b2.akhir+0.6: '12.00', b2.akhir+0.75: '17.00', b2.akhir+0.9: '24.00', b2.akhir+1.05: '30.00'}, warna: '#5F4279', id: i0}], muncul: b2@55%, hilang: b3-0.15}
+      - {properti: foto_sekolah, id: s4fo0, posisi: [975, 340], muncul: b3-0.15, hilang: b4-0.12}
+      - {properti: pintu_dapur, id: s4pi1, posisi: [300, 872], uap: 0, asap: 1, muncul: b3-0.15, hilang: b4-0.12}
+      - {properti: meja, id: s4me2, posisi: [640, 664], lebar: 270, tinggi: 222, warna: '#A9683E', papan: 0.3, muncul: b3-0.15, hilang: b4-0.12}
+      - {properti: mesin_jahit, id: s4me3, posisi: [640, 666], skala: 0.6, kain: false, jalan: 0, muncul: b3-0.15, hilang: b4-0.12}
+      - {karakter: arga, id: s4ar4a, posisi: {b3-0.15: [455, 905], b3+0.3: [560, 905]}, skala: 1.1, tangan: [[-112, 128], [112, 128]], ekspresi: kaget, alis: -1, lirik: [0.8, 0], muncul: b3-0.15, hilang: b4-0.12}
+      - {properti: lengan_panjang, id: s4le5, posisi: {b3-0.15: [455, 905], b3+0.3: [560, 905]}, skala: 1.1, tangan: [[-112, 128], [112, 128]], muncul: b3-0.15, hilang: b4-0.12}
+      - {properti: panci_gosong, id: s4pa6, posisi: {b3-0.15: [455, 838], b3+0.3: [560, 838]}, skala: 0.86, asap: 0.2, jari: '#D99A68', muncul: b3-0.15, hilang: b4-0.12}
+      - {properti: kursi_plastik, id: s4ku7, posisi: [880, 905], skala: 1.1, muncul: b3-0.15, hilang: b4-0.12}
+      - {karakter: ibu, id: s4ib8, varian: rumah, posisi: [880, 905], skala: 1.1, kaki: false, tangan: [[-70, 150], [70, 128]], ekspresi: senang, lirik: [0.2, 0.9], muncul: b3-0.15, hilang: b4-0.12}
+      - {properti: kaki_duduk_rok, id: s4ka9, posisi: [880, 905], skala: 1.1, muncul: b3-0.15, hilang: b4-0.12}
+      - {properti: hp_tiktuk, id: s4hp10, nempel: s4ib8.tangan_kanan, posisi: [0, -20], skala: 0.62, video: [jahit], muncul: b3-0.15, hilang: b4-0.12}
+      - {properti: layar, id: s4la11, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: WAKTU, angka: '30.00', warna: '#5F4279', id: i0}], muncul: b3-0.15, hilang: b4-0.12}
+      - {properti: foto_sekolah, id: s5fo0, posisi: [975, 340], muncul: b4-0.12, hilang: b5-0.12}
+      - {properti: pintu_dapur, id: s5pi1, posisi: [300, 872], uap: 0, asap: 1, muncul: b4-0.12, hilang: b5-0.12}
+      - {properti: meja, id: s5me2, posisi: [640, 664], lebar: 270, tinggi: 222, warna: '#A9683E', papan: 0.3, muncul: b4-0.12, hilang: b5-0.12}
+      - {properti: mesin_jahit, id: s5me3, posisi: [640, 666], skala: 0.6, kain: false, jalan: 0, muncul: b4-0.12, hilang: b5-0.12}
+      - {properti: kursi_plastik, id: s5ku4, posisi: [880, 905], skala: 1.1, muncul: b4-0.12, hilang: b5-0.12}
+      - {karakter: ibu, id: s5ib5, varian: rumah, posisi: [880, 905], skala: 1.1, kaki: false, tangan: [[-128, -30], [70, 110]], ekspresi: senyum, lirik: [0.4, 0.9], muncul: b4-0.12, hilang: b5-0.12}
+      - {properti: kaki_duduk_rok, id: s5ka6, posisi: [880, 905], skala: 1.1, muncul: b4-0.12, hilang: b5-0.12}
+      - {properti: hp_tiktuk, id: s5hp7, nempel: s5ib5.tangan_kanan, posisi: [0, -20], skala: 0.62, video: [jahit], muncul: b4-0.12, hilang: b5-0.12}
+      - {properti: tangan, id: s5ta8, nempel: s5ib5.tangan_kiri, posisi: [0, 0], skala: 0.8, pose: dua, jumlah: 1, kulit: '#E3A877', bayang: '#C98A5B', muncul: b4-0.12, hilang: b5-0.12}
+      - {properti: layar, id: s5la9, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: WAKTU, angka: '30.00', warna: '#5F4279', id: i0}], muncul: b4-0.12, hilang: b5-0.12}
+      - {properti: foto_sekolah, id: s6fo0, posisi: [975, 340], muncul: b5-0.12}
+      - {properti: pintu_dapur, id: s6pi1, posisi: [300, 872], uap: 0, asap: 0, muncul: b5-0.12}
+      - {properti: meja, id: s6me2, posisi: [640, 664], lebar: 270, tinggi: 222, warna: '#A9683E', papan: 0.3, muncul: b5-0.12}
+      - {properti: mesin_jahit, id: s6me3, posisi: [640, 666], skala: 0.6, kain: false, jalan: 0, muncul: b5-0.12}
+      - {karakter: dito, id: s6di4, posisi: [1300, 918], skala: 1.15, ekspresi: senyum, lirik: {b5-0.12: [0, 0], b5@36%: [0, 0], b5@46%: [0, -0.9], b5@85%: [0, -0.9], b5@95%: [0, 0]}, tangan: {b5@30%: [[-104, 176], [104, 176]], b5@44%: [[-150, 20], [150, 20]]}, muncul: b5-0.12}
+      - {properti: layar, id: s6la5, goyang: 0, isi: [{properti: hp_tiktuk, posisi: [270, 540], skala: 2.3, video: [jahit], hati: {b5@62%: 0, b5@74%: 0.8}, muncul: b5@34%, cara_muncul: pop, id: i0}, {properti: hp_tiktuk, posisi: [810, 540], skala: 2.3, video: [balap], hati: {b5@70%: 0, b5@82%: 0.8}, muncul: b5@42%, cara_muncul: pop, id: i1}], muncul: b5-0.12}
+      - {properti: pojok, id: pojok, tanggal: 6 NOV 2017, jam: {0: '15.03', b2.akhir+1.05: '15.33'}, alas: 0.7}
+    efek_suara:
+      - {nama: whoosh, mulai: b2.akhir, keras: 0.1}
+      - {nama: detak, mulai: b2.akhir+0.6, keras: 0.14}
+      - {nama: detak, mulai: b2.akhir+0.8, keras: 0.14}
+      - {nama: detak, mulai: b2.akhir+1.0, keras: 0.14}
+      - {nama: pop, mulai: b5@34%, keras: 0.12}
+      - {nama: pop, mulai: b5@42%, keras: 0.12, nada: 420}
+      - {nama: ting, mulai: b5@70%, keras: 0.08}
+      - {nama: masak, mulai: b2.akhir+0.8, sampai: b5-0.12, keras: 0.02}
 
   - id: kambing
     catatan: >
-      Label EMPAT BULAN KEMUDIAN. Papan PEMAKAI TIKTUK muncul di pojok kanan: 60.000, tinggal di situ sampai akhir. Di b1 Sari dan Dito menatap papan itu, angkanya diam. Di b2 buku catatan Arga, tiga baris: VIRAL PERTAMA: KAMBING / TIKTUK DIBLOKIR: 2019 / NALA LAHIR: 2019; yang pertama dilingkari. Di b3 gang dekat rumah Ibu: Arga jongkok merekam seekor kambing berkacamata hitam; kambingnya mengunyah, tidak peduli. Di b4 Arga berdiri, mengirim videonya, gelembung: gunung kaus bergambar kambing. Di b5 Sari menunjukkan HP: video kambing, DITONTON 12. G-11: kambing kiri, Arga tengah, Sari kanan, badan utuh sampai kaki. Pojok: 12 MAR 2018, 16.00.
+      Label EMPAT BULAN KEMUDIAN. Papan PEMAKAI TIKTUK muncul di pojok kanan: 60.000, tinggal di situ sampai akhir. Di b1 Sari dan Dito menatap papan itu, angkanya diam. Di b2 buku catatan Arga, tiga baris: VIRAL PERTAMA: KAMBING / TIKTUK DIBLOKIR: 2019 / NALA LAHIR: 2019; yang pertama dilingkari. Di b3 gang dekat rumah Ibu: Arga jongkok merekam seekor kambing berkacamata hitam; kambingnya mengunyah, tidak peduli. Di b4 Arga berdiri, gelembung: gunung kaus bergambar kambing, label 1.000. Di b5 Sari menunjukkan HP: video kambing, DITONTON 12. G-11: kambing kiri, Arga tengah, Sari kanan, badan utuh sampai kaki. Pojok: 12 MAR 2018, 10.00, lalu 16.00.
     latar: {nama: gang_kampung}
-    awal: 0.3
-    akhir: 0.4
+    awal: 0.2
+    akhir: 0.25
     naskah:
       - narasi: "TikTuk belum rame. Kami butuh satu video yang viral."
         emosi: tenang
+        jeda: 0.2
       - narasi: "Yang aku ingat, video viral pertama itu kambing pakai kacamata."
         emosi: semangat
+        jeda: 0.2
       - dialog: "Lihat sini, Mbing! Kamu bakal terkenal!"
         oleh: arga
         emosi: semangat
+        jeda: 0.2
       - dialog: "Sari, aku udah pesan seribu kaus kambing."
         oleh: arga
         emosi: senang
-        jeda: 0.4
+        jeda: 0.3
       - dialog: "Yang nonton baru dua belas."
+        teks: "Yang nonton baru 12."
         oleh: sari
         emosi: datar
+    kamera:
+      zoom: {0: 1.15, b2-0.12001: 1.208, b2-0.12: 1.0, b3-0.12001: 1.05, b3-0.12: 0.95, b4-0.12001: 0.997, b4-0.12: 1.3, b5-0.15001: 1.365, b5-0.15: 1.4, akhir: 1.47}
+      x: {0: 960, b2-0.12001: 960, b2-0.12: 960, b3-0.12001: 960, b3-0.12: 1000, b4-0.12001: 1000, b4-0.12: 1000, b5-0.15001: 1000, b5-0.15: 1255, akhir: 1255}
+      y: {0: 620, b2-0.12001: 620, b2-0.12: 540, b3-0.12001: 540, b3-0.12: 730, b4-0.12001: 730, b4-0.12: 640, b5-0.15001: 640, b5-0.15: 665, akhir: 665}
     isi:
-      - {karakter: arga, posisi: [760, 905], skala: 1.15}
-      - {karakter: sari, posisi: [1240, 905], skala: 1.15}
+      - {properti: tempat_lain, id: s1te0, nama: kantor_startup, hilang: b2-0.12}
+      - {karakter: dito, id: s1di1, posisi: [740, 922], skala: 1.15, ekspresi: ragu, lirik: [0.4, -0.9], tangan: [[-104, 176], [104, 176]], hilang: b2-0.12}
+      - {karakter: sari, id: s1sa2, varian: kantor, posisi: [1190, 1012], skala: 1.05, ekspresi: {0: netral, b1@50%: ragu}, lirik: {0: [0.1, -0.9], b1@80%: [0.1, -0.9], b1@90%: [-0.7, 0]}, tangan: [[-76, 178], [76, 178]], hilang: b2-0.12}
+      - {properti: buku_kas, id: s1bu3, posisi: [1190, 880], skala: 0.52, jari: '#E3A877', hilang: b2-0.12}
+      - {properti: layar, id: s1la4, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '60.000', warna: '#5F4279', nyala: {0.2: 0, 0.4: 1, 0.8: 0.2}, id: i0}, {properti: label, posisi: [540, 372], teks: EMPAT BULAN KEMUDIAN, ukuran: 60, warna: '#24304F', cara_muncul: pop, putar: -0.02, id: i1}], hilang: b2-0.12}
+      - {properti: layar, id: s2la0, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: i0}, {properti: cahaya, posisi: [540, 760], jari: 760, warna: '#FFD84D', kuat: 0.3, id: i1}, {properti: buku_catatan, posisi: [532, 860], skala: {b2-0.12: 1.6, b3-0.12: 1.68}, judul: YANG AKAN TERJADI, baris: ['VIRAL PERTAMA: KAMBING', 'TIKTUK DIBLOKIR: 2019', 'NALA LAHIR: 2019'], ukuran: 30, jarak: 96, lingkar: {b2@30%: 0, b2@48%: 1}, lingkar_ke: 0, id: i2}, {properti: kambing, posisi: [600, 1390], skala: {b2@62%: 0.8, b3-0.12: 0.84}, muncul: b2@60%, cara_muncul: pop, id: i3}, {properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '60.000', warna: '#5F4279', id: i4}], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: kambing, id: s3ka0, posisi: [730, 1130], skala: 0.95, muncul: b3-0.12, hilang: b4-0.12}
+      - {karakter: arga, id: s3ar1, posisi: [1055, 992], skala: 1.12, kaki: false, ekspresi: tawa, lirik: [-0.9, 0.1], tangan: [[-120, 40], [80, 150]], muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: kaki_jongkok, id: s3ka2, posisi: [1055, 992], skala: 1.12, muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: lengan_panjang, id: s3le3, posisi: [1055, 992], skala: 1.12, tangan: [[-120, 40], [80, 150]], muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: ponsel, id: s3po4, nempel: s3ar1.tangan_kiri, posisi: [-10, -22], skala: 0.62, tahun: 2018, sisi: belakang, muncul: b3-0.12, hilang: b4-0.12}
+      - {karakter: sari, id: s3sa5, varian: kantor, posisi: [1330, 1000], skala: 1.05, ekspresi: ragu, lirik: [-0.8, 0.2], tangan: [[-90, 250], [90, 250]], muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: layar, id: s3la6, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '60.000', warna: '#5F4279', id: i0}], muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: kambing, id: s4ka0, posisi: [640, 1130], skala: 0.95, muncul: b4-0.12, hilang: b5-0.15}
+      - {karakter: arga, id: s4ar1, posisi: [955, 915], skala: 1.15, tangan: {b4-0.12: [[-96, 182], [96, 182]], b4@35%: [[-96, 182], [96, 182]], b4@50%: [[-96, 182], [140, 30]]}, ekspresi: senang, lirik: {b4-0.12: [0.8, 0], b4@38%: [0.8, 0], b4@50%: [0.5, -0.6]}, muncul: b4-0.12, hilang: b5-0.15}
+      - {properti: lengan_panjang, id: s4le2, posisi: [955, 915], skala: 1.15, tangan: {b4-0.12: [[-96, 182], [96, 182]], b4@35%: [[-96, 182], [96, 182]], b4@50%: [[-96, 182], [140, 30]]}, muncul: b4-0.12, hilang: b5-0.15}
+      - {properti: layar, id: s4la3, goyang: 0, isi: [{properti: gelembung_pikir, posisi: [790, 500], jari: 215, ekor: [-190, 210], muncul: b4@42%, cara_muncul: pop, isi: [{properti: kardus_kaus, posisi: [0, 150], skala: 0.52, susun: [3, 2, 1], id: ia0}], id: i0}, {properti: label, posisi: [835, 640], teks: '1.000', ukuran: 78, warna: '#D9432F', cara_muncul: pop, putar: 0.06, muncul: b4@52%, id: i1}, {properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '60.000', warna: '#5F4279', id: i2}], muncul: b4-0.12, hilang: b5-0.15}
+      - {karakter: sari, id: s5sa0, varian: kantor, posisi: [1370, 1000], skala: 1.05, ekspresi: curiga, alis: 0.4, lirik: {b5-0.15: [-0.8, 0.1], b5@60%: [-0.8, 0.1], b5@80%: [0, 0]}, tangan: [[-70, 200], [90, 250]], muncul: b5-0.15}
+      - {properti: layar, id: s5la1, goyang: 0, isi: [{properti: hp_tiktuk, posisi: [285, 830], skala: 3.9, video: [kambing], angka: '12', tahun: 2018, id: i0}, {properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '60.000', warna: '#5F4279', id: i1}], muncul: b5-0.15}
+      - {properti: pojok, id: pojok, tanggal: 12 MAR 2018, jam: {0: '10.00', b3-0.12: '16.00'}, alas: 0.7}
+    efek_suara:
+      - {nama: pop, mulai: 0.05, keras: 0.18}
+      - {nama: kertas_geser, mulai: b2-0.1, keras: 0.14}
+      - {nama: pop, mulai: b2@60%, keras: 0.18, nada: 300}
+      - {nama: pop, mulai: b4@42%, keras: 0.14}
+      - {nama: pop, mulai: b4@52%, keras: 0.16, nada: 420}
+      - {nama: pop, mulai: b5-0.05, keras: 0.12, nada: 230}
 
   - id: helm
     catatan: >
-      Sambungan, gang yang sama, kambingnya masih di belakang, kacamatanya miring. Bang Jaka dari tadi melihat Arga merekam; dia mendekati Dito, melihat kiri kanan. b1 pelan, seperti minta rahasia dijaga. Di b2 Dito menyodorkan helm DITOJEK dari ep 2, sekarang dengan kaca gelap; Bang Jaka memakainya, kacanya ditutup, mukanya hilang. Sesudah b2 dua detik tanpa kata, musik naik: dilihat dari layar HP TikTuk, Bang Jaka joget pakai helm, gayanya sama dengan stiker ayam joget di HP Dito. Sandal jepitnya pink, ada bunganya: kelihatan jelas, jangan disorot. G-11: Bang Jaka kiri, Dito kanan, badan utuh sampai sandal. Pojok: 12 MAR 2018, 17.00.
+      Sambungan, gang yang sama, kambingnya masih di belakang, kacamatanya miring. Bang Jaka dari tadi melihat Arga merekam; dia mendekati Dito, melihat kiri kanan. b1 pelan, seperti minta rahasia dijaga. Di b2 Dito menyodorkan helm DITOJEK dari ep 2, sekarang dengan kaca gelap. Sesudah b2 dua detik tanpa kata, musik naik: dilihat dari layar HP TikTuk, Bang Jaka joget pakai helm, gayanya sama dengan stiker ayam joget Dito di sebelahnya. Sandal jepitnya pink, ada bunganya: kelihatan jelas, jangan disorot. G-11: Bang Jaka kiri, Dito kanan, badan utuh sampai sandal. Pojok: 12 MAR 2018, 17.00.
     latar: {nama: gang_kampung}
-    awal: 0.3
+    awal: 0.2
     akhir: 1.8
     naskah:
       - dialog: "Saya juga mau bikin video joget, tapi malu sama istri."
         oleh: bang_jaka
         emosi: bisik
-        jeda: 0.3
+        jeda: 0.25
       - dialog: "Pakai helm aja, Bang."
         oleh: dito
         emosi: semangat
+    kamera:
+      zoom: {0: 1.02, b2-0.12001: 1.04, b2-0.12: 1.3, b2.akhir+0.11999: 1.365, b2.akhir+0.12: 1.0, akhir: 1.05}
+      x: {0: 985, b2-0.12001: 985, b2-0.12: 1170, b2.akhir+0.11999: 1170, b2.akhir+0.12: 960, akhir: 960}
+      y: {0: 655, b2-0.12001: 655, b2-0.12: 665, b2.akhir+0.11999: 665, b2.akhir+0.12: 540, akhir: 540}
     isi:
-      - {karakter: bang_jaka, varian: biasa, posisi: [760, 905], skala: 1.2}
-      - {karakter: dito, posisi: [1180, 905], skala: 1.15}
+      - {properti: kambing, id: s1ka0, posisi: [690, 1010], skala: 0.6, miring_kacamata: 1, hilang: b2-0.12}
+      - {karakter: bang_jaka, id: s1ba1, varian: sandal, posisi: [880, 922], skala: 1.18, ekspresi: ragu, miring: 0.08, lirik: {0: [-0.9, 0], 0.35: [-0.9, 0], 0.5: [0.9, 0]}, tangan: [[-104, 176], [70, 96]], hilang: b2-0.12}
+      - {properti: hp_tiktuk, id: s1hp2, nempel: s1ba1.tangan_kanan, posisi: [0, -20], skala: 0.6, video: [joget], tahun: 2018, hilang: b2-0.12}
+      - {karakter: dito, id: s1di3, posisi: [1230, 922], skala: 1.15, ekspresi: netral, lirik: [-0.8, 0], tangan: [[-104, 176], [104, 176]], hilang: b2-0.12}
+      - {properti: layar, id: s1la4, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '60.000', warna: '#5F4279', id: i0}], hilang: b2-0.12}
+      - {karakter: dito, id: s2di0a, posisi: [1230, 922], skala: 1.15, ekspresi: senang, lirik: [-0.8, 0], tangan: {b2-0.12: [[-104, 160], [104, 176]], b2+0.2: [[-150, 96], [40, 110]]}, muncul: b2-0.12, hilang: b2.akhir+0.12}
+      - {properti: helm, id: s2he1, nempel: s2di0a.tangan_kiri, posisi: [30, -20], skala: 0.95, tulisan: DITOJEK, cat: true, muncul: b2-0.12, hilang: b2.akhir+0.12}
+      - {properti: kaca_helm, id: s2ka2, nempel: s2di0a.tangan_kiri, posisi: [30, -20], skala: 0.95, buka: 0, muncul: b2-0.12, hilang: b2.akhir+0.12}
+      - {properti: layar, id: s2la3, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '60.000', warna: '#5F4279', id: i0}], muncul: b2-0.12, hilang: b2.akhir+0.12}
+      - {properti: layar, id: s3la0, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: i0}, {properti: cahaya, posisi: [540, 900], jari: 900, warna: '#FFD84D', kuat: 0.35, id: i1}, {properti: hp_tiktuk, posisi: [540, 1040], skala: {b2.akhir+0.12: 6.6, akhir: 6.9}, video: [helm], maju: {b2.akhir+0.12: 0, akhir: 1}, tahun: 2018, id: i2}, {properti: ayam_joget, posisi: [170, 1700], skala: 0.62, id: i3}, {properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '60.000', warna: '#5F4279', id: i4}], muncul: b2.akhir+0.12}
+      - {properti: pojok, id: pojok, tanggal: 12 MAR 2018, jam: '17.00', alas: 0.7}
+    efek_suara:
+      - {nama: pop, mulai: b2+0.2, keras: 0.16, nada: 300}
+      - {nama: whoosh, mulai: b2.akhir+0.05, keras: 0.14}
+      - {nama: pop, mulai: b2.akhir+0.30, keras: 0.12, nada: 300}
+      - {nama: pop, mulai: b2.akhir+0.70, keras: 0.12, nada: 420}
+      - {nama: pop, mulai: b2.akhir+1.10, keras: 0.12, nada: 300}
+      - {nama: pop, mulai: b2.akhir+1.50, keras: 0.12, nada: 420}
 
   - id: viral
     catatan: >
-      Label BESOK PAGINYA. HP di meja kantor bunyi terus; di sebelahnya kardus-kardus kaus kambing baru datang. Di b1 Arga berkaus kambing melompat, dua tangan di atas. Di b2 Dito memutar HP-nya: Bang Jaka joget pakai helm, DITONTON 40.000. Tangan Arga turun. Di b3 gambar: satu HP, video Bang Jaka, garisnya penuh; di b4 dari HP itu menyebar ke tiga HP, lalu ke puluhan HP. Di b6 HP yang sama, video kambing digeser jempol, digeser lagi, DITONTON 13. Sesudah b6 pintu terbuka, Bang Jaka masuk, helmnya masih dipakai. Di b7 dia membuka kacanya: mukanya takut. Di b9 dia menunjuk ke bawah: sandal jepit pink berbunga, punya istrinya; HP memperlihatkan sandal yang sama di videonya. Papan PEMAKAI TIKTUK mulai berputar naik. G-11: Arga kiri, Dito tengah, Bang Jaka kanan, badan utuh sampai kaki. Pojok: 13 MAR 2018, 07.00.
+      Label BESOK PAGINYA. HP Dito bunyi terus; di belakang mereka kardus-kardus kaus kambing baru datang. Di b1 Arga berkaus kambing melompat, dua tangan di atas. Di b2 Dito memutar HP-nya: Bang Jaka joget pakai helm, DITONTON 40.000. Di b3 gambar: satu HP, video Bang Jaka, garisnya penuh; di b4 dari HP itu menyebar ke tiga HP, lalu ke belasan HP. Di b6 HP yang sama, video kambing DITONTON 13, digeser: gantinya video joget. Sesudah b6 Bang Jaka masuk, helmnya masih dipakai. Di b7 dia membuka kacanya: mukanya takut. Di b9 dia melihat ke bawah: sandal jepit pink berbunga, punya istrinya; HP memperlihatkan sandal yang sama di videonya. Papan PEMAKAI TIKTUK mulai berputar naik. G-11: Arga kiri, Dito tengah, Bang Jaka kanan, badan utuh sampai kaki. Pojok: 13 MAR 2018, 07.00.
     latar: {nama: kantor_startup}
-    awal: 0.4
-    akhir: 0.8
+    awal: 0.25
+    akhir: 0.6
     naskah:
       - dialog: "Tuh, kan! Kambingnya viral!"
         oleh: arga
         emosi: semangat
-        jeda: 0.4
+        jeda: 0.25
       - dialog: "Bukan kambing. Bang Jaka!"
         oleh: dito
         emosi: senang
-        jeda: 0.4
+        jeda: 0.25
       - dialog: "Videonya ditonton sampai habis."
         oleh: dito
         emosi: semangat
+        jeda: 0.2
       - dialog: "Jadi aplikasinya nebak, orang lain pasti suka juga."
         oleh: dito
         emosi: semangat
+        jeda: 0.2
       - dialog: "Kambingku?"
         oleh: arga
         emosi: sedih
-        jeda: 0.3
+        jeda: 0.25
       - dialog: "Dilewatin."
         oleh: dito
         emosi: datar
-        jeda: 0.6
+        jeda: 0.55
       - dialog: "Mas, istri saya tahu itu saya."
         oleh: bang_jaka
         emosi: takut
+        jeda: 0.2
       - dialog: "Kan pakai helm?"
         oleh: arga
         emosi: bingung
-        jeda: 0.4
+        jeda: 0.3
       - dialog: "Saya pakai sandal dia."
         oleh: bang_jaka
         emosi: datar
+    kamera:
+      zoom: {0: 1.0, b2-0.12001: 1.05, b2-0.12: 1.4, b3-0.12001: 1.47, b3-0.12: 1.0, b4-0.10001: 1.05, b4-0.1: 1.0, b5-0.12001: 1.05, b5-0.12: 1.45, b6-0.12001: 1.522, b6-0.12: 1.4, b7-0.29001: 1.47, b7-0.29: 1.2, b8-0.12001: 1.26, b8-0.12: 1.45, b9-0.17001: 1.522, b9-0.17: 1.05, b9@56%-0.00001: 1.103, b9@56%: 2.2, akhir: 2.25}
+      x: {0: 960, b2-0.12001: 960, b2-0.12: 1100, b3-0.12001: 1100, b3-0.12: 960, b4-0.10001: 960, b4-0.1: 960, b5-0.12001: 960, b5-0.12: 840, b6-0.12001: 840, b6-0.12: 1100, b7-0.29001: 1100, b7-0.29: 1190, b8-0.12001: 1190, b8-0.12: 840, b9-0.17001: 840, b9-0.17: 1190, b9@56%-0.00001: 1190, b9@56%: 1167, akhir: 1167}
+      y: {0: 640, b2-0.12001: 640, b2-0.12: 675, b3-0.12001: 675, b3-0.12: 540, b4-0.10001: 540, b4-0.1: 540, b5-0.12001: 540, b5-0.12: 660, b6-0.12001: 660, b6-0.12: 675, b7-0.29001: 675, b7-0.29: 640, b8-0.12001: 640, b8-0.12: 660, b9-0.17001: 660, b9-0.17: 660, b9@56%-0.00001: 660, b9@56%: 1075, akhir: 1075}
     isi:
-      - {karakter: arga, posisi: [600, 905], skala: 1.15}
-      - {karakter: dito, posisi: [960, 905], skala: 1.15}
-      - {karakter: bang_jaka, varian: biasa, posisi: [1320, 905], skala: 1.15}
+      - {properti: kardus_kaus, id: s1ka0, posisi: [560, 1060], skala: 1.0, susun: [2, 2, 1], buka: true, hilang: b2-0.12}
+      - {karakter: arga, id: s1ar1, varian: kambing, posisi: {0: [840, 915], 0.3: [840, 840], 0.6: [840, 915], 0.9: [840, 850], 1.2: [840, 915]}, skala: 1.15, tangan: [[-128, -96], [128, -96]], ekspresi: tawa, tangan_depan: true, hilang: b2-0.12}
+      - {properti: lengan_panjang, id: s1le2, posisi: {0: [840, 915], 0.3: [840, 840], 0.6: [840, 915], 0.9: [840, 850], 1.2: [840, 915]}, skala: 1.15, tangan: [[-128, -96], [128, -96]], warna: '#FFC93C', manset: '#E5A91F', hilang: b2-0.12}
+      - {karakter: dito, id: s1di3, posisi: [1215, 922], skala: 1.15, ekspresi: netral, lirik: {0: [-0.2, 0.9], 0.7: [-0.2, 0.9], 0.9: [-0.8, 0]}, tangan: [[-70, 130], [104, 176]], hilang: b2-0.12}
+      - {properti: hp_tiktuk, id: s1hp4, nempel: s1di3.tangan_kiri, posisi: [0, -20], skala: 0.62, video: [helm], tahun: 2018, hilang: b2-0.12}
+      - {properti: layar, id: s1la5, goyang: 0, isi: [{properti: label, posisi: [540, 372], teks: BESOK PAGINYA, ukuran: 66, warna: '#24304F', cara_muncul: pop, putar: -0.02, id: i0}, {properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '60.000', warna: '#5F4279', id: i1}], hilang: b2-0.12}
+      - {karakter: dito, id: s2di0, posisi: [1215, 922], skala: 1.15, ekspresi: {b2-0.12: netral, b2@45%: senang}, lirik: {b2-0.12: [-0.8, 0], b2@40%: [-0.8, 0], b2@50%: [0, 0]}, tangan: [[-104, 176], [104, 176]], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: layar, id: s2la1, goyang: 0, isi: [{properti: hp_tiktuk, posisi: [285, 830], skala: 3.9, video: [helm], angka: '40.000', tahun: 2018, muncul: b2@50%, cara_muncul: pop, id: i0}, {properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '60.000', warna: '#5F4279', id: i1}], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: layar, id: s3la0, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: i0}, {properti: hp_tiktuk, posisi: [540, 850], skala: {b3-0.12: 4.7, b4-0.1: 4.9}, video: [helm], maju: {b3-0.12: 0, b3@85%: 1}, hati: {b3@85%: 0, b3.akhir: 0.8}, tahun: 2018, id: i1}, {properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '60.000', warna: '#5F4279', id: i2}], muncul: b3-0.12, hilang: b4-0.1}
+      - {properti: layar, id: s4la0, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: i0}, {properti: sebar_tiktuk, posisi: [540, 478], skala: 0.84, jadi: {b4-0.1: 0.25, b4@88%: 1}, id: i1}, {properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: {b4-0.1: '60.000', b4@45%: '64.000', b4@60%: '71.000', b4@75%: '83.000', b4@90%: '95.000'}, warna: '#5F4279', id: i2}], muncul: b4-0.1, hilang: b5-0.12}
+      - {properti: kardus_kaus, id: s5ka0, posisi: [560, 1060], skala: 1.0, susun: [2, 2, 1], buka: true, muncul: b5-0.12, hilang: b6-0.12}
+      - {karakter: arga, id: s5ar1a, varian: kambing, posisi: [840, 915], skala: 1.15, tangan: [[-96, 182], [96, 182]], ekspresi: sedih, mulut: datar, lirik: [0.8, 0], muncul: b5-0.12, hilang: b6-0.12}
+      - {properti: lengan_panjang, id: s5le2, posisi: [840, 915], skala: 1.15, tangan: [[-96, 182], [96, 182]], warna: '#FFC93C', manset: '#E5A91F', muncul: b5-0.12, hilang: b6-0.12}
+      - {properti: layar, id: s5la3, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '95.000', warna: '#5F4279', id: i0}], muncul: b5-0.12, hilang: b6-0.12}
+      - {karakter: dito, id: s6di0, posisi: [1215, 922], skala: 1.15, ekspresi: netral, lirik: {b6-0.12: [-0.8, 0], b6.akhir: [-0.8, 0], b6.akhir+0.15: [0, 0]}, tangan: [[-104, 176], [104, 176]], muncul: b6-0.12, hilang: b7-0.29}
+      - {properti: layar, id: s6la1, goyang: 0, isi: [{properti: hp_tiktuk, posisi: [285, 830], skala: 3.9, video: [kambing, joget], geser: {b6@25%: 0, b6@60%: 1}, angka: {b6-0.12: '13', b6@25%: ''}, tahun: 2018, id: i0}, {properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '95.000', warna: '#5F4279', id: i1}], muncul: b6-0.12, hilang: b7-0.29}
+      - {karakter: bang_jaka, id: s7ba0, varian: sandal_helm, posisi: {b7-0.29: [1420, 922], b7: [1230, 922]}, skala: 1.18, ekspresi: ragu, alis: -1, lirik: [-0.8, 0], tangan: {b7-0.05: [[-104, 176], [104, 176]], b7+0.1: [[-104, 176], [110, -60]], b7+0.35: [[-104, 176], [104, -110]], b7+0.6: [[-104, 176], [104, 176]]}, tangan_depan: true, gerak: [{nama: langkah, sampai: b7}], muncul: b7-0.29, hilang: b8-0.12}
+      - {properti: kaca_helm, id: s7ka1, nempel: s7ba0.mulut, posisi: [0, -54.3], skala: 1.18, buka: {b7+0.05: 0, b7+0.3: 1}, muncul: b7-0.29, hilang: b8-0.12}
+      - {properti: layar, id: s7la2, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '95.000', warna: '#5F4279', id: i0}], muncul: b7-0.29, hilang: b8-0.12}
+      - {properti: kardus_kaus, id: s8ka0, posisi: [560, 1060], skala: 1.0, susun: [2, 2, 1], buka: true, muncul: b8-0.12, hilang: b9-0.17}
+      - {karakter: arga, id: s8ar1, varian: kambing, posisi: [840, 915], skala: 1.15, tangan: [[-96, 182], [110, 100]], ekspresi: ragu, alis: 0.5, lirik: [0.8, 0], miring: 0.07, muncul: b8-0.12, hilang: b9-0.17}
+      - {properti: lengan_panjang, id: s8le2, posisi: [840, 915], skala: 1.15, tangan: [[-96, 182], [110, 100]], warna: '#FFC93C', manset: '#E5A91F', muncul: b8-0.12, hilang: b9-0.17}
+      - {properti: layar, id: s8la3, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '95.000', warna: '#5F4279', id: i0}], muncul: b8-0.12, hilang: b9-0.17}
+      - {karakter: bang_jaka, id: s9ba0, varian: sandal_helm, posisi: [1230, 922], skala: 1.18, ekspresi: ragu, alis: -0.6, lirik: {b9-0.17: [-0.8, 0], b9@25%: [-0.8, 0], b9@40%: [0, 0.9]}, tangan: {b9-0.17: [[-104, 176], [104, 176]], b9@20%: [[-104, 176], [104, 176]], b9@38%: [[-104, 176], [104, 176]]}, muncul: b9-0.17, hilang: b9@56%}
+      - {properti: kaca_helm, id: s9ka1, nempel: s9ba0.mulut, posisi: [0, -54.3], skala: 1.18, buka: 1, muncul: b9-0.17, hilang: b9@56%}
+      - {properti: layar, id: s9la2, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '95.000', warna: '#5F4279', id: i0}], muncul: b9-0.17, hilang: b9@56%}
+      - {karakter: bang_jaka, id: s10ba0a, varian: sandal_helm, posisi: [1230, 922], skala: 1.18, ekspresi: ragu, alis: -0.6, lirik: [0, 0.9], muncul: b9@56%}
+      - {properti: kaca_helm, id: s10ka1, nempel: s10ba0a.mulut, posisi: [0, -54.3], skala: 1.18, buka: 1, muncul: b9@56%}
+      - {properti: layar, id: s10la2, goyang: 0, isi: [{properti: hp_tiktuk, posisi: [235, 720], skala: 3.1, video: [helm], tahun: 2018, id: i0}, {properti: papan_hitung, posisi: [770, 186], judul: PEMAKAI TIKTUK, angka: '95.000', warna: '#5F4279', id: i1}], muncul: b9@56%}
+      - {properti: pojok, id: pojok, tanggal: 13 MAR 2018, jam: '07.00', alas: 0.7}
+    efek_suara:
+      - {nama: ting, mulai: 0, keras: 0.07}
+      - {nama: ting, mulai: 0.35, keras: 0.07}
+      - {nama: ting, mulai: 0.7, keras: 0.07}
+      - {nama: ting, mulai: 1.05, keras: 0.07}
+      - {nama: pop, mulai: b2@50%, keras: 0.18, nada: 420}
+      - {nama: ting, mulai: b3@85%, keras: 0.12}
+      - {nama: pop, mulai: b4@30%, keras: 0.08, nada: 390}
+      - {nama: pop, mulai: b4@42%, keras: 0.08, nada: 426}
+      - {nama: pop, mulai: b4@54%, keras: 0.08, nada: 462}
+      - {nama: pop, mulai: b4@66%, keras: 0.08, nada: 498}
+      - {nama: pop, mulai: b4@78%, keras: 0.08, nada: 534}
+      - {nama: whoosh, mulai: b6@22%, keras: 0.1}
+      - {nama: pop, mulai: b7+0.1, keras: 0.12, nada: 230}
+      - {nama: pop, mulai: b9@56%, keras: 0.2, nada: 170}
 
   - id: salah
     catatan: >
-      Malam, kantor kosong, musik mati. Arga berkaus kambing duduk di antara kardus kaus yang tidak laku, buku catatan terbuka di pangkuannya. Di b1 label 2025: Arga sendirian di halte, Bang Jaka lewat naik motor, mereka tidak saling lihat. Di b2 masih 2025: Bang Jaka malu-malu memegang HP, tanpa helm, lalu mengantonginya lagi; orang-orang menonton kambing. Di b3 baris VIRAL PERTAMA: KAMBING dicoret tangannya sendiri; dua baris di bawahnya ikut memudar sedikit. G-11: Arga duduk di lantai, kakinya selonjor dan kelihatan. Pojok: 13 MAR 2018, 21.00.
+      Malam, kantor kosong, musik mati. Arga berkaus kambing duduk di antara kardus kaus yang tidak laku, buku catatan terbuka di pangkuannya. Di b1 label 2025: Arga sendirian di halte, Bang Jaka lewat naik motor, mereka tidak saling lihat. Di b2 masih 2025: Bang Jaka malu-malu memegang HP, tanpa helm, lalu mengantonginya lagi; HP orang-orang isinya kambing semua. Di b3 baris VIRAL PERTAMA: KAMBING dicoret; dua baris di bawahnya ikut memudar sedikit. G-11: Arga duduk di lantai, kakinya bersila dan kelihatan. Pojok: 13 MAR 2018, 21.00.
     latar: {nama: kantor_startup}
-    awal: 0.4
-    akhir: 0.6
+    awal: 0.25
+    akhir: 0.4
     musik: mati
     naskah:
       - narasi: "Di hidupku yang dulu, aku nggak kenal Bang Jaka."
         emosi: tenang
+        jeda: 0.2
       - narasi: "Nggak ada yang ngasih dia helm, jadi orang nontonnya kambing."
         emosi: bingung
-        jeda: 0.5
+        jeda: 0.3
       - narasi: "Makin banyak yang aku ubah, makin sering ingatanku salah."
         emosi: takut
+    kamera:
+      zoom: {0: 1.1, b1@42%-0.00001: 1.155, b1@42%: 1.0, b2-0.10001: 1.05, b2-0.1: 1.05, b2@58%-0.00001: 1.103, b2@58%: 1.0, b3-0.15001: 1.05, b3-0.15: 1.0, b3@58%-0.00001: 1.05, b3@58%: 1.55, akhir: 1.628}
+      x: 960
+      y: {0: 740, b1@42%-0.00001: 740, b1@42%: 610, b2-0.10001: 610, b2-0.1: 660, b2@58%-0.00001: 660, b2@58%: 540, b3-0.15001: 540, b3-0.15: 540, b3@58%-0.00001: 540, b3@58%: 850, akhir: 850}
     isi:
-      - {karakter: arga, posisi: [960, 905], skala: 1.2}
+      - {properti: gelap, id: s1ge0, posisi: [960, 640], kuat: 0.74, warna: '#10142E', lampu: [], hilang: b1@42%}
+      - {properti: kardus_kaus, id: s1ka1, posisi: [640, 1060], skala: 1.0, susun: [2, 2, 1], buka: true, hilang: b1@42%}
+      - {properti: kardus_kaus, id: s1ka2, posisi: [1290, 1010], skala: 0.9, susun: [1, 1], hilang: b1@42%}
+      - {karakter: arga, id: s1ar3, varian: kambing, posisi: [960, 1040], skala: 1.15, kaki: false, tangan: [[-70, 170], [70, 170]], ekspresi: ragu, lirik: [0, 0.9], hilang: b1@42%}
+      - {properti: kaki_sila, id: s1ka4, posisi: [960, 1040], skala: 1.15, hilang: b1@42%}
+      - {properti: lengan_panjang, id: s1le5, posisi: [960, 1040], skala: 1.15, tangan: [[-70, 170], [70, 170]], warna: '#FFC93C', manset: '#E5A91F', hilang: b1@42%}
+      - {properti: buku_catatan, id: s1bu6, posisi: [960, 985], skala: 0.36, sampul: 'JANGAN
+
+    DIBUKA', terbuka: true, jari: '#D99A68', hilang: b1@42%}
+      - {properti: gelap, id: s1ge7, posisi: [960, 640], kuat: 0.42, warna: '#10142E', lampu: [[0, 180, 620, 1]], hilang: b1@42%}
+      - {properti: tempat_lain, id: s2te0, nama: jalan_kota, opsi: [[tahun, 2025], [trotoar, 220], [ruko, 2]], muncul: b1@42%, hilang: b2-0.1}
+      - {properti: halte, id: s2ha1, posisi: [960, 960], skala: 1.0, muncul: b1@42%, hilang: b2-0.1}
+      - {karakter: arga, id: s2ar2, varian: tua, posisi: [900, 722], skala: 1.25, ekspresi: netral, lirik: [0, 0.9], tangan: [[-96, 182], [60, 120]], muncul: b1@42%, hilang: b2-0.1}
+      - {properti: ponsel, id: s2po3, nempel: s2ar2.tangan_kanan, posisi: [0, -10], skala: 0.6, tahun: 2025, sisi: belakang, muncul: b1@42%, hilang: b2-0.1}
+      - {karakter: bang_jaka, id: s2ba4, varian: gojag, posisi: {b1@42%: [404, 920], b2-0.1: [1524, 920]}, skala: 1.25, kaki: false, tangan: [[-70, 110], [166, 104]], lirik: [0.8, 0], ekspresi: netral, muncul: b1@42%, hilang: b2-0.1}
+      - {properti: motor, id: s2mo5, posisi: {b1@42%: [500, 1120], b2-0.1: [1620, 1120]}, skala: 1.6, jalan: 1, penunggang: '#3A3F52', muncul: b1@42%, hilang: b2-0.1}
+      - {properti: layar, id: s2la6, goyang: 0, isi: [{properti: label, posisi: [800, 190], teks: '2025', ukuran: 88, warna: '#D9432F', cara_muncul: pop, putar: -0.02, id: i0}], muncul: b1@42%, hilang: b2-0.1}
+      - {properti: tempat_lain, id: s3te0, nama: gang_kampung, muncul: b2-0.1, hilang: b2@58%}
+      - {karakter: bang_jaka, id: s3ba1, varian: sandal, posisi: [960, 922], skala: 1.2, ekspresi: {b2-0.1: ragu, b2@35%: sedih}, lirik: {b2-0.1: [-0.8, 0.2], b2@16%: [-0.8, 0.2], b2@24%: [0, 0.9]}, tangan: {b2-0.1: [[-104, 176], [70, 96]], b2@32%: [[-104, 176], [70, 96]], b2@48%: [[-104, 176], [84, 200]]}, muncul: b2-0.1, hilang: b2@58%}
+      - {properti: hp_tiktuk, id: s3hp2, nempel: s3ba1.tangan_kanan, posisi: [0, -20], skala: 0.6, video: [joget], tahun: 2025, alfa: {b2@40%: 1, b2@48%: 0}, muncul: b2-0.1, hilang: b2@58%}
+      - {properti: layar, id: s3la3, goyang: 0, isi: [{properti: label, posisi: [800, 190], teks: '2025', ukuran: 88, warna: '#D9432F', cara_muncul: langsung, putar: -0.02, id: i0}], muncul: b2-0.1, hilang: b2@58%}
+      - {properti: layar, id: s4la0, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: i0}, {properti: sebar_tiktuk, posisi: [540, 478], skala: 0.84, video: kambing, jadi: {b2@58%: 0.45, b2.akhir: 1}, id: i1}, {properti: label, posisi: [800, 190], teks: '2025', ukuran: 88, warna: '#D9432F', cara_muncul: langsung, putar: -0.02, id: i2}], muncul: b2@58%, hilang: b3-0.15}
+      - {properti: layar, id: s5la0, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#141833', lampu: [], id: i0}, {properti: cahaya, posisi: [540, 860], jari: 820, warna: '#FFD08A', kuat: 0.35, id: i1}, {properti: buku_catatan, posisi: [532, 930], skala: {b3-0.15: 1.62, b3@58%: 1.7}, judul: YANG AKAN TERJADI, baris: ['VIRAL PERTAMA: KAMBING', 'TIKTUK DIBLOKIR: 2019', 'NALA LAHIR: 2019'], ukuran: 30, jarak: 96, coret: {b3@6%: 0, b3@24%: 0.333}, pudar: {b3@28%: [1, 1, 1], b3@52%: [1, 0.4, 0.4]}, id: i2}], muncul: b3-0.15, hilang: b3@58%}
+      - {properti: gelap, id: s6ge0, posisi: [960, 640], kuat: 0.74, warna: '#10142E', lampu: [], muncul: b3@58%}
+      - {properti: kardus_kaus, id: s6ka1, posisi: [640, 1060], skala: 1.0, susun: [2, 2, 1], buka: true, muncul: b3@58%}
+      - {properti: kardus_kaus, id: s6ka2, posisi: [1290, 1010], skala: 0.9, susun: [1, 1], muncul: b3@58%}
+      - {karakter: arga, id: s6ar3, varian: kambing, posisi: [960, 1040], skala: 1.15, kaki: false, tangan: [[-70, 170], [70, 170]], ekspresi: ragu, lirik: {b3@58%: [0, 0.9], b3@72%: [0, 0.9], b3@82%: [0, 0]}, alis: -1, mata: lebar, muncul: b3@58%}
+      - {properti: kaki_sila, id: s6ka4, posisi: [960, 1040], skala: 1.15, muncul: b3@58%}
+      - {properti: lengan_panjang, id: s6le5, posisi: [960, 1040], skala: 1.15, tangan: [[-70, 170], [70, 170]], warna: '#FFC93C', manset: '#E5A91F', muncul: b3@58%}
+      - {properti: buku_catatan, id: s6bu6, posisi: [960, 985], skala: 0.36, sampul: 'JANGAN
+
+    DIBUKA', terbuka: true, jari: '#D99A68', muncul: b3@58%}
+      - {properti: gelap, id: s6ge7, posisi: [960, 640], kuat: 0.42, warna: '#10142E', lampu: [[0, 180, 620, 1]], muncul: b3@58%}
+      - {properti: pojok, id: pojok, tanggal: {0: 13 MAR 2018, b1@42%: '2025', b3-0.15: 13 MAR 2018}, jam: {0: '21.00', b1@42%: '', b3-0.15: '21.00'}, alas: 0.7}
+    efek_suara:
+      - {nama: jangkrik, mulai: 0, sampai: b1@42%, keras: 0.012}
+      - {nama: whoosh, mulai: b1@40%, keras: 0.1}
+      - {nama: whoosh, mulai: b2-0.12, keras: 0.08}
+      - {nama: kertas_geser, mulai: b3@6%, keras: 0.2}
 
   - id: hitam
     catatan: >
-      Label JULI 2018. Musik kembali, ramai. Papan PEMAKAI TIKTUK pindah ke layar besar di kantor: 999.998, 999.999, 1.000.000, konfeti. Semua orang memakai kaus kambing: Arga, Dito, Sari di atas blazernya. Di b1 Dito joget. Sesudah b1 layar besar mati, hitam; musiknya putus bersamaan, konfeti masih jatuh. Di b3 Sari membaca pesan di HP-nya, kop surat PEMERINTAH. Di b4 buku catatan: TIKTUK DIBLOKIR: 2019, angkanya dicoret, jadi 2018. Di b5 baris di bawahnya: NALA LAHIR: 2019, dan foto Nala, warnanya memudar separuh; itu gambar terakhir. Langsung ke penutup follow dan lonceng. Fakta (riset.md §2): TikTok diblokir di Indonesia 3 Juli 2018; "tahun depan" itu ingatan Arga yang salah, angka sejuta karangan. G-11: Arga kiri, Dito tengah, Sari kanan, badan utuh sampai kaki. Pojok: 3 JUL 2018, 14.00.
+      Label JULI 2018. Ramai: konfeti, bunyi pop. Papan PEMAKAI TIKTUK pindah ke layar besar di kantor: 999.998, 999.999, 1.000.000, konfeti. Semua orang memakai kaus kambing: Arga, Dito, Sari di atas blazernya. Di b1 Dito joget. Di b2 HP-nya juga hitam. Sesudah b1 layar besar mati, hitam; bunyinya putus bersamaan, konfeti masih jatuh. Di b3 di sebelah Sari surat PEMERINTAH, cap DIBLOKIR. Di b4 buku catatan: TIKTUK DIBLOKIR: 2019 dilingkari, di sebelahnya 2018!. Di b5 Arga berkaus kambing, lalu foto Nala memudar separuh, label NALA LAHIR: 2019?; itu gambar terakhir. Langsung ke penutup follow dan lonceng. Fakta (riset.md §2): TikTok diblokir di Indonesia 3 Juli 2018; "tahun depan" itu ingatan Arga yang salah, angka sejuta karangan. G-11: Arga kiri, Dito tengah, Sari kanan, badan utuh sampai kaki. Pojok: 3 JUL 2018, 14.00.
     latar: {nama: kantor_startup}
-    awal: 0.4
-    akhir: 0.9
+    awal: 0.25
+    akhir: 0.85
+    musik: mati
     naskah:
       - dialog: "Sejuta orang pakai TikTuk!"
         oleh: dito
         emosi: semangat
-        jeda: 0.8
+        jeda: 0.85
       - dialog: "Lho, kok hitam?"
         oleh: dito
         emosi: bingung
-        jeda: 0.3
+        jeda: 0.25
       - dialog: "TikTuk diblokir pemerintah."
         oleh: sari
         emosi: takut
-        jeda: 0.5
+        jeda: 0.4
       - narasi: "Aku kira diblokirnya masih tahun depan."
         emosi: takut
-        jeda: 0.6
+        jeda: 0.4
       - narasi: "Kalau ingatanku salah, keponakanku Nala jadi lahir nggak?"
         emosi: takut
+    kamera:
+      zoom: {0: 0.9, b2-0.12001: 0.93, b2-0.12: 1.45, b3-0.12001: 1.522, b3-0.12: 1.4, b4-0.17001: 1.47, b4-0.17: 1.0, b5-0.15001: 1.05, b5-0.15: 1.5, b5@44%-0.00001: 1.575, b5@44%: 1.0, akhir: 1.05}
+      x: {0: 960, b2-0.12001: 960, b2-0.12: 960, b3-0.12001: 960, b3-0.12: 1190, b4-0.17001: 1190, b4-0.17: 960, b5-0.15001: 960, b5-0.15: 615, b5@44%-0.00001: 615, b5@44%: 960, akhir: 960}
+      y: {0: 580, b2-0.12001: 580, b2-0.12: 680, b3-0.12001: 680, b3-0.12: 745, b4-0.17001: 745, b4-0.17: 540, b5-0.15001: 540, b5-0.15: 690, b5@44%-0.00001: 690, b5@44%: 540, akhir: 540}
     isi:
-      - {karakter: arga, posisi: [600, 905], skala: 1.15}
-      - {karakter: dito, posisi: [960, 905], skala: 1.15}
-      - {karakter: sari, posisi: [1320, 905], skala: 1.15}
+      - {properti: layar_besar, id: s1la0, posisi: [960, 915], skala: 1.0, gantung: true, angka: {0: '999.998', 0.2: '999.999', b1: 1.000.000}, nyala: {b1-0.02: 0, b1+0.12: 1, b1+0.5: 0.3}, mati: {b1.akhir+0.15: 0, b1.akhir+0.19: 1}, hilang: b2-0.12}
+      - {karakter: arga, id: s1ar1, varian: kambing, posisi: [615, 935], skala: 1.15, tangan: {0: [[-128, -60], [128, -60]], b1.akhir+0.15: [[-128, -60], [128, -60]], b1.akhir+0.5: [[-96, 182], [96, 182]]}, ekspresi: {0: senang, b1.akhir+0.15: kaget}, lirik: {0: [0, 0], b1.akhir+0.15: [0, 0], b1.akhir+0.3: [0.5, -0.9]}, hilang: b2-0.12}
+      - {properti: lengan_panjang, id: s1le2, posisi: [615, 935], skala: 1.15, tangan: {0: [[-128, -60], [128, -60]], b1.akhir+0.15: [[-128, -60], [128, -60]], b1.akhir+0.5: [[-96, 182], [96, 182]]}, warna: '#FFC93C', manset: '#E5A91F', hilang: b2-0.12}
+      - {karakter: dito, id: s1di3, varian: kambing, posisi: [960, 945], skala: 1.15, ekspresi: {0: tawa, b1.akhir+0.15: kaget}, lirik: {0: [0, 0], b1.akhir+0.15: [0, 0], b1.akhir+0.35: [0, -0.9]}, gerak: [{nama: joget, sampai: b1.akhir+0.3}], hilang: b2-0.12}
+      - {karakter: sari, id: s1sa4, varian: kambing, posisi: [1300, 1035], skala: 1.05, ekspresi: {0: senang, b1.akhir+0.15: kaget}, lirik: {0: [0, 0], b1.akhir+0.15: [0, 0], b1.akhir+0.4: [-0.5, -0.9]}, tangan: [[-120, 90], [120, 90]], hilang: b2-0.12}
+      - {properti: konfeti, id: s1ko5, posisi: [960, -350], jumlah: 60, hilang: b2-0.12}
+      - {properti: layar, id: s1la6, goyang: 0, isi: [{properti: label, posisi: [760, 330], teks: JULI 2018, ukuran: 70, warna: '#24304F', cara_muncul: pop, putar: -0.02, id: i0}], hilang: b2-0.12}
+      - {karakter: dito, id: s2di0, varian: kambing, posisi: [960, 945], skala: 1.15, ekspresi: kaget, lirik: {b2-0.12: [0.3, 0.9], b2@55%: [0.3, 0.9], b2@80%: [0, 0]}, tangan: [[-104, 176], [70, 120]], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: hp_tiktuk, id: s2hp1, nempel: s2di0.tangan_kanan, posisi: [0, -30], skala: 0.8, tahun: 2018, mati: 1, muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: konfeti, id: s2ko2, posisi: [960, -350], jumlah: 30, muncul: b2-0.12, hilang: b3-0.12}
+      - {karakter: sari, id: s3sa0a, varian: kambing, posisi: [1300, 1035], skala: 1.05, ekspresi: sedih, mulut: datar, lirik: {b3-0.12: [-0.8, 0.2], b3@70%: [-0.8, 0.2], b3@85%: [0, 0]}, tangan: [[-76, 210], [90, 250]], muncul: b3-0.12, hilang: b4-0.17}
+      - {properti: layar, id: s3la1, goyang: 0, isi: [{properti: surat, posisi: [290, 830], skala: 1.0, judul: PEMERINTAH, kalimat: 'Aplikasi
+
+        TikTuk', cap: DIBLOKIR, capnya: {b3@28%: 0, b3@36%: 1}, id: i0}], muncul: b3-0.12, hilang: b4-0.17}
+      - {properti: layar, id: s4la0, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#141833', lampu: [], id: i0}, {properti: cahaya, posisi: [540, 860], jari: 820, warna: '#FFD08A', kuat: 0.35, id: i1}, {properti: buku_catatan, posisi: [532, 930], skala: {b4-0.17: 1.62, b5-0.15: 1.7}, judul: YANG AKAN TERJADI, baris: ['VIRAL PERTAMA: KAMBING', 'TIKTUK DIBLOKIR: 2019', 'NALA LAHIR: 2019'], ukuran: 30, jarak: 96, coret: 0.333, lingkar: {b4@10%: 0, b4@30%: 1}, lingkar_ke: 1, pudar: [0.5, 1, 0.5], id: i2}, {properti: tulisan, posisi: [830, 1000], teks: 2018!, ukuran: 76, tebal: 18, warna: '#FF6B57', putar: -0.1, muncul: b4@72%, cara_muncul: pop, id: i3}], muncul: b4-0.17, hilang: b5-0.15}
+      - {karakter: arga, id: s5ar0, varian: kambing, posisi: [615, 935], skala: 1.15, tangan: [[-96, 182], [96, 182]], ekspresi: ragu, alis: -1, mata: lebar, lirik: {b5-0.15: [0.4, 0], b5@25%: [0.4, 0], b5@38%: [0, 0]}, muncul: b5-0.15, hilang: b5@44%}
+      - {properti: lengan_panjang, id: s5le1, posisi: [615, 935], skala: 1.15, tangan: [[-96, 182], [96, 182]], warna: '#FFC93C', manset: '#E5A91F', muncul: b5-0.15, hilang: b5@44%}
+      - {properti: layar, id: s6la0, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#141833', lampu: [], id: i0}, {properti: cahaya, posisi: [540, 760], jari: 820, warna: '#FFD08A', kuat: 0.35, id: i1}, {properti: foto, id: nl, posisi: [540, 760], lebar: 560, tinggi: 640, skala: {b5@44%: 1.0, akhir: 1.05}, putar: -0.02, tempat: polos, warna: '#CDE3EE', pudar: {b5@62%: 0, b5.akhir: 1}, isi: [{karakter: nala, posisi: [0, 345], skala: 1.75, ekspresi: senang, alfa: {b5@62%: 1, akhir: 0.5}, id: ic0}]}, {properti: label, posisi: [540, 1225], teks: 'NALA LAHIR: 2019?', ukuran: 74, warna: '#D9432F', cara_muncul: pop, putar: -0.02, muncul: b5@52%, id: i3}], muncul: b5@44%}
+      - {properti: pojok, id: pojok, tanggal: 3 JUL 2018, jam: '14.00', alas: 0.7}
+    efek_suara:
+      - {nama: pop, mulai: 0, keras: 0.2}
+      - {nama: pop, mulai: 0.2, keras: 0.2, nada: 420}
+      - {nama: ting, mulai: b1, keras: 0.2}
+      - {nama: pop, mulai: b1+0.3, keras: 0.12, nada: 360}
+      - {nama: pop, mulai: b1+0.55, keras: 0.12, nada: 410}
+      - {nama: pop, mulai: b1+0.8, keras: 0.12, nada: 460}
+      - {nama: pop, mulai: b1+1.05, keras: 0.12, nada: 510}
+      - {nama: pop, mulai: b1.akhir+0.15, keras: 0.3, nada: 120}
+      - {nama: pop, mulai: b3@34%, keras: 0.28, nada: 170}
+      - {nama: pop, mulai: b4@72%, keras: 0.2, nada: 230}

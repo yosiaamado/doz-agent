@@ -1,4 +1,11 @@
+import importlib.util
+import os
+
 from engine.gambar import *
+
+_k = importlib.util.spec_from_file_location("kit_kaus", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_property", "kaus_kambing.py"))
+_kaus = importlib.util.module_from_spec(_k)
+_k.loader.exec_module(_kaus)
 
 KULIT = "#A9714A"
 
@@ -40,5 +47,7 @@ def flanel(c, belakang):
 VARIAN = {
     "biasa": dict(kulit=KULIT, bayang="#8E5A38", baju="#C4515A", baju2="#A53F49", celana="#4B4038",
                   T=205, w=92, kaki=190, dewasa=True, rambut=rambut, motif=flanel),
+    "kambing": dict(kulit=KULIT, bayang="#8E5A38", baju=_kaus.WARNA, baju2=_kaus.GELAP, celana="#4B4038",
+                    T=205, w=92, kaki=190, dewasa=True, rambut=rambut, motif=_kaus.di_badan()),
 }
 SUARA = {"piper": dict(nada=3, tempo=1.12), "gemini": dict(voice="Fenrir")}

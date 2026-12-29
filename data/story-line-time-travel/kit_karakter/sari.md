@@ -11,3 +11,4 @@ Co-founder who runs the business side: hijab, long tunic, always one step ahead.
 |---|---|
 | `kampus` (default) | purple hijab, yellow tunic |
 | `kantor` | coral hijab, navy blazer: the company has grown |
+| `kambing` | `kantor` with the yellow goat T-shirt over it (`kaus_kambing`, episode 11) |

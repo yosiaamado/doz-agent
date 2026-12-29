@@ -1,7 +1,7 @@
 from engine.gambar import *
 
 OPSI = dict(judul="YANG AKAN TERJADI", baris=["2015: ojek dari HP", "2016: video pendek", "2020: semua di rumah", "2022: AI bisa ngobrol"], jadi=1, coret=0,
-            ukuran=33, jarak=88, centang=0, lingkar=0, sampul="", rebah=1, terbuka=False, jari="")
+            ukuran=33, jarak=88, centang=0, lingkar=0, lingkar_ke=-1, pudar=[], sampul="", rebah=1, terbuka=False, jari="")
 
 
 def _sampul(c, s):
@@ -66,7 +66,7 @@ def gambar(c, t, o):
     for i, s in enumerate(o["baris"]):
         u, s, y = cl(o["jadi"] * n - i), str(s), -200 + (i + 1) * o["jarak"] - 8
         if u > 0:
-            text(c, s[:max(1, round(u * len(s)))], -170, y, uk, "#2B3450", rata="l")
+            text(c, s[:max(1, round(u * len(s)))], -170, y, uk, "#2B3450", rata="l", a=o["pudar"][i] if i < len(o["pudar"]) else 1)
         v = cl(o["coret"] * n - i)
         if v > 0:
             line(c, [(-174, y - 10), (-174 + v * (lebar_teks(c, s, uk) + 8), y - 14)], "#D9432F", 7)
@@ -76,8 +76,8 @@ def gambar(c, t, o):
             line(c, [p[0], (lerp(p[0][0], p[1][0], min(1, v * 2)), lerp(p[0][1], p[1][1], min(1, v * 2)))], "#2E8453", 12)
             if v > .5:
                 line(c, [p[1], (lerp(p[1][0], p[2][0], v * 2 - 1), lerp(p[1][1], p[2][1], v * 2 - 1))], "#2E8453", 12)
-    if o["lingkar"] > 0 and n:  # a red ring round the last line
-        w, y = lebar_teks(c, str(o["baris"][-1]), uk), -200 + n * o["jarak"] - 8 - uk * .34
+    if o["lingkar"] > 0 and n:  # a red ring round one line, the last by default
+        w, y = lebar_teks(c, str(o["baris"][o["lingkar_ke"]]), uk), -200 + (o["lingkar_ke"] % n + 1) * o["jarak"] - 8 - uk * .34
         c.save()
         c.translate(-170 + w / 2, y)
         c.rotate(-.04)

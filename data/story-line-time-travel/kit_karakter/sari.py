@@ -1,4 +1,11 @@
+import importlib.util
+import os
+
 from engine.gambar import *
+
+_k = importlib.util.spec_from_file_location("kit_kaus", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_property", "kaus_kambing.py"))
+_kaus = importlib.util.module_from_spec(_k)
+_k.loader.exec_module(_kaus)
 
 KULIT = "#E3A877"
 
@@ -34,5 +41,6 @@ _D = dict(kulit=KULIT, bayang="#C98A5B", w=74, T=300, kaki=100, dewasa=True, gau
 VARIAN = {
     "kampus": dict(_D, baju="#F0B94F", baju2="#D69E38", celana="#5A4668", rambut=_hijab("#7D5A9B", "#66477F"), motif=kancing),
     "kantor": dict(_D, baju="#4A5C8C", baju2="#3C4B75", celana="#2B3450", rambut=_hijab("#E58A7B", "#CB6F61"), motif=blazer),
+    "kambing": dict(_D, baju="#4A5C8C", baju2=_kaus.GELAP, celana="#2B3450", rambut=_hijab("#E58A7B", "#CB6F61"), motif=_kaus.di_badan(208, "#3C4B75")),
 }
 SUARA = {"piper": dict(nada=5, tempo=1.04), "gemini": dict(voice="Leda")}
