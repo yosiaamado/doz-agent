@@ -213,3 +213,6 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 6 · "Iya. Kebetulan." Laras tidak percaya, diam, dan mengambil lagi struknya.
 - ep 6 · Kantong rahasia (pakai kode) lahir dari Bang Jaka yang menyembunyikan uang bakso dari istrinya. Stiker ayam joget buatan Dito dihapus. Istri Bang Jaka juga minta kantong, buat beliin dia HP baru; Bang Jaka mendengarnya.
 - ep 6 · 5 Agu 2016: 10.000 pemakai, uang titipan lewat Rp1 miliar, izinnya belum ada, Sangu harus tutup mulai besok. Belum terjawab: uang sepuluh ribu orang itu gimana (7).
+- ep 7 · 6-20 Agu 2016: Sangu ditutup pemerintah, satu miliar uang titipan dibalikin semua. Dito sempat mengusulkan ambil dikit; Arga tergoda, lalu menolak. Izinnya belum keluar.
+- ep 7 · Ibu menjual mesin jahit yang menyekolahkan Arga dan Ratih, buat gaji Dito, Sari, dan amplop ketiga tanpa nama: "Yang satu lagi anak Ibu."
+- ep 7 · 28 Okt 2016: Pak Wira mau memodali, karena "jarang ada yang balikin uang orang sampai habis". Arga ingat kantornya yang memecat dia di 2025. Dito: "Mesin Ibu bisa kita beli lagi!" Belum terjawab: diterima atau tidak (8), mesinnya kembali atau tidak.
