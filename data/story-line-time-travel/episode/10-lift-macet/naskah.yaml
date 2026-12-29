@@ -6,7 +6,7 @@
 # Benda yang diikuti: rantang Ibu. Diminta Arga lewat telepon, dimakan berdua di tangga, sampai ke Arga kosong.
 # Di dalam lift ada Dito: tidak ada kalimat ke dia yang membuka 2025. Soal 2025 cuma di narasi.
 # Kerjaan Mas Bayu: nulis iklan Kopi Kenalan. Orang yang jago kata-kata: itu alasan dia dikirim ke Manila di ep 13.
-# Baru naskah. Kamera dan isi belum disusun.
+# Kamera dan potongan gambar menempel ke baris suara. Kedip ikut huruf di `id`: kalau suara direkam ulang dan panjangnya berubah, periksa lagi kedip dekat potongan.
 judul: Lift Macet
 format: "9:16"
 percakapan: subtitle
@@ -32,6 +32,36 @@ adegan:
       - dialog: "Iya. Tapi bukan buat kita."
         oleh: arga
         emosi: datar
+    kamera:
+      zoom: {0: 1.0, b2-0.15001: 1.04, b2-0.15: 1.407, akhir: 1.491}
+      x: {0: 960, b2-0.15001: 960, b2-0.15: 1200}
+      y: {0: 442, b2-0.15001: 442, b2-0.15: 676.5}
+    isi:
+      - {properti: pintu_lift, id: s1lp, posisi: [960, 1060], lapis: 1, buka: 0, hilang: b2-0.15}
+      - {properti: panel_lift, id: s1ln, posisi: [960, -70], lantai: "5-6", jam: "12.03", arah: diam, hilang: b2-0.15}
+      - {properti: interkom, id: s1li, posisi: [1395, 640], hilang: b2-0.15}
+      - {properti: tombol_lift, id: s1lt, posisi: [1395, 350], hilang: b2-0.15}
+      - {karakter: arga, id: s1a, posisi: [1200, 960], skala: 1.35, tangan: [[-86, 128], [70, 120]], ekspresi: senyum, mulut: gemetar, alis: -1, lirik: [-0.7, 0], miring: 0.07, hilang: b2-0.15}
+      - {properti: lengan_panjang, id: s1al, posisi: [1200, 960], skala: 1.35, tangan: [[-86, 128], [70, 120]], hilang: b2-0.15}
+      - {karakter: dito, id: s1d, posisi: [715, 960], skala: 1.4, ekspresi: marah, lirik: [0.9, 0], miring: 0.05, tangan: [[-104, 170], [128, 96]], hilang: b2-0.15}
+      - {properti: gelap, id: s1mg, kuat: 0.46, warna: "#4A0A16", lampu: [[960, 420, 820, 0.8]], hilang: b2-0.15}
+      - {properti: cahaya, id: s1mc, posisi: [960, -260], jari: 760, warna: "#FF3B2F", kuat: 0.34, hilang: b2-0.15}
+      - {properti: layar, id: s1jd, goyang: 0, isi: [{properti: tulisan, id: ep, posisi: [540, 555], teks: EPISODE 10, ukuran: 80, tebal: 22, warna: "#FFD84D"}, {properti: tulisan, id: nm, posisi: [540, 685], teks: LIFT MACET, ukuran: 126, tebal: 28}], hilang: b2-0.15}
+      - {properti: pintu_lift, id: s2lp, posisi: [960, 1060], lapis: 1, buka: 0, muncul: b2-0.15}
+      - {properti: panel_lift, id: s2ln, posisi: [960, -70], lantai: "5-6", jam: "12.03", arah: diam, muncul: b2-0.15}
+      - {properti: interkom, id: s2li, posisi: [1395, 640], muncul: b2-0.15}
+      - {properti: tombol_lift, id: s2lt, posisi: [1395, 350], muncul: b2-0.15}
+      - {karakter: arga, id: s2aa, posisi: [1200, 960], skala: 1.35, tangan: [[-86, 128], [70, 120]], ekspresi: ragu, mulut: datar, lirik: {b2-0.15: [-0.9, 0], "b2@40%": [-0.9, 0], "b2@55%": [0, 0]}, alis: {b2-0.15: -1, "b2@90%": -1, "b2.akhir+0.2": -0.6}, muncul: b2-0.15}
+      - {properti: lengan_panjang, id: s2al, posisi: [1200, 960], skala: 1.35, tangan: [[-86, 128], [70, 120]], muncul: b2-0.15}
+      - {karakter: dito, id: s2d, posisi: [715, 960], skala: 1.4, ekspresi: marah, lirik: [0.9, 0], tangan: [[-104, 170], [128, 96]], muncul: b2-0.15}
+      - {properti: gelap, id: s2mg, kuat: 0.46, warna: "#4A0A16", lampu: [[960, 420, 820, 0.8]], muncul: b2-0.15}
+      - {properti: cahaya, id: s2mc, posisi: [960, -260], jari: 760, warna: "#FF3B2F", kuat: 0.34, muncul: b2-0.15}
+      - {properti: pojok, id: pojok, tanggal: "10 JUL 2017", jam: "12.03", alas: 0.5}
+    efek_suara:
+      - {nama: whoosh, mulai: 0, keras: 0.18}
+      - {nama: detak, mulai: 0.1, keras: 0.22}
+      - {nama: detak, mulai: 1.1, keras: 0.22}
+      - {nama: pop, mulai: "b2.akhir+0.05", keras: 0.2, nada: 170}
 
   - id: kantor
     catatan: >
@@ -57,6 +87,64 @@ adegan:
       - dialog: "Gajinya gede."
         oleh: suami_ratih
         emosi: datar
+    kamera:
+      zoom: {0: 1.0, "b1@42%-0.00001": 1.06, "b1@42%": 1, "b1@72%-0.00001": 1.06, "b1@72%": 1.02, b2-0.12001: 1.081, b2-0.12: 1.42, b3-0.12001: 1.505, b3-0.12: 1.06, "b3@22%-0.00001": 1.124, "b3@22%": 1.12, "b3@66%-0.00001": 1.187, "b3@66%": 1.652, b4-0.12001: 1.751, b4-0.12: 1.652, b5-0.20001: 1.751, b5-0.2: 1.553, akhir: 1.646}
+      x: {0: 1000, "b1@42%-0.00001": 1000, "b1@42%": 960, "b1@72%-0.00001": 960, "b1@72%": 940, b2-0.12001: 940, b2-0.12: 800, b3-0.12001: 800, b3-0.12: 965, "b3@22%-0.00001": 965, "b3@22%": 760, "b3@66%-0.00001": 760, "b3@66%": 745, b4-0.12001: 745, b4-0.12: 1215, b5-0.20001: 1215, b5-0.2: 745}
+      y: {0: 640, "b1@42%-0.00001": 640, "b1@42%": 540, "b1@72%-0.00001": 540, "b1@72%": 640, b2-0.12001: 640, b2-0.12: 690, b3-0.12001: 690, b3-0.12: 640, "b3@22%-0.00001": 640, "b3@22%": 610, "b3@66%-0.00001": 610, "b3@66%": 688.5, b4-0.12001: 688.5, b4-0.12: 688.5, b5-0.20001: 688.5, b5-0.2: 688.5}
+    isi:
+      - {properti: tempat_lain, id: s1lr, nama: gerai_kopi_luar, opsi: [], hilang: "b1@42%"}
+      - {properti: antrean, id: s1an, posisi: [640, 985], jumlah: 12, hilang: "b1@42%"}
+      - {properti: layar, id: s1lb, goyang: 0, isi: [{properti: label, id: pg, teks: PAGINYA, posisi: [540, 372], ukuran: 84, cara_muncul: pop, warna: "#24304F", putar: -0.02}], hilang: "b1@42%"}
+      - {properti: layar, id: s2gd, goyang: 0, isi: [{properti: gelap, id: g, kuat: 1, warna: "#8FD3EC", lampu: []}, {properti: cahaya, id: ch, posisi: [880, 300], jari: 420, warna: "#FFF6CF", kuat: 0.7}, {properti: gedung, id: gg, posisi: [540, 1935], skala: {"b1@42%": 2.1, "b1@74%": 2.2}, teks: KOPI KENALAN}, {properti: label, id: lt, teks: LANTAI 10, posisi: [540, 900], ukuran: 100, cara_muncul: pop, warna: "#D9432F", putar: -0.02, muncul: "b1@48%"}], muncul: "b1@42%", hilang: "b1@72%"}
+      - {karakter: figuran, id: s3mb, varian: mbak, posisi: {"b1@72%": [600, 930], b2-0.12: [665, 930]}, skala: 1.15, ekspresi: senyum, lirik: [0.6, 0], tangan: [[-108, 150], [108, 150]], gerak: [{nama: langkah}], muncul: "b1@72%", hilang: b2-0.12}
+      - {properti: kardus, id: s3kd, posisi: {"b1@72%": [600, 846], b2-0.12: [665, 846]}, skala: 0.64, jari: "#E3A877", muncul: "b1@72%", hilang: b2-0.12}
+      - {karakter: figuran, id: s3ms, varian: mas, posisi: {"b1@72%": [860, 930], b2-0.12: [930, 930]}, skala: 1.15, ekspresi: senang, lirik: [0.6, 0], tangan: [[-108, 150], [108, 150]], gerak: [{nama: langkah, tinggi: 12}], muncul: "b1@72%", hilang: b2-0.12}
+      - {properti: kardus, id: s3k2, posisi: {"b1@72%": [860, 846], b2-0.12: [930, 846]}, skala: 0.64, jari: "#C98A5B", muncul: "b1@72%", hilang: b2-0.12}
+      - {karakter: arga, id: s3a, posisi: [1230, 930], skala: 1.15, tangan: [[-120, 90], [96, 182]], ekspresi: senang, lirik: [-0.8, 0], muncul: "b1@72%", hilang: b2-0.12}
+      - {properti: lengan_panjang, id: s3al, posisi: [1230, 930], skala: 1.15, tangan: [[-120, 90], [96, 182]], muncul: "b1@72%", hilang: b2-0.12}
+      - {properti: meja, id: s4dm, posisi: [520, 900], lebar: 330, tinggi: 262, papan: 0.3, warna: "#A9683E", muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: laptop, id: s4dp, posisi: [520, 906], sisi: depan, layar: isi, skala: 0.72, isi: [{properti: tulisan, id: t1, posisi: [0, -30], teks: IKLAN, ukuran: 70, tebal: 6, warna: "#8A4B2E", tepi: "#FFF9EC"}, {properti: tulisan, id: t2, posisi: [0, 44], teks: KOPI KENALAN, ukuran: 42, tebal: 6, warna: "#8A4B2E", tepi: "#FFF9EC"}], muncul: b2-0.12, hilang: b3-0.12}
+      - {karakter: suami_ratih, id: s4b, posisi: {b2-0.12: [640, 930], "b2@55%": [800, 930]}, varian: karyawan, skala: 1.15, ekspresi: senyum, lirik: {b2-0.12: [0.5, -0.3], "b2@60%": [0.5, -0.3], "b2@80%": [0.9, 0]}, tangan: [[-96, 110], [96, 110]], gerak: [{nama: langkah, sampai: "b2@55%"}], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: tas, id: s4ts, posisi: {b2-0.12: [640, 766], "b2@55%": [800, 766]}, tali: 0, skala: 0.78, jari: "#C98A5B", muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: layar, id: s4lb, goyang: 0, isi: [{properti: label, id: nm, teks: MAS BAYU, posisi: [540, 372], ukuran: 96, cara_muncul: pop, warna: "#24304F", putar: -0.02, muncul: "b2@20%"}, {properti: label, id: kr, teks: KARYAWAN BARU, posisi: [540, 500], ukuran: 56, cara_muncul: pop, warna: "#D9432F", putar: 0.01, muncul: "b2@45%"}], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: meja, id: s5dm, posisi: [520, 900], lebar: 330, tinggi: 262, papan: 0.3, warna: "#A9683E", muncul: b3-0.12, hilang: "b3@22%"}
+      - {properti: laptop, id: s5dp, posisi: [520, 906], sisi: depan, layar: isi, skala: 0.72, isi: [{properti: tulisan, id: t1, posisi: [0, -30], teks: IKLAN, ukuran: 70, tebal: 6, warna: "#8A4B2E", tepi: "#FFF9EC"}, {properti: tulisan, id: t2, posisi: [0, 44], teks: KOPI KENALAN, ukuran: 42, tebal: 6, warna: "#8A4B2E", tepi: "#FFF9EC"}], muncul: b3-0.12, hilang: "b3@22%"}
+      - {karakter: suami_ratih, id: s5b, posisi: {b3-0.12: [800, 930], "b3@4%": [800, 930], "b3@12%": [745, 930]}, varian: karyawan, skala: 1.15, ekspresi: kaget, mulut: gemetar, alis: -1, lirik: [0.9, 0], tangan: [[-96, 110], [96, 110]], muncul: b3-0.12, hilang: "b3@22%"}
+      - {properti: tas, id: s5ts, posisi: {b3-0.12: [800, 766], "b3@4%": [800, 766], "b3@12%": [745, 766]}, tali: 0, skala: 0.78, jari: "#C98A5B", muncul: b3-0.12, hilang: "b3@22%"}
+      - {karakter: arga, id: s5a, posisi: [1215, 930], skala: 1.15, tangan: [[-120, 90], [96, 182]], ekspresi: senyum, lirik: [-0.8, 0], muncul: b3-0.12, hilang: "b3@22%"}
+      - {properti: lengan_panjang, id: s5al, posisi: [1215, 930], skala: 1.15, tangan: [[-120, 90], [96, 182]], muncul: b3-0.12, hilang: "b3@22%"}
+      - {properti: tempat_lain, id: s6wk, nama: warkop, opsi: [[waktu, siang], [nama, WARKOP BAROKAH]], muncul: "b3@22%", hilang: "b3@66%"}
+      - {properti: kursi_plastik, id: s6k1, posisi: [450, 880], skala: 1.15, muncul: "b3@22%", hilang: "b3@66%"}
+      - {properti: kursi_plastik, id: s6k2, posisi: [850, 880], skala: 1.15, muncul: "b3@22%", hilang: "b3@66%"}
+      - {karakter: arga, id: s6a, posisi: [655, 800], skala: 1.15, tangan: [[-128, -96], [128, -96]], ekspresi: tawa, tangan_depan: ya, gerak: [{nama: gemetar, kuat: 1.4}], muncul: "b3@22%", hilang: "b3@66%"}
+      - {properti: lengan_panjang, id: s6al, posisi: [655, 800], skala: 1.15, tangan: [[-128, -96], [128, -96]], muncul: "b3@22%", hilang: "b3@66%"}
+      - {karakter: ratih, id: s6r, varian: muda, posisi: [455, 880], skala: 1.15, kaki: tidak, ekspresi: kaget, lirik: [0.8, 0], tangan: [[-84, 150], [84, 150]], muncul: "b3@22%", hilang: "b3@66%"}
+      - {properti: meja_warkop, id: s6ma, posisi: [650, 890], lebar: 720, muncul: "b3@22%", hilang: "b3@66%"}
+      - {properti: kopi, id: s6t1, jenis: teh, posisi: [575, 880], skala: 0.8, muncul: "b3@22%", hilang: "b3@66%"}
+      - {properti: kopi, id: s6t2, jenis: teh, posisi: [728, 880], skala: 0.8, muncul: "b3@22%", hilang: "b3@66%"}
+      - {karakter: suami_ratih, id: s6b, posisi: {"b3@22%": [905, 905], "b3@34%": [925, 905], "b3@62%": [1420, 905]}, skala: 1.15, ekspresi: kaget, mulut: o, lirik: {"b3@22%": [-0.9, 0], "b3@40%": [0.9, 0]}, tangan: [[-150, 60], [150, 60]], gerak: [{nama: langkah, mulai: "b3@34%", tinggi: 26}], muncul: "b3@22%", hilang: "b3@66%"}
+      - {properti: layar, id: s6lb, goyang: 0, isi: [{properti: label, id: th, teks: DULU, posisi: [540, 372], ukuran: 84, cara_muncul: pop, warna: "#D9432F", putar: -0.02}], muncul: "b3@22%", hilang: "b3@66%"}
+      - {properti: meja, id: s7dm, posisi: [520, 900], lebar: 330, tinggi: 262, papan: 0.3, warna: "#A9683E", muncul: "b3@66%", hilang: b4-0.12}
+      - {properti: laptop, id: s7dp, posisi: [520, 906], sisi: depan, layar: isi, skala: 0.72, isi: [{properti: tulisan, id: t1, posisi: [0, -30], teks: IKLAN, ukuran: 70, tebal: 6, warna: "#8A4B2E", tepi: "#FFF9EC"}, {properti: tulisan, id: t2, posisi: [0, 44], teks: KOPI KENALAN, ukuran: 42, tebal: 6, warna: "#8A4B2E", tepi: "#FFF9EC"}], muncul: "b3@66%", hilang: b4-0.12}
+      - {karakter: suami_ratih, id: s7b, posisi: [745, 930], varian: karyawan, skala: 1.15, ekspresi: sedih, alis: -1, lirik: {"b3@66%": [0.9, 0], b3.akhir: [0.7, 0]}, tangan: [[-96, 110], [96, 110]], muncul: "b3@66%", hilang: b4-0.12}
+      - {properti: tas, id: s7ts, posisi: [745, 766], tali: 0, skala: 0.78, jari: "#C98A5B", muncul: "b3@66%", hilang: b4-0.12}
+      - {karakter: arga, id: s8a, posisi: [1215, 930], skala: 1.15, tangan: [[-120, 90], [96, 182]], ekspresi: ragu, alis: {b4-0.12: -0.5, "b4@50%": 0.5}, lirik: [-0.8, 0], miring: 0.06, muncul: b4-0.12, hilang: b5-0.2}
+      - {properti: lengan_panjang, id: s8al, posisi: [1215, 930], skala: 1.15, tangan: [[-120, 90], [96, 182]], muncul: b4-0.12, hilang: b5-0.2}
+      - {properti: meja, id: s9dm, posisi: [520, 900], lebar: 330, tinggi: 262, papan: 0.3, warna: "#A9683E", muncul: b5-0.2}
+      - {properti: laptop, id: s9dp, posisi: [520, 906], sisi: depan, layar: isi, skala: 0.72, isi: [{properti: tulisan, id: t1, posisi: [0, -30], teks: IKLAN, ukuran: 70, tebal: 6, warna: "#8A4B2E", tepi: "#FFF9EC"}, {properti: tulisan, id: t2, posisi: [0, 44], teks: KOPI KENALAN, ukuran: 42, tebal: 6, warna: "#8A4B2E", tepi: "#FFF9EC"}], muncul: b5-0.2}
+      - {karakter: suami_ratih, id: s9ba, posisi: [745, 930], varian: karyawan, skala: 1.15, ekspresi: netral, mulut: {b5-0.2: datar, b5.akhir: senyum}, lirik: {b5-0.2: [0.8, 0], "b5@55%": [0.8, 0], "b5@75%": [0, 0]}, tangan: [[-96, 190], [120, 70]], muncul: b5-0.2}
+      - {properti: surat, id: s9sr, posisi: [905, 800], skala: {b5-0.2: 0.34, "b5@20%": 0.42}, putar: 0.08, judul: KONTRAK KERJA, kalimat: "Penulis iklan\nKopi Kenalan", cap: SAH, capnya: 1, muncul: b5-0.2}
+      - {properti: tangan, id: s9tg, posisi: [880, 880], pose: jari, skala: 0.42, kulit: "#C98A5B", bayang: "#AC7146", muncul: b5-0.2}
+      - {properti: pojok, id: pojok, tanggal: {0: "10 JUL 2017", "b3@22%": "16 JAN 2016", "b3@66%": "10 JUL 2017"}, jam: {0: "09.00", "b3@22%": "10.05", "b3@66%": "09.00"}, alas: 0.5}
+    efek_suara:
+      - {nama: pop, mulai: 0.05, keras: 0.2}
+      - {nama: whoosh, mulai: "b1@40%", keras: 0.14}
+      - {nama: pop, mulai: "b1@48%", keras: 0.16, nada: 380}
+      - {nama: pop, mulai: "b2@20%", keras: 0.2}
+      - {nama: pop, mulai: "b2@45%", keras: 0.16, nada: 420}
+      - {nama: whoosh, mulai: "b3@20%", keras: 0.18}
+      - {nama: whoosh, mulai: "b3@40%", keras: 0.16}
+      - {nama: kertas_geser, mulai: b5-0.15, keras: 0.2}
 
   - id: rencana
     catatan: >
@@ -82,13 +170,61 @@ adegan:
       - dialog: "Nggak."
         oleh: arga
         emosi: datar
+    kamera:
+      zoom: {0: 1.52, "b1@22%-0.00001": 1.611, "b1@22%": 1, "b1@64%-0.00001": 1.06, "b1@64%": 1, b2-0.15001: 1.06, b2-0.15: 1, "b2@88%-0.00001": 1.06, "b2@88%": 1.55, b3-0.12001: 1.643, b3-0.12: 1.22, b4-0.12001: 1.293, b4-0.12: 1.425, "b4.akhir+0.14999": 1.511, "b4.akhir+0.15": 1.5, akhir: 1.575}
+      x: {0: 960, "b1@22%-0.00001": 960, "b1@22%": 960, "b1@64%-0.00001": 960, "b1@64%": 960, b2-0.15001: 960, b2-0.15: 960, "b2@88%-0.00001": 960, "b2@88%": 1010, b3-0.12001: 1010, b3-0.12: 1060, b4-0.12001: 1060, b4-0.12: 840, "b4.akhir+0.14999": 840, "b4.akhir+0.15": 1075}
+      y: {0: 638.5, "b1@22%-0.00001": 638.5, "b1@22%": 540, "b1@64%-0.00001": 540, "b1@64%": 540, b2-0.15001: 540, b2-0.15: 540, "b2@88%-0.00001": 540, "b2@88%": 700, b3-0.12001: 700, b3-0.12: 660, b4-0.12001: 660, b4-0.12: 578.0, "b4.akhir+0.14999": 578.0, "b4.akhir+0.15": 690}
+    isi:
+      - {karakter: arga, id: s1a, posisi: [960, 930], skala: 1.15, tangan: [[-96, 182], [96, 182]], ekspresi: netral, lirik: {"0": [-0.7, 0], "b1@4%": [-0.7, 0], "b1@9%": [0, 0]}, miring: -0.03, hilang: "b1@22%"}
+      - {properti: lengan_panjang, id: s1al, posisi: [960, 930], skala: 1.15, tangan: [[-96, 182], [96, 182]], hilang: "b1@22%"}
+      - {properti: layar, id: s1lb, goyang: 0, isi: [{properti: label, id: th, teks: DARI 2025, posisi: [540, 392], ukuran: 100, cara_muncul: pop, warna: "#D9432F", putar: -0.02, muncul: "b1@9%"}], hilang: "b1@22%"}
+      - {properti: layar, id: s2ft, goyang: 4, isi: [{properti: gelap, id: g, kuat: 1, warna: "#2F3F6B", lampu: []}, {properti: label, id: th, teks: "2025", posisi: [540, 372], ukuran: 84, cara_muncul: pop, warna: "#24304F", putar: -0.02}, {properti: foto, id: r, posisi: [285, 800], lebar: 360, tinggi: 360, warna: "#F3C9B5", putar: -0.04, cara_muncul: pop, muncul: "b1@25%", isi: [{karakter: ratih, id: rxa, varian: ibu_nala, kaki: tidak, posisi: [0, 345.59999999999997], skala: 1.179, ekspresi: senyum, lirik: [0.6, 0]}]}, {properti: label, id: lr, teks: KAK RATIH, posisi: [285, 1040], ukuran: 56, cara_muncul: pop, warna: "#24304F", putar: -0.04, muncul: "b1@28%"}, {properti: foto, id: b, posisi: [795, 800], lebar: 360, tinggi: 360, warna: "#CDE3EE", putar: 0.04, cara_muncul: pop, muncul: "b1@44%", isi: [{karakter: suami_ratih, id: bx, varian: tua, kaki: tidak, posisi: [0, 345.59999999999997], skala: 1.179, ekspresi: senyum, lirik: [-0.6, 0]}]}, {properti: label, id: lb, teks: MAS BAYU, posisi: [795, 1040], ukuran: 56, cara_muncul: pop, warna: "#24304F", putar: 0.04, muncul: "b1@47%"}], muncul: "b1@22%", hilang: "b1@64%"}
+      - {properti: layar, id: s3lf, goyang: 4, isi: [{properti: gelap, id: g, kuat: 1, warna: "#2F3F6B", lampu: []}, {properti: lift_macet, id: lm, posisi: [540, 850], skala: {"b1@64%": 1.95, b2-0.15: 2.08}, isi: [{karakter: ratih, id: pra, varian: muda, posisi: [-82, 196], skala: 0.78, kaki: tidak, ekspresi: tawa, lirik: [0.6, 0], miring: 0.08, gerak: [{nama: ketawa}]}, {karakter: suami_ratih, id: pb, posisi: [82, 196], skala: 0.78, kaki: tidak, ekspresi: tawa, lirik: [-0.6, 0], miring: -0.08, gerak: [{nama: ketawa}]}]}], muncul: "b1@64%", hilang: b2-0.15}
+      - {properti: layar, id: s4ft, goyang: 0, isi: [{properti: gelap, id: g, kuat: 1, warna: "#2F3F6B", lampu: []}, {properti: foto, id: r, posisi: {b2-0.15: [330, 560], "b2@22%": [330, 560], "b2@34%": [215, 590]}, lebar: 290, tinggi: 290, warna: "#F3C9B5", putar: {"b2@22%": 0, "b2@34%": -0.12}, isi: [{karakter: ratih, id: rx, varian: ibu_nala, kaki: tidak, posisi: [0, 278.4], skala: 0.95, ekspresi: senyum, lirik: [0.6, 0]}]}, {properti: foto, id: b, posisi: {b2-0.15: [750, 560], "b2@22%": [750, 560], "b2@34%": [865, 590]}, lebar: 290, tinggi: 290, warna: "#CDE3EE", putar: {"b2@22%": 0, "b2@34%": 0.12}, isi: [{karakter: suami_ratih, id: bx, varian: tua, kaki: tidak, posisi: [0, 278.4], skala: 0.95, ekspresi: senyum, lirik: [-0.6, 0]}]}, {properti: silang, id: sx, posisi: [540, 575], ukuran: 70, tebal: 22, jadi: {"b2@28%": 0, "b2@38%": 1}}], muncul: b2-0.15, hilang: "b2@88%"}
+      - {karakter: arga, id: s5a, posisi: [1010, 930], skala: 1.15, tangan: [[-96, 182], [30, 30]], ekspresi: {"b2@88%": ragu, "b2.akhir+0.05": senyum}, alis: {b2.akhir: -0.6, "b2.akhir+0.1": 0.5}, lirik: {"b2@88%": [0.6, -0.8], b2.akhir: [0.6, -0.8], "b2.akhir+0.1": [0, 0]}, muncul: "b2@88%", hilang: b3-0.12}
+      - {properti: lengan_panjang, id: s5al, posisi: [1010, 930], skala: 1.15, tangan: [[-96, 182], [30, 30]], muncul: "b2@88%", hilang: b3-0.12}
+      - {properti: kursi_plastik, id: s6bkk, posisi: [790, 860], skala: 0.86, muncul: b3-0.12, hilang: b4-0.12}
+      - {karakter: suami_ratih, id: s6b, posisi: [790, 860], skala: 0.86, kaki: tidak, varian: karyawan, ekspresi: netral, lirik: [-0.2, 0.9], gerak: [{nama: ngetik}], muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: kaki_duduk, id: s6bk, posisi: [790, 860], skala: 0.86, warna: "#3B3F52", gelap: "#2F3242", muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: meja, id: s6bmj, posisi: [790, 838], lebar: 330, tinggi: 216, papan: 0.3, warna: "#A9683E", muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: laptop, id: s6blp, posisi: [790, 842], skala: 0.55, muncul: b3-0.12, hilang: b4-0.12}
+      - {karakter: arga, id: s6a, posisi: [1190, 930], skala: 1.15, tangan: [[-96, 182], [62, 76]], ekspresi: senyum, lirik: [0.7, -0.2], miring: 0.05, muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: ponsel, id: s6hp, posisi: [1309.6, 596.5], skala: 0.713, sisi: belakang, putar: -0.12, muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: lengan_panjang, id: s6al, posisi: [1190, 930], skala: 1.15, tangan: [[-96, 182], [112, -52]], utuh: ya, muncul: b3-0.12, hilang: b4-0.12}
+      - {properti: tempat_lain, id: s7ri, nama: rumah_ibu, opsi: [[jam, "10.30"]], muncul: b4-0.12, hilang: "b4.akhir+0.15"}
+      - {properti: foto_sekolah, id: s7fs, posisi: [975, 340], muncul: b4-0.12, hilang: "b4.akhir+0.15"}
+      - {properti: meja, id: s7mj, posisi: [1090, 880], lebar: 430, tinggi: 290, papan: 0.3, muncul: b4-0.12, hilang: "b4.akhir+0.15"}
+      - {properti: rantang, id: s7rt, posisi: [1075, 884], skala: 0.66, muncul: b4-0.12, hilang: "b4.akhir+0.15"}
+      - {karakter: ratih, id: s7ra, varian: muda, posisi: [800, 905], skala: 1.2, ekspresi: ragu, alis: {b4-0.12: -0.3, "b4@50%": 0.8}, lirik: [-0.5, -0.2], miring: -0.06, tangan: [[-90, 180], [104, -40]], tangan_depan: tidak, muncul: b4-0.12, hilang: "b4.akhir+0.15"}
+      - {properti: ponsel, id: s7hp, posisi: [928, 560], skala: 0.7, sisi: belakang, putar: -0.1, muncul: b4-0.12, hilang: "b4.akhir+0.15"}
+      - {properti: tangan, id: s7tg, posisi: [934, 580], pose: jari, skala: 0.5, muncul: b4-0.12, hilang: "b4.akhir+0.15"}
+      - {properti: kursi_plastik, id: s8bkk, posisi: [790, 860], skala: 0.86, muncul: "b4.akhir+0.15"}
+      - {karakter: suami_ratih, id: s8b, posisi: [790, 860], skala: 0.86, kaki: tidak, varian: karyawan, ekspresi: netral, lirik: [-0.2, 0.9], gerak: [{nama: ngetik}], muncul: "b4.akhir+0.15"}
+      - {properti: kaki_duduk, id: s8bk, posisi: [790, 860], skala: 0.86, warna: "#3B3F52", gelap: "#2F3242", muncul: "b4.akhir+0.15"}
+      - {properti: meja, id: s8bmj, posisi: [790, 838], lebar: 330, tinggi: 216, papan: 0.3, warna: "#A9683E", muncul: "b4.akhir+0.15"}
+      - {properti: laptop, id: s8blp, posisi: [790, 842], skala: 0.55, muncul: "b4.akhir+0.15"}
+      - {karakter: arga, id: s8a, posisi: [1190, 930], skala: 1.15, tangan: [[-96, 182], [62, 76]], ekspresi: netral, alis: -0.3, lirik: {"b4.akhir+0.15": [0, 0], b5-0.3: [0, 0], b5-0.15: [-0.95, 0.1]}, muncul: "b4.akhir+0.15"}
+      - {properti: ponsel, id: s8hp, posisi: [1309.6, 596.5], skala: 0.713, sisi: belakang, putar: -0.12, muncul: "b4.akhir+0.15"}
+      - {properti: lengan_panjang, id: s8al, posisi: [1190, 930], skala: 1.15, tangan: [[-96, 182], [112, -52]], utuh: ya, muncul: "b4.akhir+0.15"}
+      - {properti: layar, id: sudut, goyang: 0, muncul: b2-0.15, isi: [{properti: foto, id: fn, posisi: {b2-0.15: [540, 1010], "b2@78%": [540, 1010], "b2@92%": [936, 214]}, skala: {b2-0.15: 2.5, "b2@78%": 2.5, "b2@92%": 1}, lebar: 150, tinggi: 150, putar: 0.05, warna: "#F8D79C", isi: [{karakter: nala, id: fnn, kaki: tidak, posisi: [0, 123], skala: 0.489, ekspresi: {0: senang, "b2@55%": ragu}, alfa: {"b2@58%": 1, "b2@78%": 0.16}}]}, {properti: label, id: ln, teks: NALA, posisi: [540, 1262], ukuran: 60, cara_muncul: pop, warna: "#24304F", putar: -0.02, muncul: "b2@44%", hilang: "b2@78%"}]}
+      - {properti: pojok, id: pojok, tanggal: {0: "10 JUL 2017", "b1@22%": NOV 2025, b2-0.15: "10 JUL 2017"}, jam: {0: "10.30", "b1@22%": "", b2-0.15: "10.30"}, alas: 0.5}
+    efek_suara:
+      - {nama: pop, mulai: "b1@9%", keras: 0.22}
+      - {nama: whoosh, mulai: "b1@20%", keras: 0.16}
+      - {nama: pop, mulai: "b1@25%", keras: 0.16, nada: 380}
+      - {nama: pop, mulai: "b1@44%", keras: 0.16, nada: 420}
+      - {nama: ting, mulai: "b1@66%", keras: 0.1}
+      - {nama: pop, mulai: "b2@30%", keras: 0.3, nada: 140}
+      - {nama: whoosh, mulai: "b2@80%", keras: 0.18}
+      - {nama: ting, mulai: "b2.akhir+0.05", keras: 0.16}
+      - {nama: pop, mulai: "b5.akhir+0.05", keras: 0.2, nada: 170}
 
   - id: jebakan
     catatan: >
-      Lobi gedung. Bang Jaka, jaket dan helm ojek, duduk di samping teknisi gedung (tidak bicara), di depan mereka layar kamera lift, kosong. Label BANG JAKA, OJEK LANGGANAN dan TEKNISI LIFT. Di b1 gelembung: Ratih dan Mas Bayu di dalam lift, sama dengan gambar di adegan rencana. Di b3 layar kamera lift memperlihatkan contohnya: kosong, lalu dua kepala; Bang Jaka mengangkat dua jari. Di b4 kantor di lantai 10: Mas Bayu menutup laptopnya, label LANTAI 10, dan jalan ke lift, tidak tahu tamunya siapa; pintunya menutup. Di b5 lift-nya sudah naik lagi, Arga menarik Dito masuk lift, pintunya menutup di depan muka mereka. Gambar terakhir layar kamera: dua kepala dari atas, Arga dan Dito, dan jempol Bang Jaka ke teknisi. G-11: Bang Jaka dan teknisi duduk di kursi, kaki mereka kelihatan di bawah meja; Arga berdiri di kanan meja. Pojok: 10 JUL 2017, 11.30, lalu 11.55.
-    latar: {nama: lobi, foto: tidak}
+      Lobi gedung. Bang Jaka, jaket dan helm ojek, duduk di samping teknisi gedung (tidak bicara), di depan mereka layar kamera lift, kosong. Label BANG JAKA, OJEK LANGGANAN dan TEKNISI LIFT. Di b1 gelembung: Ratih dan Mas Bayu di dalam lift, sama dengan gambar di adegan rencana. Di b3 layar kamera lift memperlihatkan contohnya: kosong, lalu dua kepala; Bang Jaka mengangkat dua jari. Di b4 kantor di lantai 10: Mas Bayu menutup laptopnya, label LANTAI 10, dan jalan ke lift, tidak tahu tamunya siapa; pintunya menutup. Di b5 lift-nya sudah naik lagi, Arga menarik Dito masuk lift, pintunya menutup di depan muka mereka. Gambar terakhir layar kamera: Arga dan Dito di dalam lift, dan dua jari Bang Jaka: sudah dua orang. G-11: Bang Jaka dan teknisi duduk di kursi, kaki mereka kelihatan di bawah meja; Arga berdiri di kiri meja. Pojok: 10 JUL 2017, 11.30, lalu 11.55.
+    latar: {nama: lobi_gedung}
     awal: 0.2
-    akhir: 0.6
+    akhir: 0.8
     naskah:
       - dialog: "Bang Jaka, nanti kakakku sama Mas Bayu naik lift berdua. Suruh teknisinya macetin."
         oleh: arga
@@ -109,12 +245,103 @@ adegan:
       - dialog: "Dito, ikut turun. Kita ngintip."
         oleh: arga
         emosi: bisik
+    kamera:
+      zoom: {0: 1.0, "b1@62%-0.00001": 1.06, "b1@62%": 1.555, b2-0.12001: 1.648, b2-0.12: 1.727, b3-0.12001: 1.831, b3-0.12: 1.583, "b3@34%-0.00001": 1.678, "b3@34%": 1, "b3@84%-0.00001": 1.06, "b3@84%": 1.589, b4-0.12001: 1.684, b4-0.12: 1.05, "b4@60%-0.00001": 1.113, "b4@60%": 1.18, b5-0.15001: 1.251, b5-0.15: 1.12, "b5@62%-0.00001": 1.187, "b5@62%": 1.45, "b5.akhir+0.14999": 1.522, "b5.akhir+0.15": 1, akhir: 1.06}
+      x: {0: 1400, "b1@62%-0.00001": 1400, "b1@62%": 1600, b2-0.12001: 1600, b2-0.12: 1420, b3-0.12001: 1420, b3-0.12: 1160, "b3@34%-0.00001": 1160, "b3@34%": 960, "b3@84%-0.00001": 960, "b3@84%": 1420, b4-0.12001: 1420, b4-0.12: 940, "b4@60%-0.00001": 940, "b4@60%": 1075, b5-0.15001: 1075, b5-0.15: 930, "b5@62%-0.00001": 930, "b5@62%": 960, "b5.akhir+0.14999": 960, "b5.akhir+0.15": 960}
+      y: {0: 575, "b1@62%-0.00001": 575, "b1@62%": 654.0, b2-0.12001: 654.0, b2-0.12: 654.0, b3-0.12001: 654.0, b3-0.12: 648.0, "b3@34%-0.00001": 648.0, "b3@34%": 540, "b3@84%-0.00001": 540, "b3@84%": 654.0, b4-0.12001: 654.0, b4-0.12: 640, "b4@60%-0.00001": 640, "b4@60%": 660, b5-0.15001: 660, b5-0.15: 640, "b5@62%-0.00001": 640, "b5@62%": 640, "b5.akhir+0.14999": 640, "b5.akhir+0.15": 540}
+    isi:
+      - {properti: pintu_lift_luar, id: s1pl, posisi: [960, 1070], buka: 0, lantai: "1", isi: [], hilang: "b1@62%"}
+      - {properti: kursi_plastik, id: s1gk1, posisi: [1420, 885], skala: 1.1, hilang: "b1@62%"}
+      - {properti: kursi_plastik, id: s1gk2, posisi: [1660, 885], skala: 1.1, hilang: "b1@62%"}
+      - {karakter: bang_jaka, id: s1gja, posisi: [1420, 885], skala: 1.1, kaki: tidak, varian: gojag, ekspresi: netral, lirik: [-0.9, 0], tangan: [[-70, 176], [70, 176]], hilang: "b1@62%"}
+      - {properti: kaki_duduk, id: s1gjk, posisi: [1420, 885], skala: 1.1, warna: "#3A3F52", gelap: "#2C3040", hilang: "b1@62%"}
+      - {karakter: teknisi, id: s1gt, posisi: [1660, 885], skala: 1.1, kaki: tidak, ekspresi: netral, lirik: [-0.6, 0.4], tangan: [[-60, 180], [80, 170]], hilang: "b1@62%"}
+      - {properti: kaki_duduk, id: s1gtk, posisi: [1660, 885], skala: 1.1, warna: "#3A6299", gelap: "#2F5388", hilang: "b1@62%"}
+      - {properti: meja, id: s1gm, posisi: [1540, 850], lebar: 520, tinggi: 284, papan: 0.3, warna: "#A9714A", hilang: "b1@62%"}
+      - {properti: monitor_lift, id: s1gmn, posisi: [1556, 856], sisi: belakang, skala: 0.62, hilang: "b1@62%"}
+      - {karakter: arga, id: s1a, posisi: [1160, 900], skala: 1.2, tangan: [[-96, 182], [100, 60]], ekspresi: senyum, alis: 0.5, lirik: [0.8, 0], miring: 0.1, hilang: "b1@62%"}
+      - {properti: lengan_panjang, id: s1al, posisi: [1160, 900], skala: 1.2, tangan: [[-96, 182], [100, 60]], hilang: "b1@62%"}
+      - {properti: layar, id: s1lb, goyang: 0, isi: [{properti: label, id: jk, teks: BANG JAKA, posisi: [640, 372], ukuran: 70, cara_muncul: pop, warna: "#24304F", putar: -0.02, muncul: "b1@3%", hilang: "b1@30%"}, {properti: label, id: j2, teks: OJEK LANGGANAN, posisi: [640, 470], ukuran: 44, cara_muncul: pop, warna: "#D9432F", putar: 0.01, muncul: "b1@8%", hilang: "b1@30%"}, {properti: gelembung_pikir, id: gp, posisi: [560, 540], jari: 225, ekor: [-220, 240], cara_muncul: pop, muncul: "b1@32%", isi: [{properti: lift_macet, id: lm, posisi: [0, 0], skala: 0.62, teks: "", isi: [{karakter: ratih, id: pr, varian: muda, posisi: [-82, 196], skala: 0.78, kaki: tidak, ekspresi: tawa, lirik: [0.6, 0], miring: 0.08, gerak: [{nama: ketawa}]}, {karakter: suami_ratih, id: pb, posisi: [82, 196], skala: 0.78, kaki: tidak, ekspresi: tawa, lirik: [-0.6, 0], miring: -0.08, gerak: [{nama: ketawa}]}]}]}], hilang: "b1@62%"}
+      - {properti: pintu_lift_luar, id: s2pl, posisi: [960, 1070], buka: 0, lantai: "1", isi: [], muncul: "b1@62%", hilang: b2-0.12}
+      - {properti: kursi_plastik, id: s2gk1, posisi: [1420, 885], skala: 1.1, muncul: "b1@62%", hilang: b2-0.12}
+      - {properti: kursi_plastik, id: s2gk2, posisi: [1660, 885], skala: 1.1, muncul: "b1@62%", hilang: b2-0.12}
+      - {karakter: bang_jaka, id: s2gj, posisi: [1420, 885], skala: 1.1, kaki: tidak, varian: gojag, ekspresi: netral, lirik: [0.8, 0], tangan: [[-70, 176], [70, 176]], muncul: "b1@62%", hilang: b2-0.12}
+      - {properti: kaki_duduk, id: s2gjk, posisi: [1420, 885], skala: 1.1, warna: "#3A3F52", gelap: "#2C3040", muncul: "b1@62%", hilang: b2-0.12}
+      - {karakter: teknisi, id: s2gta, posisi: [1660, 885], skala: 1.1, kaki: tidak, ekspresi: netral, lirik: {"b1@62%": [-0.7, 0], "b1@90%": [-0.7, 0], b1.akhir: [0, 0]}, tangan: [[-60, 180], [80, 170]], muncul: "b1@62%", hilang: b2-0.12}
+      - {properti: kaki_duduk, id: s2gtk, posisi: [1660, 885], skala: 1.1, warna: "#3A6299", gelap: "#2F5388", muncul: "b1@62%", hilang: b2-0.12}
+      - {properti: meja, id: s2gm, posisi: [1540, 850], lebar: 520, tinggi: 284, papan: 0.3, warna: "#A9714A", muncul: "b1@62%", hilang: b2-0.12}
+      - {properti: monitor_lift, id: s2gmn, posisi: [1556, 856], sisi: belakang, skala: 0.62, muncul: "b1@62%", hilang: b2-0.12}
+      - {properti: layar, id: s2lb, goyang: 0, isi: [{properti: label, id: tk, teks: TEKNISI LIFT, posisi: [540, 372], ukuran: 76, cara_muncul: pop, warna: "#24304F", putar: -0.02, muncul: "b1@65%"}], muncul: "b1@62%", hilang: b2-0.12}
+      - {properti: pintu_lift_luar, id: s3pl, posisi: [960, 1070], buka: 0, lantai: "1", isi: [], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: kursi_plastik, id: s3gk1, posisi: [1420, 885], skala: 1.1, muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: kursi_plastik, id: s3gk2, posisi: [1660, 885], skala: 1.1, muncul: b2-0.12, hilang: b3-0.12}
+      - {karakter: bang_jaka, id: s3gj, posisi: [1420, 885], skala: 1.1, kaki: tidak, varian: gojag, ekspresi: ragu, lirik: [-0.8, -0.1], miring: 0.08, tangan: [[-70, 176], [70, 176]], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: kaki_duduk, id: s3gjk, posisi: [1420, 885], skala: 1.1, warna: "#3A3F52", gelap: "#2C3040", muncul: b2-0.12, hilang: b3-0.12}
+      - {karakter: teknisi, id: s3gta, posisi: [1660, 885], skala: 1.1, kaki: tidak, ekspresi: netral, lirik: [-0.6, 0], tangan: [[-70, 176], [70, 176]], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: kaki_duduk, id: s3gtk, posisi: [1660, 885], skala: 1.1, warna: "#3A6299", gelap: "#2F5388", muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: meja, id: s3gm, posisi: [1540, 850], lebar: 520, tinggi: 284, papan: 0.3, warna: "#A9714A", muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: monitor_lift, id: s3gmn, posisi: [1556, 856], sisi: belakang, skala: 0.62, muncul: b2-0.12, hilang: b3-0.12}
+      - {karakter: arga, id: s3a, posisi: [1160, 900], skala: 1.2, tangan: [[-96, 182], [100, 60]], ekspresi: netral, lirik: [0.8, 0], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: lengan_panjang, id: s3al, posisi: [1160, 900], skala: 1.2, tangan: [[-96, 182], [100, 60]], muncul: b2-0.12, hilang: b3-0.12}
+      - {properti: pintu_lift_luar, id: s4pl, posisi: [960, 1070], buka: 0, lantai: "", isi: [], muncul: b3-0.12, hilang: "b3@34%"}
+      - {properti: kursi_plastik, id: s4gk1, posisi: [1420, 885], skala: 1.1, muncul: b3-0.12, hilang: "b3@34%"}
+      - {properti: kursi_plastik, id: s4gk2, posisi: [1660, 885], skala: 1.1, muncul: b3-0.12, hilang: "b3@34%"}
+      - {karakter: bang_jaka, id: s4gj, posisi: [1420, 885], skala: 1.1, kaki: tidak, varian: gojag, ekspresi: netral, lirik: [-0.6, 0], tangan: [[-70, 176], [70, 176]], muncul: b3-0.12, hilang: "b3@34%"}
+      - {properti: kaki_duduk, id: s4gjk, posisi: [1420, 885], skala: 1.1, warna: "#3A3F52", gelap: "#2C3040", muncul: b3-0.12, hilang: "b3@34%"}
+      - {karakter: teknisi, id: s4gta, posisi: [1660, 885], skala: 1.1, kaki: tidak, ekspresi: netral, lirik: [-0.6, 0], tangan: [[-70, 176], [70, 176]], muncul: b3-0.12, hilang: "b3@34%"}
+      - {properti: kaki_duduk, id: s4gtk, posisi: [1660, 885], skala: 1.1, warna: "#3A6299", gelap: "#2F5388", muncul: b3-0.12, hilang: "b3@34%"}
+      - {properti: meja, id: s4gm, posisi: [1540, 850], lebar: 520, tinggi: 284, papan: 0.3, warna: "#A9714A", muncul: b3-0.12, hilang: "b3@34%"}
+      - {properti: monitor_lift, id: s4gmn, posisi: [1556, 856], sisi: belakang, skala: 0.62, muncul: b3-0.12, hilang: "b3@34%"}
+      - {karakter: arga, id: s4aa, posisi: [1160, 900], skala: 1.2, tangan: [[-96, 182], [110, 70]], ekspresi: netral, alis: 0.8, lirik: [0.8, 0], muncul: b3-0.12, hilang: "b3@34%"}
+      - {properti: lengan_panjang, id: s4al, posisi: [1160, 900], skala: 1.2, tangan: [[-96, 182], [110, 70]], muncul: b3-0.12, hilang: "b3@34%"}
+      - {properti: layar, id: s5mn, goyang: 0, isi: [{properti: gelap, id: g, kuat: 1, warna: "#3B4A5E", lampu: []}, {properti: monitor_lift, id: m, posisi: [540, 1130], skala: {"b3@34%": 1.75, "b3@84%": 1.85}, orang: {"b3@34%": 0, "b3@44%": 0, "b3@45%": 1, "b3@54%": 1, "b3@55%": 2}}], muncul: "b3@34%", hilang: "b3@84%"}
+      - {properti: pintu_lift_luar, id: s6pl, posisi: [960, 1070], buka: 0, lantai: "1", isi: [], muncul: "b3@84%", hilang: b4-0.12}
+      - {properti: kursi_plastik, id: s6gk1, posisi: [1420, 885], skala: 1.1, muncul: "b3@84%", hilang: b4-0.12}
+      - {properti: kursi_plastik, id: s6gk2, posisi: [1660, 885], skala: 1.1, muncul: "b3@84%", hilang: b4-0.12}
+      - {karakter: bang_jaka, id: s6gj, posisi: [1420, 885], skala: 1.1, kaki: tidak, varian: gojag, ekspresi: senyum, lirik: [-0.8, 0], tangan: [[-128, 26], [70, 176]], muncul: "b3@84%", hilang: b4-0.12}
+      - {properti: kaki_duduk, id: s6gjk, posisi: [1420, 885], skala: 1.1, warna: "#3A3F52", gelap: "#2C3040", muncul: "b3@84%", hilang: b4-0.12}
+      - {karakter: teknisi, id: s6gt, posisi: [1660, 885], skala: 1.1, kaki: tidak, ekspresi: netral, lirik: [-0.6, 0], tangan: [[-70, 176], [70, 176]], muncul: "b3@84%", hilang: b4-0.12}
+      - {properti: kaki_duduk, id: s6gtk, posisi: [1660, 885], skala: 1.1, warna: "#3A6299", gelap: "#2F5388", muncul: "b3@84%", hilang: b4-0.12}
+      - {properti: meja, id: s6gm, posisi: [1540, 850], lebar: 520, tinggi: 284, papan: 0.3, warna: "#A9714A", muncul: "b3@84%", hilang: b4-0.12}
+      - {properti: monitor_lift, id: s6gmn, posisi: [1556, 856], sisi: belakang, skala: 0.62, muncul: "b3@84%", hilang: b4-0.12}
+      - {properti: tangan, id: s6d2, pose: dua, nempel: s6gj.tangan_kiri, posisi: [0, 0], skala: 0.8, kulit: "#9A6542", bayang: "#7E4F31", muncul: "b3@84%", hilang: b4-0.12}
+      - {properti: tempat_lain, id: s7t10, nama: lobi_gedung, opsi: [[lantai, 10]], muncul: b4-0.12, hilang: "b4@60%"}
+      - {properti: pintu_lift_luar, id: s7pl, posisi: [960, 1070], buka: 1, lantai: "", isi: [], muncul: b4-0.12, hilang: "b4@60%"}
+      - {karakter: suami_ratih, id: s7b, varian: karyawan, posisi: [700, 900], skala: 1.2, ekspresi: netral, lirik: [0.8, 0], tangan: [[-100, 184], [100, 184]], gerak: [{nama: angguk, mulai: "b4@25%"}], muncul: b4-0.12, hilang: "b4@60%"}
+      - {karakter: arga, id: s7a, posisi: [1200, 900], skala: 1.2, tangan: {b4-0.12: [[-96, 182], [96, 182]], "b4@20%": [[-150, 60], [96, 182]]}, ekspresi: senang, mulut: senyum, lirik: [-0.8, 0], muncul: b4-0.12, hilang: "b4@60%"}
+      - {properti: lengan_panjang, id: s7al, posisi: [1200, 900], skala: 1.2, tangan: {b4-0.12: [[-96, 182], [96, 182]], "b4@20%": [[-150, 60], [96, 182]]}, muncul: b4-0.12, hilang: "b4@60%"}
+      - {properti: layar, id: s7lb, goyang: 0, isi: [{properti: label, id: lt, teks: LANTAI 10, posisi: [540, 372], ukuran: 84, cara_muncul: pop, warna: "#24304F", putar: -0.02}], muncul: b4-0.12, hilang: "b4@60%"}
+      - {properti: tempat_lain, id: s8t10, nama: lobi_gedung, opsi: [[lantai, 10]], muncul: "b4@60%", hilang: b5-0.15}
+      - {properti: pintu_lift_luar, id: s8pl, posisi: [960, 1070], buka: {"b4@60%": 1, "b4@85%": 1, "b4.akhir+0.22": 0}, lantai: {"b4@60%": "10", "b4.akhir+0.2": "9"}, isi: [{karakter: suami_ratih, id: ba, varian: karyawan, posisi: [0, -202], skala: 1.02, ekspresi: ragu, mulut: datar, lirik: [0.5, 0], tangan: [[-100, 184], [100, 184]]}], muncul: "b4@60%", hilang: b5-0.15}
+      - {karakter: arga, id: s8a, posisi: [1290, 900], skala: 1.2, tangan: [[-140, 20], [96, 182]], ekspresi: senyum, lirik: [-0.8, 0], muncul: "b4@60%", hilang: b5-0.15}
+      - {properti: lengan_panjang, id: s8al, posisi: [1290, 900], skala: 1.2, tangan: [[-140, 20], [96, 182]], muncul: "b4@60%", hilang: b5-0.15}
+      - {properti: tempat_lain, id: s9t10, nama: lobi_gedung, opsi: [[lantai, 10]], muncul: b5-0.15, hilang: "b5@62%"}
+      - {properti: pintu_lift_luar, id: s9pl, posisi: [960, 1070], buka: 1, lantai: "10", isi: [], muncul: b5-0.15, hilang: "b5@62%"}
+      - {karakter: dito, id: s9da, posisi: {b5-0.15: [660, 900], "b5@20%": [660, 900], "b5@60%": [760, 900]}, skala: 1.2, ekspresi: ragu, lirik: [0.8, 0], miring: -0.08, tangan: [[-100, 180], [150, 100]], gerak: [{nama: langkah, mulai: "b5@20%"}], muncul: b5-0.15, hilang: "b5@62%"}
+      - {karakter: arga, id: s9a, posisi: {b5-0.15: [1060, 900], "b5@20%": [1060, 900], "b5@60%": [1120, 900]}, skala: 1.2, tangan: [[-150, 100], [96, 182]], ekspresi: senyum, alis: 0.6, lirik: {b5-0.15: [-0.8, 0], "b5@40%": [0, 0]}, muncul: b5-0.15, hilang: "b5@62%"}
+      - {properti: lengan_panjang, id: s9al, posisi: {b5-0.15: [1060, 900], "b5@20%": [1060, 900], "b5@60%": [1120, 900]}, skala: 1.2, tangan: [[-150, 100], [96, 182]], muncul: b5-0.15, hilang: "b5@62%"}
+      - {properti: tempat_lain, id: s10t10, nama: lobi_gedung, opsi: [[lantai, 10]], muncul: "b5@62%", hilang: "b5.akhir+0.15"}
+      - {properti: pintu_lift_luar, id: s10pl, posisi: [960, 1070], buka: {"b5@62%": 1, "b5@72%": 1, "b5.akhir+0.12": 0}, lantai: "10", isi: [{karakter: dito, id: d, posisi: [-80, -205], skala: 0.92, ekspresi: ragu, lirik: [0.8, 0]}, {karakter: arga, id: aa, posisi: [82, -205], skala: 0.92, tangan: [[-96, 182], [96, 182]], ekspresi: senyum, alis: 0.5, lirik: [-0.3, 0]}, {properti: lengan_panjang, id: al, posisi: [82, -205], skala: 0.92, tangan: [[-96, 182], [96, 182]]}], muncul: "b5@62%", hilang: "b5.akhir+0.15"}
+      - {properti: layar, id: s11mn, goyang: 0, isi: [{properti: gelap, id: g, kuat: 1, warna: "#3B4A5E", lampu: []}, {properti: monitor_lift, id: m, posisi: [540, 1130], skala: {"b5.akhir+0.15": 1.75, akhir: 1.85}, isi: [{karakter: dito, id: md, posisi: [-90, -58], skala: 0.64, kaki: tidak, ekspresi: ragu, lirik: [0.8, -0.4]}, {karakter: arga, id: ma, posisi: [90, -58], skala: 0.64, tangan: [[-96, 182], [96, 182]], kaki: tidak, ekspresi: senyum, lirik: [0, -0.8]}, {properti: lengan_panjang, id: mal, posisi: [90, -58], skala: 0.64, tangan: [[-96, 182], [96, 182]]}]}, {properti: tangan, id: tj, posisi: [840, 1360], pose: dua, skala: 2.0, kulit: "#9A6542", bayang: "#7E4F31", lengan: "#E8743B", manset: "#C95A26"}], muncul: "b5.akhir+0.15"}
+      - {properti: layar, id: sudut, goyang: 0, isi: [{properti: foto, id: fn, posisi: [936, 214], lebar: 150, tinggi: 150, putar: 0.05, warna: "#F8D79C", isi: [{karakter: nala, id: fnn, kaki: tidak, posisi: [0, 123], skala: 0.489, ekspresi: senyum, alfa: 0.16}]}]}
+      - {properti: pojok, id: pojok, tanggal: "10 JUL 2017", jam: {0: "11.30", b4-0.12: "11.55", b5-0.15: "12.00"}, alas: 0.5}
+    efek_suara:
+      - {nama: pop, mulai: "b1@3%", keras: 0.18}
+      - {nama: pop, mulai: "b1@32%", keras: 0.16, nada: 360}
+      - {nama: pop, mulai: "b1@65%", keras: 0.18}
+      - {nama: pop, mulai: "b3@44%", keras: 0.2, nada: 300}
+      - {nama: pop, mulai: "b3@54%", keras: 0.2, nada: 380}
+      - {nama: ting, mulai: "b4@62%", keras: 0.14}
+      - {nama: whoosh, mulai: "b4@90%", keras: 0.12}
+      - {nama: ting, mulai: b5-0.1, keras: 0.14}
+      - {nama: whoosh, mulai: "b5@75%", keras: 0.04}
+      - {nama: pop, mulai: "b5.akhir+0.2", keras: 0.3, nada: 220}
 
   - id: macet
     catatan: >
-      Di dalam lift. Lift tersentak, lampunya jadi merah, layar lantai berhenti di antara 5 dan 6. Di b1 Arga menempel ke interkom di dinding. Di b2 muka Bang Jaka di lingkaran telepon, menunjukkan dua jari; di belakangnya teknisi memencet tombol berkali-kali, tidak terjadi apa-apa. Dito pelan-pelan menoleh ke Arga: sambungan gambar pembuka. Sesudah b2 perut Arga bunyi. G-11: berdiri di tempat yang sama dengan pembuka, Dito kiri, Arga kanan. Pojok: 10 JUL 2017, 12.01.
+      Di dalam lift. Lift tersentak, lampunya jadi merah, layar lantai berhenti di antara 5 dan 6. Di b1 Arga menempel ke interkom di dinding. Di b2 pindah ke meja di lobi: Bang Jaka menunjukkan dua jari; di sebelahnya teknisi memencet tombol berkali-kali, tidak terjadi apa-apa. Dito pelan-pelan menoleh ke Arga: sambungan gambar pembuka. Sesudah b2 perut Arga bunyi. G-11: berdiri di tempat yang sama dengan pembuka, Dito kiri, Arga kanan. Pojok: 10 JUL 2017, 12.01.
     latar: {nama: lift}
-    awal: 0.5
+    awal: 0.75
     akhir: 0.4
     naskah:
       - dialog: "Bang, ini aku! Nyalain lagi!"
@@ -122,13 +349,67 @@ adegan:
         emosi: takut
         jeda: 0.5
       - dialog: "Kan udah dua orang, Mas. Sekarang macet beneran."
+        teks: Kan udah dua orang Mas. Sekarang macet beneran.
         oleh: bang_jaka
         emosi: datar
+    kamera:
+      zoom: {0: 1.0, b1-0.10001: 1.03, b1-0.1: 1.42, b2-0.25001: 1.505, b2-0.25: 1.32, "b2@50%-0.00001": 1.399, "b2@50%": 1.0, akhir: 1.06}
+      x: {0: 960, b1-0.10001: 960, b1-0.1: 1215, b2-0.25001: 1215, b2-0.25: 1510, "b2@50%-0.00001": 1510, "b2@50%": 960}
+      y: {0: 442, 0.28: 442, 0.31: 488, 0.37: 408, 0.43: 464, 0.5: 432, 0.57: 442, b1-0.10001: 452, b1-0.1: 690, b2-0.25001: 690, b2-0.25: 650, "b2@50%-0.00001": 650, "b2@50%": 442}
+    isi:
+      - {properti: pintu_lift, id: s1lp, posisi: [960, 1060], lapis: 1, buka: 0, hilang: b1-0.1}
+      - {properti: panel_lift, id: s1ln, posisi: [960, -70], lantai: {"0": "7", "0.28": "5-6"}, jam: "12.01", arah: diam, hilang: b1-0.1}
+      - {properti: interkom, id: s1li, posisi: [1395, 640], hilang: b1-0.1}
+      - {properti: tombol_lift, id: s1lt, posisi: [1395, 350], hilang: b1-0.1}
+      - {karakter: dito, id: s1d, posisi: [715, 960], skala: 1.35, ekspresi: {"0": netral, "0.32": kaget}, lirik: [0.5, -0.5], tangan: {"0": [[-100, 180], [100, 180]], "0.3": [[-100, 180], [100, 180]], "0.5": [[-150, 70], [150, 70]]}, hilang: b1-0.1}
+      - {karakter: arga, id: s1a, posisi: [1205, 960], skala: 1.35, tangan: {"0": [[-96, 182], [96, 182]], "0.3": [[-96, 182], [96, 182]], "0.5": [[-140, 70], [140, 70]]}, ekspresi: {"0": senyum, "0.32": kaget}, lirik: [-0.2, -0.6], hilang: b1-0.1}
+      - {properti: lengan_panjang, id: s1al, posisi: [1205, 960], skala: 1.35, tangan: {"0": [[-96, 182], [96, 182]], "0.3": [[-96, 182], [96, 182]], "0.5": [[-140, 70], [140, 70]]}, hilang: b1-0.1}
+      - {properti: gelap, id: s1mg, kuat: 0.46, warna: "#4A0A16", lampu: [[960, 420, 820, 0.8]], muncul: 0.34, hilang: b1-0.1}
+      - {properti: cahaya, id: s1mc, posisi: [960, -260], jari: 760, warna: "#FF3B2F", kuat: 0.34, muncul: 0.34, hilang: b1-0.1}
+      - {properti: pintu_lift, id: s2lp, posisi: [960, 1060], lapis: 1, buka: 0, muncul: b1-0.1, hilang: b2-0.25}
+      - {properti: panel_lift, id: s2ln, posisi: [960, -70], lantai: "5-6", jam: "12.01", arah: diam, muncul: b1-0.1, hilang: b2-0.25}
+      - {properti: interkom, id: s2li, posisi: [1395, 640], muncul: b1-0.1, hilang: b2-0.25}
+      - {properti: tombol_lift, id: s2lt, posisi: [1395, 350], muncul: b1-0.1, hilang: b2-0.25}
+      - {karakter: dito, id: s2d, posisi: [715, 960], skala: 1.35, ekspresi: kaget, lirik: [0.9, 0], muncul: b1-0.1, hilang: b2-0.25}
+      - {properti: interkom, id: s2ik, posisi: [1395, 640], nyala: 1, muncul: b1-0.1, hilang: b2-0.25}
+      - {karakter: arga, id: s2a, posisi: [1170, 960], skala: 1.35, tangan: [[-96, 182], [150, 8]], ekspresi: sedih, alis: -1, mata: lebar, lirik: [0.95, -0.1], miring: 0.1, muncul: b1-0.1, hilang: b2-0.25}
+      - {properti: lengan_panjang, id: s2al, posisi: [1170, 960], skala: 1.35, tangan: [[-96, 182], [150, 8]], muncul: b1-0.1, hilang: b2-0.25}
+      - {properti: gelap, id: s2mg, kuat: 0.46, warna: "#4A0A16", lampu: [[960, 420, 820, 0.8]], muncul: b1-0.1, hilang: b2-0.25}
+      - {properti: cahaya, id: s2mc, posisi: [960, -260], jari: 760, warna: "#FF3B2F", kuat: 0.34, muncul: b1-0.1, hilang: b2-0.25}
+      - {properti: tempat_lain, id: s3lb, nama: lobi_gedung, opsi: [], muncul: b2-0.25, hilang: "b2@50%"}
+      - {properti: pintu_lift_luar, id: s3pl, posisi: [960, 1070], buka: 0, lantai: "5-6", isi: [], merah: 1, muncul: b2-0.25, hilang: "b2@50%"}
+      - {properti: kursi_plastik, id: s3gk1, posisi: [1420, 885], skala: 1.1, muncul: b2-0.25, hilang: "b2@50%"}
+      - {properti: kursi_plastik, id: s3gk2, posisi: [1660, 885], skala: 1.1, muncul: b2-0.25, hilang: "b2@50%"}
+      - {karakter: bang_jaka, id: s3gja, posisi: [1420, 885], skala: 1.1, kaki: tidak, varian: gojag, ekspresi: netral, lirik: [0, 0], tangan: [[-128, 26], [60, 176]], muncul: b2-0.25, hilang: "b2@50%"}
+      - {properti: kaki_duduk, id: s3gjk, posisi: [1420, 885], skala: 1.1, warna: "#3A3F52", gelap: "#2C3040", muncul: b2-0.25, hilang: "b2@50%"}
+      - {karakter: teknisi, id: s3gt, posisi: [1660, 885], skala: 1.1, kaki: tidak, ekspresi: ragu, lirik: [-0.3, 0.9], tangan: {b2-0.25: [[-60, 180], [40, 170]], "b2@10%": [[-60, 180], [40, 188]], "b2@18%": [[-60, 180], [40, 170]], "b2@26%": [[-60, 180], [40, 188]], "b2@34%": [[-60, 180], [40, 170]], "b2@42%": [[-60, 180], [40, 188]]}, muncul: b2-0.25, hilang: "b2@50%"}
+      - {properti: kaki_duduk, id: s3gtk, posisi: [1660, 885], skala: 1.1, warna: "#3A6299", gelap: "#2F5388", muncul: b2-0.25, hilang: "b2@50%"}
+      - {properti: meja, id: s3gm, posisi: [1540, 850], lebar: 520, tinggi: 284, papan: 0.3, warna: "#A9714A", muncul: b2-0.25, hilang: "b2@50%"}
+      - {properti: monitor_lift, id: s3gmn, posisi: [1556, 856], sisi: belakang, skala: 0.62, muncul: b2-0.25, hilang: "b2@50%"}
+      - {properti: tangan, id: s3d2, pose: dua, nempel: s3gja.tangan_kiri, posisi: [0, 0], skala: 0.8, kulit: "#9A6542", bayang: "#7E4F31", muncul: b2-0.25, hilang: "b2@50%"}
+      - {properti: pintu_lift, id: s4lp, posisi: [960, 1060], lapis: 1, buka: 0, muncul: "b2@50%"}
+      - {properti: panel_lift, id: s4ln, posisi: [960, -70], lantai: "5-6", jam: "12.01", arah: diam, muncul: "b2@50%"}
+      - {properti: interkom, id: s4li, posisi: [1395, 640], muncul: "b2@50%"}
+      - {properti: tombol_lift, id: s4lt, posisi: [1395, 350], muncul: "b2@50%"}
+      - {properti: interkom, id: s4ik, posisi: [1395, 640], nyala: {"b2@50%": 1, b2.akhir: 0}, muncul: "b2@50%"}
+      - {karakter: dito, id: s4da, posisi: [715, 960], skala: 1.35, ekspresi: {"b2@50%": netral, "b2@80%": marah}, mulut: datar, lirik: {"b2@50%": [0.4, -0.7], "b2@72%": [0.4, -0.7], "b2@92%": [0.95, 0]}, tangan: [[-100, 180], [100, 180]], muncul: "b2@50%"}
+      - {karakter: arga, id: s4a, posisi: [1205, 960], skala: 1.35, tangan: [[-96, 182], [96, 182]], ekspresi: ragu, mulut: gemetar, alis: -1, lirik: {"b2@50%": [0.8, -0.5], "b2@78%": [0.8, -0.5], "b2@95%": [-0.8, 0]}, muncul: "b2@50%"}
+      - {properti: lengan_panjang, id: s4al, posisi: [1205, 960], skala: 1.35, tangan: [[-96, 182], [96, 182]], muncul: "b2@50%"}
+      - {properti: gelap, id: s4mg, kuat: 0.46, warna: "#4A0A16", lampu: [[960, 420, 820, 0.8]], muncul: "b2@50%"}
+      - {properti: cahaya, id: s4mc, posisi: [960, -260], jari: 760, warna: "#FF3B2F", kuat: 0.34, muncul: "b2@50%"}
+      - {properti: layar, id: sudut, goyang: 0, isi: [{properti: foto, id: fn, posisi: [936, 214], lebar: 150, tinggi: 150, putar: 0.05, warna: "#F8D79C", isi: [{karakter: nala, id: fnn, kaki: tidak, posisi: [0, 123], skala: 0.489, ekspresi: senyum, alfa: 0.16}]}]}
+      - {properti: pojok, id: pojok, tanggal: "10 JUL 2017", jam: "12.01", alas: 0.5}
+    efek_suara:
+      - {nama: pop, mulai: 0.28, keras: 0.6, nada: 70}
+      - {nama: detak, mulai: 0.34, keras: 0.4}
+      - {nama: detak, mulai: "b1+0.9", keras: 0.2}
+      - {nama: pop, mulai: b2-0.2, keras: 0.12, nada: 480}
+      - {nama: pop, mulai: "b2.akhir+0.08", keras: 0.3, nada: 90}
 
   - id: lobi
     catatan: >
       Pintu lift dari luar, tertutup, kertas LIFT RUSAK. Ratih datang membawa rantang bunga-bunga milik Ibu; Mas Bayu menunggu tamunya di situ. Mereka saling melihat, kikuk: ternyata tamunya dia. Di b2 Bang Jaka menunjuk Ratih, lalu Mas Bayu, lalu sadar sudah kelepasan. Ratih dan Mas Bayu pelan-pelan menoleh ke pintu lift. Sesudah b4 mereka ketawa bareng, pertama kali sejak warkop di ep 4. Di b5 Ratih membuka pintu bertulisan TANGGA di sebelah lift. Teknisi tetap mengutak-atik panelnya. G-11: Ratih berdiri di kiri, Mas Bayu di kanan, Bang Jaka di belakang meja di antara mereka dengan kaki kelihatan di bawah meja, badan yang lain utuh sampai kaki. Pojok: 10 JUL 2017, 12.05.
-    latar: {nama: lobi, foto: tidak}
+    latar: {nama: lobi_gedung}
     awal: 0.3
     akhir: 0.4
     naskah:
@@ -141,6 +422,7 @@ adegan:
         emosi: bingung
         jeda: 0.9
       - dialog: "Kita dijodohin lagi, Mas."
+        teks: Kita dijodohin lagi Mas.
         oleh: ratih
         emosi: datar
         jeda: 0.4
@@ -151,16 +433,78 @@ adegan:
       - dialog: "Biarin. Kita tunggu di atas."
         oleh: ratih
         emosi: senang
+    kamera:
+      zoom: {0: 0.98, "b1@52%-0.00001": 1.039, "b1@52%": 1.583, b2-0.12001: 1.678, b2-0.12: 1.42, "b2@48%-0.00001": 1.505, "b2@48%": 1.0, b3-0.12001: 1.06, b3-0.12: 1.663, b4-0.14001: 1.763, b4-0.14: 1.615, "b4.akhir+0.07999": 1.712, "b4.akhir+0.08": 1.02, b5-0.10001: 1.081, b5-0.1: 1.03, akhir: 1.092}
+      x: {0: 930, "b1@52%-0.00001": 930, "b1@52%": 700, b2-0.12001: 700, b2-0.12: 1500, "b2@48%-0.00001": 1500, "b2@48%": 935, b3-0.12001: 935, b3-0.12: 700, b4-0.14001: 700, b4-0.14: 1215, "b4.akhir+0.07999": 1215, "b4.akhir+0.08": 915, b5-0.10001: 915, b5-0.1: 850}
+      y: {0: 640, "b1@52%-0.00001": 640, "b1@52%": 648.0, b2-0.12001: 648.0, b2-0.12: 665, "b2@48%-0.00001": 665, "b2@48%": 640, b3-0.12001: 640, b3-0.12: 648.0, b4-0.14001: 648.0, b4-0.14: 648.0, "b4.akhir+0.07999": 648.0, "b4.akhir+0.08": 640, b5-0.10001: 640, b5-0.1: 640}
+    isi:
+      - {properti: pintu_tangga, id: s1pt, posisi: [600, 1070], buka: 0, hilang: "b1@52%"}
+      - {properti: pintu_lift_luar, id: s1pl, posisi: [960, 1070], buka: 0, lantai: "5-6", isi: [], merah: 1, hilang: "b1@52%"}
+      - {properti: kertas_lift, id: s1kl, posisi: [960, 610], hilang: "b1@52%"}
+      - {karakter: ratih, id: s1ra, varian: muda, skala: 1.2, posisi: {"0": [560, 900], "b1@10%": [700, 900]}, ekspresi: {"0": netral, "b1@4%": kaget}, mulut: senyum, lirik: [0.9, 0], tangan: [[-100, 190], [90, 184]], gerak: [{nama: langkah, sampai: "b1@10%"}], hilang: "b1@52%"}
+      - {properti: rantang, id: s1rt, nempel: s1ra.tangan_kiri, posisi: [4, 172], skala: 0.56, hilang: "b1@52%"}
+      - {karakter: suami_ratih, id: s1b, varian: karyawan, skala: 1.2, tangan: [[-100, 184], [100, 184]], posisi: [1215, 900], ekspresi: {"0": netral, "b1@14%": kaget}, mulut: {"0": datar, "b1@14%": gemetar}, lirik: [-0.9, 0], hilang: "b1@52%"}
+      - {properti: pintu_tangga, id: s2pt, posisi: [600, 1070], buka: 0, muncul: "b1@52%", hilang: b2-0.12}
+      - {properti: pintu_lift_luar, id: s2pl, posisi: [960, 1070], buka: 0, lantai: "", isi: [], merah: 1, muncul: "b1@52%", hilang: b2-0.12}
+      - {properti: kertas_lift, id: s2kl, posisi: [960, 610], muncul: "b1@52%", hilang: b2-0.12}
+      - {karakter: ratih, id: s2r, varian: muda, skala: 1.2, posisi: [700, 900], ekspresi: netral, alis: -0.4, lirik: {"b1@52%": [0.9, 0], "b1@75%": [0.4, -0.2]}, tangan: [[-100, 190], [90, 184]], muncul: "b1@52%", hilang: b2-0.12}
+      - {properti: rantang, id: s2rt, nempel: s2r.tangan_kiri, posisi: [4, 172], skala: 0.56, muncul: "b1@52%", hilang: b2-0.12}
+      - {properti: pintu_lift_luar, id: s3pl, posisi: [960, 1070], buka: 0, lantai: "5-6", isi: [], merah: 1, muncul: b2-0.12, hilang: "b2@48%"}
+      - {properti: kursi_plastik, id: s3gk1, posisi: [1420, 885], skala: 1.1, muncul: b2-0.12, hilang: "b2@48%"}
+      - {properti: kursi_plastik, id: s3gk2, posisi: [1660, 885], skala: 1.1, muncul: b2-0.12, hilang: "b2@48%"}
+      - {karakter: bang_jaka, id: s3gj, posisi: [1420, 885], skala: 1.1, kaki: tidak, varian: gojag, ekspresi: netral, alis: -0.5, lirik: [-0.9, 0], tangan: [[-150, 70], [70, 176]], muncul: b2-0.12, hilang: "b2@48%"}
+      - {properti: kaki_duduk, id: s3gjk, posisi: [1420, 885], skala: 1.1, warna: "#3A3F52", gelap: "#2C3040", muncul: b2-0.12, hilang: "b2@48%"}
+      - {karakter: teknisi, id: s3gt, posisi: [1660, 885], skala: 1.1, kaki: tidak, ekspresi: ragu, lirik: [-0.4, 0.9], tangan: [[-60, 180], [40, 180]], muncul: b2-0.12, hilang: "b2@48%"}
+      - {properti: kaki_duduk, id: s3gtk, posisi: [1660, 885], skala: 1.1, warna: "#3A6299", gelap: "#2F5388", muncul: b2-0.12, hilang: "b2@48%"}
+      - {properti: meja, id: s3gm, posisi: [1540, 850], lebar: 520, tinggi: 284, papan: 0.3, warna: "#A9714A", muncul: b2-0.12, hilang: "b2@48%"}
+      - {properti: monitor_lift, id: s3gmn, posisi: [1556, 856], sisi: belakang, skala: 0.62, muncul: b2-0.12, hilang: "b2@48%"}
+      - {properti: tangan, id: s3tn, pose: dua, jumlah: 1, nempel: s3gj.tangan_kiri, posisi: [0, 0], skala: 0.7, putar: -1.3, kulit: "#9A6542", bayang: "#7E4F31", muncul: b2-0.12, hilang: "b2@48%"}
+      - {properti: pintu_tangga, id: s4pt, posisi: [600, 1070], buka: 0, muncul: "b2@48%", hilang: b3-0.12}
+      - {properti: pintu_lift_luar, id: s4pl, posisi: [960, 1070], buka: 0, lantai: "5-6", isi: [], merah: 1, muncul: "b2@48%", hilang: b3-0.12}
+      - {properti: kertas_lift, id: s4kl, posisi: [960, 610], muncul: "b2@48%", hilang: b3-0.12}
+      - {karakter: ratih, id: s4ra, varian: muda, skala: 1.2, posisi: [700, 900], ekspresi: {"b2@48%": netral, "b2@62%": kaget}, mulut: {"b2@48%": datar, "b2@62%": o, "b2.akhir+0.3": datar}, mata: {"b2@48%": buka, "b2@62%": lebar, "b2.akhir+0.35": buka}, lirik: {"b2@48%": [0.9, 0], "b2.akhir+0.1": [0.9, 0], "b2.akhir+0.4": [0.6, -0.4]}, tangan: [[-100, 190], [90, 184]], muncul: "b2@48%", hilang: b3-0.12}
+      - {properti: rantang, id: s4rt, nempel: s4ra.tangan_kiri, posisi: [4, 172], skala: 0.56, muncul: "b2@48%", hilang: b3-0.12}
+      - {karakter: suami_ratih, id: s4b, varian: karyawan, skala: 1.2, tangan: [[-100, 184], [100, 184]], posisi: [1215, 900], ekspresi: {"b2@48%": netral, "b2@84%": kaget}, mulut: {"b2@48%": datar, "b2@84%": o, "b2.akhir+0.4": datar}, mata: {"b2@48%": buka, "b2@84%": lebar, "b2.akhir+0.45": buka}, lirik: {"b2@48%": [0.9, 0], "b2@80%": [0.9, 0], "b2@95%": [-0.9, 0], "b2.akhir+0.2": [-0.9, 0], "b2.akhir+0.5": [-0.6, -0.4]}, muncul: "b2@48%", hilang: b3-0.12}
+      - {properti: pintu_tangga, id: s5pt, posisi: [600, 1070], buka: 0, muncul: b3-0.12, hilang: b4-0.14}
+      - {properti: pintu_lift_luar, id: s5pl, posisi: [960, 1070], buka: 0, lantai: "", isi: [], merah: 1, muncul: b3-0.12, hilang: b4-0.14}
+      - {properti: kertas_lift, id: s5kl, posisi: [960, 610], muncul: b3-0.12, hilang: b4-0.14}
+      - {karakter: ratih, id: s5r, varian: muda, skala: 1.2, posisi: [700, 900], ekspresi: netral, mulut: datar, lirik: {b3-0.12: [0.6, -0.3], "b3@55%": [0.6, -0.3], "b3@75%": [0.9, 0]}, tangan: [[-100, 190], [90, 184]], muncul: b3-0.12, hilang: b4-0.14}
+      - {properti: rantang, id: s5rt, nempel: s5r.tangan_kiri, posisi: [4, 172], skala: 0.56, muncul: b3-0.12, hilang: b4-0.14}
+      - {properti: pintu_tangga, id: s6pt, posisi: [600, 1070], buka: 0, muncul: b4-0.14, hilang: "b4.akhir+0.08"}
+      - {properti: pintu_lift_luar, id: s6pl, posisi: [960, 1070], buka: 0, lantai: "", isi: [], merah: 1, muncul: b4-0.14, hilang: "b4.akhir+0.08"}
+      - {properti: kertas_lift, id: s6kl, posisi: [960, 610], muncul: b4-0.14, hilang: "b4.akhir+0.08"}
+      - {karakter: suami_ratih, id: s6b, varian: karyawan, skala: 1.2, tangan: [[-100, 184], [100, 184]], posisi: [1215, 900], ekspresi: netral, mulut: {b4-0.14: datar, b4.akhir: senyum}, lirik: {b4-0.14: [-0.7, -0.3], "b4@60%": [-0.7, -0.3], "b4@80%": [-0.9, 0]}, muncul: b4-0.14, hilang: "b4.akhir+0.08"}
+      - {properti: pintu_tangga, id: s7pt, posisi: [600, 1070], buka: 0, muncul: "b4.akhir+0.08", hilang: b5-0.1}
+      - {properti: pintu_lift_luar, id: s7pl, posisi: [960, 1070], buka: 0, lantai: "5-6", isi: [], merah: 1, muncul: "b4.akhir+0.08", hilang: b5-0.1}
+      - {properti: kertas_lift, id: s7kl, posisi: [960, 610], muncul: "b4.akhir+0.08", hilang: b5-0.1}
+      - {karakter: ratih, id: s7r, varian: muda, skala: 1.2, posisi: [700, 900], ekspresi: tawa, lirik: [0.5, 0], miring: 0.06, tangan: [[-100, 190], [40, 120]], gerak: [{nama: goyang_kepala, kuat: 0.08, laju: 8}], muncul: "b4.akhir+0.08", hilang: b5-0.1}
+      - {properti: rantang, id: s7rt, nempel: s7r.tangan_kiri, posisi: [4, 172], skala: 0.56, muncul: "b4.akhir+0.08", hilang: b5-0.1}
+      - {karakter: suami_ratih, id: s7b, varian: karyawan, skala: 1.2, tangan: [[-40, 130], [40, 150]], posisi: [1215, 900], ekspresi: tawa, lirik: [-0.5, 0], miring: -0.06, gerak: [{nama: goyang_kepala, kuat: 0.08, laju: 9}], muncul: "b4.akhir+0.08", hilang: b5-0.1}
+      - {properti: pintu_tangga, id: s8pt, posisi: [600, 1070], buka: {"b5@18%": 0, "b5@45%": 1}, muncul: b5-0.1}
+      - {properti: pintu_lift_luar, id: s8pl, posisi: [960, 1070], buka: 0, lantai: "5-6", isi: [], merah: 1, muncul: b5-0.1}
+      - {properti: kertas_lift, id: s8kl, posisi: [960, 610], muncul: b5-0.1}
+      - {karakter: ratih, id: s8r, varian: muda, skala: 1.2, posisi: [850, 900], ekspresi: senyum, mulut: senyum, lirik: {b5-0.1: [0.9, 0], "b5@62%": [0.9, 0], "b5@75%": [-0.8, 0]}, tangan: {b5-0.1: [[-100, 170], [90, 184]], "b5@18%": [[-165, 110], [90, 184]]}, muncul: b5-0.1}
+      - {properti: rantang, id: s8rt, nempel: s8r.tangan_kanan, posisi: [-4, 172], skala: 0.56, muncul: b5-0.1}
+      - {karakter: suami_ratih, id: s8b, varian: karyawan, skala: 1.2, tangan: [[-100, 184], [100, 184]], posisi: {b5-0.1: [1180, 900], "b5@50%": [1180, 900], akhir: [1110, 900]}, ekspresi: senyum, lirik: [-0.9, 0], gerak: [{nama: langkah, mulai: "b5@50%", tinggi: 8}], muncul: b5-0.1}
+      - {properti: layar, id: sudut, goyang: 0, isi: [{properti: foto, id: fn, posisi: [936, 214], lebar: 150, tinggi: 150, putar: 0.05, warna: "#F8D79C", isi: [{karakter: nala, id: fnn, kaki: tidak, posisi: [0, 123], skala: 0.489, ekspresi: senyum, alfa: 0.16}]}]}
+      - {properti: pojok, id: pojok, tanggal: "10 JUL 2017", jam: "12.05", alas: 0.5}
+    efek_suara:
+      - {nama: detak, mulai: 0, keras: 0.16}
+      - {nama: whoosh, mulai: b2-0.12, keras: 0.12}
+      - {nama: pop, mulai: "b2@62%", keras: 0.16, nada: 420}
+      - {nama: pop, mulai: "b2@84%", keras: 0.16, nada: 360}
+      - {nama: whoosh, mulai: "b5@20%", keras: 0.16}
 
   - id: tangga
     catatan: >
       Tangga kantor, sepi, cahaya siang dari jendela, angka LANTAI 5 besar di dinding. Musik pelan. Dua-duanya ngos-ngosan; Mas Bayu duduk duluan di anak tangga, Ratih ikut duduk. Di b3 Mas Bayu bicara ke sepatunya. Jeda b3: Ratih menatapnya, menunggu dia kabur. Di b4 dia baru melihat Ratih, untuk pertama kalinya tidak takut. Sesudah b4 Ratih menahan ketawa, lalu membuka rantang bunga-bunga itu, makan siang Arga, dan menyodorkan sendok. Gambar terakhir mereka makan berdua, sama-sama ketawa, foto Nala di pojok kanan berwarna sedikit. G-11: duduk di anak tangga yang sama, Ratih kiri, Mas Bayu kanan, rantang di tengah, kaki di anak tangga bawahnya dan kelihatan. Pojok: 10 JUL 2017, 12.20.
-    latar: {nama: lobi, foto: tidak}   # sementara; diganti tangga_kantor (latar baru) waktu produksi
+    latar: {nama: tangga_kantor}
     awal: 0.5
-    akhir: 1.3
+    akhir: 1.4
     musik: pelan
     naskah:
       - dialog: "Kali ini nggak kabur, Mas?"
+        teks: Kali ini nggak kabur Mas?
         oleh: ratih
         emosi: bercanda
         jeda: 0.5
@@ -175,13 +519,57 @@ adegan:
       - dialog: "Makan siang dulu aja, gimana?"
         oleh: suami_ratih
         emosi: hangat
+    kamera:
+      zoom: {0: 1.0, b2-0.12001: 1.06, b2-0.12: 1.583, "b2.akhir+0.14999": 1.678, "b2.akhir+0.15": 1.14, b3-0.12001: 1.208, b3-0.12: 1.647, "b3.akhir+0.14999": 1.746, "b3.akhir+0.15": 1.678, b4-0.14001: 1.779, b4-0.14: 1.36, "b4.akhir+0.11999": 1.442, "b4.akhir+0.12": 1.1, akhir: 1.166}
+      x: {0: 960, b2-0.12001: 960, b2-0.12: 1150, "b2.akhir+0.14999": 1150, "b2.akhir+0.15": 960, b3-0.12001: 960, b3-0.12: 1150, "b3.akhir+0.14999": 1150, "b3.akhir+0.15": 770, b4-0.14001: 770, b4-0.14: 1010, "b4.akhir+0.11999": 1010, "b4.akhir+0.12": 960}
+      y: {0: 600, b2-0.12001: 600, b2-0.12: 653.0, "b2.akhir+0.14999": 653.0, "b2.akhir+0.15": 640, b3-0.12001: 640, b3-0.12: 653.0, "b3.akhir+0.14999": 653.0, "b3.akhir+0.15": 653.0, b4-0.14001: 653.0, b4-0.14: 660, "b4.akhir+0.11999": 660, "b4.akhir+0.12": 640}
+    isi:
+      - {karakter: ratih, id: s1ra, varian: muda, posisi: [770, 806], skala: 1.2, ekspresi: senyum, mulut: senyum, alis: -0.3, lirik: [0.8, 0.5], tangan: [[-100, 190], [60, 190]], gerak: [{nama: goyang_kepala, kuat: 0.05, laju: 7}], hilang: b2-0.12}
+      - {properti: rantang, id: s1rt, nempel: s1ra.tangan_kiri, posisi: [4, 172], skala: 0.56, hilang: b2-0.12}
+      - {karakter: suami_ratih, id: s1b, posisi: [1150, 905], skala: 1.2, kaki: tidak, varian: karyawan, ekspresi: lega, mata: tutup, mulut: {"0": o, "b1@80%": datar}, lirik: [-0.5, -0.4], tangan: [[-70, 214], [70, 214]], gerak: [{nama: goyang_kepala, kuat: 0.05, laju: 7}], hilang: b2-0.12}
+      - {properti: kaki_duduk, id: s1bk, posisi: [1150, 905], skala: 1.2, warna: "#3B3F52", gelap: "#2F3242", hilang: b2-0.12}
+      - {properti: tempat_lain, id: s2tk, nama: tangga_kantor, opsi: [[lantai, ""]], muncul: b2-0.12, hilang: "b2.akhir+0.15"}
+      - {karakter: suami_ratih, id: s2b, posisi: [1150, 905], skala: 1.2, kaki: tidak, varian: karyawan, ekspresi: netral, alis: -0.4, mulut: datar, lirik: {b2-0.12: [0, 0], b2.akhir: [-0.7, -0.2]}, tangan: [[-70, 214], [70, 214]], gerak: [{nama: goyang_kepala, kuat: 0.05, laju: 7}], muncul: b2-0.12, hilang: "b2.akhir+0.15"}
+      - {properti: kaki_duduk, id: s2bk, posisi: [1150, 905], skala: 1.2, warna: "#3B3F52", gelap: "#2F3242", muncul: b2-0.12, hilang: "b2.akhir+0.15"}
+      - {properti: rantang, id: s3rt, posisi: [960, 912], skala: 0.6, muncul: "b2.akhir+0.15", hilang: b3-0.12}
+      - {karakter: ratih, id: s3r, posisi: [770, 905], skala: 1.2, kaki: tidak, varian: muda, ekspresi: tawa, lirik: [0.5, 0], miring: 0.07, tangan: [[-70, 214], [40, 120]], gerak: [{nama: goyang_kepala, kuat: 0.08, laju: 8}], muncul: "b2.akhir+0.15", hilang: b3-0.12}
+      - {properti: kaki_duduk, id: s3rk, posisi: [770, 905], skala: 1.2, warna: "#4B4038", gelap: "#3D342D", muncul: "b2.akhir+0.15", hilang: b3-0.12}
+      - {karakter: suami_ratih, id: s3b, posisi: [1150, 905], skala: 1.2, kaki: tidak, varian: karyawan, ekspresi: tawa, lirik: [-0.5, 0], miring: -0.07, tangan: [[-40, 130], [70, 214]], gerak: [{nama: goyang_kepala, kuat: 0.08, laju: 9}], muncul: "b2.akhir+0.15", hilang: b3-0.12}
+      - {properti: kaki_duduk, id: s3bk, posisi: [1150, 905], skala: 1.2, warna: "#3B3F52", gelap: "#2F3242", muncul: "b2.akhir+0.15", hilang: b3-0.12}
+      - {properti: tempat_lain, id: s4tk, nama: tangga_kantor, opsi: [[lantai, ""]], muncul: b3-0.12, hilang: "b3.akhir+0.15"}
+      - {properti: rantang, id: s4rt, posisi: [960, 912], skala: 0.6, muncul: b3-0.12, hilang: "b3.akhir+0.15"}
+      - {karakter: suami_ratih, id: s4b, posisi: [1150, 905], skala: 1.2, kaki: tidak, varian: karyawan, ekspresi: ragu, mulut: datar, lirik: [-0.1, 0.95], kepala: [0, 6], miring: 0.05, tangan: [[-70, 214], [70, 214]], muncul: b3-0.12, hilang: "b3.akhir+0.15"}
+      - {properti: kaki_duduk, id: s4bk, posisi: [1150, 905], skala: 1.2, warna: "#3B3F52", gelap: "#2F3242", muncul: b3-0.12, hilang: "b3.akhir+0.15"}
+      - {properti: tempat_lain, id: s5tk, nama: tangga_kantor, opsi: [[lantai, ""]], muncul: "b3.akhir+0.15", hilang: b4-0.14}
+      - {properti: rantang, id: s5rt, posisi: [960, 912], skala: 0.6, muncul: "b3.akhir+0.15", hilang: b4-0.14}
+      - {karakter: ratih, id: s5r, posisi: [770, 905], skala: 1.2, kaki: tidak, varian: muda, ekspresi: netral, mata: lebar, mulut: datar, alis: -0.4, lirik: [0.85, 0], tangan: [[-70, 214], [70, 214]], muncul: "b3.akhir+0.15", hilang: b4-0.14}
+      - {properti: kaki_duduk, id: s5rk, posisi: [770, 905], skala: 1.2, warna: "#4B4038", gelap: "#3D342D", muncul: "b3.akhir+0.15", hilang: b4-0.14}
+      - {properti: rantang, id: s6rt, posisi: [960, 912], skala: 0.6, muncul: b4-0.14, hilang: "b4.akhir+0.12"}
+      - {karakter: ratih, id: s6r, posisi: [770, 905], skala: 1.2, kaki: tidak, varian: muda, ekspresi: {b4-0.14: netral, "b4@75%": senyum}, mulut: {b4-0.14: datar, "b4@75%": senyum}, lirik: [0.85, 0], tangan: [[-70, 214], [70, 214]], muncul: b4-0.14, hilang: "b4.akhir+0.12"}
+      - {properti: kaki_duduk, id: s6rk, posisi: [770, 905], skala: 1.2, warna: "#4B4038", gelap: "#3D342D", muncul: b4-0.14, hilang: "b4.akhir+0.12"}
+      - {karakter: suami_ratih, id: s6ba, posisi: [1150, 905], skala: 1.2, kaki: tidak, varian: karyawan, ekspresi: netral, mulut: {b4-0.14: datar, b4.akhir: senyum}, alis: -0.3, lirik: {b4-0.14: [0, 0.7], "b4@25%": [0, 0.7], "b4@40%": [-0.85, 0]}, tangan: [[-70, 214], [70, 214]], muncul: b4-0.14, hilang: "b4.akhir+0.12"}
+      - {properti: kaki_duduk, id: s6bk, posisi: [1150, 905], skala: 1.2, warna: "#3B3F52", gelap: "#2F3242", muncul: b4-0.14, hilang: "b4.akhir+0.12"}
+      - {properti: rantang_buka, id: s7rb, posisi: [960, 912], skala: 0.64, penuh: {"b4.akhir+0.12": 1, akhir: 0.7}, muncul: "b4.akhir+0.12"}
+      - {karakter: ratih, id: s7r, posisi: [770, 905], skala: 1.2, kaki: tidak, varian: muda, ekspresi: tawa, lirik: [0.6, 0], miring: 0.05, tangan: [[-70, 214], [104, 40]], muncul: "b4.akhir+0.12"}
+      - {properti: kaki_duduk, id: s7rk, posisi: [770, 905], skala: 1.2, warna: "#4B4038", gelap: "#3D342D", muncul: "b4.akhir+0.12"}
+      - {properti: sendok, id: s7s1, nempel: s7r.tangan_kanan, posisi: [0, 0], skala: 1.1, jari: "#D99A68", muncul: "b4.akhir+0.12"}
+      - {karakter: suami_ratih, id: s7ba, posisi: [1150, 905], skala: 1.2, kaki: tidak, varian: karyawan, ekspresi: senang, mulut: tawa, lirik: [-0.6, 0], miring: -0.05, tangan: [[-104, 70], [70, 214]], muncul: "b4.akhir+0.12"}
+      - {properti: kaki_duduk, id: s7bk, posisi: [1150, 905], skala: 1.2, warna: "#3B3F52", gelap: "#2F3242", muncul: "b4.akhir+0.12"}
+      - {properti: sendok, id: s7s2, nempel: s7ba.tangan_kiri, posisi: [0, 0], skala: 1.1, jari: "#C98A5B", putar: 1.8, muncul: "b4.akhir+0.12"}
+      - {properti: layar, id: sudut, goyang: 0, isi: [{properti: foto, id: fn, posisi: [936, 214], lebar: 150, tinggi: 150, putar: 0.05, warna: "#F8D79C", isi: [{karakter: nala, id: fnn, kaki: tidak, posisi: [0, 123], skala: 0.489, ekspresi: senyum, alfa: {0: 0.16, "b4.akhir+0.3": 0.16, "b4.akhir+0.9": 0.5}}]}]}
+      - {properti: pojok, id: pojok, tanggal: "10 JUL 2017", jam: "12.20", alas: 0.5}
+    efek_suara:
+      - {nama: detak, mulai: 0, keras: 0.12}
+      - {nama: pop, mulai: "b3@94%", keras: 0.12, nada: 200}
+      - {nama: pop, mulai: "b4.akhir+0.12", keras: 0.2, nada: 420}
+      - {nama: ting, mulai: "b4.akhir+0.4", keras: 0.1}
 
   - id: dua_jam
     catatan: >
       Label DUA JAM KEMUDIAN. Arga dan Dito duduk di lantai lift, punggung ke dinding. Sesudah b3 bunyi ting, pintunya terbuka, silau: Ratih dan Mas Bayu berdiri berdampingan, masih tertawa berdua, rantang di tangan Ratih. Di b5 rantang dibuka dan dibalik: kosong. Di b6 ada nasi di pipi Mas Bayu. Muka Arga: lapar, lalu melihat mereka berdua, lalu pelan-pelan senyum. G-11: Dito duduk di kiri, Arga di kanan, kaki selonjor di lantai lift; Ratih dan Mas Bayu berdiri di lantai kantor di balik pintu, badan utuh. Pojok: 10 JUL 2017, 14.00.
     latar: {nama: lift, luar: silau}
     awal: 0.4
-    akhir: 0.6
+    akhir: 0.85
     naskah:
       - dialog: "Kenapa lu ngotot jodohin mereka?"
         oleh: dito
@@ -206,11 +594,107 @@ adegan:
       - dialog: "Enak, Mas."
         oleh: suami_ratih
         emosi: senang
+    kamera:
+      zoom: {0: 1.0, b2-0.12001: 1.06, b2-0.12: 1.619, b3-0.14001: 1.716, b3-0.14: 1.652, "b3.akhir+0.14999": 1.751, "b3.akhir+0.15": 1.0, "b4@42%-0.00001": 1.06, "b4@42%": 1.553, b5-0.15001: 1.646, b5-0.15: 1.7, b6-0.14001: 1.802, b6-0.14: 1.85, "b6.akhir+0.11999": 1.961, "b6.akhir+0.12": 1.652, akhir: 1.751}
+      x: {0: 960, b2-0.12001: 960, b2-0.12: 1258, b3-0.14001: 1258, b3-0.14: 662, "b3.akhir+0.14999": 662, "b3.akhir+0.15": 960, "b4@42%-0.00001": 960, "b4@42%": 1228, b5-0.15001: 1228, b5-0.15: 890, b6-0.14001: 890, b6-0.14: 1115, "b6.akhir+0.11999": 1115, "b6.akhir+0.12": 1258}
+      y: {0: 790, b2-0.12001: 790, b2-0.12: 888.5, b3-0.14001: 888.5, b3-0.14: 888.5, "b3.akhir+0.14999": 888.5, "b3.akhir+0.15": 805, "b4@42%-0.00001": 805, "b4@42%": 888.5, b5-0.15001: 888.5, b5-0.15: 600, b6-0.14001: 600, b6-0.14: 585, "b6.akhir+0.11999": 585, "b6.akhir+0.12": 888.5}
+    isi:
+      - {properti: pintu_lift, id: s1lp, posisi: [960, 1060], lapis: 1, buka: 0, hilang: b2-0.12}
+      - {properti: panel_lift, id: s1ln, posisi: [960, -70], lantai: "5-6", jam: "14.00", arah: diam, hilang: b2-0.12}
+      - {properti: interkom, id: s1li, posisi: [1395, 640], hilang: b2-0.12}
+      - {properti: tombol_lift, id: s1lt, posisi: [1395, 350], hilang: b2-0.12}
+      - {karakter: dito, id: s1d, posisi: [662, 1130], skala: 1.15, kaki: tidak, tangan: [[-104, 196], [104, 196]], ekspresi: ngantuk, mulut: datar, lirik: {"0": [0, 0.5], "b1@8%": [0, 0.5], "b1@20%": [0.9, 0]}, hilang: b2-0.12}
+      - {properti: kaki_sila, id: s1dk, posisi: [662, 1130], skala: 1.15, warna: "#4B4038", gelap: "#3D342D", kulit: "#3B2A2A", hilang: b2-0.12}
+      - {karakter: arga, id: s1a, posisi: [1258, 1130], skala: 1.15, tangan: [[-104, 196], [104, 196]], kaki: tidak, ekspresi: ngantuk, mulut: gemetar, lirik: [-0.2, 0.6], hilang: b2-0.12}
+      - {properti: kaki_sila, id: s1ak, posisi: [1258, 1130], skala: 1.15, warna: "#3E5077", gelap: "#33436A", kulit: "#3B2A2A", hilang: b2-0.12}
+      - {properti: lengan_panjang, id: s1al, posisi: [1258, 1130], skala: 1.15, tangan: [[-104, 196], [104, 196]], hilang: b2-0.12}
+      - {properti: gelap, id: s1mg, kuat: 0.46, warna: "#4A0A16", lampu: [[960, 420, 820, 0.8]], hilang: b2-0.12}
+      - {properti: cahaya, id: s1mc, posisi: [960, -260], jari: 760, warna: "#FF3B2F", kuat: 0.34, hilang: b2-0.12}
+      - {properti: layar, id: s1lb, goyang: 0, isi: [{properti: label, id: dj, teks: DUA JAM KEMUDIAN, posisi: [540, 450], ukuran: 76, cara_muncul: pop, warna: "#24304F", putar: -0.02, muncul: 0.05}], hilang: b2-0.12}
+      - {properti: pintu_lift, id: s2lp, posisi: [960, 1060], lapis: 1, buka: 0, muncul: b2-0.12, hilang: b3-0.14}
+      - {properti: panel_lift, id: s2ln, posisi: [960, -70], lantai: "5-6", jam: "14.00", arah: diam, muncul: b2-0.12, hilang: b3-0.14}
+      - {properti: interkom, id: s2li, posisi: [1395, 640], muncul: b2-0.12, hilang: b3-0.14}
+      - {properti: tombol_lift, id: s2lt, posisi: [1395, 350], muncul: b2-0.12, hilang: b3-0.14}
+      - {karakter: dito, id: s2d, posisi: [662, 1130], skala: 1.15, kaki: tidak, tangan: [[-104, 196], [104, 196]], ekspresi: netral, muncul: b2-0.12, hilang: b3-0.14}
+      - {properti: kaki_sila, id: s2dk, posisi: [662, 1130], skala: 1.15, warna: "#4B4038", gelap: "#3D342D", kulit: "#3B2A2A", muncul: b2-0.12, hilang: b3-0.14}
+      - {karakter: arga, id: s2a, posisi: [1258, 1130], skala: 1.15, tangan: [[-104, 196], [104, 196]], kaki: tidak, ekspresi: sedih, mulut: datar, lirik: {b2-0.12: [0, 0.7], "b2@30%": [0, 0.7], "b2@60%": [-0.3, -0.2]}, muncul: b2-0.12, hilang: b3-0.14}
+      - {properti: kaki_sila, id: s2ak, posisi: [1258, 1130], skala: 1.15, warna: "#3E5077", gelap: "#33436A", kulit: "#3B2A2A", muncul: b2-0.12, hilang: b3-0.14}
+      - {properti: lengan_panjang, id: s2al, posisi: [1258, 1130], skala: 1.15, tangan: [[-104, 196], [104, 196]], muncul: b2-0.12, hilang: b3-0.14}
+      - {properti: gelap, id: s2mg, kuat: 0.46, warna: "#4A0A16", lampu: [[960, 420, 820, 0.8]], muncul: b2-0.12, hilang: b3-0.14}
+      - {properti: cahaya, id: s2mc, posisi: [960, -260], jari: 760, warna: "#FF3B2F", kuat: 0.34, muncul: b2-0.12, hilang: b3-0.14}
+      - {properti: pintu_lift, id: s3lp, posisi: [960, 1060], lapis: 1, buka: 0, muncul: b3-0.14, hilang: "b3.akhir+0.15"}
+      - {properti: panel_lift, id: s3ln, posisi: [960, -70], lantai: "5-6", jam: "14.00", arah: diam, muncul: b3-0.14, hilang: "b3.akhir+0.15"}
+      - {properti: interkom, id: s3li, posisi: [1395, 640], muncul: b3-0.14, hilang: "b3.akhir+0.15"}
+      - {properti: tombol_lift, id: s3lt, posisi: [1395, 350], muncul: b3-0.14, hilang: "b3.akhir+0.15"}
+      - {karakter: dito, id: s3da, posisi: [662, 1130], skala: 1.15, kaki: tidak, tangan: [[-104, 196], [104, 196]], ekspresi: netral, mulut: datar, kelopak: 0.25, lirik: {b3-0.14: [0.9, 0], "b3@30%": [0.9, 0], "b3@50%": [0, 0]}, muncul: b3-0.14, hilang: "b3.akhir+0.15"}
+      - {properti: kaki_sila, id: s3dk, posisi: [662, 1130], skala: 1.15, warna: "#4B4038", gelap: "#3D342D", kulit: "#3B2A2A", muncul: b3-0.14, hilang: "b3.akhir+0.15"}
+      - {karakter: arga, id: s3a, posisi: [1258, 1130], skala: 1.15, tangan: [[-104, 196], [104, 196]], kaki: tidak, ekspresi: sedih, muncul: b3-0.14, hilang: "b3.akhir+0.15"}
+      - {properti: kaki_sila, id: s3ak, posisi: [1258, 1130], skala: 1.15, warna: "#3E5077", gelap: "#33436A", kulit: "#3B2A2A", muncul: b3-0.14, hilang: "b3.akhir+0.15"}
+      - {properti: lengan_panjang, id: s3al, posisi: [1258, 1130], skala: 1.15, tangan: [[-104, 196], [104, 196]], muncul: b3-0.14, hilang: "b3.akhir+0.15"}
+      - {properti: gelap, id: s3mg, kuat: 0.46, warna: "#4A0A16", lampu: [[960, 420, 820, 0.8]], muncul: b3-0.14, hilang: "b3.akhir+0.15"}
+      - {properti: cahaya, id: s3mc, posisi: [960, -260], jari: 760, warna: "#FF3B2F", kuat: 0.34, muncul: b3-0.14, hilang: "b3.akhir+0.15"}
+      - {karakter: ratih, id: s4ra, varian: muda, posisi: [910, 838], skala: 1.15, lapis: 1, ekspresi: tawa, lirik: [0.7, 0], tangan: [[-96, 190], [40, 120]], muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {properti: rantang, id: s4rt, nempel: s4ra.tangan_kiri, posisi: [4, 165], skala: 0.54, lapis: 1, muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {karakter: suami_ratih, id: s4b, varian: karyawan, posisi: [1135, 838], skala: 1.15, lapis: 1, ekspresi: tawa, lirik: [-0.7, 0], tangan: [[-60, 140], [96, 184]], muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {properti: pintu_lift, id: s4lp, posisi: [960, 1060], lapis: 1, buka: {"b3.akhir+0.25": 0, "b3.akhir+0.8": 1}, muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {properti: panel_lift, id: s4ln, posisi: [960, -70], lantai: {"b3.akhir+0.15": "10"}, jam: "14.00", arah: diam, muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {properti: interkom, id: s4li, posisi: [1395, 640], muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {properti: tombol_lift, id: s4lt, posisi: [1395, 350], muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {karakter: dito, id: s4da, posisi: [662, 1130], skala: 1.15, kaki: tidak, tangan: [[-104, 196], [104, 196]], ekspresi: {"b3.akhir+0.15": netral, "b3.akhir+0.4": kaget}, lirik: [0.8, -0.7], muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {properti: kaki_sila, id: s4dk, posisi: [662, 1130], skala: 1.15, warna: "#4B4038", gelap: "#3D342D", kulit: "#3B2A2A", muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {karakter: arga, id: s4a, posisi: [1258, 1130], skala: 1.15, tangan: [[-104, 196], [104, 196]], kaki: tidak, ekspresi: {"b3.akhir+0.15": sedih, "b3.akhir+0.4": kaget}, lirik: [-0.8, -0.7], muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {properti: kaki_sila, id: s4ak, posisi: [1258, 1130], skala: 1.15, warna: "#3E5077", gelap: "#33436A", kulit: "#3B2A2A", muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {properti: lengan_panjang, id: s4al, posisi: [1258, 1130], skala: 1.15, tangan: [[-104, 196], [104, 196]], muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {properti: gelap, id: s4mg, kuat: 0.46, warna: "#4A0A16", lampu: [[960, 420, 820, 0.8]], hilang: "b3.akhir+0.3", muncul: "b3.akhir+0.15"}
+      - {properti: cahaya, id: s4mc, posisi: [960, -260], jari: 760, warna: "#FF3B2F", kuat: 0.34, hilang: "b3.akhir+0.3", muncul: "b3.akhir+0.15"}
+      - {properti: cahaya, id: s4ch, posisi: [960, 620], jari: 900, warna: "#FFF3CF", kuat: {"b3.akhir+0.3": 0, "b3.akhir+0.8": 0.1}, muncul: "b3.akhir+0.15", hilang: "b4@42%"}
+      - {properti: pintu_lift, id: s5lp, posisi: [960, 1060], lapis: 1, buka: 1, muncul: "b4@42%", hilang: b5-0.15}
+      - {properti: panel_lift, id: s5ln, posisi: [960, -70], lantai: "10", jam: "14.00", arah: diam, muncul: "b4@42%", hilang: b5-0.15}
+      - {properti: interkom, id: s5li, posisi: [1395, 640], muncul: "b4@42%", hilang: b5-0.15}
+      - {properti: tombol_lift, id: s5lt, posisi: [1395, 350], muncul: "b4@42%", hilang: b5-0.15}
+      - {karakter: dito, id: s5da, posisi: [662, 1130], skala: 1.15, kaki: tidak, tangan: [[-104, 196], [104, 196]], ekspresi: netral, lirik: [0.8, -0.7], muncul: "b4@42%", hilang: b5-0.15}
+      - {properti: kaki_sila, id: s5dk, posisi: [662, 1130], skala: 1.15, warna: "#4B4038", gelap: "#3D342D", kulit: "#3B2A2A", muncul: "b4@42%", hilang: b5-0.15}
+      - {karakter: arga, id: s5aa, posisi: [1258, 1130], skala: 1.15, tangan: [[-60, 130], [60, 130]], kaki: tidak, ekspresi: netral, mata: basah, mulut: senyum, alis: -0.6, lirik: [-0.8, -0.6], muncul: "b4@42%", hilang: b5-0.15}
+      - {properti: kaki_sila, id: s5ak, posisi: [1258, 1130], skala: 1.15, warna: "#3E5077", gelap: "#33436A", kulit: "#3B2A2A", muncul: "b4@42%", hilang: b5-0.15}
+      - {properti: lengan_panjang, id: s5al, posisi: [1258, 1130], skala: 1.15, tangan: [[-60, 130], [60, 130]], muncul: "b4@42%", hilang: b5-0.15}
+      - {properti: rantang_buka, id: s6ro, posisi: {b5-0.15: [718, 650], "b5@30%": [718, 650], "b5@70%": [718, 566]}, skala: 0.8, jumlah: 1, penuh: 0, lapis: 1, putar: {"b5@30%": 0, "b5@70%": 3.0}, muncul: b5-0.15, hilang: b6-0.14}
+      - {karakter: ratih, id: s6r, varian: muda, posisi: [910, 838], skala: 1.15, lapis: 1, ekspresi: netral, mulut: datar, lirik: [0.7, 0.7], tangan: [[-118, 20], [96, 190]], muncul: b5-0.15, hilang: b6-0.14}
+      - {karakter: suami_ratih, id: s6b, varian: karyawan, posisi: [1135, 838], skala: 1.15, lapis: 1, ekspresi: senyum, lirik: [-0.9, 0.3], tangan: [[-96, 184], [96, 184]], muncul: b5-0.15, hilang: b6-0.14}
+      - {properti: pintu_lift, id: s6lp, posisi: [960, 1060], lapis: 1, buka: 1, muncul: b5-0.15, hilang: b6-0.14}
+      - {properti: panel_lift, id: s6ln, posisi: [960, -70], lantai: "10", jam: "14.00", arah: diam, muncul: b5-0.15, hilang: b6-0.14}
+      - {properti: interkom, id: s6li, posisi: [1395, 640], muncul: b5-0.15, hilang: b6-0.14}
+      - {properti: tombol_lift, id: s6lt, posisi: [1395, 350], muncul: b5-0.15, hilang: b6-0.14}
+      - {karakter: ratih, id: s7r, varian: muda, posisi: [910, 838], skala: 1.15, lapis: 1, ekspresi: senyum, lirik: [0.8, 0], muncul: b6-0.14, hilang: "b6.akhir+0.12"}
+      - {karakter: suami_ratih, id: s7ba, varian: karyawan, posisi: [1135, 838], skala: 1.15, lapis: 1, ekspresi: senyum, mulut: senyum, lirik: [0.2, 0.7], tangan: [[-40, 170], [40, 170]], muncul: b6-0.14, hilang: "b6.akhir+0.12"}
+      - {properti: nasi_pipi, id: s7np, nempel: s7ba.mulut, posisi: [0, 0], skala: 1.15, lapis: 1, muncul: b6-0.14, hilang: "b6.akhir+0.12"}
+      - {properti: pintu_lift, id: s7lp, posisi: [960, 1060], lapis: 1, buka: 1, muncul: b6-0.14, hilang: "b6.akhir+0.12"}
+      - {properti: panel_lift, id: s7ln, posisi: [960, -70], lantai: "10", jam: "14.00", arah: diam, muncul: b6-0.14, hilang: "b6.akhir+0.12"}
+      - {properti: interkom, id: s7li, posisi: [1395, 640], muncul: b6-0.14, hilang: "b6.akhir+0.12"}
+      - {properti: tombol_lift, id: s7lt, posisi: [1395, 350], muncul: b6-0.14, hilang: "b6.akhir+0.12"}
+      - {properti: pintu_lift, id: s8lp, posisi: [960, 1060], lapis: 1, buka: 1, muncul: "b6.akhir+0.12"}
+      - {properti: panel_lift, id: s8ln, posisi: [960, -70], lantai: "10", jam: "14.00", arah: diam, muncul: "b6.akhir+0.12"}
+      - {properti: interkom, id: s8li, posisi: [1395, 640], muncul: "b6.akhir+0.12"}
+      - {properti: tombol_lift, id: s8lt, posisi: [1395, 350], muncul: "b6.akhir+0.12"}
+      - {karakter: dito, id: s8d, posisi: [662, 1130], skala: 1.15, kaki: tidak, tangan: [[-104, 196], [104, 196]], ekspresi: netral, lirik: [0.8, -0.7], muncul: "b6.akhir+0.12"}
+      - {properti: kaki_sila, id: s8dk, posisi: [662, 1130], skala: 1.15, warna: "#4B4038", gelap: "#3D342D", kulit: "#3B2A2A", muncul: "b6.akhir+0.12"}
+      - {karakter: arga, id: s8a, posisi: [1258, 1130], skala: 1.15, tangan: [[-60, 130], [60, 130]], kaki: tidak, ekspresi: {"b6.akhir+0.12": ragu, "b6.akhir+0.42": senyum}, mulut: {"b6.akhir+0.12": datar, "b6.akhir+0.42": senyum}, mata: {"b6.akhir+0.12": buka, "b6.akhir+0.42": basah}, lirik: {"b6.akhir+0.12": [-0.9, -0.6], "b6.akhir+0.3": [-0.6, -0.7]}, muncul: "b6.akhir+0.12"}
+      - {properti: kaki_sila, id: s8ak, posisi: [1258, 1130], skala: 1.15, warna: "#3E5077", gelap: "#33436A", kulit: "#3B2A2A", muncul: "b6.akhir+0.12"}
+      - {properti: lengan_panjang, id: s8al, posisi: [1258, 1130], skala: 1.15, tangan: [[-60, 130], [60, 130]], muncul: "b6.akhir+0.12"}
+      - {properti: layar, id: sudut, goyang: 0, isi: [{properti: foto, id: fn, posisi: [936, 214], lebar: 150, tinggi: 150, putar: 0.05, warna: "#F8D79C", isi: [{karakter: nala, id: fnn, kaki: tidak, posisi: [0, 123], skala: 0.489, ekspresi: senyum, alfa: 0.5}]}]}
+      - {properti: pojok, id: pojok, tanggal: "10 JUL 2017", jam: "14.00", alas: 0.5}
+    efek_suara:
+      - {nama: pop, mulai: 0.05, keras: 0.2}
+      - {nama: detak, mulai: "b1.akhir+0.1", keras: 0.2}
+      - {nama: pop, mulai: "b2.akhir+0.05", keras: 0.25, nada: 90}
+      - {nama: ting, mulai: "b3.akhir+0.2", keras: 0.34}
+      - {nama: whoosh, mulai: "b3.akhir+0.35", keras: 0.22}
+      - {nama: pop, mulai: "b5@70%", keras: 0.26, nada: 170}
+      - {nama: pop, mulai: b6-0.1, keras: 0.12, nada: 440}
 
   - id: jadian
     catatan: >
       Label TIGA MINGGU KEMUDIAN. Lobi, pintu lift terbuka dan terang, kertas LIFT RUSAK sudah dicoret jadi LIFT BAGUS. Arga menahan pintu lift dengan badannya, Dito di sebelahnya. Ratih dan Mas Bayu lewat membawa rantang, bergandengan (kelihatan mulai b2), ke pintu tangga. Di b3 Ratih menoleh, menunjuk Arga. Di b4 muka Arga persis gambar waktu dia bilang "Nggak." di telepon, matanya melirik; Dito melihat dia, tidak percaya. Di b5 foto Nala di pojok kanan membesar dan berwarna lagi, tapi satu sudutnya tetap pudar; di belakangnya Arga tersenyum, matanya basah. Berhenti di situ, langsung ke penutup follow dan lonceng. G-11: Arga dan Dito berdiri di kanan di depan lift, Ratih dan Mas Bayu di kiri di depan pintu tangga, badan utuh sampai kaki. Pojok: 31 JUL 2017, 12.00.
-    latar: {nama: lobi, foto: tidak}
+    latar: {nama: lobi_gedung}
     awal: 0.3
     akhir: 0.9
     naskah:
@@ -232,3 +716,53 @@ adegan:
         jeda: 0.8
       - narasi: "Dua tahun lagi, Nala lahir."
         emosi: haru
+    kamera:
+      zoom: {0: 0.82, b2-0.14001: 0.869, b2-0.14: 1.32, b3-0.14001: 1.4, b3-0.14: 1.52, b4-0.20001: 1.611, b4-0.2: 1.42, b5-0.20001: 1.505, b5-0.2: 1.3, akhir: 1.365}
+      x: {0: 935, b2-0.14001: 935, b2-0.14: 660, b3-0.14001: 660, b3-0.14: 575, b4-0.20001: 575, b4-0.2: 1195, b5-0.20001: 1195, b5-0.2: 1080}
+      y: {0: 640, b2-0.14001: 640, b2-0.14: 720, b3-0.14001: 730, b3-0.14: 663.5, b4-0.20001: 663.5, b4-0.2: 660, b5-0.20001: 660, b5-0.2: 400}
+    isi:
+      - {properti: pintu_tangga, id: s1pt, posisi: [600, 1070], buka: 0, hilang: b2-0.14}
+      - {properti: pintu_lift_luar, id: s1pl, posisi: [960, 1070], buka: 1, lantai: "1", isi: [], hilang: b2-0.14}
+      - {properti: kertas_lift, id: s1kl, posisi: [1212, 312], skala: 0.62, bagus: 1, hilang: b2-0.14}
+      - {karakter: dito, id: s1d, posisi: [1335, 905], skala: 1.15, ekspresi: senyum, lirik: [-0.8, 0], tangan: [[-100, 180], [100, 180]], hilang: b2-0.14}
+      - {karakter: arga, id: s1aa, posisi: [1080, 905], skala: 1.15, tangan: [[-130, 60], [96, 182]], ekspresi: senang, mulut: senyum, lirik: [-0.8, 0], hilang: b2-0.14}
+      - {properti: lengan_panjang, id: s1al, posisi: [1080, 905], skala: 1.15, tangan: [[-130, 60], [96, 182]], hilang: b2-0.14}
+      - {karakter: ratih, id: s1ra, varian: muda, posisi: [545, 905], skala: 1.15, tangan: [[-96, 190], [100, 176]], ekspresi: netral, lirik: [0.5, -0.2], hilang: b2-0.14}
+      - {karakter: suami_ratih, id: s1ba, varian: karyawan, posisi: [775, 905], skala: 1.15, tangan: [[-100, 176], [96, 190]], ekspresi: netral, lirik: [0.6, 0], hilang: b2-0.14}
+      - {properti: tangan, id: s1gd, posisi: [660.0, 860], pose: jabat, skala: 0.5, kulit: "#D99A68", bayang: "#BC7D4E", kulit2: "#C98A5B", bayang2: "#AC7146", hilang: b2-0.14}
+      - {properti: rantang, id: s1rt, nempel: s1ba.tangan_kanan, posisi: [-4, 165], skala: 0.54, hilang: b2-0.14}
+      - {properti: layar, id: s1lb, goyang: 0, isi: [{properti: label, id: tm, teks: TIGA MINGGU KEMUDIAN, posisi: [540, 408], ukuran: 64, cara_muncul: pop, warna: "#24304F", putar: -0.02, muncul: 0.05}], hilang: b2-0.14}
+      - {properti: pintu_tangga, id: s2pt, posisi: [600, 1070], buka: 0, muncul: b2-0.14, hilang: b3-0.14}
+      - {properti: pintu_lift_luar, id: s2pl, posisi: [960, 1070], buka: 1, lantai: "1", isi: [], muncul: b2-0.14, hilang: b3-0.14}
+      - {properti: kertas_lift, id: s2kl, posisi: [1212, 312], skala: 0.62, bagus: 1, muncul: b2-0.14, hilang: b3-0.14}
+      - {karakter: ratih, id: s2r, varian: muda, posisi: [545, 905], skala: 1.15, tangan: [[-96, 190], [100, 176]], ekspresi: senang, mulut: senyum, lirik: {b2-0.14: [0.9, 0], "b2@50%": [0.9, 0], "b2@70%": [0.4, 0]}, muncul: b2-0.14, hilang: b3-0.14}
+      - {karakter: suami_ratih, id: s2b, varian: karyawan, posisi: [775, 905], skala: 1.15, tangan: [[-100, 176], [96, 190]], ekspresi: senyum, lirik: {b2-0.14: [0.8, 0], "b2@50%": [0.8, 0], "b2@75%": [-0.8, 0]}, muncul: b2-0.14, hilang: b3-0.14}
+      - {properti: tangan, id: s2gd, posisi: [660.0, 860], pose: jabat, skala: 0.5, kulit: "#D99A68", bayang: "#BC7D4E", kulit2: "#C98A5B", bayang2: "#AC7146", muncul: b2-0.14, hilang: b3-0.14}
+      - {properti: rantang, id: s2rt, nempel: s2b.tangan_kanan, posisi: [-4, 165], skala: 0.54, muncul: b2-0.14, hilang: b3-0.14}
+      - {properti: pintu_tangga, id: s3pt, posisi: [600, 1070], buka: 0, muncul: b3-0.14, hilang: b4-0.2}
+      - {properti: pintu_lift_luar, id: s3pl, posisi: [960, 1070], buka: 1, lantai: "1", isi: [], muncul: b3-0.14, hilang: b4-0.2}
+      - {properti: kertas_lift, id: s3kl, posisi: [1212, 312], skala: 0.62, bagus: 1, muncul: b3-0.14, hilang: b4-0.2}
+      - {karakter: ratih, id: s3r, varian: muda, posisi: [545, 905], skala: 1.15, tangan: [[-122, 30], [100, 176]], ekspresi: senyum, mulut: senyum, alis: 0.6, lirik: [0.9, 0], miring: 0.06, muncul: b3-0.14, hilang: b4-0.2}
+      - {karakter: suami_ratih, id: s3b, varian: karyawan, posisi: [775, 905], skala: 1.15, tangan: [[-100, 176], [96, 190]], ekspresi: senyum, lirik: [-0.7, 0], muncul: b3-0.14, hilang: b4-0.2}
+      - {properti: tangan, id: s3gd, posisi: [660.0, 860], pose: jabat, skala: 0.5, kulit: "#D99A68", bayang: "#BC7D4E", kulit2: "#C98A5B", bayang2: "#AC7146", muncul: b3-0.14, hilang: b4-0.2}
+      - {properti: rantang, id: s3rt, nempel: s3b.tangan_kanan, posisi: [-4, 165], skala: 0.54, muncul: b3-0.14, hilang: b4-0.2}
+      - {properti: tangan, id: s3tn, pose: dua, jumlah: 1, nempel: s3r.tangan_kiri, posisi: [0, 0], skala: 0.7, putar: 0, kulit: "#D99A68", bayang: "#BC7D4E", muncul: b3-0.14, hilang: b4-0.2}
+      - {properti: pintu_tangga, id: s4pt, posisi: [600, 1070], buka: 0, muncul: b4-0.2, hilang: b5-0.2}
+      - {properti: pintu_lift_luar, id: s4pl, posisi: [960, 1070], buka: 1, lantai: "", isi: [], muncul: b4-0.2, hilang: b5-0.2}
+      - {properti: kertas_lift, id: s4kl, posisi: [1212, 312], skala: 0.62, bagus: 1, muncul: b4-0.2, hilang: b5-0.2}
+      - {karakter: dito, id: s4d, posisi: [1335, 905], skala: 1.15, ekspresi: curiga, kelopak: 0.2, lirik: [-0.9, 0], tangan: [[-100, 180], [100, 180]], muncul: b4-0.2, hilang: b5-0.2}
+      - {karakter: arga, id: s4a, posisi: [1080, 905], skala: 1.15, tangan: [[-96, 182], [96, 182]], ekspresi: netral, alis: -0.3, mulut: datar, lirik: {b4-0.2: [-0.9, 0], b4-0.02: [0, 0], b4.akhir: [0, 0], "b4.akhir+0.15": [-0.95, 0.1]}, muncul: b4-0.2, hilang: b5-0.2}
+      - {properti: lengan_panjang, id: s4al, posisi: [1080, 905], skala: 1.15, tangan: [[-96, 182], [96, 182]], muncul: b4-0.2, hilang: b5-0.2}
+      - {properti: pintu_tangga, id: s5pt, posisi: [600, 1070], buka: 0, muncul: b5-0.2}
+      - {properti: pintu_lift_luar, id: s5pl, posisi: [960, 1070], buka: 1, lantai: "", isi: [], muncul: b5-0.2}
+      - {karakter: arga, id: s5ag, posisi: [1080, 905], skala: 1.15, tangan: [[-96, 182], [96, 182]], ekspresi: senyum, mata: basah, alis: -0.4, lirik: [0, -0.7], muncul: b5-0.2}
+      - {properti: lengan_panjang, id: s5al, posisi: [1080, 905], skala: 1.15, tangan: [[-96, 182], [96, 182]], muncul: b5-0.2}
+      - {properti: layar, id: sudut, goyang: 0, isi: [{properti: foto, id: fn, posisi: {b5-0.2: [936, 214], "b5@30%": [540, 560]}, skala: {b5-0.2: 1, "b5@30%": 2.9}, lebar: 150, tinggi: 150, putar: {b5-0.2: 0.05, "b5@30%": -0.03}, warna: "#F8D79C", pudar: {b5-0.2: 0, "b5@55%": 0, "b5@80%": 0.9}, isi: [{karakter: nala, id: fnnk, kaki: tidak, posisi: [0, 123], skala: 0.489, ekspresi: {0: senyum, "b5@55%": senang}, alfa: {0: 0.6, "b5@20%": 0.6, "b5@60%": 1}}]}]}
+      - {properti: pojok, id: pojok, tanggal: "31 JUL 2017", jam: "12.00", alas: 0.5}
+    efek_suara:
+      - {nama: pop, mulai: 0.05, keras: 0.2}
+      - {nama: ting, mulai: b1-0.1, keras: 0.16}
+      - {nama: pop, mulai: "b2@20%", keras: 0.14, nada: 440}
+      - {nama: pop, mulai: "b4.akhir+0.1", keras: 0.2, nada: 170}
+      - {nama: whoosh, mulai: b5-0.2, keras: 0.16}
+      - {nama: ting, mulai: "b5@55%", keras: 0.16}

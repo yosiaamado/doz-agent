@@ -39,7 +39,19 @@ def kemeja(c, belakang):
         el(c, 0, 62 + i * 42, 5, 5, "#FFF9EC")
 
 
+def kemeja_kartu(c, belakang):
+    """His first job at Kopi Kenalan: the shirt with an orange lanyard and a staff card."""
+    kemeja(c, belakang)
+    if not belakang:
+        for q in (-1, 1):
+            line(c, [(q * 38, 6), (q * 5, 116)], "#E8743B", 8)
+        box(c, -28, 112, 56, 70, "#FFF9EC", 7)
+        box(c, -28, 112, 56, 18, "#8A4B2E", 7)
+        el(c, 0, 148, 11, 11, "#C98A5B")
+        box(c, -16, 164, 32, 8, "#B9A98A", 4)
+
+
 _D = dict(kulit=KULIT, bayang="#AC7146", baju="#57A96C", baju2="#458C58", celana="#3B3F52", w=86, T=215, kaki=195,
           dewasa=True, rambut=rambut, motif=kemeja)
-VARIAN = {"biasa": _D, "tua": dict(_D, rambut=beruban)}
+VARIAN = {"biasa": _D, "karyawan": dict(_D, motif=kemeja_kartu), "tua": dict(_D, rambut=beruban)}
 SUARA = {"piper": dict(nada=-2, tempo=1.0), "gemini": dict(voice="Iapetus")}

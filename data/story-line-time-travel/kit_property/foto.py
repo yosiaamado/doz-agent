@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(tempat="polos", bingkai=True, lebar=300, tinggi=340, hati=0, warna="#F3C9B5")
+OPSI = dict(tempat="polos", bingkai=True, lebar=300, tinggi=340, hati=0, warna="#F3C9B5", pudar=0)
 TEMPAT = ("polos", "kantor", "sekolah", "rumah")
 
 
@@ -58,6 +58,13 @@ def gambar(c, t, o):
     box(c, -w / 2, -h / 2, w, h, o["warna"])
     _tempat(c, o["tempat"], w, h)
     o["_isi"](c)
+    if o["pudar"]:  # one corner stays pale
+        g = cr.LinearGradient(w * .5, h * .5, w * .02, h * .08)
+        for u, a in ((0, 1), (.45, .9), (1, 0)):
+            g.add_color_stop_rgba(u, *hx("#FFFDF6", a * o["pudar"]))
+        c.set_source(g)
+        c.rectangle(-w / 2, -h / 2, w, h)
+        c.fill()
     c.restore()
     if o["hati"] > 0:
         _hati(c, 0, -h * .36 - 5 * sin(o["_t"] * 4), 30 * o["hati"], min(1, o["hati"]))

@@ -99,6 +99,22 @@ def _blus(c, belakang):
     box(c, -12, 128, 24, 20, "#8FC7D8", 3)
 
 
+def _mas_rapi(c, belakang):
+    """Office worker: short hair combed up, round glasses."""
+    if belakang:
+        el(c, 0, -6, 97, 92, "#33201C")
+        return
+    el(c, 0, 0, 94, 90, "#C98A5B")
+    c.new_path()
+    c.move_to(-94, -4)
+    c.curve_to(-104, -84, -72, -118, -20, -126)
+    c.curve_to(40, -138, 108, -96, 94, -4)
+    c.curve_to(88, -40, 66, -62, 30, -66)
+    c.curve_to(-20, -72, -74, -60, -94, -4)
+    col(c, "#33201C")
+    c.fill()
+
+
 def _helm_sopir(c, belakang):
     if not belakang:
         c.new_path()  # moustache
@@ -140,6 +156,8 @@ VARIAN = {
                        sanggul=_belakang_panjang("#4B2E20"), motif=_toga("#E58A7B")),
     "mbak": dict(kulit="#E3A877", bayang="#C4885A", baju="#F0C95C", baju2="#D6AC3E", celana="#3B3F52", w=74, T=204, kaki=190,
                  dewasa=True, bulu_mata=True, rambut=_mbak_rapi, sanggul=_mbak_belakang, motif=_blus),
+    "mas": dict(kulit="#C98A5B", bayang="#AC7146", baju="#8FC7D8", baju2="#6FA8BC", celana="#3B3F52", w=84, T=208, kaki=192,
+                dewasa=True, rambut=_mas_rapi, motif=_blus),
     "sopir": dict(kulit="#C98A5B", bayang="#AC7146", baju="#E8743B", baju2="#C95A26", celana="#3A3F52", w=86, T=206, kaki=190,
                   dewasa=True, rambut=_helm_sopir, motif=_jaket_sopir),
 }

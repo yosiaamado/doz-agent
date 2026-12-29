@@ -10,4 +10,5 @@ Mas Bayu, Ratih's husband and Nala's father: the man she met at the office where
 | varian | Look |
 |---|---|
 | `biasa` (default) | 2015-2016, and the wedding photo |
+| `karyawan` | the same shirt with an orange lanyard and a staff card: at work, from 10 July 2017 (episode 10). He writes the ads of Kopi Kenalan |
 | `tua` | 2025: the same hair and shirt, grey temples, laugh lines |
