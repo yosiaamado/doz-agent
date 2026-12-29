@@ -84,7 +84,7 @@ adegan:
     awal: 0.15
     akhir: 0.4
     naskah:
-      - dialog: "Aplikasi Anda ditutup, tapi uang pelanggan Anda balikin semua. Itu langka."
+      - dialog: "Aplikasi Anda ditutup, tapi Anda balikin uang semua orang. Itu langka."
         oleh: pak_wira
         emosi: tenang
         jeda: 0.3
