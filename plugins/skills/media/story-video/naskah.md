@@ -116,7 +116,7 @@ From videos the user pointed to; what was measured in them, and what is only a g
 4. **Let people talk.** At least half of the lines are dialogue. A question, then an answer nobody expects, in one to four words: that is where the laugh sits. The narrator only bridges time.
 5. **Every number spoken is on screen** in one fixed form for the whole video (a price tag, a phone screen), at the moment it is said. Before the turn, show the collected ones together once.
 6. **Put an everyday wish under it** that the viewer knows from home, usually someone else's, and small.
-7. **End on the character doing or saying the thing the viewer wants to stop or answer:** pressing the button unread, asking what the viewer already knows. Then the card at once.
+7. **End on the character doing or saying the thing the viewer wants to stop or answer:** pressing the button unread, asking what the viewer already knows. Then the end at once: in a series the shared closing (`penutup`, `format.md` §1), an invitation to follow in one or two short lines, no black screen with a part number.
 8. **In a series** the first second carries the episode number and the title over a full picture, so the first frame works as a cover.
 
 Give the quiet answer a `jeda` of 0.3 to 0.7 before it, on the line above, and a flat `emosi` (datar, bingung): the one who says it is not joking. Pictures for it: `format.md` §7.

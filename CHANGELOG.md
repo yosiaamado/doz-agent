@@ -9,6 +9,15 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.28.0] - 2026-12-29
+
+Source: the user: "di akhirnya gausah black screen dengan tulisan part tapi langsung ke follow dan klik notification", with its voice and picture kept so that they are not rendered again for every episode. A preference, so there is no before/after.
+
+- `skills/media/story-video/engine/cerita.py`, `render.py`, `qc.py`: new key `penutup`, a finished video joined behind the last scene without encoding its picture again; `render` stops when it does not exist yet; `periksa` expects the longer file.
+- `skills/media/story-video/format.md`: §1 describes the key. `naskah.md`: §11.7 a series ends on the shared closing, not on a card.
+- `tests/test_story_video.py`: the joined file has the frames and the sound of both parts.
+- `plugin.json` (3.28.0).
+
 ## [3.27.0] - 2026-12-28
 
 Source: the user's revisions of episodes 4 and 5: "kok tiba tiba arga tau mas bayu dimana", "sari siapa ga dijelasin", "kok tiba tiba di kocok hpnya", "belom pernah ditawarin tiba tiba banyak yg utang". The critic had judged both scripts twice without raising any of them.

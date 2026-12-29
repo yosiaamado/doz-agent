@@ -218,6 +218,35 @@ class ThumbnailTest(unittest.TestCase):
 
 
 @unittest.skipUnless(ADA, "story-video packages are not installed")
+class PenutupTest(unittest.TestCase):
+    def test_a_closing_is_joined_behind_the_last_scene(self):
+        import subprocess
+        from engine import render
+        ff = ["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i"]
+        kode = ["-r", "30", "-c:v", "libx264", "-pix_fmt", "yuv420p"]
+        with tempfile.TemporaryDirectory() as d:
+            p = lambda n: os.path.join(d, n)
+            subprocess.run(ff + ["color=red:s=90x160:r=30:d=1", *kode, p("a.mp4")], check=True)
+            subprocess.run(ff + ["anullsrc=r=48000:cl=stereo", "-t", "1", p("a.wav")], check=True)
+            subprocess.run(ff + ["color=blue:s=90x160:r=30:d=2", "-f", "lavfi", "-i", "sine=440:r=48000:d=2", "-ac", "2", *kode, p("z.mp4")], check=True)
+            render.gabung([p("a.mp4")], p("a.wav"), p("jadi.mp4"), p("z.mp4"))
+            import cv2
+            import numpy as np
+            v, warna = cv2.VideoCapture(p("jadi.mp4")), []
+            while True:
+                ada, a = v.read()
+                if not ada:
+                    break
+                warna.append("BGR"[int(a.mean((0, 1)).argmax())])
+            v.release()
+            self.assertEqual("".join(warna), "R" * 30 + "B" * 60)
+            x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", p("jadi.mp4"), "-ac", "1", "-ar", "8000", "-f", "f32le", "-"],
+                                             capture_output=True, check=True).stdout, "<f4")
+            self.assertLess(abs(x[:7000]).max(), .001)
+            self.assertGreater(abs(x[9000:23000]).max(), .05)
+
+
+@unittest.skipUnless(ADA, "story-video packages are not installed")
 class SubtitleTest(unittest.TestCase):
     KERAS = [1.] * 15 + [0.] * 9 + [1.] * 36  # half a second of voice, a pause, 1.2 s of voice
 

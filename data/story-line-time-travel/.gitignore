@@ -6,3 +6,5 @@
 __pycache__/
 # Finished videos stay out of the repo (user, 2026-12-28)
 *.mp4
+# The closing of the series is a building block, rendered once and joined to every episode (user, 2026-12-29)
+!penutup/*.mp4

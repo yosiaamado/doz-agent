@@ -73,6 +73,8 @@ def _buka(a):
     folder = os.path.dirname(os.path.abspath(a.naskah))
     d, kit = naskah.baca(a.naskah, a.format), Kit(folder)
     salah = naskah.periksa(d, kit)
+    if d.get("penutup") and not os.path.exists(_penutup(d, folder, d["format"])[0]):
+        salah.append(f"penutup: no scene file {d['penutup']}")
     if salah:
         raise naskah.NaskahSalah("\n".join(salah))
     pilih = a.adegan.split(",") if a.adegan else None
@@ -146,12 +148,21 @@ def _mp4(d, folder):
     return os.path.join(folder, f"{nama}_{d['format'].replace(':', 'x')}.mp4")
 
 
+def _penutup(d, folder, format_):
+    """(scene file, finished video) of the closing that is shared by a series, or (None, None)."""
+    from engine import naskah
+    if not d.get("penutup"):
+        return None, None
+    p = os.path.normpath(os.path.join(folder, str(d["penutup"])))
+    return p, _mp4(naskah.baca(p, format_), os.path.dirname(p)) if os.path.isfile(p) else None
+
+
 def _periksa(a, d, jadwal, bunyi, folder):
     from engine import qc
     video = _mp4(d, folder)
     if not os.path.exists(video):
         sys.exit(f"nothing to check: {video} is missing")
-    lapor, p = qc.periksa(video, d, jadwal, bunyi, folder, not a.tanpa_transkrip)
+    lapor, p = qc.periksa(video, d, jadwal, bunyi, folder, not a.tanpa_transkrip, _penutup(d, folder, d["format"])[1])
     print(f"{video}\n{lapor['ukuran']}")
     for m in lapor["masalah"]:
         print(f"FAIL {m['jenis']:7} {m['adegan']:16} {m['apa']}")
@@ -205,6 +216,9 @@ def _jalan(a):
         return _periksa(a, d, jadwal, bunyi, folder)
     from engine import campur
     keluar = os.path.join(folder, "hasil", cap)
+    asal, penutup = _penutup(d, folder, d["format"])
+    if penutup and not os.path.exists(penutup):
+        sys.exit(f"the closing is not rendered yet: run `render {asal}` once, then this again")
     klip = render.klip(d, jadwal, bunyi, folder, keluar, pilih, a.ulang)
     kurang = [ad["id"] for (ad, _, _), k in zip(jadwal, klip) if not os.path.exists(k)]
     if kurang:
@@ -213,7 +227,7 @@ def _jalan(a):
     wav = os.path.join(keluar, "suara.wav")
     campur.buat(d, jadwal, bunyi, folder, wav)
     tujuan = _mp4(d, folder)
-    render.gabung(klip, wav, tujuan)
+    render.gabung(klip, wav, tujuan, penutup)
     render.bersihkan(keluar, klip)
     print(tujuan)
     return 0

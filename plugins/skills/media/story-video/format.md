@@ -16,10 +16,13 @@ suara:
 musik: {gaya: hangat, tempo: 78, geser: 0}   # hangat | ceria | tegang | sendu | tanpa
                                 # or {berkas: lagu.mp3}, a file next to this one that you may use
 percakapan: subtitle            # dialogue as subtitles instead of bubbles; default balon. Also per scene
+penutup: ../../penutup/naskah.yaml   # optional: a closing shared by a series, see below
 adegan: [...]
 ```
 
 Voice services, their settings and prices: `suara.md`.
+
+**`penutup`** names another scene file whose finished video is joined behind the last scene as it is: rendered once with `cerita.py render`, never again for an episode. It has its own voices, music and level, and holds nothing that belongs to one episode (no part number). `periksa` counts its length but does not check it: run `periksa` on the closing itself, once. After changing the closing, render it, then every episode that should carry the new one.
 
 Give every video its own `gaya`, `tempo` and `geser` (semitones up or down), so they do not share a soundtrack.
 

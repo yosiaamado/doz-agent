@@ -175,7 +175,7 @@ Aturan dari revisi yang sudah disetujui.
 - G-3 Pembuka memberi hasil atau janjinya dulu, baru mundur ke awal.
 - G-4 Latar dilihat dari mata "aku": tangannya, HP-nya, orang di depannya. Masa yang ditinggalkan gelap, 2015 terang. (ep 1: "liat latarnya")
 - G-5 Pojok atas selalu memuat tanggal, dan mulai ep 2 tahun di arloji: itu taruhan seri ini. Bukan saldo.
-- G-6 Berhenti di satu kalimat yang menggantung, lalu kartu "PART n".
+- G-6 Berhenti di satu kalimat yang menggantung, lalu langsung penutup bersama: Arga mengajak follow dan menyalakan lonceng. Tidak ada layar hitam "PART n" lagi (berlaku mulai ep 7). Penutupnya satu video jadi di `penutup/`, ditempel lewat `penutup:`, tidak direkam atau dirender ulang per episode. (user: "gausah black screen dengan tulisan part tapi langsung ke follow dan klik notification")
 - G-0 **Penontonnya 13-30 tahun, dan sekali dengar harus paham. Ini menang atas semua aturan lain di sini.** Alurnya lurus, tiap kejadian disebut apa adanya, satu hal aneh per episode, dan yang belum dijelaskan tidak ditampilkan. Kejutan boleh, menebak-nebak tidak. (ep 1: "ceritanya terlalu absurd, susah dimengerti orang orang, alurnya juga kurang gampang dimengerti")
 - G-8 Nggak ada yang tiba-tiba: tokoh baru disebut siapa dia, orang ditawari dulu baru menjawab, hal aneh ada alasannya dulu, dan yang diketahui tokoh jelas sumbernya. (ep 4: "kok tiba tiba arga tau mas bayu dimana"; ep 5: "sari siapa ga dijelasin")
 - G-9 Narator itu Arga: suaranya sama persis dengan dialog Arga, direkam dengan model yang sama supaya warnanya tidak beda. (ep 7: "narator itu suara arga aja")

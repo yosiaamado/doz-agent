@@ -57,7 +57,12 @@ def _ff(*a):
     return subprocess.run(["ffmpeg", "-hide_banner", *a], capture_output=True, text=True, errors="replace").stderr
 
 
-def _teknis(video, jadwal, d):
+def _panjang(video):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=duration", "-of",
+                                 "csv=p=0", video], capture_output=True, text=True, check=True).stdout)
+
+
+def _teknis(video, jadwal, d, penutup=None):
     lapor, ukur = [], {}
     j = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-of", "json", video],
                                   capture_output=True, text=True, check=True).stdout)["streams"]
@@ -65,7 +70,7 @@ def _teknis(video, jadwal, d):
     a = next((s for s in j if s["codec_type"] == "audio"), None)
     if not v or not a:
         return [("video", "the file has no picture or no sound track")], ukur
-    b, harap = Bingkai(d["format"]), jadwal[-1][2] + jadwal[-1][1]["durasi"]
+    b, harap = Bingkai(d["format"]), jadwal[-1][2] + jadwal[-1][1]["durasi"] + (_panjang(penutup) if penutup else 0)
     ukur.update(ukuran=f"{v['width']}x{v['height']}", fps=v["r_frame_rate"], durasi_gambar=round(float(v["duration"]), 2),
                 durasi_suara=round(float(a["duration"]), 2), durasi_naskah=round(harap, 2))
     if (v["width"], v["height"]) != (b.W, b.H) or v["r_frame_rate"] != f"{FPS}/1":
@@ -227,11 +232,11 @@ def _catatan(d, kit):
     return dict(ganti_varian={k: v for k, v in tokoh.items() if len(v) > 1}, periksa_fakta=klaim)
 
 
-def periksa(video, d, jadwal, bunyi, folder, transkrip=True):
+def periksa(video, d, jadwal, bunyi, folder, transkrip=True, penutup=None):
     """Runs every check. Returns (report, where it was written)."""
     cap = d["format"].replace(":", "x")
     keluar = os.path.join(folder, "qc", cap)
-    teknis, ukur = _teknis(video, jadwal, d)
+    teknis, ukur = _teknis(video, jadwal, d, penutup)
     gambar, lembar = _gambar(video, d, jadwal, bunyi, folder, keluar)
     suara, baris = _suara(video, d, jadwal, bunyi, transkrip) if "lufs" in ukur else ([], [])
     with open(video, "rb") as f:

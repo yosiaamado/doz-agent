@@ -1,6 +1,6 @@
 # Bos Besar
 
-Perkiraan panjang: 97 detik.
+Perkiraan panjang: 95 detik.
 
 ## pembuka · kamar_kos · 0-17 dtk
 
@@ -64,12 +64,7 @@ Perkiraan panjang: 97 detik.
 
 ## jam · kantor_startup · 90-95 dtk
 
-*Sambungan. Semua menurunkan tangan; tangan kiri Arga masih terangkat, lengan bajunya melorot, jam emasnya kelihatan. Arga belum sadar. Pak Wira menoleh, berhenti, jamnya memenuhi layar. Di b2 muka Pak Wira dekat, senyumnya hilang. Shot terakhir muka Arga, tangannya cepat menutupi jam. Tidak ada jawaban. Langsung kartu. Tanpa musik. Pojok: 14 NOV 2016.*
+*Sambungan. Semua menurunkan tangan; tangan kiri Arga masih terangkat, lengan bajunya melorot, jam emasnya kelihatan. Arga belum sadar. Pak Wira menoleh, berhenti, jamnya memenuhi layar. Di b2 muka Pak Wira dekat, senyumnya hilang. Shot terakhir muka Arga, tangannya cepat menutupi jam. Tidak ada jawaban. Langsung ke penutup follow dan lonceng. Tanpa musik. Pojok: 14 NOV 2016.*
 
 - `b1` **PAK WIRA** (datar): Jam bagus.
 - `b2` **PAK WIRA** (penasaran): Dapat dari mana?
-
-## part · kamar_kos · 95-97 dtk
-
-*Kartu gelap, tulisan "PART 8". Tanpa suara. Pojoknya kosong.*
-

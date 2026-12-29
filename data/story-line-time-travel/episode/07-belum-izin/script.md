@@ -1,6 +1,6 @@
 # Belum Izin
 
-Perkiraan panjang: 120 detik.
+Perkiraan panjang: 118 detik.
 
 ## pembuka · kamar_kos · 0-5 dtk
 
@@ -69,8 +69,3 @@ Perkiraan panjang: 120 detik.
 - `b3` **ARGA** (semangat): Siapa?
 - `b4` **DITO** (senang): Namanya Pak Wira. Mesin Ibu bisa kita beli lagi!
 - `b5` **NARATOR** (bisik): Pak Wira. Di 2025, kantornya yang mecat aku.
-
-## part · kamar_kos · 118-120 dtk
-
-*Kartu gelap, tulisan "PART 7". Tanpa suara. Pojoknya kosong.*
-

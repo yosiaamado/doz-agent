@@ -9,6 +9,7 @@ percakapan: subtitle
 suara:
   layanan: rekaman
 musik: {gaya: ceria, tempo: 100, geser: 0}
+penutup: ../../penutup/naskah.yaml   # video jadi, ditempel di ujung; tidak dirender ulang
 
 adegan:
   - id: pembuka
@@ -188,7 +189,7 @@ adegan:
 
   - id: jam
     catatan: >
-      Sambungan. Semua menurunkan tangan; tangan kiri Arga masih terangkat, lengan bajunya melorot, jam emasnya kelihatan. Arga belum sadar. Pak Wira menoleh, berhenti, jamnya memenuhi layar. Di b2 muka Pak Wira dekat, senyumnya hilang. Shot terakhir muka Arga, tangannya cepat menutupi jam. Tidak ada jawaban. Langsung kartu. Tanpa musik. Pojok: 14 NOV 2016.
+      Sambungan. Semua menurunkan tangan; tangan kiri Arga masih terangkat, lengan bajunya melorot, jam emasnya kelihatan. Arga belum sadar. Pak Wira menoleh, berhenti, jamnya memenuhi layar. Di b2 muka Pak Wira dekat, senyumnya hilang. Shot terakhir muka Arga, tangannya cepat menutupi jam. Tidak ada jawaban. Langsung ke penutup follow dan lonceng. Tanpa musik. Pojok: 14 NOV 2016.
     latar: {nama: kantor_startup}
     awal: 1.0
     akhir: 1.4
@@ -204,10 +205,3 @@ adegan:
       - {karakter: pak_wira}
       - {karakter: arga}
 
-  - id: part
-    catatan: >
-      Kartu gelap, tulisan "PART 8". Tanpa suara. Pojoknya kosong.
-    latar: {nama: kamar_kos}
-    musik: mati
-    durasi: 2.0
-    naskah: []

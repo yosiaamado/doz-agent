@@ -6,6 +6,7 @@ import subprocess
 
 import cv2
 import numpy as np
+import soundfile as sf
 
 from engine.kamera import Bingkai
 from engine.kit import Kit
@@ -126,7 +127,22 @@ def _paralel(fn, tugas):
         return p.map(fn, tugas, chunksize=1)
 
 
-def gabung(klip_, suara_wav, tujuan):
+def _sambung_suara(wav, video, tujuan):
+    """The sound of `video` right behind `wav`. It was levelled when it was rendered, so it is not levelled again."""
+    x, sr = sf.read(wav, always_2d=True)
+    mentah = subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-ac", str(x.shape[1]), "-ar", str(sr), "-f", "f32le", "-"],
+                            capture_output=True, check=True).stdout
+    y = np.frombuffer(mentah, "<f4").reshape(-1, x.shape[1])
+    sf.write(tujuan, np.concatenate([x, y]), sr)
+
+
+def gabung(klip_, suara_wav, tujuan, penutup=None):
+    """Joins the scenes and the sound. `penutup`: a finished video that is put behind them as it is."""
+    if penutup:
+        sambung = suara_wav + ".penutup.wav"
+        _sambung_suara(suara_wav, penutup, sambung)
+        gabung(klip_ + [penutup], sambung, tujuan)
+        return os.remove(sambung)
     daftar = tujuan + ".txt"
     with open(daftar, "w", encoding="utf-8") as f:
         f.writelines("file '{}'\n".format(os.path.abspath(k).replace("'", "'\\''")) for k in klip_)

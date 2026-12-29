@@ -1,0 +1,36 @@
+# Penutup semua episode: ajakan follow dan lonceng. Dirender SEKALI, lalu ditempel di ujung tiap episode
+# lewat baris `penutup: ../../penutup/naskah.yaml` di naskah.yaml episodenya. Tidak ada nomor part di sini, supaya berlaku untuk semua.
+# Mengubah file ini: `cerita.py render penutup/naskah.yaml`, lalu render ulang episode yang mau ikut berubah.
+judul: Penutup
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: ceria, tempo: 108, geser: 3}
+
+adegan:
+  - id: ajakan
+    catatan: >
+      Latar kuning cerah. Arga menghadap penonton dan menunjuk tombol di atasnya. "Follow": tombolnya tertekan, jadi MENGIKUTI.
+      "Loncengnya": loncengnya menyala dan berbunyi. Ayam joget ikut joget di sebelahnya.
+    latar: {nama: sinar}
+    awal: 0.15
+    akhir: 0.7
+    naskah:
+      - narasi: "Follow, terus nyalain loncengnya!"
+        emosi: semangat
+        jeda: 0.15
+      - narasi: "Biar kamu nggak ketinggalan part selanjutnya."
+        emosi: senang
+    isi:
+      - {karakter: arga, id: a, posisi: [994, 990], skala: 1.24, ekspresi: {0: senang, b2: tawa}, lirik: {0: [0, -0.9], b1.akhir: [0, -0.9], b2+0.2: [0, 0]}, tangan: {0: [[-100, 200], [150, -20]], b1+0.2: [[-100, 200], [150, -20]], b1+0.32: [[-100, 200], [150, -42]], b1+0.5: [[-100, 200], [150, -20]], b1@70%-0.12: [[-100, 200], [150, -20]], b1@70%: [[-100, 200], [150, -42]], b1@70%+0.2: [[-100, 200], [150, -20]]}}
+      - {properti: tangan, id: jari, nempel: a.tangan_kanan, pose: dua, jumlah: 1, arah: kanan, kulit: "#D99A68", bayang: "#BC7D4E", skala: 0.95}
+      - properti: layar
+        goyang: 0
+        isi:
+          - {properti: label, id: seri, teks: NALA BELUM LAHIR, posisi: [540, 330], ukuran: 76, warna: "#3B2747", warna2: "#FFD84D"}
+          - {properti: ayam_joget, id: ayam, posisi: [175, 1150], skala: 0.8, joget: 1}
+          - {properti: tombol_follow, id: tombol, posisi: [540, 620], skala: 1.1, tekan: {0: 0, b1+0.2: 0, b1+0.32: 1, b1+0.5: 0}, ikut: {0: 0, b1+0.32: 0, b1+0.33: 1}, tekan2: {0: 0, b1@70%-0.1: 0, b1@70%: 1, b1@70%+0.2: 0}, lonceng: {0: 0, b1@70%: 0, b1@70%+0.01: 1}, goyang: {0: 0, b1@70%: 0, b1@70%+0.05: 1, b2+0.6: 0}}
+    efek_suara:
+      - {nama: pop, mulai: b1+0.32, keras: 0.2}
+      - {nama: ting, mulai: b1@70%, keras: 0.22}

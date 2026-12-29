@@ -8,6 +8,7 @@ percakapan: subtitle
 suara:
   layanan: rekaman
 musik: {gaya: hangat, tempo: 84, geser: 0}
+penutup: ../../penutup/naskah.yaml   # video jadi, ditempel di ujung; tidak dirender ulang
 
 adegan:
   - id: pembuka
@@ -637,15 +638,3 @@ adegan:
       - {nama: kertas_geser, mulai: b4+0.05, keras: 0.25}
       - {nama: pop, mulai: b4+1.65, keras: 0.18, nada: 520}
       - {nama: whoosh, mulai: b5+0.55, keras: 0.2}
-
-  - id: part
-    catatan: >
-      Kartu gelap, tulisan "PART 7". Tanpa suara. Pojoknya kosong.
-    latar: {nama: kamar_kos, waktu: siang, kalender: tidak}
-    musik: mati
-    durasi: 2.0
-    naskah: []
-    transisi: {masuk: gelap}
-    isi:
-      - {properti: gelap, id: gelap, kuat: 0.97, warna: "#0B0A12", lampu: []}
-      - {properti: tulisan, id: tulisan, teks: PART 7, posisi: [960, 540], ukuran: 120}
