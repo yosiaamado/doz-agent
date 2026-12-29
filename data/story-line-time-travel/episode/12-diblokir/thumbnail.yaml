@@ -1,0 +1,21 @@
+# Thumbnail ep 12. Gambar: `cerita.py thumbnail thumbnail.yaml`. Janjinya: ada kursi yang kosong di foto nikahan (adegan pelaminan).
+# Kursi siapa dan kenapa kosong tidak ditulis: itu isi videonya. TikTok memotong sampul jadi 3:4 di halaman profil: yang penting ada di y 300-1620.
+judul: Diblokir
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: pelaminan}
+    durasi: 1.0
+    kamera: {zoom: 1.0, x: 960, y: 560}
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - {properti: gelap, id: g, kuat: 0.72, warna: "#2A1230", lampu: []}
+          - {properti: foto_keluarga, id: f, posisi: [540, 1085], skala: 0.84, putar: -0.025}
+          - {properti: cahaya, id: c, posisi: [800, 1190], jari: 260, warna: "#FFE27A", kuat: 0.5}
+          - {properti: panah, id: a, posisi: [803, 855], putar: 1.5708, panjang: 150, tepi: "#3B2747"}
+          - {properti: tulisan, id: h1, teks: KURSINYA, posisi: [540, 388], ukuran: 158, tebal: 38, warna: '#FFFFFF'}
+          - {properti: tulisan, id: h2, teks: KOSONG, posisi: [540, 590], ukuran: 200, tebal: 42, warna: '#FFD84D'}
+          - {properti: label, id: seri, teks: NALA BELUM LAHIR, posisi: [540, 1500], ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}
+          - {properti: label, id: p, teks: "PART 12: DIBLOKIR", posisi: [540, 1616], ukuran: 62}

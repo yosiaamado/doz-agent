@@ -241,3 +241,7 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 11 · 12-13 Mar 2018: Arga pesan seribu kaus kambing karena di ingatannya video kambing yang viral pertama. Yang viral Bang Jaka joget pakai helm DITOJEK; istrinya tahu dari sandal pink bunganya. Arga, Dito, dan Sari memakai kaus kambing itu.
 - ep 11 · Aturan ingatan diucapkan: "Makin banyak yang aku ubah, makin sering ingatanku salah." Buku catatan: VIRAL PERTAMA: KAMBING (dicoret), TIKTUK DIBLOKIR: 2019 (ternyata 2018), NALA LAHIR: 2019.
 - ep 11 · 3 Jul 2018: sejuta pemakai, lalu TikTuk diblokir pemerintah. Alasannya belum disebut (12).
+- ep 12 · 3 Jul 2018: TikTuk diblokir karena banyak video nggak pantas dan nggak ada yang ngecek; Arga, Sari, dan Dito masing-masing mengira yang lain. Syaratnya semua dihapus sebelum Minggu 8 Juli jam 20.00, jam yang sama dengan foto keluarga di nikahan Rian, adik Dito. Ayah mereka sudah meninggal; Dito yang harusnya duduk di kursinya.
+- ep 12 · 8 Jul 2018: Arga janji mengingatkan Dito jam tujuh, lalu diam. Ke Rian dia bilang "udah di jalan", ke Dito "Belum." Videonya habis tepat jam 20.00, Dito sampai 21.30, fotonya sudah diambil dengan kursi kosong. Foto itu sekarang ada di meja Dito.
+- ep 12 · 10 Jul 2018: TikTuk dibuka lagi. Dito: "Sekali lagi lu bohong, gue pergi." Jadi di ep 13-15 Dito tidak boleh memergoki Arga bohong; itu bahan ep 16.
+- ep 12 · Tiap malam ada yang ngecek video, malam itu Arga. Liza dari Manila menelepon minta TikTuk dibuka di Filipina. "Harusnya aku tolak." Arga: "Bisa." (13)

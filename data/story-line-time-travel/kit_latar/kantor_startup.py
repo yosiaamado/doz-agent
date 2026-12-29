@@ -1,17 +1,27 @@
 from engine.gambar import *
 
-OPSI = dict(nama="", warna="#E8743B")
+OPSI = dict(nama="", warna="#E8743B", waktu="siang", lampu=1)
+LANGIT = {"siang": ("#8FD3EC", "#FFF0CF"), "senja": ("#5B5C9E", "#F2A56B"), "malam": ("#101938", "#3A3F78")}
 
 
 def lapis(o):
     def luar(c):
-        grad(c, 0, 0, 0, 800, [(0, "#8FD3EC"), (1, "#FFF0CF")])
+        jam = o["waktu"]
+        grad(c, 0, 0, 0, 800, [(0, LANGIT[jam][0]), (1, LANGIT[jam][1])])
         penuh(c)
         for i in range(26):
             h = 180 + (i * 97) % 260
-            box(c, -500 + i * 118, 760 - h, 104, 900, ("#A9C9D6", "#BFD8E0")[i % 2])
+            box(c, -500 + i * 118, 760 - h, 104, 900, {"siang": ("#A9C9D6", "#BFD8E0"), "senja": ("#6A5F8E", "#7D6E9A"), "malam": ("#232C54", "#1B2344")}[jam][i % 2])
+            if jam != "siang":  # lit windows
+                for k in range(12):
+                    if (i * 7 + k * 5) % (3 if jam == "malam" else 5) == 0:
+                        box(c, -486 + i * 118 + k % 3 * 28, 786 - h + k // 3 * 44, 18, 24, "#F5C35B", 2, .85)
+        if jam == "malam":
+            for i in range(26):
+                el(c, -400 + (i * 173) % 2700, -80 + (i * 89) % 420, 3, 3, "#FFF9EC", .7)
+            return
         for x, y in ((300, 150), (1100, 90), (1700, 200)):
-            awan(c, x, y, 1.2, 4)
+            awan(c, x, y, 1.2, 4, warna="#FFFFFF" if jam == "siang" else "#F6C9A8", a=.9 if jam == "siang" else .5)
 
     def ruang(c):
         for i in range(-2, 7):  # window frames
@@ -46,5 +56,9 @@ def lapis(o):
             c.close_path()
             col(c, w)
             c.fill()
+        if o["waktu"] != "siang":  # the room itself stays lit
+            box(c, -600, -700, 3200, 2600, "#141833", 0, .1 if o["waktu"] == "senja" else .2)
+        if o["lampu"] < 1:
+            box(c, -600, -700, 3200, 2600, "#141833", 0, .5 * (1 - o["lampu"]))
 
     return [dict(gambar=luar, paralaks=.4), dict(gambar=ruang)]

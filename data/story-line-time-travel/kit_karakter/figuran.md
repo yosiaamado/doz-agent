@@ -15,5 +15,7 @@ People without a name: the graduates of 2015, a passer-by, a driver.
 | `sopir`, `sopir2` to `4` | another GOJAG driver, and three with another skin and build: orange jacket, GOJAG helmet, moustache; not Bang Jaka |
 | `sopir_sarung`, `sopir_sarung2` to `4` | the same driver and three with another skin and build, each with a pouch from Ibu's daster round his neck: a whole row of them |
 | `penjual_laundry`, `penjual_cukur`, `penjual_sayur` | shopkeepers with an apron, one trait each: pink headband, bald with a moustache, straw hat; in `toko_kecil` |
+| `tamu_pria`, `tamu_pria2`, `tamu_wanita` | wedding guests: red batik, green batik (bald, moustache), purple kebaya (T 300, gown) (episode 12) |
+| `penyapu` | hall cleaner: grey-blue uniform, bald with a moustache; with the property `sapu` (episode 12) |
 
 Gowns are long (T 300); `mbak` and `sopir` are T 205 with legs. From behind, use the property `wisudawan`.

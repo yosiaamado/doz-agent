@@ -216,4 +216,36 @@ for _n, _j, _k, _b, _w1, _w2, _c in (("penjual_laundry", "bando", "#D99A68", "#B
                                      ("penjual_sayur", "topi", "#E3A877", "#C4885A", "#C79BB0", "#A97C93", "#3FA66B")):
     VARIAN[_n] = dict(kulit=_k, bayang=_b, baju=_w1, baju2=_w2, celana="#3A3F52", w=84, T=205, kaki=190, bulu_mata=_j == "bando",
                       rambut=_toko_rambut(_j, _k), motif=_toko_baju(_c))
+_d = importlib.util.spec_from_file_location("kit_dito", os.path.join(os.path.dirname(os.path.abspath(__file__)), "dito.py"))
+_dito = importlib.util.module_from_spec(_d)
+_d.loader.exec_module(_dito)
+
+
+def _kebaya_tamu(warna):
+    def motif(c, belakang):
+        if not belakang:
+            poly(c, [(-28, 0), (28, 0), (0, 70)], "#E3A877")
+            for q in (-1, 1):
+                line(c, [(q * 30, 0), (0, 74)], "#FFF3DB", 7)
+        box(c, -140, 196, 280, 180, "#5A3A2A")
+        for i in range(8):
+            for j in range(4):
+                x, y = -118 + i * 34 + (j % 2) * 17, 220 + j * 27
+                poly(c, [(x, y - 9), (x + 9, y), (x, y + 9), (x - 9, y)], warna)
+        box(c, -140, 188, 280, 13, "#F0B429")
+    return motif
+
+
+def _seragam_sapu(c, belakang):
+    if not belakang:
+        line(c, [(0, 12), (0, 250)], "#5E6B7A", 6)
+        box(c, 24, 70, 44, 34, "#FFF9EC", 4)
+        for q in (-1, 1):
+            poly(c, [(0, 40), (q * 8, 0), (q * 48, 0), (q * 32, 40)], "#A9B6C4")
+
+
+VARIAN["tamu_pria"] = dict(VARIAN["mas"], baju="#8E3B46", baju2="#74303A", motif=_dito.batik("#F0C27A", "#5E2630"))
+VARIAN["tamu_pria2"] = dict(VARIAN["penjual_cukur"], baju="#3F7358", baju2="#335E48", motif=_dito.batik("#E9D49A", "#27493A"))
+VARIAN["tamu_wanita"] = dict(VARIAN["mbak"], baju="#B66BA0", baju2="#97568A", celana="#5A3A2A", T=300, kaki=95, gaun=True, motif=_kebaya_tamu("#E0B070"))
+VARIAN["penyapu"] = dict(VARIAN["penjual_cukur"], baju="#8FA0B2", baju2="#788A9C", motif=_seragam_sapu)
 SUARA = {"piper": dict(nada=2, tempo=1.05), "gemini": dict(voice="Puck"), "varian": {"mbak": {"gemini": dict(voice="Leda")}, "sopir": {"gemini": dict(voice="Iapetus")}}}
