@@ -3,12 +3,13 @@ from engine.gambar import *
 OPSI = dict(waktu="siang", pintu="tutup", lampu=1)
 
 
-def _langit(c, malam):
-    grad(c, 0, -120, 0, 860, [(0, "#101938"), (1, "#3A3F78")] if malam else [(0, "#8FD3EC"), (1, "#FFE9B8")])
+def _langit(c, waktu):
+    grad(c, 0, -120, 0, 860, {"malam": [(0, "#101938"), (1, "#3A3F78")], "sore": [(0, "#C4577A"), (.45, "#F08A4B"), (1, "#FFD98A")]}
+         .get(waktu, [(0, "#8FD3EC"), (1, "#FFE9B8")]))
 
 
 def lapis(o):
-    malam = o["waktu"] == "malam"
+    malam, sore = o["waktu"] == "malam", o["waktu"] == "sore"
 
     def ruang(c):
         penuh(c, "#A9B4BC")
@@ -24,7 +25,7 @@ def lapis(o):
             c.save()
             c.rectangle(x, -90, 360, 140)
             c.clip()
-            _langit(c, malam)
+            _langit(c, o["waktu"])
             c.paint()
             if malam:
                 for i in range(9):
@@ -43,13 +44,13 @@ def lapis(o):
             c.save()
             c.rectangle(460, 150, 1000, 710)
             c.clip()
-            _langit(c, malam)
+            _langit(c, o["waktu"])
             c.paint()
             for i in range(9):
                 h = 130 + (i * 83) % 170
-                box(c, 450 + i * 118, 700 - h, 104, h, ("#A9C9D6", "#BFD8E0")[i % 2])
-            box(c, 440, 640, 1040, 90, "#57A96C")
-            box(c, 440, 700, 1040, 180, "#C9C2B2")
+                box(c, 450 + i * 118, 700 - h, 104, h, (("#7E4A6B", "#925673") if sore else ("#A9C9D6", "#BFD8E0"))[i % 2])
+            box(c, 440, 640, 1040, 90, "#5E6B4A" if sore else "#57A96C")
+            box(c, 440, 700, 1040, 180, "#B98B72" if sore else "#C9C2B2")
             c.restore()
             for i in range(3):
                 box(c, 460, 122 + i * 26, 1000, 22, "#8A95A3", 4)
@@ -65,5 +66,12 @@ def lapis(o):
                 glow(c, x, -150, 560, "#FFE9A8", .22 * o["lampu"])
         if malam:
             box(c, -600, -700, 3200, 2600, "#141833", 0, .16 + .4 * (1 - o["lampu"]))
+        if sore:  # the room gets dark before the sky does; the evening falls in through the door
+            box(c, -600, -700, 1060, 2600, "#2A1B3D", 0, .16 + .4 * (1 - o["lampu"]))
+            box(c, 1460, -700, 1140, 2600, "#2A1B3D", 0, .16 + .4 * (1 - o["lampu"]))
+            box(c, 460, -700, 1000, 850, "#2A1B3D", 0, .16 + .4 * (1 - o["lampu"]))
+            box(c, 460, 860 if o["pintu"] == "buka" else 150, 1000, 1700, "#2A1B3D", 0, .16 + .4 * (1 - o["lampu"]))
+            if o["pintu"] == "buka":
+                poly(c, [(460, 862), (1460, 862), (1900, 1900), (20, 1900)], "#FFB26B", .3)
 
     return [dict(gambar=ruang)]

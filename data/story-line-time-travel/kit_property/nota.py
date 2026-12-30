@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(tanggal="2 DES 2019", jumlah="1.000 KARDUS", lingkar=0, lunas=1)
+OPSI = dict(tanggal="2 DES 2019", jumlah="1.000 KARDUS", lingkar=0, lunas=1, lakban=0)
 
 
 def gambar(c, t, o):
@@ -26,6 +26,13 @@ def gambar(c, t, o):
         text(c, "LUNAS", 0, 21, 58, "#3FA66B", a=cl(o["lunas"]))
         c.restore()
     lingkaran(c, 0, 82, 266, 60, o["lingkar"])
+    if o["lakban"]:  # it was taped to a carton: the strip, torn off with some cardboard on it
+        c.save()
+        c.translate(0, -318)
+        c.rotate(-.03)
+        poly(c, [(-150, -34), (150, -38), (138, -14), (152, 8), (140, 34), (-146, 36), (-156, 14), (-142, -8)], "#F5E6A8", .95)
+        poly(c, [(60, -36), (150, -38), (138, -14), (152, 8), (140, 34), (90, 35), (74, 6)], "#C99A60", .75)
+        c.restore()
 
 
 def lingkaran(c, x, y, a, b, u, warna="#D9432F"):

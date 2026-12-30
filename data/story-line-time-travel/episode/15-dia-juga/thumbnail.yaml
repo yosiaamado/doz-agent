@@ -1,0 +1,23 @@
+# Sampul episode 15 (9:16). Gambar: `cerita.py thumbnail thumbnail.yaml`.
+judul: Dia Juga
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: gudang_luar, waktu: malam}
+    durasi: 1.0
+    kamera: {zoom: 1.0, x: 1010, y: 560}
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - {properti: kardus_masker, id: t1, susun: [8, 8, 8, 8, 8], posisi: [540, 1960], skala: 1.3}
+          - {properti: gelap, id: t2, kuat: 0.78, warna: "#2A1230", lampu: [[400, 1060, 620, 1]]}
+          - {karakter: arga, id: arga, posisi: [330, 1580], skala: 2.1, kaki: tidak, ekspresi: kaget, mulut: gemetar, alis: -1, lirik: [0.9, 0.1], tangan: [[-96, 182], [96, 182]]}
+          - {properti: lengan_panjang, id: t3, posisi: [330, 1580], skala: 2.1, tangan: [[-96, 182], [96, 182]]}
+          - {properti: tangan, id: t4, posisi: [815, 1330], skala: 1.7, pose: telapak, kulit: "#D8A47C", bayang: "#BA8560", lengan: "#474D5E", manset: "#FFFFFF", lebar_lengan: 200}
+          - {properti: nota, id: t5, posisi: [800, 1035], skala: 0.92, putar: 0.05, tanggal: "2 DES 2019", lunas: 0, lingkar: 1, lakban: 1}
+          - {properti: tangan, id: t6, posisi: [815, 1330], skala: 1.7, pose: jari, kulit: "#D8A47C", bayang: "#BA8560"}
+          - {properti: tulisan, id: t7, posisi: [540, 380], teks: "KOK", ukuran: 150, warna: "#FFFFFF", tebal: 36}
+          - {properti: tulisan, id: t8, posisi: [540, 600], teks: "TAHU?", ukuran: 240, warna: "#FFD84D", tebal: 46}
+          - {properti: label, id: t9, posisi: [540, 1500], teks: "NALA BELUM LAHIR", ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}
+          - {properti: label, id: t10, posisi: [540, 1620], teks: "PART 15: DIA JUGA", ukuran: 56}

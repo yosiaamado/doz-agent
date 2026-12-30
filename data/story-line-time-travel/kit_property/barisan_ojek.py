@@ -14,7 +14,7 @@ def _muat(nama):
 
 
 _foto, _kardus = _muat("foto_keluarga"), _muat("kardus_masker")
-OPSI = dict(jumlah=20, lambai=1)
+OPSI = dict(jumlah=20, lambai=1, kardus=True)
 _EKSPRESI = ("senang", "senyum", "tawa", "senyum")
 _KULIT = (("#9A6542", "#7E4F31"), ("#C98A5B", "#AC7146"), ("#7E5236", "#653F28"), ("#B47A50", "#95603C"))
 
@@ -35,7 +35,7 @@ def gambar(c, t, o):
             g = o["lambai"] * 24 * sin(q * 9 + n)
             _foto.orang(c, "bang_jaka", "gojag", x, h, k, ekspresi=_EKSPRESI[n % 4], ganti=dict(kulit=kulit, bayang=gelap),
                         tangan=[[-58, 176], [150 + g, -66]])
-            for j in range(2):  # two cartons under one arm
+            for j in range(2 if o["kardus"] else 0):  # two cartons under one arm
                 c.save()
                 c.translate(x - 24 * k, h - (52 + j * 84) * k)
                 c.scale(k * .54, k * .54)
