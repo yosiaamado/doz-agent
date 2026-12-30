@@ -8,3 +8,7 @@
 ## Naskah (30 Des 2026)
 
 "Approve naskah ep 16". Tidak ada revisi dari user.
+
+## Video (30 Des 2026)
+
+"approve lanjut". Tidak ada revisi dari user.
