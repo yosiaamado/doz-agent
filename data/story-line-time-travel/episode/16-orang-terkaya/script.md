@@ -53,7 +53,7 @@ Perkiraan panjang: 124 detik.
 - `b2` **ARGA** (bingung): Ganti siapa?
 - `b3` **SARI** (datar): Aku.
 
-## berangkat · jalan_kota · 68-85 dtk
+## berangkat · jalan_kota · 68-84 dtk
 
 *Label SETAHUN KEMUDIAN, musik ceria masuk lagi. Depan gedung bursa, pagi; spanduk GOTONG MASUK BURSA. Arga berjas turun dari motor Bang Jaka, helm masih di kepala, label BANG JAKA, TUKANG OJEK LANGGANANKU, dari awal sampai akhir b2. Di b3 gambar: martabak besar bertulisan GOTONG dipotong-potong, tangan-tangan orang mengambil sepotong, di tiap potong tulisan IKUT PUNYA. Jeda b4 muka Arga. Di b6 Bang Jaka bertolak pinggang seperti bos, menunjuk pintu gedung dengan dagu, menyalakan motornya dan pergi; Arga menunduk hormat, lalu baru sadar. G-11: Arga kiri, Bang Jaka kanan, badan utuh sampai kaki. Papan CONTEKAN: SISA 1. Pojok: 10 JUN 2022, 08.30.*
 
@@ -64,7 +64,7 @@ Perkiraan panjang: 124 detik.
 - `b5` **ARGA** (datar): Dikit, Bang.
 - `b6` **BANG JAKA** (tegas): Ya udah, sana kerja. Saya narik dulu.
 
-## bel · panggung_peluncuran · 85-95 dtk
+## bel · panggung_peluncuran · 84-94 dtk
 
 *Panggung bursa, gambarnya sama dengan pembuka. Di layar besar: SEPTEMBER 2022, AI PERTAMA YANG BISA NGOBROL, BUATAN GOTONG. Orang-orang berjas di sekeliling, semuanya asing. Sebelum b1 tanpa kata: hitung mundur 3, 2, 1, tangan Arga mencet tombol, belnya bunyi keras, konfeti. Label ORANG TERKAYA DI INDONESIA. Di b1 muka Arga satu layar penuh, kedip sekali, satu karung uang jatuh di belakangnya, bunyi ting. Di b2 dia kedip cepat sekali, karungnya jatuh beruntun. Di b3 Pak Wira menoleh; di b4 Arga menjawab sambil tetap kedip. Jumlah totalnya nggak disebut. G-11: Arga kiri, Pak Wira kanan, badan utuh sampai kaki. Papan CONTEKAN: SISA 1. Pojok: 10 JUN 2022, 09.00.*
 
@@ -73,7 +73,7 @@ Perkiraan panjang: 124 detik.
 - `b3` **PAK WIRA** (datar): Mata Anda kenapa?
 - `b4` **ARGA** (senang): Lagi kerja, Pak.
 
-## tos · panggung_peluncuran · 95-103 dtk
+## tos · panggung_peluncuran · 94-103 dtk
 
 *Puncaknya. Arga masih ketawa, noleh ke samping, tangannya naik, persis seperti di `menang`. Musik mati di "Tos!". Dua detik pertama cuma ini: tangannya di udara, di sebelahnya kosong, konfeti masih jatuh, sunyi. Baru sesudah itu dua gambar tanpa kata: Dito di rumah nonton siarannya di TV, tangannya naik setengah lalu turun; Sari di rumah, siaran yang sama di laptop, tangannya diam di atas meja. Balik ke panggung di b2. Nggak ada kilas balik. G-11: badan utuh sampai kaki waktu gambarnya lebar. Papan CONTEKAN disembunyikan di adegan ini. Pojok: 10 JUN 2022, 09.01.*
 

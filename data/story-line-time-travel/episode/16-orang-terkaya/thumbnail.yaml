@@ -12,9 +12,9 @@ adegan:
         isi:
           - {properti: karung_uang, id: t1, posisi: [540, 1720], jumlah: 17, skala: 1.35}
           - {properti: gelap, id: t2, kuat: 0.74, warna: "#2A1230", lampu: [[470, 1040, 640, 1]]}
-          - {karakter: arga, id: arga, varian: bos, posisi: [340, 1580], skala: 2.1, kaki: tidak, ekspresi: sedih, mulut: datar, lirik: [0.9, -0.2], tangan: [[-96, 182], [214, -84]]}
-          - {properti: lengan_panjang, id: t3, posisi: [340, 1580], skala: 2.1, tangan: [[-96, 182], [214, -84]], warna: "#222A42", manset: "#FFFFFF", jam: "09.41", tarik: [1, 0.36]}
-          - {properti: telapak_tos, id: t4, posisi: [789, 958], skala: 1.75, putar: 0.18}
+          - {karakter: arga, id: arga, varian: bos, posisi: [340, 1580], skala: 2.1, kaki: tidak, ekspresi: sedih, mulut: datar, lirik: [0.9, -0.2], tangan: [[-96, 182], [75, 34]]}
+          - {properti: lengan_panjang, id: t3, posisi: [340, 1580], skala: 2.1, sisi: kiri, tangan: [[-96, 182], [75, 34]], warna: "#222A42", manset: "#FFFFFF"}
+          - {properti: lengan_tos, id: t4, posisi: [340, 1580], skala: 2.1, tangan: [238, -128], jam: "09.41"}
           - {properti: tulisan, id: t7, posisi: [540, 380], teks: "TOS SAMA", ukuran: 150, warna: "#FFFFFF", tebal: 36}
           - {properti: tulisan, id: t8, posisi: [540, 600], teks: "SIAPA?", ukuran: 240, warna: "#FFD84D", tebal: 46}
           - {properti: label, id: t9, posisi: [540, 1500], teks: "NALA BELUM LAHIR", ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}

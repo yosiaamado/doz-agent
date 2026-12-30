@@ -8,7 +8,7 @@ _arloji = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(_arloji)
 
 OPSI = dict(tangan=[[-96, 182], [96, 182]], T=212, w=82, warna="#276D66", manset="#1F5953", kulit="#D99A68",
-            tarik=[1, 1], jam="", sisi="dua", utuh=False)
+            tarik=[1, 1], jam="", sisi="dua", utuh=False, jam_atas=False)
 
 
 def siku(T, w, q, hx, hy):
@@ -42,7 +42,7 @@ def gambar(c, t, o):
         u = lerp(.12, .84, o["tarik"][i])
         P = (lerp(E[0], H[0], u), lerp(E[1], H[1], u))
         a = math.atan2(H[1] - E[1], H[0] - E[0])
-        if o["jam"] and q > 0:
+        if o["jam"] and q > 0 and not o["jam_atas"]:
             c.save()
             c.translate(lerp(E[0], H[0], .6), lerp(E[1], H[1], .6))
             c.rotate(a)
@@ -59,4 +59,13 @@ def gambar(c, t, o):
         c.rotate(a)
         box(c, -7, -tebal * .7, 20, tebal * 1.4, o["manset"], 7)
         c.restore()
+        if o["jam"] and q > 0 and o["jam_atas"]:  # on the bare wrist, over the cuff, the dial upright
+            c.save()
+            c.translate(lerp(E[0], H[0], .57), lerp(E[1], H[1], .57))
+            c.rotate(a)
+            box(c, -13, -23, 26, 46, "#7A4B34", 5)
+            c.rotate(-a)
+            c.scale(.19, .19)
+            _arloji.gambar(c, t, dict(_arloji.OPSI, tali=False, tahun="", jam=o["jam"], gores=True))
+            c.restore()
         el(c, *H, tebal * .62, tebal * .62, o["kulit"])

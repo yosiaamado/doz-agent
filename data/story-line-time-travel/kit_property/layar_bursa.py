@@ -19,7 +19,7 @@ def gambar(c, t, o):
         text(c, str(o["angka"]), 0, 96, 260, "#FFD84D")
         text(c, "DETIK LAGI", 0, 192, 72, "#FFF9EC")
     elif j == "baris":  # one line above everybody's head
-        text(c, str(o["angka"]), -70, -76, min(92, 92 * 520 / lebar_teks(c, str(o["angka"]) or "0", 92)), "#FFD84D")
+        text(c, str(o["angka"]), -196, -76, min(92, 92 * 410 / lebar_teks(c, str(o["angka"]) or "0", 92)), "#FFD84D")
     elif j == "naik":  # climbs faster than anyone can read
         n = 26
         r = random.Random(3)
