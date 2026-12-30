@@ -13,3 +13,7 @@
 
 - "pake model adeknya yang persis dibawahnya lagi bisa?"
   - Arga, Rian, Liza: Gemini 3.8 Flash Lite. Dito dan Sari: Gemini 3.1 Flash. Sesudah dengar contohnya: "Pakai suara 3.1".
+
+## Video (30 Des 2026)
+
+"Approve ep 12, push main". Tidak ada revisi dari user.
