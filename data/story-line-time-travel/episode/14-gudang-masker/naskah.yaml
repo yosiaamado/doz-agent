@@ -1,0 +1,224 @@
+# Gudang Masker · episode 14 dari 20 · tegang, lalu kehilangan · pola naskah.md §11 dan §12
+# Satu garis: Arga tahu masker bakal habis, beli seribu kardus, dan takut jujur ke satu orang yang sudah janji pergi kalau dibohongi lagi.
+# Siapa: Arga, yang dulu tidak dapat satu masker pun buat Ibu, dan Dito, yang cuma mau tahu "kok lu tahu".
+# Yang berubah: tiga kali Arga bisa jujur (`nggak_jadi`, `feeling`, `kesempatan`), makin gampang, dan tetap tidak.
+# Yang dikira: "Kalau aku diam, dia tetap di sini."
+# Yang ternyata: Dito mau dengar, seaneh apa pun. Alasan diamnya hilang, tinggal takutnya, dan takut itu yang bikin Dito pergi.
+# Yang tersisa: Bang Jaka mendoakan 2020 rame terus. Penonton tahu isinya, Arga juga.
+# Kenapa tidak memperingatkan orang: sudah, di internet, pakai akun tanpa nama, dan diketawain (`diketawain`). Akunnya tanpa nama, jadi Dito tidak tahu.
+# Kenapa tidak bilang ke Dito: jujur berarti ketahuan bohong empat tahun (Nov 2015 sampai Des 2019), dan Dito pergi (`nggak_jadi`).
+# Sebab ketahuan: seribu kardus > ojek mengangkut dari pabrik sebulan penuh, dua sekali jalan > gudang penuh, sisa dua > HP Arga tidak kedengaran di pesta > Bang Jaka datang ke kantor (`berita`).
+# Nota: DIPESAN 2 DES 2019. Itu tanggal pesan; kardusnya diantar sesudah itu, sampai 31 Des.
+# "Ya udah": hangat di `nggak_jadi`, dibayar di `pergi`.
+# "Sekali lagi lu bohong, gue pergi.": kata per kata dari ep 12 `dibuka`. "Feeling aja" cuma satu kali.
+# Papan di pojok kanan: MENUJU 2020: 30 HARI, 15 HARI, HARI INI, 20 MENIT, 0.
+# Bahan ep 15: gudang yang dibuka gratis ("Mau aku bagiin gratis"), Bang Jaka, dan 2020 yang dia doakan rame.
+# Bahan ep 17: Dito tahu tanggal pesan dan tanggal beritanya. Dia tidak menebak soal masa depan.
+# Lucunya cuma soal jumlah pesanan dan Bang Jaka yang tidak bisa simpan rahasia, bukan soal penyakitnya. Penyakitnya tidak diberi nama, negaranya tidak disebut, dan tidak ada saran kesehatan.
+# Kejadian nyata cuma tanggalnya (dibaca dari kutipan hasil pencarian; halamannya sendiri belum bisa dibuka):
+#   Berita pertama soal penyakit baru itu 31 Des 2019: https://www.who.int/news/item/08-04-2020-who-timeline---covid-19
+#   Masker mulai susah dicari di Jakarta akhir Jan 2020: https://www.thejakartapost.com/news/2020/01/31/jakartans-struggle-to-find-masks-as-concerns-over-coronavirus-outbreak-intensify
+#   Seribu kardus dan harganya karangan; harganya tidak disebut.
+judul: Gudang Masker
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: tegang, tempo: 88, geser: -1}
+penutup: ../../penutup/naskah.yaml
+
+adegan:
+
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 14 · GUDANG MASKER" sejak detik nol. Frame pertama jadi sampul: Arga kecil di depan dinding kardus MASKER setinggi langit-langit, telunjuk di bibir. Di b1 label DARI 2025 di atas Arga. Di b2 kalender besar DESEMBER 2019, lembar berikutnya mengintip: 2020; papan MENUJU 2020: 30 HARI muncul di pojok kanan; lalu kilas, label 2020: rak apotek kosong, kertas tempel MASKER HABIS. Di b3 kilas, gelap: Arga (hidupnya yang dulu) di depan apotek yang sama, tangannya kosong; Ibu di lingkaran telepon, tanpa bicara, label IBU. Tidak ada orang sakit di gambar. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 1 DES 2019, 20.00.
+    latar: {nama: garasi}
+    awal: 0.1
+    akhir: 0.3
+    musik: pembuka
+    naskah:
+      - narasi: "Aku dari 2025."
+        ucap: "Aku dari dua ribu dua lima."
+        emosi: takut
+        jeda: 0.3
+      - narasi: "Sebentar lagi ada wabah, dan masker habis."
+        emosi: takut
+      - narasi: "Dulu, nyari satu buat Ibu aja aku nggak dapat."
+        emosi: sedih
+        jeda: 0.3
+
+  - id: diketawain
+    catatan: >
+      Kantor, malam, Arga sendirian di depan laptop. Dia mengetik; satu layar penuh, akun tanpa nama dan tanpa foto: TAHUN DEPAN ADA WABAH. MASKER BAKAL HABIS. Di "diketawain" komentarnya masuk beruntun, besar dan terbaca: KEBANYAKAN NONTON FILM, lalu JUALAN MASKER, YA?, lalu baris tawa HAHAHA. Sesudah b1 Arga menutup laptopnya. G-11: Arga duduk, kaki kelihatan di bawah meja. Pojok: 1 DES 2019, 21.00.
+    latar: {nama: kantor_startup}
+    awal: 0.2
+    akhir: 0.3
+    naskah:
+      - narasi: "Aku ngingetin orang di internet. Malah diketawain."
+        emosi: sedih
+
+  - id: pesan
+    catatan: >
+      Depan pabrik, siang, papan nama PABRIK MASKER. Di b1 satu layar penuh, tangan Arga memegang nota: 1.000 KARDUS, DIPESAN 2 DES 2019 (tanggal ini dibaca Dito di `feeling`), saldo tabungannya jadi nol; lalu Bang Jaka datang naik motornya, label BANG JAKA, TUKANG OJEK. Salinan notanya ditempel di tiap kardus. Di b2 dia menepuk jok motornya, siap. Label 1.000 KARDUS di b3. Jeda b3: muka Bang Jaka. Di b4 dia melihat jok motornya, lalu gunung kardus di belakang Arga. G-11: Arga kiri, Bang Jaka kanan, badan utuh sampai kaki. Pojok: 2 DES 2019, 11.00.
+    latar: {nama: garasi, terbuka: ya}
+    akhir: 0.4
+    naskah:
+      - narasi: "Jadi aku beli sendiri. Yang ngangkut Bang Jaka, tukang ojek."
+        emosi: tenang
+      - dialog: "Berapa kardus, Mas?"
+        oleh: bang_jaka
+        emosi: semangat
+      - dialog: "Seribu."
+        oleh: arga
+        emosi: datar
+        jeda: 0.6
+      - dialog: "Motor saya muatnya dua."
+        oleh: bang_jaka
+        emosi: datar
+
+  - id: rahasia
+    catatan: >
+      Di dalam gudang sewaan Arga, sore. Baru dua kardus di lantai yang luas, Bang Jaka mengelap keringat. Di b1 foto kecil Dito, label DITO, SAHABATKU. Di b2 Arga menutup pintu gudang setengah. Di b3 pintunya didorong dari luar: dua puluh sopir berhelm GOJAG antre, masing-masing membawa dua kardus, melambai ke Arga. Sesudah b3 muka Arga sekilas, lalu tanpa kata: label TIAP HARI, iring-iringan motor dari pabrik ke gudang, kalender lewat, tumpukannya naik. G-11: badan utuh sampai kaki, semua sopir juga. Pojok: 2 DES 2019, 16.00.
+    latar: {nama: garasi}
+    akhir: 0.7
+    naskah:
+      - dialog: "Mas Dito udah tahu? Kan sahabat Mas."
+        oleh: bang_jaka
+        emosi: penasaran
+      - dialog: "Jangan, Bang. Dia nggak boleh tahu."
+        oleh: arga
+        emosi: takut
+      - dialog: "Aman. Yang tahu cuma saya sama grup ojek."
+        oleh: bang_jaka
+        emosi: hangat
+
+  - id: nggak_jadi
+    catatan: >
+      Kantor, malam, tinggal berdua. Musik pelan. Papan MENUJU 2020: 15 HARI. Dito di mejanya, foto keluarga dengan kursi emas kosong bersandar di laptopnya. Arga berdiri di sampingnya; dia sudah menarik napas. Di b2 foto keluarga itu satu layar penuh, kursi kosongnya di tengah, label TAHUN LALU. b3 kilas ep 12, label JULI 2018, gambar dan kalimatnya sama persis: Dito memegang tasnya, capek. Di b4 balik ke kantor: Dito memutar kursinya, melepas headphone, menunggu. Di b5 tulisan BOHONG EMPAT TAHUN di atas foto mereka berdua waktu wisuda 2015; di "dia pergi" sosok Dito di foto itu memudar. Di b6 sosoknya kembali penuh. Di b8 Dito senyum, menepuk lengan Arga, dan balik ke laptopnya. G-11: Arga kiri, Dito kanan, kaki Dito kelihatan di bawah mejanya. Pojok: 16 DES 2019, 20.00.
+    latar: {nama: kantor_startup}
+    musik: pelan
+    akhir: 0.3
+    naskah:
+      - dialog: "Dit, aku mau cerita."
+        oleh: arga
+        emosi: takut
+      - narasi: "Tahun lalu aku bohong, dan dia nggak masuk foto nikahan adiknya. Waktu itu dia bilang..."
+        emosi: sedih
+      - dialog: "Sekali lagi lu bohong, gue pergi."
+        oleh: dito
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Cerita apa?"
+        oleh: dito
+        emosi: penasaran
+      - narasi: "Kalau aku jujur, ketahuan aku bohong empat tahun. Dia pergi."
+        emosi: takut
+      - narasi: "Kalau aku diam, dia tetap di sini."
+        emosi: tenang
+        jeda: 0.3
+      - dialog: "Nggak jadi."
+        oleh: arga
+        emosi: datar
+      - dialog: "Ya udah. Kapan-kapan cerita, ya."
+        oleh: dito
+        emosi: hangat
+
+  - id: berita
+    catatan: >
+      Label MALAM TAHUN BARU. Pesta kantor, hiasan 2020, karyawan joget, musiknya keras. Papan MENUJU 2020: HARI INI. Sebelum b1 HP Arga di meja, getar tanpa kedengaran: BANG JAKA, 5 PANGGILAN TAK TERJAWAB; Arga membelakangi mejanya. Dito memakai topi kerucut, dua terompet di tangan, satu disodorkan ke Arga. Di b1 dia membaca HP-nya; satu layar penuh: PENYAKIT BARU DITEMUKAN DI LUAR NEGERI, 31 DES 2019; tanpa nama negara, tanpa foto orang sakit. Di b2 senyum Arga hilang, dia pura-pura kaget. Di b3 pintu terbuka: Bang Jaka, dua kardus MASKER di tangan sampai menutup mukanya, nota tertempel di kardusnya; dari balik kardus dia tidak melihat siapa-siapa, jadi di b5 dia tidak tahu yang bertanya itu Dito. Di b4 potong ke Dito, terompetnya turun. Sesudah b5 musik pestanya berhenti, sunyi: Dito menoleh ke Arga. Di b6 Bang Jaka baru sadar, mukanya pelan-pelan turun ke balik kardus. G-11: Arga kiri, Dito tengah, Bang Jaka kanan di pintu, badan utuh sampai kaki. Pojok: 31 DES 2019, 22.30.
+    latar: {nama: kantor_startup}
+    akhir: 0.4
+    naskah:
+      - dialog: "Ada berita penyakit baru di luar negeri."
+        oleh: dito
+        emosi: penasaran
+      - dialog: "Oh... ya?"
+        oleh: arga
+        emosi: takut
+        jeda: 0.4
+      - dialog: "Mas, kok nggak diangkat? Gudangnya penuh. Dua ini nggak muat."
+        oleh: bang_jaka
+        emosi: semangat
+      - dialog: "Gudang apa?"
+        oleh: dito
+        emosi: bingung
+      - dialog: "Gudang masker. Tapi jangan bilang Mas Dito, ya."
+        oleh: bang_jaka
+        emosi: hangat
+        jeda: 0.8
+      - dialog: "Eh."
+        oleh: bang_jaka
+        emosi: datar
+
+  - id: feeling
+    catatan: >
+      Potong keras ke dalam gudang, malam. Musik mati di b1. Papan MENUJU 2020: 20 MENIT. Dito membuka pintu, lampunya menyala satu-satu ke belakang: kardus MASKER sampai langit-langit, tidak ada tempat kosong; dia kecil di depannya, topi kerucutnya masih di kepala. Arga di belakangnya, di pintu. Di b3 Dito memegang satu kardus; satu layar penuh, notanya: DIPESAN 2 DES 2019, di sebelahnya HP Dito, berita 31 DES 2019; dua tanggal itu dilingkari. b4 pelan, dia menoleh. Jeda b4: muka Arga; di b5 matanya ke lantai. G-11: Dito kiri, Arga kanan dekat pintu, badan utuh sampai kaki. Pojok: 31 DES 2019, 23.40.
+    latar: {nama: garasi}
+    musik: mati
+    awal: 0.3
+    akhir: 0.5
+    naskah:
+      - dialog: "Ini masker semua? Mau lu jual?"
+        oleh: dito
+        emosi: kaget
+      - dialog: "Nggak! Mau aku bagiin gratis."
+        oleh: arga
+        emosi: takut
+        jeda: 0.4
+      - dialog: "Lu pesan tanggal dua. Beritanya baru hari ini."
+        oleh: dito
+        emosi: datar
+      - dialog: "Kok lu tahu?"
+        oleh: dito
+        emosi: penasaran
+        jeda: 0.6
+      - dialog: "Tahu apa?"
+        oleh: arga
+        emosi: takut
+
+  - id: kesempatan
+    catatan: >
+      Sambungan, gudang. Dito melepas topi kerucutnya, duduk di satu kardus, dan menggeser satu kardus lagi buat Arga; dia benar-benar mau dengar. Jeda b1 sunyi: Arga duduk, mulutnya terbuka, di atas kepalanya gelembung pikir AKU DARI 2025, besar dan terbaca. Di b2 foto Nala tinggal garis tepinya, label NALA, NGGAK JADI LAHIR, di sebelahnya foto Dito; balik ke Arga, tangannya gemetar. Di b3 gelembung itu pecah. G-11: Dito kiri, Arga kanan, dua-duanya duduk, kaki kelihatan. Pojok: 31 DES 2019, 23.50.
+    latar: {nama: garasi}
+    musik: mati
+    akhir: 0.5
+    naskah:
+      - dialog: "Gue nggak marah, Ga. Seaneh apa pun, gue dengerin."
+        oleh: dito
+        emosi: hangat
+        jeda: 1.4
+      - narasi: "Gara-gara aku, keponakanku nggak jadi lahir. Kalau aku jujur, Dito pergi juga."
+        emosi: takut
+        jeda: 0.6
+      - dialog: "Feeling aja."
+        oleh: arga
+        emosi: datar
+
+  - id: pergi
+    catatan: >
+      Sambungan, sunyi. Dito mengangguk pelan, berdiri. b1 tidak marah. Di jeda b1 dia melepas kartu karyawan TIKTUK dari lehernya dan menaruhnya di atas kardus tempat dia duduk tadi. b2 di pintu, tanpa menoleh; kata yang sama dengan di `nggak_jadi`, waktu itu sambil senyum. Pintunya menutup. Arga berdiri setengah, tidak mengejar. G-11: Dito kiri lalu ke pintu di kanan, Arga di antara kardus, badan utuh sampai kaki. Pojok: 31 DES 2019, 23.55.
+    latar: {nama: garasi}
+    musik: mati
+    awal: 0.5
+    akhir: 1.2
+    naskah:
+      - dialog: "Lu nggak percaya gue."
+        oleh: dito
+        emosi: sedih
+        jeda: 1.3
+      - dialog: "Ya udah."
+        oleh: dito
+        emosi: datar
+
+  - id: tahun_baru
+    catatan: >
+      Arga sendirian di gudang, duduk; di depannya kardus dengan kartu karyawan Dito dan dua terompet. Papan MENUJU 2020 sampai 0, lalu angkanya jadi 2020. Dari jendela tinggi cahaya kembang api, merah dan emas, lewat di kardus-kardus MASKER; bunyinya jauh. HP Arga bunyi. Di b1 Bang Jaka di lingkaran telepon, di jalan yang penuh orang, topi kerucut di atas helm GOJAG, label BANG JAKA. Dia belum tahu Dito pergi. Sesudah b1 satu detik lebih: muka Arga dekat, di belakangnya cuma kardus; dia tidak menjawab. Itu gambar terakhirnya, langsung ke penutup follow dan lonceng. G-11: Arga duduk, kaki kelihatan. Pojok: 1 JAN 2020, 00.00.
+    latar: {nama: garasi}
+    musik: mati
+    awal: 0.8
+    akhir: 1.3
+    naskah:
+      - dialog: "Selamat tahun baru, Mas! Semoga 2020 penumpang rame terus!"
+        ucap: "Selamat tahun baru, Mas! Semoga dua ribu dua puluh, penumpang rame terus!"
+        oleh: bang_jaka
+        emosi: senang
