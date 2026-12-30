@@ -36,7 +36,7 @@ Menunggu jawaban user: G-5 di §8 masih menyebut angka tahun di jam, yang tidak 
 3. Makin banyak yang Arga ubah, makin sering ingatannya salah. (11)
 4. Jamnya cuma nyala sepuluh tahun sekali, di tanggal yang sama. (15)
 
-Jam di tangan Arga mati sejak dia mendarat dan jalan lagi di ep 19. Jam yang sama di 2015 masih punya Pak Wira. Itu cukup satu kalimat di ep 15: "Punya saya sudah saya buang." Tidak diperlihatkan.
+Jam di tangan Arga mati sejak dia mendarat dan jalan lagi di ep 19. Jam yang sama di 2015 masih punya Pak Wira. Dua jam itu tidak dibahas di ep 15; dijawab hanya kalau episode sesudahnya membutuhkannya.
 
 **Kantor lama.** Namanya Sangu, aplikasi bayar pakai HP. Yang punya ide: Laras, bosnya Arga. Bos besarnya: Pak Wira. Di dunia baru Arga membuat Sangu duluan, waktu Laras masih kasir konter pulsa.
 

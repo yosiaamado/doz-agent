@@ -1,0 +1,282 @@
+# Dia Juga · episode 15 dari 20 · merinding · pola naskah.md §11 dan §12
+# Satu garis: Arga kira cuma dia yang datang dari masa depan. Ternyata bosnya juga, dan rahasia yang nggak pernah dia ceritakan ke Dito, dia ceritakan ke orang itu.
+# Siapa: Arga, sendirian sama rahasianya sejak Dito pergi, di gudang yang baru saja kosong.
+# Yang berubah: gudangnya dibuka dan tanggal pesannya ikut keluar, jadi pertanyaan yang dia takuti ("Kok tahu?") akhirnya datang, dari orang yang nggak dia sangka.
+# Yang dikira: ketahuan itu bahaya. Yang ternyata: yang nanya sudah tahu jawabannya, karena dia juga.
+# Yang tersisa: "Bagus." Kenapa dia senang Dito nggak tahu? Dan: 2025, jamnya nyala lagi.
+# Sebab akibat: Dito pergi gara-gara "kok lu tahu" > Arga takut ditanya lagi, gudangnya dikunci (`doa`) > Bang Jaka dirawat, masker di sana habis (`sakit`) > semua dibagikan, notanya masih nempel (`buka`) > Pak Wira baca tanggalnya, dan Bang Jaka menyebut nama Arga (`sembuh`) > dia datang (`nota`).
+# Kontras dengan Dito, nggak dijelaskan: "Kok Anda tahu?" dan "Feeling aja" sama dengan ep 14 `feeling` dan `kesempatan`; AKU DARI 2025 dulu cuma gelembung pikir, sekarang diucapkan; Arga baru saja menolak diantar ke Dito (`sembuh`); kartu Dito di tangannya, lalu jatuh.
+# Kenapa Pak Wira baru bicara sekarang, padahal lihat jamnya sejak ep 8: `balik` b3.
+# Dua jam (punya Arga dan punya Pak Wira di 2020): sengaja nggak dibahas di episode ini.
+# Penyakitnya nggak diberi nama, negaranya nggak disebut, nggak ada yang meninggal, nggak ada alat medis di gambar, nggak ada saran kesehatan. Bang Jaka disebut "sakit" saja. Lucunya cuma soal penumpang dan bintangnya.
+# Kejadian nyata cuma tanggalnya (dibaca dari ringkasan hasil pencarian, halamannya belum dibuka):
+#   Pertengahan Maret 2020 orang mulai diminta kerja dari rumah; jalanan benar-benar lengang baru akhir Maret, jadi 17 Maret di gambar masih ada beberapa kendaraan: https://www.thejakartapost.com/news/2020/03/16/covid-19-patchy-response-to-presidents-call-to-work-from-home
+#   Maret 2020 rumah sakit kekurangan masker: https://www.thejakartapost.com/news/2020/03/18/covid-19-southeast-sulawesi-hospital-runs-out-of-masks
+judul: Dia Juga
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: tegang, tempo: 74, geser: 2}
+penutup: ../../penutup/naskah.yaml
+
+adegan:
+
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 15 · DIA JUGA" sejak detik nol. Frame pertama jadi sampul: malam, Arga di depan pintu gudang yang digembok, badannya menahan pintunya, matanya lebar ke arah kita; dari celah pintu kardus MASKER kelihatan menumpuk. Di b2 label DARI 2025, lalu di dalam: dinding kardus sampai langit-langit, label 1.000 KARDUS. Di b3 kilas 31 DES 2019, gambar yang sama dengan ep 14: Dito di gudang, label DITO, SAHABATKU; pintunya menutup, tinggal kartu karyawannya. G-11: badan utuh sampai kaki. Pojok: 29 FEB 2020, 20.00.
+    latar: {nama: gudang, waktu: malam, lampu: 0.4}
+    awal: 0.1
+    akhir: 0.2
+    musik: pembuka
+    naskah:
+      - narasi: "Kalau gudang ini kubuka, aku ketahuan."
+        emosi: bisik
+        jeda: 0.4
+      - narasi: "Aku dari 2025. Aku tahu bakal ada wabah."
+        ucap: "Aku dari dua ribu dua lima. Aku tahu bakal ada wabah."
+        emosi: takut
+      - narasi: "Dito, sahabatku, pernah nemu gudang ini. Aku bohong, jadi dia pergi."
+        emosi: sedih
+    isi:
+      - {karakter: arga, posisi: [960, 930], skala: 1.1}
+
+  - id: ayam
+    catatan: >
+      Pangkalan ojek, siang. Papan tanggal besar MARET 2020 di b1; jalannya jauh lebih sepi dari biasanya, masih ada beberapa kendaraan, beberapa toko tutup, sopir-sopir berhelm GOJAG duduk berderet nggak ada kerjaan. Label BANG JAKA, TUKANG OJEK. Di "Ayam" potong ke jok motornya: seekor ayam di keranjang, pakai helm kecil. Di b4 HP Bang Jaka satu layar penuh: PENUMPANG: AYAM, satu bintang dari lima. Jeda b2: muka Arga. G-11: Arga kiri, Bang Jaka kanan, badan utuh sampai kaki. Pojok: 17 MAR 2020, 13.00.
+    latar: {nama: jalan_kota, waktu: siang, trotoar: 220, tahun: 2020}
+    awal: 0.2
+    akhir: 0.2
+    naskah:
+      - narasi: "Maret, wabahnya datang."
+        emosi: datar
+      - dialog: "Penumpang saya cuma satu. Ayam."
+        oleh: bang_jaka
+        emosi: datar
+        jeda: 0.4
+      - dialog: "Bayar, Bang?"
+        oleh: arga
+        emosi: penasaran
+      - dialog: "Nggak. Ngasih bintang satu."
+        oleh: bang_jaka
+        emosi: datar
+    isi:
+      - {karakter: arga, posisi: [740, 722], skala: 1.25}
+      - {karakter: bang_jaka, varian: gojag, posisi: [1180, 738], skala: 1.25}
+
+  - id: doa
+    catatan: >
+      Sambungan, lebih dekat. Di b1 dia melihat jalan yang sepi, masih senyum; jeda b1 kilas ep 14, gambar sama persis: Bang Jaka di lingkaran telepon, topi kerucut di atas helm, kembang api, label TAHUN BARU; Arga di gudang dengan HP di telinga, mulutnya tertutup. Di b2 balik ke pangkalan, Arga nggak menjawab. Di b3 pintu gudang yang digembok, tulisan besar KOK TAHU? di pintunya, lalu punggung Dito yang pergi, dari ep 14. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 17 MAR 2020, 13.05.
+    latar: {nama: jalan_kota, waktu: siang, trotoar: 220, tahun: 2020}
+    awal: 0.2
+    akhir: 0.2
+    naskah:
+      - dialog: "Padahal tahun baru saya doa biar rame."
+        oleh: bang_jaka
+        emosi: hangat
+        jeda: 0.5
+      - dialog: "Masker di gudang kapan dibagi?"
+        oleh: bang_jaka
+        emosi: penasaran
+      - narasi: "Aku takut ditanya lagi: kok tahu? Terus ditinggal lagi."
+        emosi: takut
+    isi:
+      - {karakter: arga, posisi: [740, 722], skala: 1.25}
+      - {karakter: bang_jaka, varian: gojag, posisi: [1180, 738], skala: 1.25}
+
+  - id: sakit
+    catatan: >
+      Kantor, sore, Arga sendirian; kursi-kursi lain kosong. HP-nya bunyi: BANG JAKA. Mulai "Padahal" Bang Jaka sudah kelihatan di lingkaran telepon: duduk tegak di ranjang, nyengir, melambai, helm GOJAG di pangkuannya; nggak ada alat medis, nggak kelihatan lemas. Di b2 perawat di sebelahnya mengangkat lima jari. Di b3 rak di belakang mereka, tulisan MASKER HABIS. Jeda b3 muka Arga. Di b4 dia sudah berdiri, kunci gudang di tangan. G-11: Arga berdiri, kaki kelihatan. Pojok: 20 MAR 2020, 16.00.
+    latar: {nama: kantor_startup}
+    awal: 0.2
+    akhir: 0.2
+    naskah:
+      - narasi: "Lalu Bang Jaka sakit. Padahal aku bisa ngingetin."
+        emosi: sedih
+      - dialog: "Mas! Saya dikasih perawat bintang lima."
+        oleh: bang_jaka
+        emosi: semangat
+      - dialog: "Tapi maskernya habis. Minta satu kardus?"
+        oleh: bang_jaka
+        emosi: hangat
+        jeda: 0.4
+      - dialog: "Jangan satu, Bang. Semua."
+        oleh: arga
+        emosi: tegas
+    isi:
+      - {karakter: arga, posisi: [800, 900], skala: 1.1}
+      - {karakter: bang_jaka, varian: biasa, posisi: [1200, 900], skala: 0.9}
+
+  - id: buka
+    catatan: >
+      Gembok dibuka, pintu gudang digulung ke atas, cahaya masuk. Dua puluh sopir berhelm GOJAG mengangkut dua kardus tiap motor, spanduk GRATIS di pintu, label KARDUS TERSISA turun sampai 0. Di b2 seorang perawat bermasker menerima kardus di pintu belakang rumah sakit (tanpa nama); kamera mendekat ke nota pabrik yang menempel di kardusnya, DIPESAN 2 DES 2019; potong ke Arga yang melihat nota itu, ragu, lalu tetap menyerahkan kardusnya. Terakhir: di pintu yang sama, tangan berlengan jas melepas nota itu dari kardus, tanpa muka. G-11: badan utuh sampai kaki, semua sopir juga. Pojok: 20 MAR 2020, 17.30.
+    latar: {nama: gudang, waktu: siang, pintu: buka}
+    awal: 0.2
+    akhir: 0.3
+    naskah:
+      - narasi: "Grup ojek yang ngantar. Semua gratis."
+        emosi: haru
+      - narasi: "Tanggal pesannya masih nempel: Desember. Biarin, yang penting sampai."
+        emosi: tegas
+    isi:
+      - {karakter: arga, posisi: [700, 930], skala: 1.1}
+
+  - id: sembuh
+    catatan: >
+      Gudang kosong total, nggak ada satu kardus pun. Bang Jaka masuk, sehat, melompat kecil. Di "Mas Dito" dia mengambil kartu karyawan yang tergantung di paku dekat pintu, foto dan nama DITO terbaca, dan memberikannya ke Arga; jeda b1 Arga melihat kartunya. Di b3 tangan Arga berhenti; kilas nota DIPESAN 2 DES 2019. Di b5 Bang Jaka bangga, dua jempol. Sesudah b5 muka Arga; Bang Jaka pergi naik motornya, dan dari pintu terdengar bunyi sepatu. G-11: badan utuh sampai kaki. Pojok: 31 MAR 2020, 16.00.
+    latar: {nama: gudang, waktu: siang, pintu: buka}
+    awal: 0.2
+    akhir: 0.3
+    naskah:
+      - dialog: "Saya udah sembuh, Mas! Kita ke rumah Mas Dito, yuk. Balikin kartunya."
+        oleh: bang_jaka
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Nanti aja, Bang."
+        oleh: arga
+        emosi: sedih
+      - dialog: "Oh iya, ada yang nelepon pangkalan. Nanya siapa yang pesan maskernya."
+        oleh: bang_jaka
+        emosi: penasaran
+        jeda: 0.3
+      - dialog: "Abang jawab apa?"
+        oleh: arga
+        emosi: takut
+      - dialog: "Mas Arga, lah!"
+        oleh: bang_jaka
+        emosi: senang
+    isi:
+      - {karakter: arga, posisi: [700, 930], skala: 1.1}
+      - {karakter: bang_jaka, varian: gojag, posisi: [1220, 930], skala: 1.1}
+
+  - id: nota
+    catatan: >
+      Gudang kosong, bergema. Musik turun. Pak Wira berdiri di pintu, label PAK WIRA, BOS BESARKU. Di b2 satu layar penuh: nota pabrik di tangannya, DIPESAN 2 DES 2019 dilingkari, sisa lakban kardus masih menempel. Jeda b3 muka Arga, gambarnya sama dengan waktu Dito bertanya di ep 14. Di b4 Arga menyembunyikan kartu Dito di balik badannya. G-11: Pak Wira kanan dekat pintu, Arga kiri, badan utuh sampai kaki. Pojok: 31 MAR 2020, 16.10.
+    latar: {nama: gudang, waktu: malam, pintu: buka}
+    awal: 0.3
+    akhir: 0.3
+    musik: pelan
+    naskah:
+      - narasi: "Yang nelepon Pak Wira, bos besarku."
+        emosi: takut
+      - dialog: "Anda pesan ini sebelum ada wabah."
+        oleh: pak_wira
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Kok Anda tahu?"
+        oleh: pak_wira
+        emosi: penasaran
+        jeda: 0.4
+      - dialog: "Feeling aja, Pak."
+        ucap: "Filing aja, Pak."
+        oleh: arga
+        emosi: takut
+    isi:
+      - {karakter: arga, posisi: [700, 930], skala: 1.1}
+      - {karakter: pak_wira, posisi: [1240, 930], skala: 1.1}
+
+  - id: jam
+    catatan: >
+      Sambungan. Di b1 mata Pak Wira turun ke pergelangan kiri Arga; kilas ep 1, label 2025: Pak Wira menyodorkan jam itu di lift. Di b2 kilas ep 9, label 2016: Arga dan gelembung DARI KAKEK SAYA. Sesudah b2 musik mati. Di b3 Pak Wira selangkah lebih dekat, Arga menutup jamnya dengan tangan. Di b4 telunjuk Pak Wira, dan jam emas itu satu layar penuh, jarumnya mati di 09.41; sunyi sebentar. G-11: Pak Wira kanan, Arga kiri, badan utuh sampai kaki waktu gambarnya lebar. Pojok: 31 MAR 2020, 16.12.
+    latar: {nama: gudang, waktu: malam, pintu: buka}
+    awal: 0.2
+    akhir: 0.5
+    musik: pelan
+    naskah:
+      - narasi: "Jam ini yang bawa aku balik. Dikasih Pak Wira, di 2025."
+        ucap: "Jam ini yang bawa aku balik. Dikasih Pak Wira, di dua ribu dua lima."
+        emosi: takut
+      - narasi: "Dia yang sekarang nggak tahu. Aku bilang ini dari kakekku."
+        emosi: bisik
+        jeda: 0.3
+      - dialog: "Itu bukan jam kakek Anda."
+        oleh: pak_wira
+        emosi: datar
+        jeda: 0.4
+      - dialog: "Itu jam saya."
+        oleh: pak_wira
+        emosi: tenang
+    isi:
+      - {karakter: arga, posisi: [740, 930], skala: 1.1}
+      - {karakter: pak_wira, posisi: [1180, 930], skala: 1.1}
+
+  - id: balik
+    catatan: >
+      Sambungan, sunyi, cuma dengung lampu. Di b1 muka Pak Wira dekat; sekejap, pintu lift ep 1, tapi dia yang berdiri di dalamnya. Jeda b1: muka Arga, satu detik penuh, tanpa suara; dia mundur selangkah. Di b3 Pak Wira mengangkat nota itu, tanggalnya dilingkari. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 31 MAR 2020, 16.13.
+    latar: {nama: gudang, waktu: malam, pintu: buka}
+    awal: 0.1
+    akhir: 0.35
+    musik: mati
+    naskah:
+      - dialog: "Saya juga pernah balik ke masa lalu."
+        oleh: pak_wira
+        emosi: tenang
+        jeda: 1.0
+      - dialog: "Bapak... juga?"
+        oleh: arga
+        emosi: bisik
+        jeda: 0.4
+      - dialog: "Dari dulu saya curiga. Nota ini buktinya."
+        oleh: pak_wira
+        emosi: tenang
+    isi:
+      - {karakter: arga, posisi: [740, 930], skala: 1.1}
+      - {karakter: pak_wira, posisi: [1180, 930], skala: 1.1}
+
+  - id: cerita
+    catatan: >
+      Musik masuk lagi, hangat dan pelan: di permukaan ini lega. Mereka duduk di lantai gudang, bersandar ke dinding, tempat Arga dan Dito duduk di ep 14, dengan susunan gambar yang sama; sekarang Pak Wira di tempat Dito. Di b1 gelembung pikir AKU DARI 2025 dari ep 14 muncul lagi, dan kali ini jadi kata yang keluar dari mulutnya. Di b2 bahu Arga turun, dia hampir ketawa, tangannya bergerak-gerak bercerita. Di b3 mata Pak Wira ke kartu Dito di tangan Arga. Jeda b4 pendek. Di b5 Pak Wira senyum; Arga menunduk dan tidak melihatnya. G-11: dua-duanya duduk, kaki kelihatan. Pojok: 31 MAR 2020, 16.20.
+    latar: {nama: gudang, waktu: malam}
+    awal: 0.2
+    akhir: 0.4
+    musik: pelan
+    naskah:
+      - dialog: "Saya dari 2025, Pak."
+        ucap: "Saya dari dua ribu dua lima, Pak."
+        oleh: arga
+        emosi: haru
+        jeda: 0.4
+      - narasi: "Akhirnya, aku cerita semuanya."
+        emosi: haru
+      - dialog: "Dito tahu?"
+        oleh: pak_wira
+        emosi: penasaran
+      - dialog: "Nggak. Cuma Bapak."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.4
+      - dialog: "Bagus."
+        oleh: pak_wira
+        emosi: hangat
+    isi:
+      - {karakter: arga, posisi: [740, 930], skala: 1.1}
+      - {karakter: pak_wira, posisi: [1180, 930], skala: 1.1}
+
+  - id: tunggu
+    catatan: >
+      Sambungan, langit di jendela tinggi sudah gelap. Di b1 garis tepi Nala muncul di samping Arga, label NALA, KEPONAKANKU. Di b2 jam di tangan Arga satu layar penuh, jarumnya mati di 09.41, tulisan besar NYALA 2015, panah +10 TAHUN, NYALA LAGI 2025. Di b3 panah dari 2025 balik ke 2015, dan garis tepi Nala terisi warna di ujung 2015-nya. Di b4 Arga berdiri dengan mata berkaca-kaca, tangan Pak Wira di bahunya; kartu Dito lepas dari tangan Arga dan jatuh ke lantai, tidak ada yang mengambilnya. Itu gambar terakhirnya, langsung ke penutup follow dan lonceng. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 31 MAR 2020, 19.00.
+    latar: {nama: gudang, waktu: malam}
+    awal: 0.2
+    akhir: 0.3
+    musik: pelan
+    naskah:
+      - dialog: "Keponakan saya, Nala, nggak jadi lahir."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.3
+      - dialog: "Jamnya nyala sepuluh tahun sekali."
+        oleh: pak_wira
+        emosi: tenang
+        jeda: 0.3
+      - dialog: "Berarti 2025 saya bisa ngulang? Nala bisa lahir?"
+        ucap: "Berarti dua ribu dua lima saya bisa ngulang? Nala bisa lahir?"
+        oleh: arga
+        emosi: haru
+        jeda: 0.4
+      - dialog: "Mau Nala? Tunggu 2025. Sampai saat itu, percaya saya saja."
+        ucap: "Mau Nala? Tunggu dua ribu dua lima. Sampai saat itu, percaya saya saja."
+        oleh: pak_wira
+        emosi: bisik
+    isi:
+      - {karakter: arga, posisi: [740, 930], skala: 1.1}
+      - {karakter: pak_wira, posisi: [1180, 930], skala: 1.1}
