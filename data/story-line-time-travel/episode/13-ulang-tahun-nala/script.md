@@ -1,6 +1,6 @@
 # Ulang Tahun Nala
 
-Perkiraan panjang: 160 detik.
+Perkiraan panjang: 166 detik.
 
 ## pembuka · kantor_startup · 0-11 dtk
 
@@ -33,7 +33,7 @@ Perkiraan panjang: 160 detik.
 - `b9` **ARGA** (bingung): Mbak Liza di mana?
 - `b10` **LIZA** (datar): Di pohon.
 
-## buntuti · jalan_kota · 47-57 dtk
+## buntuti · taman_kota · 47-58 dtk
 
 *Sambungan telepon yang sama. Di b1 kartu yang sama: MAKSUDNYA: IKUTI, JADINYA: BUNTUTI; di jeda b1 kamera turun dari dahan Liza: di bawah pohonnya dua belas orang antre rapi, HP di tangan, tersenyum dan melambai, sopan. Liza melambai balik. Di b2 di HP orang-orang itu logo TIKTUK digoyang lalu dibuang satu-satu; Arga tidak tertawa lagi. Di b3 kartu itu berlipat jadi tumpukan setinggi pohon, label 2.000 TULISAN. G-11: Arga berdiri di kantor, kaki kelihatan; dua belas orang itu badan utuh sampai kaki, kaki Liza menggantung. Pojok: 17 SEP 2018, 13.05.*
 
@@ -41,7 +41,7 @@ Perkiraan panjang: 160 detik.
 - `b2` **LIZA** (tenang): Tapi habis ketawa, TikTuk-nya mereka hapus.
 - `b3` **LIZA** (tegas): Yang nulis harus ke sini, jelasin satu-satu.
 
-## berangkat · kantor_startup · 57-66 dtk
+## berangkat · kantor_startup · 58-67 dtk
 
 *Kantor, sore. Di b1 deretan meja, semua orang menunjuk ke satu meja: Mas Bayu, sedang menempel nama di undangan-undangan nikahnya; di laptopnya tulisan-tulisan TIKTUK. Dia mengangkat muka: saya? Di jeda b3 dia menghitung biaya nikah di kertasnya, melihat undangannya, lalu Arga. Di akhir adegan koper, dan lambaian Ratih dari jendela kantor; undangan di meja Arga masih bersih. Dito diam di mejanya, dekat foto berkursi kosong; tidak disorot. G-11: Arga kiri, Mas Bayu tengah di kursinya dengan kaki kelihatan di bawah meja, badan utuh. Pojok: 17 SEP 2018, 16.00.*
 
@@ -50,7 +50,7 @@ Perkiraan panjang: 160 detik.
 - `b3` **ARGA** (tenang): Cuma sebulan, Mas. Gajinya dobel.
 - `b4` **SUAMI RATIH** (penasaran): Dobel?
 
-## undur · kantor_startup · 66-88 dtk
+## undur · kantor_startup · 67-89 dtk
 
 *Label SEBULAN KEMUDIAN. Di b1 Mas Bayu dan Liza di kantor kecil di Manila, tumpukan kartunya habis, Liza bertepuk tangan; papan 10 BULAN LAGI. Di b2 dia menelepon Arga, kopernya sudah berdiri di pintu. Di b3 tumpukan kartu baru jatuh di mejanya, label TULISAN BARU BULAN INI, yang paling atas JADINYA-nya ngaco lagi; ini datang tiap bulan. Di b5 grafik pemakai Manila naik di layar besar di belakang Arga; matanya ke situ, bukan ke undangan. Sesudah b6 tangan Arga di undangan di mejanya: 21 OKT dicoret, ditulis 18 NOV. Di b7 dia melirik alarmnya, mengangkat bahu, dan membalik HP-nya. G-11: Arga kiri di samping mejanya, Mas Bayu kanan, badan utuh sampai kaki. Pojok: 15 OKT 2018, 09.00.*
 
@@ -62,7 +62,7 @@ Perkiraan panjang: 160 detik.
 - `b6` **SUAMI RATIH** (datar): Iya, Mas.
 - `b7` **NARATOR** (tenang): Nikahnya mundur, lahirnya Nala ikut mundur. Cuma sebentar.
 
-## mahal · rumah_ibu · 88-105 dtk
+## mahal · rumah_ibu · 89-107 dtk
 
 *Label BULAN KEDUA, malam. Layar dibelah: Mas Bayu di kamar sewanya di Manila, Ratih di rumah Ibu, dua-duanya memegang HP. Di b1 Mas Bayu bicara ke sepatunya, telinganya merah. Di b3 tulisan di antara mereka: MAHAL KITA = AKU CINTA KAMU. Di b4 Ratih senyum sampai menutup muka pakai bantal. Di jeda b4 cepat, sambil bunyi pulpen, tangan Arga di undangan: 18 NOV dicoret, 16 DES dicoret, ditulis 13 JAN; tiap kali tumpukan TULISAN BARU jatuh lagi di meja Mas Bayu. Label BULAN KEEMPAT, layar dibelah lagi: bantal Ratih di lantai, matanya capek, kardus undangan di sebelahnya; koper Mas Bayu di pintu berdebu. b5 tanpa senyum. Sesudah b6 Ratih tidak menjawab, dia melihat kardusnya; pulpen lagi: 13 JAN dicoret, 10 FEB dicoret, ditulis 10 MAR. G-11: Mas Bayu duduk di tepi kasur, Ratih di kursi, kaki mereka kelihatan. Papan 10 BULAN LAGI, lalu 7, lalu 6. Pojok: 20 OKT 2018, 20.00, lalu 5 JAN 2019, 20.00, lalu berputar sampai 10 FEB 2019.*
 
@@ -73,7 +73,7 @@ Perkiraan panjang: 160 detik.
 - `b5` **RATIH** (datar): Udah empat bulan, Mas. Bulan ini pulang, kan?
 - `b6` **SUAMI RATIH** (sedih): Tulisannya nambah. Sebulan lagi, ya.
 
-## kemahalan · rumah_ibu · 105-124 dtk
+## kemahalan · rumah_ibu · 107-127 dtk
 
 *Sebelum b1 tangan Arga di undangan: 10 MAR dicoret, ditulis 14 APR; itu coretan keenam. Label BULAN KEENAM. Malam, tanpa musik dari b1. Layar dibelah sama persis dengan `mahal`, tapi lebih gelap; Ratih tidak memeluk bantal, di pangkuannya kardus undangan nikah yang belum dibagikan. Papan 5 BULAN LAGI. Mas Bayu duduk di sebelah kopernya. Di jeda b2 Ratih menunggu dia bilang yang lain. Jeda b5 panjang, sunyi: dua-duanya masih memegang HP, tidak ada yang menutup. b6 pelan, sama dengan dulu, kali ini dia melihat ke HP-nya, bukan ke sepatunya. b7 tidak marah, hampir senyum, matanya basah. Sesudah b7 belahan Mas Bayu jadi gelap: teleponnya ditutup. Ratih tinggal sendirian di layar dua detik penuh, menutup kardusnya. G-11: posisi duduk sama dengan `mahal`, kaki kelihatan. Pojok: 3 MAR 2019, 21.00.*
 
@@ -85,7 +85,7 @@ Perkiraan panjang: 160 detik.
 - `b6` **SUAMI RATIH** (sedih): Mahal kita, Ratih.
 - `b7` **RATIH** (haru): Iya. Kemahalan.
 
-## dicoret · kantor_startup · 124-141 dtk
+## dicoret · kantor_startup · 127-144 dtk
 
 *Besok paginya, label BESOKNYA. Kantor masih sepi, belum ada orang lain. Ratih berdiri di depan meja Arga; di antara mereka undangan pertama itu, penuh coretan: 21 OKT, 18 NOV, 16 DES, 13 JAN, 10 FEB, 10 MAR: enam coretan, tinggal 14 APR. Musik pelan, tanpa melodi. Di b3 dia menunjuk coretannya, tulisan tangan Arga semua. Sesudah b4 Arga tidak punya jawaban; dia menyambar HP. b6 kalimat yang sama dengan ep 10, waktu itu sambil bercanda, sekarang tidak. Sesudah b6, tanpa kata: Ratih mengambil pulpen Arga dan mencoret 14 APR; tidak menulis tanggal baru. Dia pergi. Lalu sedetik tanpa kata, Arga sendirian; HP-nya: alarm NALA LAHIR, 19 AGU 2019, tombol HAPUS; jempolnya di atas tombol itu, lalu mundur. Foto Nala memudar sampai tinggal garis tepinya. G-11: Arga berdiri di kiri di belakang mejanya, kaki kelihatan di bawah meja; Ratih kanan, badan utuh sampai kaki. Pojok: 4 MAR 2019, 08.00.*
 
@@ -96,15 +96,20 @@ Perkiraan panjang: 160 detik.
 - `b5` **ARGA** (takut): Aku suruh dia pulang!
 - `b6` **RATIH** (tenang): Jangan ikut campur lagi.
 
-## pesta · kantor_startup · 141-149 dtk
+## pesta · kantor_startup · 144-150 dtk
 
 *Label LIMA BULAN KEMUDIAN. Kantor penuh: balon, konfeti, layar besar TIKTUK NOMOR SATU DI MANILA. Musik penuh lagi, ceria. Kue besar bertuliskan SELAMAT, satu lilin menyala: mirip kue ulang tahun, tidak ada anak kecilnya. Di b2 Dito menyodorkan kuenya, semua orang menghitung dengan jari; Arga menarik napas, pipinya penuh. Sebelum dia meniup, alarm bunyi dari sakunya, musik mati bersamaan; satu detik cuma bunyi alarm. HP-nya satu layar penuh, sama dengan frame pertama episode ini: NALA LAHIR; papan ALARM NALA: HARI INI. Cuma Arga yang melihat layarnya, Dito tidak. Pipinya kempis pelan-pelan. Di b3 Arga sudah lari ke pintu, konfeti masih jatuh; lilinnya masih menyala. G-11: Arga kiri, Dito kanan, badan utuh sampai kaki. Pojok: 19 AGU 2019, 10.00.*
 
 - `b1` **NARATOR** (semangat): Kantor pesta. TikTuk nomor satu di Manila!
 - `b2` **DITO** (semangat): Ayo, Ga! Tiup lilinnya!
+
+## alarm · kantor_startup · 150-153 dtk
+
+*Sambungan langsung dari `pesta`, adegan sendiri supaya musiknya bisa berhenti tepat waktu alarm bunyi. Satu layar penuh alarm NALA LAHIR, sama dengan frame pertama episode ini; papan HARI INI. Cuma Arga yang melihat layarnya. Pipinya kempis, lalu dia lari; lilinnya masih menyala.*
+
 - `b3` **DITO** (bingung): Ga? Mau ke mana?
 
-## telepon · tangga_kantor · 149-160 dtk
+## telepon · tangga_kantor · 153-166 dtk
 
 *Tangga kantor, sepi; pesta terdengar jauh di balik pintu. Tanpa musik. Arga ngos-ngosan, HP di tangan, alarmnya baru dimatikan. Dia tahu tidak ada yang lahir, Ratih dan Mas Bayu sudah putus; dia tetap menelepon. Di b2 gambar satu layar penuh, terang dan hangat, label AGUSTUS 2019, HIDUPKU YANG DULU: rumah sakit, Ratih di ranjang, Mas Bayu di sebelahnya, Arga menggendong bayi dibungkus kain kuning, kaku, takut jatuh. Potong balik ke tangga. Sebelum b3 nada sambung dua kali. Di b3 muka Arga dekat, senyumnya dipaksa. Di b4 Ratih di lingkaran telepon: di rumah Ibu, baju rumah, sedang melipat cucian, biasa saja. Sesudah b4 satu setengah detik: Arga membuka mulut, tidak keluar apa-apa. Papan di pojok kanan masih ALARM NALA: HARI INI, lalu padam. Itu gambar terakhirnya, langsung ke penutup follow dan lonceng. G-11: Arga berdiri di bordes, badan utuh sampai kaki waktu gambarnya lebar. Pojok: 19 AGU 2019, 10.05.*
 

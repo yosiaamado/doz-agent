@@ -6,7 +6,7 @@ KULIT = "#D99F6C"
 def rambut(c, belakang):
     """Straight black hair to the shoulders with a fringe, a yellow headband, round earrings."""
     if belakang:
-        box(c, -108, -104, 216, 236, "#1F1A24", 80)
+        box(c, -108, -104, 216, 150, "#1F1A24", 74)
         return
     el(c, 0, 0, 94, 90, KULIT)
     c.new_path()
@@ -28,7 +28,8 @@ def rambut(c, belakang):
 
 
 def belakang_rambut(c):
-    box(c, -114, -60, 228, 200, "#1F1A24", 60)
+    for q in (-1, 1):  # beside the neck, not across it
+        box(c, q * 86 - 28, -60, 56, 200, "#1F1A24", 28)
 
 
 def kaus(c, belakang):

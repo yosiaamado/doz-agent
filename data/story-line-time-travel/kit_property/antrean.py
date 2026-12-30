@@ -8,7 +8,7 @@ _s = importlib.util.spec_from_file_location("kit_es_antre", os.path.join(os.path
 _es = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(_es)
 
-OPSI = dict(jumlah=12, gelas=False, mulai=0, sebaris=6, jarak=172, ukuran=.92)
+OPSI = dict(jumlah=12, gelas=False, hp=False, tawa=False, mulai=0, sebaris=6, jarak=172, ukuran=.92)
 
 
 def _pendek(c, b, h):
@@ -77,6 +77,20 @@ def _orang(c, i, o, kiri):
         c.scale(.56, .56)
         _es.gambar(c, t, dict(_es.OPSI, _t=t, jari=kulit, bayang=bayang))
         c.restore()
+    elif o["hp"]:  # a phone in one hand, the other one waves
+        if o["tawa"]:
+            p.update(mulut="tawa", mata="senang", napas=6 * abs(sin(t * 7 + i)))
+        else:
+            p["mulut"] = "senyum"
+        p["tangan"] = [[-C["w"] - 26 - 20 * sin(t * 6 + i), 6], [62, 122]]
+        x, y = c.device_to_user(*rangka.tokoh(c, C, p)["tangan_kanan"])
+        c.save()
+        c.translate(x, y - 34)
+        c.scale(.56, .56)
+        box(c, -58, -108, 116, 216, "#23233A", 24)
+        el(c, -34, -86, 9, 9, "#6E6E7A")
+        c.restore()
+        el(c, x, y + 10, 22, 20, kulit)
     else:
         rangka.tokoh(c, C, p)
 

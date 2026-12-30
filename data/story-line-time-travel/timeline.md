@@ -226,3 +226,7 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 12 · 8 Jul 2018: Arga janji mengingatkan Dito jam tujuh, lalu diam. Ke Rian dia bilang "udah di jalan", ke Dito "Belum." Videonya habis tepat jam 20.00, Dito sampai 21.30, fotonya sudah diambil dengan kursi kosong. Foto itu sekarang ada di meja Dito.
 - ep 12 · 10 Jul 2018: TikTuk dibuka lagi. Dito: "Sekali lagi lu bohong, gue pergi." Jadi di ep 13 Dito tidak boleh memergoki Arga bohong; itu bahan ep 14.
 - ep 12 · Tiap malam ada yang ngecek video, malam itu Arga. Liza dari Manila menelepon minta TikTuk dibuka di Filipina. "Harusnya aku tolak." Arga: "Bisa." (13)
+- ep 13 · 17 Sep 2018: undangan nikah Ratih dan Mas Bayu, 21 Okt 2018. Siangnya TikTuk buka di Manila; terjemahan mesinnya salah ("lagi naik daun" jadi "lagi manjat pohon"). Mas Bayu yang menulis aslinya, jadi dia dikirim "cuma sebulan", gajinya dobel.
+- ep 13 · Tiap bulan ada tulisan baru, dan nikahnya diundur enam kali. "Mahal kita" = aku cinta kamu. 3 Mar 2019 mereka putus: "Mahal kita, Ratih." "Iya. Kemahalan." Boleh kembali waktu mereka ketemu lagi (18).
+- ep 13 · 4 Mar 2019: Ratih tahu Arga yang menahan Mas Bayu. "Jangan ikut campur lagi." Undangan yang penuh coretan ditinggal di meja Arga.
+- ep 13 · 19 Agu 2019: pesta kantor, alarm "Nala lahir" bunyi, tidak ada yang lahir. Arga menelepon Ratih tanpa menyebut Nala; Ratih belum tahu soal Nala (19). Dito melihat Arga lari dari pesta, tidak melihat alarmnya.

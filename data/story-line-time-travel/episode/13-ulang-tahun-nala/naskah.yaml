@@ -21,7 +21,7 @@ format: "9:16"
 percakapan: subtitle
 suara:
   layanan: rekaman
-musik: {gaya: hangat, tempo: 92, geser: -2}
+musik: {gaya: hangat, tempo: 93.93, geser: -2}
 penutup: ../../penutup/naskah.yaml
 
 adegan:
@@ -38,12 +38,33 @@ adegan:
         emosi: semangat
         jeda: 0.25
       - narasi: "Hari itu Nala bakal lahir. Dia anak kakakku, Kak Ratih."
+        teks: "Hari itu,,,,,, Nala bakal lahir. Dia anak kakakku, Kak Ratih."
         emosi: hangat
       - narasi: "Aku tahu, soalnya aku dari 2025."
         ucap: "Aku tahu, soalnya aku dari dua ribu dua lima."
         emosi: tenang
+    kamera:
+      zoom: {0: 1.2, "b2-0.25001": 1.26, "b2-0.25": 1, "b2@64%-0.00001": 1.05, "b2@64%": 1, "b3-0.25001": 1.05, "b3-0.25": 1.05, akhir: 1.103}
+      x: {0: 640, "b2-0.25001": 640, "b2-0.25": 960, "b2@64%-0.00001": 960, "b2@64%": 960, "b3-0.25001": 960, "b3-0.25": 960, akhir: 960}
+      y: {0: 575, "b2-0.25001": 575, "b2-0.25": 560, "b2@64%-0.00001": 560, "b2@64%": 560, "b3-0.25001": 560, "b3-0.25": 590, akhir: 590}
     isi:
-      - {karakter: arga, posisi: [960, 930], skala: 1.1}
+      - {properti: bayangan, posisi: [470, 1167.6], skala: 1, lebar: 110, id: "s1ba1", hilang: "b2-0.25"}
+      - {karakter: arga, posisi: [470, 930], skala: 1.1, tangan: [[-96, 182], [86, 50]], ekspresi: senang, id: "s1ar2", hilang: "b2-0.25"}
+      - {properti: lengan_panjang, posisi: [470, 930], skala: 1.1, tangan: [[-96, 182], [86, 50]], id: "s1le3", hilang: "b2-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: tangan, posisi: [735, 1219.0], skala: 1.8, pose: telapak, kulit: "#D99A68", bayang: "#BC7D4E", lengan: "#2F8078", manset: "#276D66", lebar_lengan: 200, id: "is1ta5"}, {properti: hp_alarm, posisi: [735, 985], skala: 3.0, bunyi: {0: 0, 0.15: 0, 0.3: 0.8, 0.9: 0}, id: "is1hp6"}, {properti: tangan, posisi: [735, 1219.0], skala: 1.8, pose: jari, kulit: "#D99A68", bayang: "#BC7D4E", lengan: "#2F8078", manset: "#276D66", lebar_lengan: 200, id: "is1ta7"}, {properti: tulisan, posisi: [540, 372], skala: 1, teks: "EPISODE 13", ukuran: 62, warna: "#FFFFFF", tebal: 16, id: "is1tu8"}, {properti: tulisan, posisi: [540, 468], skala: 1, teks: ULANG TAHUN NALA, ukuran: 96, warna: "#FFD84D", tebal: 24, id: "is1tu9"}], id: "s1la4", hilang: "b2-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#2F6F7A", lampu: [], id: "is2ge2"}, {properti: foto, posisi: [540, 730], skala: 1.12, lebar: 440, tinggi: 540, warna: "#BFE0DA", isi: [{karakter: nala, posisi: [0, 250], skala: 1.35, varian: biasa, ekspresi: senyum, alfa: 0.5, id: "iis2na4a"}], putar: -0.03, id: "is2fo3"}, {properti: label, posisi: [540, 1115], teks: 'NALA, KEPONAKANKU', ukuran: 56, warna: "#24304F", cara_muncul: pop, putar: -0.02, id: "is2la5"}, {properti: label, posisi: [540, 1215], teks: BELUM LAHIR, ukuran: 56, warna: "#D9432F", cara_muncul: pop, putar: -0.02, id: "is2la6"}], id: "s2la1", muncul: "b2-0.25", hilang: "b2@64%"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#2F6F7A", lampu: [], id: "is3ge2"}, {properti: foto, posisi: [285, 700], skala: 0.82, lebar: 440, tinggi: 540, warna: "#BFE0DA", isi: [{karakter: nala, posisi: [0, 250], skala: 1.35, varian: biasa, ekspresi: senyum, alfa: 0.5, id: "iis3na4"}], putar: -0.04, id: "is3fo3"}, {properti: foto, posisi: [795, 700], skala: 0.82, lebar: 440, tinggi: 540, warna: "#F6D9B8", isi: [{karakter: suami_ratih, posisi: [92, 330], skala: 1.02, varian: biasa, ekspresi: senyum, id: "iis3su6a"}, {karakter: ratih, posisi: [-92, 335], skala: 0.98, varian: muda, ekspresi: senyum, id: "iis3ra7"}], putar: 0.04, id: "is3fo5"}, {properti: label, posisi: [285, 1000], teks: NALA, ukuran: 50, warna: "#24304F", cara_muncul: pop, putar: -0.02, id: "is3la8"}, {properti: label, posisi: [795, 1000], teks: 'KAK RATIH, MAS BAYU', ukuran: 42, warna: "#24304F", cara_muncul: pop, putar: -0.02, id: "is3la9"}, {properti: tulisan, posisi: [540, 1180], skala: 1, teks: ANAK MEREKA, ukuran: 70, warna: "#FFD84D", tebal: 18, id: "is3tu10"}], id: "s3la1", muncul: "b2@64%", hilang: "b3-0.25"}
+      - {properti: tempat_lain, nama: jalan_kota, opsi: [], id: "s4te1", muncul: "b3-0.25"}
+      - {karakter: nala, posisi: {"b3-0.25": [1050, 1010], akhir: [1130, 1010]}, skala: 1.05, varian: sekolah, ekspresi: senang, tangan: [[-100, 60], [70, 130]], gerak: [langkah], id: "s4na2", muncul: "b3-0.25"}
+      - {properti: bayangan, posisi: {"b3-0.25": [780, 1167.6], akhir: [860, 1167.6]}, skala: 1, lebar: 110, id: "s4ba3", muncul: "b3-0.25"}
+      - {karakter: arga, posisi: {"b3-0.25": [780, 930], akhir: [860, 930]}, skala: 1.1, tangan: [[-96, 182], [132, 160]], ekspresi: senyum, lirik: [0.7, 0.5], gerak: [langkah], varian: tua, id: "s4ar4", muncul: "b3-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [540, 420], teks: "2025", ukuran: 110, warna: "#D9432F", cara_muncul: pop, putar: -0.02, id: "is4la6"}], id: "s4la5", muncul: "b3-0.25"}
+      - {properti: layar, id: papan, goyang: 0, isi: [{properti: papan_hitung, id: papan_isi, posisi: [770, 186], judul: ALARM NALA, angka: "11 BULAN LAGI", nyala: {0: 0, "b1@40%": 0, "b1@55%": 1, "b1.akhir": 0}}], hilang: "b3-0.25"}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: "17 SEP 2018", "b3-0.25": "2025"}, jam: {0: "10.00", "b3-0.25": ""}}
+    efek_suara:
+      - {nama: pop, mulai: 0.1, nada: 150, keras: 0.3}
+      - {nama: pop, mulai: "b2@64%", keras: 0.12}
+      - {nama: pop, mulai: "b3", keras: 0.12}
 
   - id: undangan
     catatan: >
@@ -53,25 +74,55 @@ adegan:
     akhir: 0.3
     naskah:
       - dialog: "Ga, bulan depan aku sama Mas Bayu nikah!"
+        teks: "Ga, bulan depan, aku sama Mas Bayu nikah!"
         oleh: ratih
         emosi: senang
       - dialog: "Undangan pertama buat kamu. Hadiah, udah nggak ikut campur pacaran kami."
+        teks: "Undangan pertama, buat kamu.,,,,, Hadiah,,,,,,, udah nggak ikut campur, pacaran kami."
         oleh: ratih
         emosi: bercanda
         jeda: 0.3
       - narasi: "Mereka nikah, Nala lahir. Beres."
         emosi: tenang
+    kamera:
+      zoom: {0: 1, "b2-0.25001": 1.015, "b2-0.25": 1, "b2@42%-0.00001": 1.05, "b2@42%": 1.08, "b3-0.25001": 1.112, "b3-0.25": 1, akhir: 1.05}
+      x: {0: 960, "b2-0.25001": 960, "b2-0.25": 960, "b2@42%-0.00001": 960, "b2@42%": 960, "b3-0.25001": 960, "b3-0.25": 960, akhir: 960}
+      y: {0: 560, "b2-0.25001": 560, "b2-0.25": 560, "b2@42%-0.00001": 560, "b2@42%": 580, "b3-0.25001": 580, "b3-0.25": 560, akhir: 560}
     isi:
-      - {karakter: arga, id: arga, posisi: [600, 930], skala: 1.1}
-      - {karakter: ratih, id: ratih, varian: muda, posisi: [960, 930], skala: 1.1}
-      - {karakter: suami_ratih, id: suami_ratih, varian: karyawan, posisi: [1320, 930], skala: 1.1}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "10.05", id: "s1ja1", hilang: "b2-0.25"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s1ba2", hilang: "b2-0.25"}
+      - {karakter: arga, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], ekspresi: kaget, mulut: senyum, lirik: [0.8, 0], id: "s1ar3", hilang: "b2-0.25"}
+      - {properti: lengan_panjang, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], id: "s1le4", hilang: "b2-0.25"}
+      - {properti: bayangan, posisi: {0: [1690, 1167.6], 0.5: [1285, 1167.6]}, skala: 1, lebar: 110, id: "s1ba5", hilang: "b2-0.25"}
+      - {karakter: suami_ratih, posisi: {0: [1690, 930], 0.5: [1285, 930]}, skala: 1.1, tangan: [[-150, 150], [100, 182]], ekspresi: senyum, gerak: [{nama: langkah, sampai: 0.5}], varian: karyawan, id: "s1su6", hilang: "b2-0.25"}
+      - {properti: bayangan, posisi: {0: [1360, 1167.6], 0.5: [960, 1167.6]}, skala: 1, lebar: 110, id: "s1ba7", hilang: "b2-0.25"}
+      - {karakter: ratih, posisi: {0: [1360, 930], 0.5: [960, 930]}, skala: 1.1, tangan: [[-88, 182], [155, 150]], ekspresi: senang, gerak: [{nama: langkah, sampai: 0.5}], varian: muda, id: "s1ra8", hilang: "b2-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [520, 735], teks: KAK RATIH, ukuran: 46, warna: "#D9432F", cara_muncul: pop, putar: -0.02, muncul: 0.55, id: "is1la10"}, {properti: label, posisi: [520, 812], teks: KAKAKKU, ukuran: 34, warna: "#24304F", cara_muncul: pop, putar: -0.02, muncul: 0.55, id: "is1la11"}, {properti: label, posisi: [880, 735], teks: MAS BAYU, ukuran: 46, warna: "#458C58", cara_muncul: pop, putar: -0.02, muncul: 0.75, id: "is1la12"}, {properti: label, posisi: [880, 812], teks: CALON SUAMINYA, ukuran: 34, warna: "#24304F", cara_muncul: pop, putar: -0.02, muncul: 0.75, id: "is1la13"}], id: "s1la9", hilang: "b2-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#7D4A5E", lampu: [], id: "is2ge2"}, {properti: undangan_coret, posisi: [540, 790], skala: 1.12, langkah: 0, jari: "#D99A68", putar: {"b2-0.25": -0.03, "b2+0.1": 0}, id: "is2un3"}], id: "s2la1", muncul: "b2-0.25", hilang: "b2@42%"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "10.05", id: "s3ja1", muncul: "b2@42%", hilang: "b3-0.25"}
+      - {properti: bayangan, posisi: [1285, 1167.6], skala: 1, lebar: 110, id: "s3ba2", muncul: "b2@42%", hilang: "b3-0.25"}
+      - {karakter: suami_ratih, posisi: [1285, 930], skala: 1.1, tangan: [[-100, 182], [100, 182]], ekspresi: senyum, lirik: [-0.6, 0], varian: karyawan, id: "s3su3", muncul: "b2@42%", hilang: "b3-0.25"}
+      - {properti: bayangan, posisi: [645, 1167.6], skala: 1, lebar: 110, id: "s3ba4", muncul: "b2@42%", hilang: "b3-0.25"}
+      - {karakter: arga, posisi: [645, 930], skala: 1.1, tangan: {"b2@42%": [[-60, 140], [96, 182]], "b2@85%": [[-60, 140], [96, 182]], "b2.akhir": [[-60, 140], [20, 105]]}, ekspresi: senyum, lirik: [0.8, 0], id: "s3ar5", muncul: "b2@42%", hilang: "b3-0.25"}
+      - {properti: lengan_panjang, posisi: [645, 930], skala: 1.1, tangan: {"b2@42%": [[-60, 140], [96, 182]], "b2@85%": [[-60, 140], [96, 182]], "b2.akhir": [[-60, 140], [20, 105]]}, id: "s3le6", muncul: "b2@42%", hilang: "b3-0.25"}
+      - {properti: undangan_coret, posisi: [610, 828], skala: 0.2, langkah: 0, id: "s3un7", muncul: "b2@42%", hilang: "b3-0.25"}
+      - {properti: bayangan, posisi: [990, 1167.6], skala: 1, lebar: 110, id: "s3ba8", muncul: "b2@42%", hilang: "b3-0.25"}
+      - {karakter: ratih, posisi: [990, 930], skala: 1.1, tangan: [[-168, 60], [88, 182]], ekspresi: senyum, lirik: [-0.8, 0], varian: muda, id: "s3ra9", muncul: "b2@42%", hilang: "b3-0.25"}
+      - {properti: telunjuk, posisi: [805.2, 759.5], skala: 1.1, arah: kiri, id: "s3te10", muncul: "b2@42%", hilang: "b3-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#7D4A5E", lampu: [], id: "is4ge2"}, {properti: undangan_coret, posisi: [290, 740], skala: 0.66, langkah: 0, putar: -0.03, id: "is4un3"}, {properti: foto, posisi: [800, 740], skala: 0.86, lebar: 440, tinggi: 540, warna: "#BFE0DA", isi: [{karakter: nala, posisi: [0, 250], skala: 1.35, varian: biasa, ekspresi: senyum, alfa: {"b3-0.25": 0.5, "b3@45%": 0.5, "b3@80%": 0.96}, id: "iis4na5"}], putar: 0.03, id: "is4fo4"}, {properti: label, posisi: [290, 1130], teks: NIKAH, ukuran: 60, warna: "#24304F", cara_muncul: pop, putar: -0.02, id: "is4la6"}, {properti: label, posisi: [800, 1130], teks: LAHIR, ukuran: 60, warna: "#458C58", cara_muncul: pop, putar: -0.02, muncul: "b3@45%", id: "is4la7"}], id: "s4la1", muncul: "b3-0.25"}
+      - {properti: layar, id: papan, goyang: 0, isi: [{properti: papan_hitung, id: papan_isi, posisi: [770, 186], judul: ALARM NALA, angka: "11 BULAN LAGI"}]}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: "17 SEP 2018", jam: "10.05"}
+    efek_suara:
+      - {nama: kertas_geser, mulai: "b2-0.2", keras: 0.2}
+      - {nama: pop, mulai: "b3@45%", keras: 0.12}
 
   - id: manjat
     catatan: >
       Kantor, siang. Di b1 layar besar: logo TIKTUK, peta kecil JAKARTA ke MANILA. Di b2 kilas ep 12: Arga di telepon malam-malam, Liza di lingkaran telepon, label LIZA, MANILA; tulisan di sebelah Arga: BISA. Dito di mejanya; di situ foto keluarga dengan kursi emas kosong dari ep 12, kelihatan, belum disorot. Di b3 Arga ke Dito, memencet satu tombol, TERJEMAHKAN SEMUA, bangga; Dito mengangkat alis. Sebelum b4 HP Arga bunyi: Liza lagi, kepala dan bahu saja; di belakangnya hijau daun, dekat sekali, jangan disorot. Mulai b4 kartu dua baris, bentuknya sama untuk tiap salah terjemahan: MAKSUDNYA: LAGI NAIK DAUN, dan di b6 JADINYA: LAGI MANJAT POHON. Sesudah b8 satu detik tanpa kata, satu layar penuh, label MANILA: taman kota, tiap pohon ada orangnya, semua merekam diri sendiri sambil tertawa. Di b10 kamera mundur dari muka Liza: dia duduk di dahan, santai. Kota dan orangnya biasa saja, tanpa kostum khas; yang jadi bahan ketawa mesin pilihan Arga. G-11: Arga kiri, Dito kanan, badan utuh sampai kaki; kaki Liza dan orang-orang di pohon menggantung dan kelihatan. Pojok: 17 SEP 2018, 13.00.
     latar: {nama: kantor_startup}
     awal: 0.1
-    akhir: 0.6
+    akhir: 0.8
+    musik: pelan
     naskah:
       - narasi: "Siangnya, TikTuk, aplikasi video kami, buka di Manila."
         emosi: semangat
@@ -84,12 +135,13 @@ adegan:
       - dialog: "Mas, 'lagi naik daun' itu maksudnya apa?"
         oleh: liza
         emosi: penasaran
-        jeda: 0.12
+        jeda: 0.42
       - dialog: "Lagi terkenal."
         oleh: arga
         emosi: tenang
         jeda: 0.15
       - dialog: "Di sini jadinya 'lagi manjat pohon'."
+        teks: "Di sini jadinya, 'lagi manjat pohon'."
         oleh: liza
         emosi: datar
         jeda: 0.3
@@ -98,9 +150,10 @@ adegan:
         emosi: takut
         jeda: 0.35
       - dialog: "Nggak. Mereka ikut manjat."
+        teks: "Nggak.,,,,,,,, Mereka ikut manjat."
         oleh: liza
         emosi: datar
-        jeda: 0.9
+        jeda: 0.90
       - dialog: "Mbak Liza di mana?"
         oleh: arga
         emosi: bingung
@@ -108,55 +161,194 @@ adegan:
       - dialog: "Di pohon."
         oleh: liza
         emosi: datar
+    kamera:
+      zoom: {0: 1, "b2-0.20001": 1.05, "b2-0.2": 1, "b3-0.25001": 1.05, "b3-0.25": 1.12, "b3@38%-0.00001": 1.176, "b3@38%": 1, "b4-0.30001": 1.05, "b4-0.3": 1, "b5-0.06001": 1.05, "b5-0.06": 1.4, "b6-0.08001": 1.47, "b6-0.08": 1, "b7-0.20001": 1.05, "b7-0.2": 1.4, "b8-0.25001": 1.47, "b8-0.25": 1, "b8.akhir-0.30001": 1.05, "b8.akhir-0.3": 1, "b9-0.12001": 1.08, "b9-0.12": 1.55, "b10-0.20001": 1.628, "b10-0.2": 2.7, akhir: 1}
+      x: {0: 960, "b2-0.20001": 960, "b2-0.2": 960, "b3-0.25001": 960, "b3-0.25": 980, "b3@38%-0.00001": 980, "b3@38%": 960, "b4-0.30001": 960, "b4-0.3": 960, "b5-0.06001": 960, "b5-0.06": 640, "b6-0.08001": 640, "b6-0.08": 960, "b7-0.20001": 960, "b7-0.2": 640, "b8-0.25001": 640, "b8-0.25": 960, "b8.akhir-0.30001": 960, "b8.akhir-0.3": 960, "b9-0.12001": 960, "b9-0.12": 640, "b10-0.20001": 640, "b10-0.2": 950, akhir: 960}
+      y: {0: 560, "b2-0.20001": 560, "b2-0.2": 560, "b3-0.25001": 560, "b3-0.25": 590, "b3@38%-0.00001": 590, "b3@38%": 560, "b4-0.30001": 560, "b4-0.3": 560, "b5-0.06001": 560, "b5-0.06": 700, "b6-0.08001": 700, "b6-0.08": 560, "b7-0.20001": 560, "b7-0.2": 700, "b8-0.25001": 700, "b8-0.25": 560, "b8.akhir-0.30001": 560, "b8.akhir-0.3": 560, "b9-0.12001": 560, "b9-0.12": 690, "b10-0.20001": 690, "b10-0.2": 262, akhir: 560}
     isi:
-      - {karakter: arga, id: arga, posisi: [625, 930], skala: 1.1}
-      - {karakter: dito, id: dito, posisi: [1295, 930], skala: 1.1}
-      - {karakter: liza, id: liza, posisi: [960, 930], skala: 1.1}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#24183A", lampu: [], id: "is1ge2"}, {properti: peta_manila, posisi: [540, 900], skala: 1.02, jadi: 1, id: "is1pe3"}, {properti: logo, posisi: {0: [330, 1020], "b1@55%": [330, 1020], "b1@95%": [800, 690]}, skala: 0.62, bentuk: putar, nama: "", warna: "#7D5A9B", "warna2": "#FFD84D", id: "is1lo4"}, {properti: label, posisi: [540, 470], teks: TIKTUK, ukuran: 96, warna: "#7D5A9B", cara_muncul: pop, putar: -0.02, id: "is1la5"}], id: "s1la1", hilang: "b2-0.2"}
+      - {properti: tempat_lain, nama: kantor_startup, opsi: [[waktu, malam], [lampu, 0.3]], id: "s2te1", muncul: "b2-0.2", hilang: "b3-0.25"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "21.00", id: "s2ja2", muncul: "b2-0.2", hilang: "b3-0.25"}
+      - {properti: bayangan, posisi: [700, 1167.6], skala: 1, lebar: 110, id: "s2ba3", muncul: "b2-0.2", hilang: "b3-0.25"}
+      - {karakter: arga, posisi: [700, 930], skala: 1.1, tangan: [[-96, 182], [62, 76]], ekspresi: senyum, lirik: [0.8, -0.3], id: "s2ar4a", muncul: "b2-0.2", hilang: "b3-0.25"}
+      - {properti: ponsel, posisi: [814.4, 611.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s2po5", muncul: "b2-0.2", hilang: "b3-0.25"}
+      - {properti: lengan_panjang, posisi: [700, 930], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: "s2le6", muncul: "b2-0.2", hilang: "b3-0.25"}
+      - {properti: panggilan, posisi: [1150, 600], skala: 0.95, nama: 'LIZA, MANILA', isi: [{karakter: liza, posisi: [0, 262], skala: 0.95, kaki: tidak, ekspresi: senyum, id: "is2li8"}], id: "s2pa7", muncul: "b2-0.2", hilang: "b3-0.25"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "13.00", id: "s3ja1", muncul: "b3-0.25", hilang: "b3@38%"}
+      - {properti: bayangan, posisi: [1225, 1167.6], skala: 1, lebar: 110, id: "s3ba2", muncul: "b3-0.25", hilang: "b3@38%"}
+      - {karakter: dito, posisi: [1225, 930], skala: 1.1, tangan: [[-100, 182], [100, 182]], ekspresi: curiga, lirik: [-0.8, 0], id: "s3di3", muncul: "b3-0.25", hilang: "b3@38%"}
+      - {properti: bayangan, posisi: [735, 1167.6], skala: 1, lebar: 110, id: "s3ba4", muncul: "b3-0.25", hilang: "b3@38%"}
+      - {karakter: arga, posisi: [735, 930], skala: 1.1, tangan: [[-96, 182], [150, 110]], ekspresi: senang, lirik: [0.7, 0.1], id: "s3ar5a", muncul: "b3-0.25", hilang: "b3@38%"}
+      - {properti: lengan_panjang, posisi: [735, 930], skala: 1.1, tangan: [[-96, 182], [150, 110]], id: "s3le6", muncul: "b3-0.25", hilang: "b3@38%"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#1D2440", lampu: [], id: "is4ge2"}, {properti: laptop, posisi: [540, 1130], skala: 2.45, sisi: depan, layar: isi, isi: [{properti: layar_terjemah, posisi: [0, 0], skala: 1, tekan: {"b3@38%": 0, "b3@48%": 0, "b3@52%": 1, "b3@58%": 0}, jadi: {"b3@38%": 0, "b3@54%": 0, "b3@80%": 1}, id: "iis4la4"}], id: "is4la3"}, {properti: tangan, posisi: {"b3@38%": [1000, 1500], "b3@52%": [735, 775], "b3@60%": [735, 775], "b3@80%": [1100, 1500]}, skala: 1.5, pose: jempol, lengan: "#2F8078", manset: "#276D66", arah: kanan, id: "is4ta5"}], id: "s4la1", muncul: "b3@38%", hilang: "b4-0.3"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#26305C", lampu: [], id: "is5ge2"}, {properti: panggilan, posisi: [540, 560], skala: 1.45, nama: 'LIZA, MANILA', latar: "#57A96C", isi: [{properti: daun_dekat, posisi: [0, 0], skala: 1, id: "iis5da4"}, {karakter: liza, posisi: [0, 262], skala: 0.95, kaki: tidak, ekspresi: ragu, mulut: senyum, id: "iis5li5"}], id: "is5pa3"}, {properti: kartu_terjemah, posisi: [540, 1075], skala: 0.94, asli: LAGI NAIK DAUN, jadi: LAGI MANJAT POHON, buka: 0, muncul: "b4@20%", cara_muncul: pop, id: "is5ka6"}], id: "s5la1", muncul: "b4-0.3", hilang: "b5-0.06"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "13.00", id: "s6ja1", muncul: "b5-0.06", hilang: "b6-0.08"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s6ba2", muncul: "b5-0.06", hilang: "b6-0.08"}
+      - {karakter: arga, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [62, 76]], ekspresi: senyum, lirik: [0.5, -0.2], id: "s6ar3", muncul: "b5-0.06", hilang: "b6-0.08"}
+      - {properti: ponsel, posisi: [754.4, 611.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s6po4", muncul: "b5-0.06", hilang: "b6-0.08"}
+      - {properti: lengan_panjang, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: "s6le5", muncul: "b5-0.06", hilang: "b6-0.08"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#26305C", lampu: [], id: "is7ge2"}, {properti: panggilan, posisi: [540, 560], skala: 1.45, nama: 'LIZA, MANILA', latar: "#57A96C", isi: [{properti: daun_dekat, posisi: [0, 0], skala: 1, id: "iis7da4"}, {karakter: liza, posisi: [0, 262], skala: 0.95, kaki: tidak, mulut: datar, id: "iis7li5"}], id: "is7pa3"}, {properti: kartu_terjemah, posisi: [540, 1075], skala: 0.94, asli: LAGI NAIK DAUN, jadi: LAGI MANJAT POHON, buka: {"b6-0.08": 0, "b6@48%": 0, "b6@62%": [1, memantul]}, id: "is7ka6"}], id: "s7la1", muncul: "b6-0.08", hilang: "b7-0.2"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "13.00", id: "s8ja1", muncul: "b7-0.2", hilang: "b8-0.25"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s8ba2", muncul: "b7-0.2", hilang: "b8-0.25"}
+      - {karakter: arga, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [62, 76]], ekspresi: ragu, mulut: datar, lirik: [0, -0.3], id: "s8ar3", muncul: "b7-0.2", hilang: "b8-0.25"}
+      - {properti: ponsel, posisi: [754.4, 611.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s8po4", muncul: "b7-0.2", hilang: "b8-0.25"}
+      - {properti: lengan_panjang, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: "s8le5", muncul: "b7-0.2", hilang: "b8-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#26305C", lampu: [], id: "is9ge2"}, {properti: panggilan, posisi: [540, 780], skala: 2.1, nama: 'LIZA, MANILA', latar: "#57A96C", isi: [{properti: daun_dekat, posisi: [0, 0], skala: 1, id: "iis9da4"}, {karakter: liza, posisi: [0, 262], skala: 0.95, kaki: tidak, mulut: datar, id: "iis9li5"}], id: "is9pa3"}], id: "s9la1", muncul: "b8-0.25", hilang: "b8.akhir-0.3"}
+      - {properti: tempat_lain, nama: taman_kota, opsi: [], id: "s10te1", muncul: "b8.akhir-0.3", hilang: "b9-0.12"}
+      - {properti: pohon_panjat, posisi: [590, 900], skala: 0.74, mulai: 3, orang: 3, kosong: 0, id: "s10po2", muncul: "b8.akhir-0.3", hilang: "b9-0.12"}
+      - {properti: pohon_panjat, posisi: [1350, 915], skala: 0.78, mulai: 1, orang: 4, id: "s10po3", muncul: "b8.akhir-0.3", hilang: "b9-0.12"}
+      - {properti: pohon_panjat, posisi: [960, 1185], skala: 1.02, mulai: 0, orang: 4, id: "s10po4", muncul: "b8.akhir-0.3", hilang: "b9-0.12"}
+      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [540, 1570], teks: MANILA, ukuran: 100, warna: "#D9432F", cara_muncul: pop, putar: -0.02, id: "is10la6"}], id: "s10la5", muncul: "b8.akhir-0.3", hilang: "b9-0.12"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "13.00", id: "s11ja1", muncul: "b9-0.12", hilang: "b10-0.2"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s11ba2", muncul: "b9-0.12", hilang: "b10-0.2"}
+      - {karakter: arga, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [62, 76]], ekspresi: {"b9-0.12": kaget, "b9": ragu}, mulut: datar, lirik: [0.2, -0.4], id: "s11ar3", muncul: "b9-0.12", hilang: "b10-0.2"}
+      - {properti: ponsel, posisi: [754.4, 611.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s11po4", muncul: "b9-0.12", hilang: "b10-0.2"}
+      - {properti: lengan_panjang, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: "s11le5", muncul: "b9-0.12", hilang: "b10-0.2"}
+      - {properti: tempat_lain, nama: taman_kota, opsi: [], id: "s12te1", muncul: "b10-0.2"}
+      - {properti: pohon_panjat, posisi: [603, 1306], skala: 1.7, orang: 0, id: "s12po2", muncul: "b10-0.2"}
+      - {karakter: liza, posisi: [960, 551], skala: 1.1, tangan: [[-86, 182], [62, 76]], mulut: datar, kaki: tidak, id: "s12li3a", muncul: "b10-0.2"}
+      - {properti: kaki_gantung, posisi: [960, 551], skala: 1.1, id: "s12ka4", muncul: "b10-0.2"}
+      - {properti: ponsel, posisi: [1074.4, 240.8], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s12po5", muncul: "b10-0.2"}
+      - {properti: lengan_panjang, posisi: [960, 551], skala: 1.1, tangan: [[-86, 182], [112, -52]], utuh: ya, T: 204, w: 74, warna: "#C94C3B", manset: "#C94C3B", kulit: "#D99F6C", tarik: [0, 0], sisi: kanan, id: "s12le6", muncul: "b10-0.2"}
+      - {properti: layar, id: papan, goyang: 0, isi: [{properti: papan_hitung, id: papan_isi, posisi: [770, 186], judul: ALARM NALA, angka: "11 BULAN LAGI"}], hilang: "b2-0.2"}
+      - {properti: layar, id: "papan1", goyang: 0, isi: [{properti: papan_hitung, id: "papan_isi1", posisi: [770, 186], judul: ALARM NALA, angka: "11 BULAN LAGI"}], muncul: "b3-0.25"}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: "17 SEP 2018", "b2-0.2": "10 JUL 2018", "b3-0.25": "17 SEP 2018"}, jam: {0: "13.00", "b2-0.2": "21.00", "b3-0.25": "13.00"}}
+    efek_suara:
+      - {nama: pop, mulai: "b1@75%", keras: 0.15}
+      - {nama: pop, mulai: "b3@52%", nada: 300, keras: 0.2}
+      - {nama: ting, mulai: "b3@80%", keras: 0.15}
+      - {nama: ting, mulai: "b4-0.3", keras: 0.2}
+      - {nama: pop, mulai: "b6@50%", keras: 0.2}
+      - {nama: whoosh, mulai: "b10.akhir-0.05", keras: 0.15}
 
   - id: buntuti
     catatan: >
       Sambungan telepon yang sama. Di b1 kartu yang sama: MAKSUDNYA: IKUTI, JADINYA: BUNTUTI; di jeda b1 kamera turun dari dahan Liza: di bawah pohonnya dua belas orang antre rapi, HP di tangan, tersenyum dan melambai, sopan. Liza melambai balik. Di b2 di HP orang-orang itu logo TIKTUK digoyang lalu dibuang satu-satu; Arga tidak tertawa lagi. Di b3 kartu itu berlipat jadi tumpukan setinggi pohon, label 2.000 TULISAN. G-11: Arga berdiri di kantor, kaki kelihatan; dua belas orang itu badan utuh sampai kaki, kaki Liza menggantung. Pojok: 17 SEP 2018, 13.05.
-    latar: {nama: jalan_kota}
+    latar: {nama: taman_kota}
     awal: 0.1
     akhir: 0.3
     naskah:
       - dialog: "Tombol 'ikuti' jadinya 'buntuti'."
         oleh: liza
         emosi: datar
-        jeda: 1.0
+        jeda: 1.1
       - dialog: "Tapi habis ketawa, TikTuk-nya mereka hapus."
         oleh: liza
         emosi: tenang
       - dialog: "Yang nulis harus ke sini, jelasin satu-satu."
         oleh: liza
         emosi: tegas
+    kamera:
+      zoom: {0: 1.35, "b1.akhir+0.35999": 1.418, "b1.akhir+0.36": 1, "b2@42%-0.00001": 1.03, "b2@42%": 1, "b3-0.25001": 1.05, "b3-0.25": 1, "b3@48%-0.00001": 1.05, "b3@48%": 1, akhir: 1.05}
+      x: {0: 960, "b1.akhir+0.35999": 960, "b1.akhir+0.36": 960, "b2@42%-0.00001": 960, "b2@42%": 960, "b3-0.25001": 960, "b3-0.25": 960, "b3@48%-0.00001": 960, "b3@48%": 960, akhir: 960}
+      y: {0: 430, "b1.akhir+0.35999": 430, "b1.akhir+0.36": 540, "b2@42%-0.00001": 610, "b2@42%": 560, "b3-0.25001": 560, "b3-0.25": 560, "b3@48%-0.00001": 560, "b3@48%": 560, akhir: 560}
     isi:
-      - {karakter: arga, id: arga, posisi: [625, 930], skala: 1.1}
-      - {karakter: liza, id: liza, posisi: [1275, 930], skala: 1.1}
+      - {properti: pohon_panjat, posisi: [603, 1306], skala: 1.7, orang: 0, id: "s1po1", hilang: "b1.akhir+0.36"}
+      - {karakter: liza, posisi: [960, 551], skala: 1.1, tangan: [[-86, 182], [62, 76]], mulut: datar, kaki: tidak, id: "s1li2", hilang: "b1.akhir+0.36"}
+      - {properti: kaki_gantung, posisi: [960, 551], skala: 1.1, id: "s1ka3", hilang: "b1.akhir+0.36"}
+      - {properti: ponsel, posisi: [1074.4, 240.8], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s1po4", hilang: "b1.akhir+0.36"}
+      - {properti: lengan_panjang, posisi: [960, 551], skala: 1.1, tangan: [[-86, 182], [112, -52]], utuh: ya, T: 204, w: 74, warna: "#C94C3B", manset: "#C94C3B", kulit: "#D99F6C", tarik: [0, 0], sisi: kanan, id: "s1le5", hilang: "b1.akhir+0.36"}
+      - {properti: layar, goyang: 0, isi: [{properti: kartu_terjemah, posisi: [540, 1075], skala: 0.94, asli: IKUTI, jadi: BUNTUTI, buka: {0: 0, "b1@52%": 0, "b1@66%": [1, memantul]}, id: "is1ka7"}], id: "s1la6", hilang: "b1.akhir+0.36"}
+      - {properti: pohon_panjat, posisi: [603, 1306], skala: 1.7, orang: 0, id: "s2po1", muncul: "b1.akhir+0.36", hilang: "b2@42%"}
+      - {karakter: liza, posisi: [960, 551], skala: 1.1, tangan: [[-86, 182], [62, 76]], ekspresi: senyum, lirik: [0, 0.8], kaki: tidak, id: "s2li2", muncul: "b1.akhir+0.36", hilang: "b2@42%"}
+      - {properti: kaki_gantung, posisi: [960, 551], skala: 1.1, id: "s2ka3", muncul: "b1.akhir+0.36", hilang: "b2@42%"}
+      - {properti: ponsel, posisi: [1074.4, 240.8], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s2po4", muncul: "b1.akhir+0.36", hilang: "b2@42%"}
+      - {properti: lengan_panjang, posisi: [960, 551], skala: 1.1, tangan: [[-86, 182], [112, -52]], utuh: ya, T: 204, w: 74, warna: "#C94C3B", manset: "#C94C3B", kulit: "#D99F6C", tarik: [0, 0], sisi: kanan, id: "s2le5", muncul: "b1.akhir+0.36", hilang: "b2@42%"}
+      - {properti: antrean, posisi: [545, 1190], skala: 1, hp: ya, tawa: {"b1.akhir+0.36": tidak, "b2-0.1": ya}, ukuran: 0.66, jarak: 150, id: "s2an6", muncul: "b1.akhir+0.36", hilang: "b2@42%"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#24183A", lampu: [], id: "is3ge2"}, {properti: hapus_tiktuk, posisi: [540, 800], skala: 0.84, jadi: {"b2@42%": 0, "b2@48%": 0, "b3-0.35": 1}, id: "is3ha3"}], id: "s3la1", muncul: "b2@42%", hilang: "b3-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#26305C", lampu: [], id: "is4ge2"}, {properti: panggilan, posisi: [540, 780], skala: 2.1, nama: 'LIZA, MANILA', latar: "#57A96C", isi: [{properti: daun_dekat, posisi: [0, 0], skala: 1, id: "iis4da4"}, {karakter: liza, posisi: [0, 262], skala: 0.95, kaki: tidak, mulut: datar, ekspresi: ragu, id: "iis4li5"}], id: "is4pa3"}], id: "s4la1", muncul: "b3-0.25", hilang: "b3@48%"}
+      - {properti: tempat_lain, nama: kantor_startup, opsi: [], id: "s5te1", muncul: "b3@48%"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "13.05", id: "s5ja2", muncul: "b3@48%"}
+      - {properti: bayangan, posisi: [700, 1167.6], skala: 1, lebar: 110, id: "s5ba3", muncul: "b3@48%"}
+      - {karakter: arga, posisi: [700, 930], skala: 1.1, tangan: [[-96, 182], [62, 76]], ekspresi: kaget, mulut: o, lirik: {"b3@48%": [0.8, 0.3], "b3@90%": [0.8, -0.9]}, id: "s5ar4", muncul: "b3@48%"}
+      - {properti: ponsel, posisi: [814.4, 611.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s5po5", muncul: "b3@48%"}
+      - {properti: lengan_panjang, posisi: [700, 930], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: "s5le6", muncul: "b3@48%"}
+      - {properti: tumpukan_kartu, posisi: [1190, 1150], skala: 1, jumlah: {"b3@48%": 23, "b3@95%": 44}, tinggi_teks: 345, teks: "2.000\nTULISAN", lebar: 250, goyang: 0.5, id: "s5tu7", muncul: "b3@48%"}
+      - {properti: layar, id: papan, goyang: 0, isi: [{properti: papan_hitung, id: papan_isi, posisi: [770, 186], judul: ALARM NALA, angka: "11 BULAN LAGI"}]}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: "17 SEP 2018", jam: "13.05"}
+    efek_suara:
+      - {nama: pop, mulai: "b1@60%", keras: 0.2}
+      - {nama: whoosh, mulai: "b1.akhir", keras: 0.12}
+      - {nama: pop, mulai: "b2@52%", nada: 300, keras: 0.1}
+      - {nama: pop, mulai: "b2@60%", nada: 288, keras: 0.1}
+      - {nama: pop, mulai: "b2@68%", nada: 276, keras: 0.1}
+      - {nama: pop, mulai: "b2@76%", nada: 264, keras: 0.1}
+      - {nama: pop, mulai: "b2@84%", nada: 252, keras: 0.1}
+      - {nama: pop, mulai: "b2@92%", nada: 240, keras: 0.1}
+      - {nama: kertas_geser, mulai: "b3@50%", keras: 0.25}
 
   - id: berangkat
     catatan: >
       Kantor, sore. Di b1 deretan meja, semua orang menunjuk ke satu meja: Mas Bayu, sedang menempel nama di undangan-undangan nikahnya; di laptopnya tulisan-tulisan TIKTUK. Dia mengangkat muka: saya? Di jeda b3 dia menghitung biaya nikah di kertasnya, melihat undangannya, lalu Arga. Di akhir adegan koper, dan lambaian Ratih dari jendela kantor; undangan di meja Arga masih bersih. Dito diam di mejanya, dekat foto berkursi kosong; tidak disorot. G-11: Arga kiri, Mas Bayu tengah di kursinya dengan kaki kelihatan di bawah meja, badan utuh. Pojok: 17 SEP 2018, 16.00.
     latar: {nama: kantor_startup}
     awal: 0.1
-    akhir: 0.5
+    akhir: 1.1
+    musik: pelan
     naskah:
       - narasi: "Yang nulis cuma Mas Bayu."
         emosi: takut
         jeda: 0.3
       - dialog: "Mas, bulan depan saya nikah."
+        teks: "Mas,,,,,,,,,,, bulan depan saya nikah."
         oleh: suami_ratih
         emosi: takut
       - dialog: "Cuma sebulan, Mas. Gajinya dobel."
+        teks: "Cuma sebulan Mas. Gajinya dobel."
         oleh: arga
         emosi: tenang
-        jeda: 0.6
+        jeda: 0.75
       - dialog: "Dobel?"
         oleh: suami_ratih
         emosi: penasaran
+    kamera:
+      zoom: {0: 1, "b2-0.25001": 1.015, "b2-0.25": 1.38, "b3-0.25001": 1.449, "b3-0.25": 1.4, "b3.akhir+0.35999": 1.47, "b3.akhir+0.36": 1.45, "b4.akhir+0.35999": 1.522, "b4.akhir+0.36": 1, akhir: 1.05}
+      x: {0: 960, "b2-0.25001": 960, "b2-0.25": 610, "b3-0.25001": 610, "b3-0.25": 640, "b3.akhir+0.35999": 640, "b3.akhir+0.36": 612, "b4.akhir+0.35999": 612, "b4.akhir+0.36": 960, akhir: 960}
+      y: {0: 560, "b2-0.25001": 560, "b2-0.25": 690, "b3-0.25001": 690, "b3-0.25": 700, "b3.akhir+0.35999": 700, "b3.akhir+0.36": 690, "b4.akhir+0.35999": 690, "b4.akhir+0.36": 560, akhir: 560}
     isi:
-      - {karakter: arga, id: arga, posisi: [650, 930], skala: 1.1}
-      - {karakter: suami_ratih, id: suami_ratih, varian: karyawan, posisi: [1270, 930], skala: 1.1}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "16.00", id: "s1ja1", hilang: "b2-0.25"}
+      - {properti: kursi_plastik, posisi: [960, 905], skala: 1.05, id: "s1ku2", hilang: "b2-0.25"}
+      - {karakter: suami_ratih, posisi: [960, 905], skala: 1.05, tangan: [[-100, 182], [100, 182]], ekspresi: {0: netral, "b1@55%": kaget}, mulut: datar, lirik: {0: [0, 0.9], "b1@55%": [0, 0.9], "b1@65%": [-0.8, 0]}, varian: karyawan, kaki: tidak, id: "s1su3", hilang: "b2-0.25"}
+      - {properti: kaki_duduk, posisi: [960, 905], skala: 1.05, warna: "#3B3F52", gelap: "#31354A", id: "s1ka4", hilang: "b2-0.25"}
+      - {properti: meja, posisi: [960, 930], skala: 1, lebar: 470, tinggi: 210, papan: 0.35, id: "s1me5", hilang: "b2-0.25"}
+      - {properti: laptop, posisi: [860, 932], skala: 0.55, id: "s1la6", hilang: "b2-0.25"}
+      - {properti: kardus_undangan, posisi: [1085, 880], skala: 0.52, id: "s1ka7", hilang: "b2-0.25"}
+      - {properti: bayangan, posisi: [632, 1167.6], skala: 1, lebar: 110, id: "s1ba8", hilang: "b2-0.25"}
+      - {karakter: arga, posisi: [632, 930], skala: 1.1, tangan: [[-96, 182], [146, 30]], ekspresi: kaget, mulut: senyum, lirik: [0.9, 0], id: "s1ar9a", hilang: "b2-0.25"}
+      - {properti: telunjuk, posisi: [792.6, 729.8], skala: 1.1, id: "s1te10", hilang: "b2-0.25"}
+      - {properti: lengan_panjang, posisi: [632, 930], skala: 1.1, tangan: [[-96, 182], [146, 30]], id: "s1le11", hilang: "b2-0.25"}
+      - {properti: bayangan, posisi: [1296, 1167.6], skala: 1, lebar: 110, id: "s1ba12", hilang: "b2-0.25"}
+      - {karakter: dito, posisi: [1296, 930], skala: 1.1, tangan: [[-146, 30], [100, 182]], ekspresi: netral, lirik: [-0.9, 0], id: "s1di13", hilang: "b2-0.25"}
+      - {properti: telunjuk, posisi: [1135.4, 732.0], skala: 1.1, arah: kiri, kulit: "#A9714A", bayang: "#8E5A38", id: "s1te14", hilang: "b2-0.25"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "16.00", id: "s2ja1", muncul: "b2-0.25", hilang: "b3-0.25"}
+      - {properti: kursi_plastik, posisi: [640, 905], skala: 1.05, id: "s2ku2", muncul: "b2-0.25", hilang: "b3-0.25"}
+      - {karakter: suami_ratih, posisi: [640, 905], skala: 1.05, tangan: [[-160, 40], [60, 176]], ekspresi: ragu, mulut: datar, lirik: [-0.7, 0], varian: karyawan, kaki: tidak, id: "s2su3d", muncul: "b2-0.25", hilang: "b3-0.25"}
+      - {properti: kaki_duduk, posisi: [640, 905], skala: 1.05, warna: "#3B3F52", gelap: "#31354A", id: "s2ka4", muncul: "b2-0.25", hilang: "b3-0.25"}
+      - {properti: meja, posisi: [640, 930], skala: 1, lebar: 470, tinggi: 210, papan: 0.35, id: "s2me5", muncul: "b2-0.25", hilang: "b3-0.25"}
+      - {properti: laptop, posisi: [540, 932], skala: 0.55, id: "s2la6", muncul: "b2-0.25", hilang: "b3-0.25"}
+      - {properti: kardus_undangan, posisi: [765, 880], skala: 0.52, id: "s2ka7", muncul: "b2-0.25", hilang: "b3-0.25"}
+      - {properti: undangan_coret, posisi: [465, 722], skala: 0.21, langkah: 0, id: "s2un8", muncul: "b2-0.25", hilang: "b3-0.25"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "16.00", id: "s3ja1", muncul: "b3-0.25", hilang: "b3.akhir+0.36"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s3ba2", muncul: "b3-0.25", hilang: "b3.akhir+0.36"}
+      - {karakter: arga, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [140, 80]], ekspresi: senyum, lirik: [0.7, 0], id: "s3ar3a", muncul: "b3-0.25", hilang: "b3.akhir+0.36"}
+      - {properti: lengan_panjang, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [140, 80]], id: "s3le4", muncul: "b3-0.25", hilang: "b3.akhir+0.36"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "16.00", id: "s4ja1", muncul: "b3.akhir+0.36", hilang: "b4.akhir+0.36"}
+      - {properti: kursi_plastik, posisi: [640, 905], skala: 1.05, id: "s4ku2", muncul: "b3.akhir+0.36", hilang: "b4.akhir+0.36"}
+      - {karakter: suami_ratih, posisi: [640, 905], skala: 1.05, tangan: [[-160, 40], [60, 176]], ekspresi: ragu, mulut: datar, lirik: {"b3.akhir+0.36": [-0.9, 0.3], "b3.akhir+0.55": [-0.9, 0.3], "b3.akhir+0.65": [-0.6, -0.4]}, varian: karyawan, kaki: tidak, id: "s4su3", muncul: "b3.akhir+0.36", hilang: "b4.akhir+0.36"}
+      - {properti: kaki_duduk, posisi: [640, 905], skala: 1.05, warna: "#3B3F52", gelap: "#31354A", id: "s4ka4", muncul: "b3.akhir+0.36", hilang: "b4.akhir+0.36"}
+      - {properti: meja, posisi: [640, 930], skala: 1, lebar: 470, tinggi: 210, papan: 0.35, id: "s4me5", muncul: "b3.akhir+0.36", hilang: "b4.akhir+0.36"}
+      - {properti: laptop, posisi: [540, 932], skala: 0.55, id: "s4la6", muncul: "b3.akhir+0.36", hilang: "b4.akhir+0.36"}
+      - {properti: kardus_undangan, posisi: [765, 880], skala: 0.52, id: "s4ka7", muncul: "b3.akhir+0.36", hilang: "b4.akhir+0.36"}
+      - {properti: undangan_coret, posisi: [465, 722], skala: 0.21, langkah: 0, id: "s4un8", muncul: "b3.akhir+0.36", hilang: "b4.akhir+0.36"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "16.00", id: "s5ja1", muncul: "b4.akhir+0.36"}
+      - {properti: bayangan, posisi: [655, 1167.6], skala: 1, lebar: 110, id: "s5ba2", muncul: "b4.akhir+0.36"}
+      - {karakter: ratih, posisi: [655, 930], skala: 1.1, tangan: {"b4.akhir+0.36": [[-88, 182], [130, -30]], "b4.akhir+0.6": [[-88, 182], [170, 10]], "b4.akhir+0.85": [[-88, 182], [130, -30]], akhir: [[-88, 182], [170, 10]]}, ekspresi: senyum, lirik: [0.8, 0], varian: muda, id: "s5ra3", muncul: "b4.akhir+0.36"}
+      - {properti: koper_roda, posisi: {"b4.akhir+0.36": [1010, 1165], akhir: [1125, 1165]}, skala: 0.8, id: "s5ko4", muncul: "b4.akhir+0.36"}
+      - {properti: bayangan, posisi: {"b4.akhir+0.36": [1160, 1167.6], akhir: [1275, 1167.6]}, skala: 1, lebar: 110, id: "s5ba5", muncul: "b4.akhir+0.36"}
+      - {karakter: suami_ratih, posisi: {"b4.akhir+0.36": [1160, 930], akhir: [1275, 930]}, skala: 1.1, tangan: [[-136, 100], [100, 182]], ekspresi: senyum, lirik: [-0.8, 0], gerak: [langkah], varian: karyawan, id: "s5su6", muncul: "b4.akhir+0.36"}
+      - {properti: layar, id: papan, goyang: 0, isi: [{properti: papan_hitung, id: papan_isi, posisi: [770, 186], judul: ALARM NALA, angka: "11 BULAN LAGI"}]}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: "17 SEP 2018", jam: "16.00"}
+    efek_suara:
+      - {nama: ting, mulai: "b3.akhir+0.1", keras: 0.12}
 
   - id: undur
     catatan: >
@@ -168,6 +360,7 @@ adegan:
       - narasi: "Sebulan lewat. Tulisannya beres."
         emosi: semangat
       - dialog: "Boleh pulang, Mas? Minggu ini saya nikah."
+        teks: "Boleh pulang Mas? Minggu ini saya nikah."
         oleh: suami_ratih
         emosi: penasaran
         jeda: 0.15
@@ -179,25 +372,99 @@ adegan:
         emosi: takut
         jeda: 0.15
       - dialog: "Seminggu aja salah, orang Manila hapus TikTuk. Nikahnya mundur sebentar, ya."
+        teks: "Seminggu aja salah, orang Manila, hapus TikTuk. Nikahnya mundur, sebentar, ya."
         oleh: arga
         emosi: tenang
         jeda: 0.35
+        potong: [1.44, 2.2, 3.06, 3.92]
       - dialog: "Iya, Mas."
         oleh: suami_ratih
         emosi: datar
-        jeda: 0.6
+        jeda: 0.65
       - narasi: "Nikahnya mundur, lahirnya Nala ikut mundur. Cuma sebentar."
+        teks: "Nikahnya mundur, lahirnya Nala, ikut mundur.,, Cuma sebentar."
         emosi: tenang
+    kamera:
+      zoom: {0: 1, "b2-0.25001": 1.05, "b2-0.25": 1.2, "b3-0.12001": 1.26, "b3-0.12": 1.4, "b3@46%-0.00001": 1.47, "b3@46%": 1, "b4-0.20001": 1.05, "b4-0.2": 1.4, "b5-0.08001": 1.47, "b5-0.08": 1.06, "b5@69%-0.00001": 1.092, "b5@69%": 1.45, "b6-0.25001": 1.522, "b6-0.25": 1, "b6.akhir+0.35999": 1.05, "b6.akhir+0.36": 1, "b7@36%-0.00001": 1.05, "b7@36%": 1.3, akhir: 1.365}
+      x: {0: 960, "b2-0.25001": 960, "b2-0.25": 935, "b3-0.12001": 935, "b3-0.12": 640, "b3@46%-0.00001": 640, "b3@46%": 960, "b4-0.20001": 960, "b4-0.2": 870, "b5-0.08001": 870, "b5-0.08": 965, "b5@69%-0.00001": 965, "b5@69%": 640, "b6-0.25001": 640, "b6-0.25": 960, "b6.akhir+0.35999": 960, "b6.akhir+0.36": 960, "b7@36%-0.00001": 960, "b7@36%": 600, akhir: 600}
+      y: {0: 560, "b2-0.25001": 560, "b2-0.25": 640, "b3-0.12001": 640, "b3-0.12": 700, "b3@46%-0.00001": 700, "b3@46%": 560, "b4-0.20001": 560, "b4-0.2": 695, "b5-0.08001": 695, "b5-0.08": 575, "b5@69%-0.00001": 575, "b5@69%": 695, "b6-0.25001": 695, "b6-0.25": 560, "b6.akhir+0.35999": 560, "b6.akhir+0.36": 560, "b7@36%-0.00001": 560, "b7@36%": 670, akhir: 670}
     isi:
-      - {karakter: arga, id: arga, posisi: [650, 930], skala: 1.1}
-      - {karakter: suami_ratih, id: suami_ratih, varian: karyawan, posisi: [1270, 930], skala: 1.1}
+      - {properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, siang], [kasur, tidak], [kalender, tidak]], id: "s1te1", hilang: "b2-0.25"}
+      - {properti: bayangan, posisi: [700, 1167.6], skala: 1, lebar: 110, id: "s1ba2", hilang: "b2-0.25"}
+      - {karakter: suami_ratih, posisi: [700, 930], skala: 1.1, tangan: [[-100, 182], [100, 182]], ekspresi: senang, varian: karyawan, id: "s1su3a", hilang: "b2-0.25"}
+      - {properti: bayangan, posisi: [1240, 1182.6], skala: 1, lebar: 110, id: "s1ba4", hilang: "b2-0.25"}
+      - {karakter: liza, posisi: [1240, 945], skala: 1.1, tangan: {0: [[-50, 90], [50, 90]], 0.2: [[-14, 90], [14, 90]], 0.4: [[-50, 90], [50, 90]], 0.6: [[-14, 90], [14, 90]], 0.8: [[-50, 90], [50, 90]], 1.0: [[-14, 90], [14, 90]], 1.2: [[-50, 90], [50, 90]], 1.4: [[-14, 90], [14, 90]], 1.6: [[-50, 90], [50, 90]]}, ekspresi: senang, id: "s1li5", hilang: "b2-0.25"}
+      - {properti: meja, posisi: [970, 955], skala: 1, lebar: 250, tinggi: 210, papan: 0.35, id: "s1me6", hilang: "b2-0.25"}
+      - {properti: tumpukan_kartu, posisi: [970, 955], skala: 0.8, jumlah: {0: 7, "b1@20%": 7, "b1@85%": 0}, id: "s1tu7", hilang: "b2-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [540, 345], teks: SEBULAN KEMUDIAN, ukuran: 66, warna: "#24304F", cara_muncul: pop, putar: -0.02, id: "is1la9"}, {properti: label, posisi: [540, 450], teks: MANILA, ukuran: 56, warna: "#D9432F", cara_muncul: pop, putar: -0.02, id: "is1la10"}], id: "s1la8", hilang: "b2-0.25"}
+      - {properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, siang], [kasur, tidak], [kalender, tidak]], id: "s2te1", muncul: "b2-0.25", hilang: "b3-0.12"}
+      - {properti: koper_roda, posisi: [1170, 1160], skala: 1.05, id: "s2ko2", muncul: "b2-0.25", hilang: "b3-0.12"}
+      - {properti: bayangan, posisi: [820, 1167.6], skala: 1, lebar: 110, id: "s2ba3", muncul: "b2-0.25", hilang: "b3-0.12"}
+      - {karakter: suami_ratih, posisi: [820, 930], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: senyum, lirik: [0.3, -0.2], varian: biasa, id: "s2su4", muncul: "b2-0.25", hilang: "b3-0.12"}
+      - {properti: ponsel, posisi: [934.4, 607.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s2po5", muncul: "b2-0.25", hilang: "b3-0.12"}
+      - {properti: lengan_panjang, posisi: [820, 930], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "s2le6", muncul: "b2-0.25", hilang: "b3-0.12"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "09.00", id: "s3ja1", muncul: "b3-0.12", hilang: "b3@46%"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s3ba2", muncul: "b3-0.12", hilang: "b3@46%"}
+      - {karakter: arga, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [62, 76]], ekspresi: ragu, mulut: datar, lirik: [0.7, 0.2], id: "s3ar3", muncul: "b3-0.12", hilang: "b3@46%"}
+      - {properti: ponsel, posisi: [754.4, 611.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s3po4", muncul: "b3-0.12", hilang: "b3@46%"}
+      - {properti: lengan_panjang, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: "s3le5", muncul: "b3-0.12", hilang: "b3@46%"}
+      - {properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, siang], [kasur, tidak], [kalender, tidak]], id: "s4te1", muncul: "b3@46%", hilang: "b4-0.2"}
+      - {properti: bayangan, posisi: [760, 1167.6], skala: 1, lebar: 110, id: "s4ba2", muncul: "b3@46%", hilang: "b4-0.2"}
+      - {karakter: suami_ratih, posisi: [760, 930], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: kaget, mulut: datar, lirik: [0.9, 0.3], varian: biasa, id: "s4su3", muncul: "b3@46%", hilang: "b4-0.2"}
+      - {properti: ponsel, posisi: [874.4, 607.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s4po4", muncul: "b3@46%", hilang: "b4-0.2"}
+      - {properti: lengan_panjang, posisi: [760, 930], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "s4le5", muncul: "b3@46%", hilang: "b4-0.2"}
+      - {properti: meja, posisi: [1160, 955], skala: 1, lebar: 330, tinggi: 210, papan: 0.35, id: "s4me6", muncul: "b3@46%", hilang: "b4-0.2"}
+      - {properti: tumpukan_kartu, posisi: [1160, 955], skala: 1, jumlah: {"b3@46%": 0, "b3@85%": 13}, id: "s4tu7", muncul: "b3@46%", hilang: "b4-0.2"}
+      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [540, 400], teks: TULISAN BARU BULAN INI, ukuran: 58, warna: "#D9432F", cara_muncul: pop, putar: -0.02, id: "is4la9"}], id: "s4la8", muncul: "b3@46%", hilang: "b4-0.2"}
+      - {properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, siang], [kasur, tidak], [kalender, tidak]], id: "s5te1", muncul: "b4-0.2", hilang: "b5-0.08"}
+      - {properti: koper_roda, posisi: [1170, 1160], skala: 1.05, id: "s5ko2", muncul: "b4-0.2", hilang: "b5-0.08"}
+      - {properti: bayangan, posisi: [820, 1167.6], skala: 1, lebar: 110, id: "s5ba3", muncul: "b4-0.2", hilang: "b5-0.08"}
+      - {karakter: suami_ratih, posisi: [820, 930], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: ragu, mulut: datar, lirik: [0.2, 0.3], varian: biasa, id: "s5su4", muncul: "b4-0.2", hilang: "b5-0.08"}
+      - {properti: ponsel, posisi: [934.4, 607.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s5po5", muncul: "b4-0.2", hilang: "b5-0.08"}
+      - {properti: lengan_panjang, posisi: [820, 930], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "s5le6", muncul: "b4-0.2", hilang: "b5-0.08"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "09.00", id: "s6ja1", muncul: "b5-0.08", hilang: "b5@69%"}
+      - {properti: grafik, posisi: [1135, 560], skala: 0.7, judul: TIKTUK DI MANILA, nilai: [2, 4, 7, 12, 20], label: ["", "", "", "", ""], jadi: {"b5-0.08": 0.2, "b5@45%": 1}, id: "s6gr2", muncul: "b5-0.08", hilang: "b5@69%"}
+      - {properti: bayangan, posisi: [700, 1167.6], skala: 1, lebar: 110, id: "s6ba3", muncul: "b5-0.08", hilang: "b5@69%"}
+      - {karakter: arga, posisi: [700, 930], skala: 1.1, tangan: [[-96, 182], [62, 76]], ekspresi: senyum, lirik: [0.95, -0.5], id: "s6ar4", muncul: "b5-0.08", hilang: "b5@69%"}
+      - {properti: ponsel, posisi: [814.4, 611.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s6po5", muncul: "b5-0.08", hilang: "b5@69%"}
+      - {properti: lengan_panjang, posisi: [700, 930], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: "s6le6", muncul: "b5-0.08", hilang: "b5@69%"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "09.00", id: "s7ja1", muncul: "b5@69%", hilang: "b6-0.25"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s7ba2", muncul: "b5@69%", hilang: "b6-0.25"}
+      - {karakter: arga, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [62, 76]], ekspresi: senyum, lirik: [0.2, -0.1], id: "s7ar3", muncul: "b5@69%", hilang: "b6-0.25"}
+      - {properti: ponsel, posisi: [754.4, 611.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s7po4", muncul: "b5@69%", hilang: "b6-0.25"}
+      - {properti: lengan_panjang, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: "s7le5", muncul: "b5@69%", hilang: "b6-0.25"}
+      - {properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, siang], [kasur, tidak], [kalender, tidak]], id: "s8te1", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: koper_roda, posisi: [1230, 1160], skala: 1.05, id: "s8ko2", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: bayangan, posisi: [820, 1167.6], skala: 1, lebar: 110, id: "s8ba3", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {karakter: suami_ratih, posisi: [820, 930], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: sedih, mulut: datar, lirik: [0.2, 0.9], varian: biasa, id: "s8su4", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: ponsel, posisi: [934.4, 607.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s8po5", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: lengan_panjang, posisi: [820, 930], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "s8le6", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#7D4A5E", lampu: [], id: "is9ge2"}, {properti: undangan_coret, posisi: [540, 790], skala: 1.12, langkah: {"b6.akhir+0.36": 0, "b6.akhir+0.4": 0, "b7+0.6": [1, lurus]}, tangan: ya, id: "is9un3"}], id: "s9la1", muncul: "b6.akhir+0.36", hilang: "b7@36%"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "09.00", id: "s10ja1", muncul: "b7@36%"}
+      - {properti: meja, posisi: [370, 985], skala: 1, lebar: 330, tinggi: 210, papan: 0.35, id: "s10me2", muncul: "b7@36%"}
+      - {properti: undangan_coret, posisi: [400, 900], skala: 0.2, langkah: 1, id: "s10un3", muncul: "b7@36%"}
+      - {properti: bayangan, posisi: [690, 1167.6], skala: 1, lebar: 110, id: "s10ba4", muncul: "b7@36%"}
+      - {karakter: arga, posisi: [690, 930], skala: 1.1, tangan: {"b7@36%": [[-96, 182], [120, 70]], "b7@74%": [[-96, 182], [120, 70]], "b7@80%": [[-96, 182], [120, 90]]}, ekspresi: ragu, mulut: {"b7@36%": datar, "b7@80%": senyum}, lirik: {"b7@36%": [0.8, 0.6], "b7@80%": [-0.3, 0]}, id: "s10ar5", muncul: "b7@36%"}
+      - {properti: lengan_panjang, posisi: [690, 930], skala: 1.1, tangan: {"b7@36%": [[-96, 182], [120, 70]], "b7@74%": [[-96, 182], [120, 70]], "b7@80%": [[-96, 182], [120, 90]]}, id: "s10le6", muncul: "b7@36%"}
+      - {properti: hp_alarm, posisi: [822, 745.2], skala: 0.8, hilang: "b7@80%", id: "s10hp7", muncul: "b7@36%"}
+      - {properti: ponsel, posisi: [822, 767.2], skala: 0.8, sisi: belakang, tahun: 2018, muncul: "b7@80%", id: "s10po8"}
+      - {properti: jari_kecil, posisi: [818, 780.4], skala: 1.25, id: "s10ja9", muncul: "b7@36%"}
+      - {properti: layar, id: papan, goyang: 0, isi: [{properti: papan_hitung, id: papan_isi, posisi: [770, 186], judul: ALARM NALA, angka: "10 BULAN LAGI", nyala: {0: 0, 0.15: 1, 0.6: 0}}]}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: "15 OKT 2018", jam: "09.00"}
+    efek_suara:
+      - {nama: lembar_kalender, mulai: 0, keras: 0.12}
+      - {nama: pop, mulai: "b3@48%", nada: 150, keras: 0.3}
+      - {nama: kertas_geser, mulai: "b6.akhir+0.4", keras: 0.3}
+      - {nama: kertas_geser, mulai: "b6.akhir+0.85", keras: 0.25}
+      - {nama: pop, mulai: "b7@82%", keras: 0.15}
 
   - id: mahal
     catatan: >
       Label BULAN KEDUA, malam. Layar dibelah: Mas Bayu di kamar sewanya di Manila, Ratih di rumah Ibu, dua-duanya memegang HP. Di b1 Mas Bayu bicara ke sepatunya, telinganya merah. Di b3 tulisan di antara mereka: MAHAL KITA = AKU CINTA KAMU. Di b4 Ratih senyum sampai menutup muka pakai bantal. Di jeda b4 cepat, sambil bunyi pulpen, tangan Arga di undangan: 18 NOV dicoret, 16 DES dicoret, ditulis 13 JAN; tiap kali tumpukan TULISAN BARU jatuh lagi di meja Mas Bayu. Label BULAN KEEMPAT, layar dibelah lagi: bantal Ratih di lantai, matanya capek, kardus undangan di sebelahnya; koper Mas Bayu di pintu berdebu. b5 tanpa senyum. Sesudah b6 Ratih tidak menjawab, dia melihat kardusnya; pulpen lagi: 13 JAN dicoret, 10 FEB dicoret, ditulis 10 MAR. G-11: Mas Bayu duduk di tepi kasur, Ratih di kursi, kaki mereka kelihatan. Papan 10 BULAN LAGI, lalu 7, lalu 6. Pojok: 20 OKT 2018, 20.00, lalu 5 JAN 2019, 20.00, lalu berputar sampai 10 FEB 2019.
-    latar: {nama: rumah_ibu}
+    latar: {nama: rumah_ibu, waktu: malam, buka: tidak, jam: "20.00"}
     awal: 0.3
-    akhir: 1.0
+    akhir: 1.6
+    musik: pelan
     naskah:
       - dialog: "Ratih, mahal kita."
         oleh: suami_ratih
@@ -214,24 +481,83 @@ adegan:
       - dialog: "Makanya, cepat pulang."
         oleh: ratih
         emosi: senang
-        jeda: 1.3
+        jeda: 1.75
       - dialog: "Udah empat bulan, Mas. Bulan ini pulang, kan?"
+        teks: "Udah empat bulan Mas. Bulan ini pulang kan?"
         oleh: ratih
         emosi: datar
         jeda: 0.35
       - dialog: "Tulisannya nambah. Sebulan lagi, ya."
+        teks: "Tulisannya nambah. Sebulan lagi ya."
         oleh: suami_ratih
         emosi: sedih
+    kamera:
+      zoom: {0: 1, "b2-0.20001": 1.05, "b2-0.2": 1.42, "b3-0.20001": 1.491, "b3-0.2": 1.42, "b4-0.20001": 1.491, "b4-0.2": 1.42, "b4.akhir+0.35999": 1.491, "b4.akhir+0.36": 1, "b5-0.22001": 1.05, "b5-0.22": 1, "b5@52%-0.00001": 1.05, "b5@52%": 1.42, "b6-0.25001": 1.491, "b6-0.25": 1.3, "b6.akhir+0.35999": 1.365, "b6.akhir+0.36": 1, akhir: 1.05}
+      x: {0: 960, "b2-0.20001": 960, "b2-0.2": 800, "b3-0.20001": 800, "b3-0.2": 940, "b4-0.20001": 940, "b4-0.2": 800, "b4.akhir+0.35999": 800, "b4.akhir+0.36": 960, "b5-0.22001": 960, "b5-0.22": 960, "b5@52%-0.00001": 960, "b5@52%": 815, "b6-0.25001": 815, "b6-0.25": 940, "b6.akhir+0.35999": 940, "b6.akhir+0.36": 960, akhir: 960}
+      y: {0: 560, "b2-0.20001": 560, "b2-0.2": 615, "b3-0.20001": 615, "b3-0.2": 665, "b4-0.20001": 665, "b4-0.2": 615, "b4.akhir+0.35999": 615, "b4.akhir+0.36": 560, "b5-0.22001": 560, "b5-0.22": 560, "b5@52%-0.00001": 560, "b5@52%": 625, "b6-0.25001": 625, "b6-0.25": 640, "b6.akhir+0.35999": 640, "b6.akhir+0.36": 560, akhir: 560}
     isi:
-      - {karakter: suami_ratih, id: suami_ratih, posisi: [650, 930], skala: 1.1}
-      - {karakter: ratih, id: ratih, varian: muda, posisi: [1270, 930], skala: 1.1}
+      - {properti: layar, goyang: 0, isi: [{properti: belah, posisi: [0, 0], skala: 1, sisi: kiri, redup: 0, isi: [{properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, malam], [kasur, tidak], [kalender, tidak]], posisi: [-598, 232], skala: 1, id: "iis1te3"}, {properti: ranjang_kos, posisi: [262, 1082], skala: 1.1, id: "iis1ra4"}, {properti: koper_roda, posisi: [437, 1344], skala: 0.8, debu: 0, id: "iis1ko5"}, {karakter: suami_ratih, posisi: [262, 1082], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: senyum, lirik: [0.1, 0.95], varian: biasa, kaki: tidak, id: "iis1su6"}, {properti: kaki_duduk, posisi: [262, 1082], skala: 1.1, warna: "#3B3F52", gelap: "#31354A", id: "iis1ka7"}, {properti: ponsel, posisi: [376.4, 759.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "iis1po8"}, {properti: lengan_panjang, posisi: [262, 1082], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "iis1le9"}], id: "is1be2"}, {properti: belah, posisi: [0, 0], skala: 1, sisi: kanan, redup: 0, isi: [{properti: tempat_lain, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "20.00"]], posisi: [32, 232], skala: 1, id: "iis1te11"}, {properti: foto_sekolah, posisi: [1007, 572], skala: 1, id: "iis1fo12"}, {properti: kursi_plastik, posisi: [822, 1082], skala: 1.1, id: "iis1ku13"}, {karakter: ratih, posisi: [822, 1082], skala: 1.1, tangan: [[-95, 150], [62, 76]], ekspresi: senyum, lirik: [-0.4, 0], varian: muda, kaki: tidak, id: "iis1ra14a"}, {properti: kaki_duduk, posisi: [822, 1082], skala: 1.1, warna: "#4B4038", gelap: "#3D342D", id: "iis1ka15"}, {properti: ponsel, posisi: [936.4, 759.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "iis1po16"}, {properti: lengan_panjang, posisi: [822, 1082], skala: 1.1, tangan: [[-95, 150], [112, -52]], utuh: ya, T: 215, w: 76, warna: "#3F789C", manset: "#3F789C", kulit: "#D99A68", tarik: [0, 0], sisi: kanan, id: "iis1le17"}, {properti: bantal, posisi: [800, 1014], skala: 0.72, jari: "", id: "iis1ba18"}], id: "is1be10"}, {properti: label, posisi: [540, 345], teks: BULAN KEDUA, ukuran: 72, warna: "#24304F", cara_muncul: pop, putar: -0.02, id: "is1la19"}], id: "s1la1", hilang: "b2-0.2"}
+      - {properti: tempat_lain, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "20.00"]], id: "s2te1", muncul: "b2-0.2", hilang: "b3-0.2"}
+      - {properti: foto_sekolah, posisi: [975, 340], skala: 1, id: "s2fo2", muncul: "b2-0.2", hilang: "b3-0.2"}
+      - {properti: kursi_plastik, posisi: [790, 850], skala: 1.1, id: "s2ku3", muncul: "b2-0.2", hilang: "b3-0.2"}
+      - {karakter: ratih, posisi: [790, 850], skala: 1.1, tangan: [[-95, 150], [62, 76]], ekspresi: ragu, mulut: datar, lirik: [-0.3, -0.3], varian: muda, kaki: tidak, id: "s2ra4", muncul: "b2-0.2", hilang: "b3-0.2"}
+      - {properti: kaki_duduk, posisi: [790, 850], skala: 1.1, warna: "#4B4038", gelap: "#3D342D", id: "s2ka5", muncul: "b2-0.2", hilang: "b3-0.2"}
+      - {properti: ponsel, posisi: [904.4, 527.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s2po6", muncul: "b2-0.2", hilang: "b3-0.2"}
+      - {properti: lengan_panjang, posisi: [790, 850], skala: 1.1, tangan: [[-95, 150], [112, -52]], utuh: ya, T: 215, w: 76, warna: "#3F789C", manset: "#3F789C", kulit: "#D99A68", tarik: [0, 0], sisi: kanan, id: "s2le7", muncul: "b2-0.2", hilang: "b3-0.2"}
+      - {properti: bantal, posisi: [768, 782], skala: 0.72, jari: "", id: "s2ba8", muncul: "b2-0.2", hilang: "b3-0.2"}
+      - {properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, malam], [kasur, tidak], [kalender, tidak]], id: "s3te1", muncul: "b3-0.2", hilang: "b4-0.2"}
+      - {properti: ranjang_kos, posisi: [930, 850], skala: 1.1, id: "s3ra2", muncul: "b3-0.2", hilang: "b4-0.2"}
+      - {properti: koper_roda, posisi: [1170, 1112], skala: 0.95, debu: 0, id: "s3ko3", muncul: "b3-0.2", hilang: "b4-0.2"}
+      - {karakter: suami_ratih, posisi: [930, 850], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: senyum, lirik: [-0.2, 0.8], varian: biasa, kaki: tidak, id: "s3su4", muncul: "b3-0.2", hilang: "b4-0.2"}
+      - {properti: kaki_duduk, posisi: [930, 850], skala: 1.1, warna: "#3B3F52", gelap: "#31354A", id: "s3ka5", muncul: "b3-0.2", hilang: "b4-0.2"}
+      - {properti: ponsel, posisi: [1044.4, 527.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s3po6", muncul: "b3-0.2", hilang: "b4-0.2"}
+      - {properti: lengan_panjang, posisi: [930, 850], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "s3le7", muncul: "b3-0.2", hilang: "b4-0.2"}
+      - {properti: layar, goyang: 0, isi: [{properti: tulisan, posisi: [540, 1130], skala: 1, teks: MAHAL KITA, ukuran: 92, warna: "#FFD84D", tebal: 24, muncul: "b3@8%", cara_muncul: pop, id: "is3tu9"}, {properti: tulisan, posisi: [540, 1240], skala: 1, teks: = AKU CINTA KAMU, ukuran: 78, warna: "#FFFFFF", tebal: 22, muncul: "b3@52%", cara_muncul: pop, id: "is3tu10"}], id: "s3la8", muncul: "b3-0.2", hilang: "b4-0.2"}
+      - {properti: tempat_lain, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "20.00"]], id: "s4te1", muncul: "b4-0.2", hilang: "b4.akhir+0.36"}
+      - {properti: foto_sekolah, posisi: [975, 340], skala: 1, id: "s4fo2", muncul: "b4-0.2", hilang: "b4.akhir+0.36"}
+      - {properti: kursi_plastik, posisi: [790, 850], skala: 1.1, id: "s4ku3", muncul: "b4-0.2", hilang: "b4.akhir+0.36"}
+      - {karakter: ratih, posisi: [790, 850], skala: 1.1, tangan: [[-95, 120], [62, 76]], ekspresi: senang, lirik: [-0.3, 0.2], varian: muda, kaki: tidak, id: "s4ra4", muncul: "b4-0.2", hilang: "b4.akhir+0.36"}
+      - {properti: kaki_duduk, posisi: [790, 850], skala: 1.1, warna: "#4B4038", gelap: "#3D342D", id: "s4ka5", muncul: "b4-0.2", hilang: "b4.akhir+0.36"}
+      - {properti: ponsel, posisi: [904.4, 527.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s4po6", muncul: "b4-0.2", hilang: "b4.akhir+0.36"}
+      - {properti: lengan_panjang, posisi: [790, 850], skala: 1.1, tangan: [[-95, 120], [112, -52]], utuh: ya, T: 215, w: 76, warna: "#3F789C", manset: "#3F789C", kulit: "#D99A68", tarik: [0, 0], sisi: kanan, id: "s4le7", muncul: "b4-0.2", hilang: "b4.akhir+0.36"}
+      - {properti: bantal, posisi: {"b4-0.2": [765, 782], "b4@80%": [765, 782], "b4.akhir+0.36": [778, 560]}, skala: {"b4-0.2": 0.72, "b4@80%": 0.72, "b4.akhir+0.36": 0.86}, id: "s4ba8", muncul: "b4-0.2", hilang: "b4.akhir+0.36"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#3B2747", lampu: [], id: "is5ge2"}, {properti: undangan_coret, posisi: [540, 790], skala: 1.12, langkah: {"b4.akhir+0.36": 1, "b4.akhir+0.4": 1, "b4.akhir+1.38": [3, lurus]}, tangan: ya, id: "is5un3"}], id: "s5la1", muncul: "b4.akhir+0.36", hilang: "b5-0.22"}
+      - {properti: layar, goyang: 0, isi: [{properti: belah, posisi: [0, 0], skala: 1, sisi: kiri, redup: 0, isi: [{properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, malam], [kasur, tidak], [kalender, tidak]], posisi: [-598, 232], skala: 1, id: "iis6te3"}, {properti: ranjang_kos, posisi: [262, 1082], skala: 1.1, id: "iis6ra4"}, {properti: tumpukan_kartu, posisi: [102, 1336], skala: 0.62, jumlah: 14, id: "iis6tu5"}, {properti: koper_roda, posisi: [437, 1344], skala: 0.8, debu: 1, id: "iis6ko6"}, {karakter: suami_ratih, posisi: [262, 1082], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: sedih, mulut: datar, lirik: [0.3, 0.6], varian: biasa, kaki: tidak, id: "iis6su7"}, {properti: kaki_duduk, posisi: [262, 1082], skala: 1.1, warna: "#3B3F52", gelap: "#31354A", id: "iis6ka8"}, {properti: ponsel, posisi: [376.4, 759.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "iis6po9"}, {properti: lengan_panjang, posisi: [262, 1082], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "iis6le10"}, {properti: gelap, posisi: [262, 882], skala: 1, kuat: 0.25, warna: "#10142E", lampu: [[0, 0, 420, 1]], id: "iis6ge11"}], id: "is6be2"}, {properti: belah, posisi: [0, 0], skala: 1, sisi: kanan, redup: 0, isi: [{properti: tempat_lain, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "20.00"]], posisi: [32, 232], skala: 1, id: "iis6te13"}, {properti: foto_sekolah, posisi: [1007, 572], skala: 1, id: "iis6fo14"}, {properti: kardus_undangan, posisi: [1027, 1284], skala: 0.6, id: "iis6ka15"}, {properti: bantal, posisi: [632, 1312], skala: 0.8, putar: 0.1, id: "iis6ba16"}, {properti: kursi_plastik, posisi: [822, 1082], skala: 1.1, id: "iis6ku17"}, {karakter: ratih, posisi: [822, 1082], skala: 1.1, tangan: [[-88, 182], [62, 76]], ekspresi: ragu, mulut: datar, lirik: [-0.3, 0.4], varian: muda, kaki: tidak, id: "iis6ra18"}, {properti: kaki_duduk, posisi: [822, 1082], skala: 1.1, warna: "#4B4038", gelap: "#3D342D", id: "iis6ka19"}, {properti: ponsel, posisi: [936.4, 759.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "iis6po20"}, {properti: lengan_panjang, posisi: [822, 1082], skala: 1.1, tangan: [[-88, 182], [112, -52]], utuh: ya, T: 215, w: 76, warna: "#3F789C", manset: "#3F789C", kulit: "#D99A68", tarik: [0, 0], sisi: kanan, id: "iis6le21"}], id: "is6be12"}, {properti: label, posisi: [540, 345], teks: BULAN KEEMPAT, ukuran: 72, warna: "#24304F", cara_muncul: pop, putar: -0.02, id: "is6la22"}], id: "s6la1", muncul: "b5-0.22", hilang: "b5@52%"}
+      - {properti: tempat_lain, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "20.00"]], id: "s7te1", muncul: "b5@52%", hilang: "b6-0.25"}
+      - {properti: foto_sekolah, posisi: [975, 340], skala: 1, id: "s7fo2", muncul: "b5@52%", hilang: "b6-0.25"}
+      - {properti: kardus_undangan, posisi: [995, 1052], skala: 0.6, id: "s7ka3", muncul: "b5@52%", hilang: "b6-0.25"}
+      - {properti: bantal, posisi: [600, 1080], skala: 0.8, putar: 0.1, id: "s7ba4", muncul: "b5@52%", hilang: "b6-0.25"}
+      - {properti: kursi_plastik, posisi: [790, 850], skala: 1.1, id: "s7ku5", muncul: "b5@52%", hilang: "b6-0.25"}
+      - {karakter: ratih, posisi: [790, 850], skala: 1.1, tangan: [[-88, 182], [62, 76]], ekspresi: ragu, kelopak: 0.25, mulut: datar, lirik: [-0.2, 0], varian: muda, kaki: tidak, id: "s7ra6", muncul: "b5@52%", hilang: "b6-0.25"}
+      - {properti: kaki_duduk, posisi: [790, 850], skala: 1.1, warna: "#4B4038", gelap: "#3D342D", id: "s7ka7", muncul: "b5@52%", hilang: "b6-0.25"}
+      - {properti: ponsel, posisi: [904.4, 527.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s7po8", muncul: "b5@52%", hilang: "b6-0.25"}
+      - {properti: lengan_panjang, posisi: [790, 850], skala: 1.1, tangan: [[-88, 182], [112, -52]], utuh: ya, T: 215, w: 76, warna: "#3F789C", manset: "#3F789C", kulit: "#D99A68", tarik: [0, 0], sisi: kanan, id: "s7le9", muncul: "b5@52%", hilang: "b6-0.25"}
+      - {properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, malam], [kasur, tidak], [kalender, tidak]], id: "s8te1", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: ranjang_kos, posisi: [930, 850], skala: 1.1, id: "s8ra2", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: tumpukan_kartu, posisi: [705, 1104], skala: 0.75, jumlah: 26, id: "s8tu3", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: koper_roda, posisi: [1170, 1112], skala: 0.95, debu: 1, id: "s8ko4", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {karakter: suami_ratih, posisi: [930, 850], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: sedih, mulut: datar, lirik: [-0.7, 0.5], varian: biasa, kaki: tidak, id: "s8su5", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: kaki_duduk, posisi: [930, 850], skala: 1.1, warna: "#3B3F52", gelap: "#31354A", id: "s8ka6", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: ponsel, posisi: [1044.4, 527.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s8po7", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: lengan_panjang, posisi: [930, 850], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "s8le8", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#3B2747", lampu: [], id: "is9ge2"}, {properti: undangan_coret, posisi: [540, 790], skala: 1.12, langkah: {"b6.akhir+0.36": 3, "b6.akhir+0.4": 3, "b6.akhir+1.36": [5, lurus]}, tangan: ya, id: "is9un3"}], id: "s9la1", muncul: "b6.akhir+0.36"}
+      - {properti: layar, id: papan, goyang: 0, isi: [{properti: papan_hitung, id: papan_isi, posisi: [770, 186], judul: ALARM NALA, angka: {0: "10 BULAN LAGI", "b4.akhir+0.6": "9 BULAN LAGI", "b4.akhir+1.05": "8 BULAN LAGI", "b5-0.22": "7 BULAN LAGI", "b6.akhir+0.95": "6 BULAN LAGI"}, nyala: {0: 0, "b5-0.22": 0, "b5": 1, "b5+0.3": 0, "b6.akhir+0.85": 0, "b6.akhir+1.15": 1, akhir: 0}}]}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: "20 OKT 2018", "b4.akhir+0.6": "15 NOV 2018", "b4.akhir+1.05": "14 DES 2018", "b5-0.22": "5 JAN 2019", "b6.akhir+0.55": "20 JAN 2019", "b6.akhir+0.9": "10 FEB 2019"}, jam: {0: "20.00", "b4.akhir+0.6": "", "b5-0.22": "20.00", "b6.akhir+0.55": ""}}
+    efek_suara:
+      - {nama: pop, mulai: "b3@55%", keras: 0.15}
+      - {nama: kertas_geser, mulai: "b4.akhir+0.4", keras: 0.3}
+      - {nama: kertas_geser, mulai: "b4.akhir+0.75", keras: 0.3}
+      - {nama: kertas_geser, mulai: "b4.akhir+1.1", keras: 0.3}
+      - {nama: kertas_geser, mulai: "b6.akhir+0.4", keras: 0.3}
+      - {nama: kertas_geser, mulai: "b6.akhir+0.75", keras: 0.3}
+      - {nama: kertas_geser, mulai: "b6.akhir+1.1", keras: 0.3}
 
   - id: kemahalan
     catatan: >
       Sebelum b1 tangan Arga di undangan: 10 MAR dicoret, ditulis 14 APR; itu coretan keenam. Label BULAN KEENAM. Malam, tanpa musik dari b1. Layar dibelah sama persis dengan `mahal`, tapi lebih gelap; Ratih tidak memeluk bantal, di pangkuannya kardus undangan nikah yang belum dibagikan. Papan 5 BULAN LAGI. Mas Bayu duduk di sebelah kopernya. Di jeda b2 Ratih menunggu dia bilang yang lain. Jeda b5 panjang, sunyi: dua-duanya masih memegang HP, tidak ada yang menutup. b6 pelan, sama dengan dulu, kali ini dia melihat ke HP-nya, bukan ke sepatunya. b7 tidak marah, hampir senyum, matanya basah. Sesudah b7 belahan Mas Bayu jadi gelap: teleponnya ditutup. Ratih tinggal sendirian di layar dua detik penuh, menutup kardusnya. G-11: posisi duduk sama dengan `mahal`, kaki kelihatan. Pojok: 3 MAR 2019, 21.00.
-    latar: {nama: rumah_ibu}
-    awal: 0.5
-    akhir: 1.8
+    latar: {nama: rumah_ibu, waktu: malam, buka: tidak, jam: "21.00"}
+    awal: 0.9
+    akhir: 2.2
     musik: mati
     naskah:
       - dialog: "Nikah kita udah mundur enam kali, Mas."
@@ -251,6 +577,7 @@ adegan:
         emosi: datar
         jeda: 0.7
       - dialog: "Aku capek nunggu. Kita putus aja, ya."
+        teks: "Aku capek nunggu. Kita putus aja ya."
         oleh: ratih
         emosi: tenang
         jeda: 1.3
@@ -261,16 +588,84 @@ adegan:
       - dialog: "Iya. Kemahalan."
         oleh: ratih
         emosi: haru
+    kamera:
+      zoom: {0: 1, "b1-0.25001": 1.05, "b1-0.25": 1, "b2-0.30001": 1.05, "b2-0.3": 1.42, "b2.akhir+0.35999": 1.491, "b2.akhir+0.36": 1.42, "b4-0.25001": 1.491, "b4-0.25": 1.42, "b5-0.30001": 1.491, "b5-0.3": 1.5, "b5.akhir+0.35999": 1.575, "b5.akhir+0.36": 1, "b6-0.20001": 1.05, "b6-0.2": 1.5, "b7-0.30001": 1.575, "b7-0.3": 1.55, "b7.akhir+0.39999": 1.628, "b7.akhir+0.4": 1, akhir: 1.05}
+      x: {0: 960, "b1-0.25001": 960, "b1-0.25": 960, "b2-0.30001": 960, "b2-0.3": 940, "b2.akhir+0.35999": 940, "b2.akhir+0.36": 800, "b4-0.25001": 800, "b4-0.25": 940, "b5-0.30001": 940, "b5-0.3": 800, "b5.akhir+0.35999": 800, "b5.akhir+0.36": 960, "b6-0.20001": 960, "b6-0.2": 940, "b7-0.30001": 940, "b7-0.3": 800, "b7.akhir+0.39999": 800, "b7.akhir+0.4": 960, akhir: 960}
+      y: {0: 560, "b1-0.25001": 560, "b1-0.25": 560, "b2-0.30001": 560, "b2-0.3": 665, "b2.akhir+0.35999": 665, "b2.akhir+0.36": 665, "b4-0.25001": 665, "b4-0.25": 665, "b5-0.30001": 665, "b5-0.3": 655, "b5.akhir+0.35999": 655, "b5.akhir+0.36": 560, "b6-0.20001": 560, "b6-0.2": 655, "b7-0.30001": 655, "b7-0.3": 650, "b7.akhir+0.39999": 650, "b7.akhir+0.4": 560, akhir: 560}
     isi:
-      - {karakter: suami_ratih, id: suami_ratih, posisi: [650, 930], skala: 1.1}
-      - {karakter: ratih, id: ratih, varian: muda, posisi: [1270, 930], skala: 1.1}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#2A1B33", lampu: [], id: "is1ge2"}, {properti: undangan_coret, posisi: [540, 790], skala: 1.12, langkah: {0: 5, 0.04: 5, 0.62: [6, lurus]}, tangan: ya, id: "is1un3"}], id: "s1la1", hilang: "b1-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: belah, posisi: [0, 0], skala: 1, sisi: kiri, redup: 0, isi: [{properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, malam], [kasur, tidak], [kalender, tidak]], posisi: [-598, 232], skala: 1, id: "iis2te3"}, {properti: ranjang_kos, posisi: [262, 1082], skala: 1.1, id: "iis2ra4"}, {properti: tumpukan_kartu, posisi: [102, 1336], skala: 0.62, jumlah: 30, id: "iis2tu5"}, {properti: koper_roda, posisi: [437, 1344], skala: 0.8, debu: 1, id: "iis2ko6"}, {karakter: suami_ratih, posisi: [262, 1082], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: sedih, mulut: datar, lirik: [0.2, 0.7], varian: biasa, kaki: tidak, id: "iis2su7"}, {properti: kaki_duduk, posisi: [262, 1082], skala: 1.1, warna: "#3B3F52", gelap: "#31354A", id: "iis2ka8"}, {properti: ponsel, posisi: [376.4, 759.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "iis2po9"}, {properti: lengan_panjang, posisi: [262, 1082], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "iis2le10"}, {properti: gelap, posisi: [262, 882], skala: 1, kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 420, 1]], id: "iis2ge11"}], id: "is2be2"}, {properti: belah, posisi: [0, 0], skala: 1, sisi: kanan, redup: 0, isi: [{properti: tempat_lain, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "21.00"]], posisi: [32, 232], skala: 1, id: "iis2te13"}, {properti: foto_sekolah, posisi: [1007, 572], skala: 1, id: "iis2fo14"}, {properti: kursi_plastik, posisi: [822, 1082], skala: 1.1, id: "iis2ku15"}, {karakter: ratih, posisi: [822, 1082], skala: 1.1, tangan: [[-100, 186], [62, 76]], ekspresi: ragu, mulut: datar, lirik: [-0.3, 0.5], varian: muda, kaki: tidak, id: "iis2ra16"}, {properti: kaki_duduk, posisi: [822, 1082], skala: 1.1, warna: "#4B4038", gelap: "#3D342D", id: "iis2ka17"}, {properti: ponsel, posisi: [936.4, 759.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "iis2po18"}, {properti: lengan_panjang, posisi: [822, 1082], skala: 1.1, tangan: [[-100, 186], [112, -52]], utuh: ya, T: 215, w: 76, warna: "#3F789C", manset: "#3F789C", kulit: "#D99A68", tarik: [0, 0], sisi: kanan, id: "iis2le19"}, {properti: kardus_undangan, posisi: [822, 1076], skala: 0.66, tutup: 0, jari: "", id: "iis2ka20"}, {properti: gelap, posisi: [822, 882], skala: 1, kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 420, 1]], id: "iis2ge21"}], id: "is2be12"}, {properti: label, posisi: [540, 345], teks: BULAN KEENAM, ukuran: 72, warna: "#24304F", cara_muncul: pop, putar: -0.02, id: "is2la22"}], id: "s2la1", muncul: "b1-0.25", hilang: "b2-0.3"}
+      - {properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, malam], [kasur, tidak], [kalender, tidak]], id: "s3te1", muncul: "b2-0.3", hilang: "b2.akhir+0.36"}
+      - {properti: ranjang_kos, posisi: [930, 850], skala: 1.1, id: "s3ra2", muncul: "b2-0.3", hilang: "b2.akhir+0.36"}
+      - {properti: tumpukan_kartu, posisi: [705, 1104], skala: 0.75, jumlah: 30, id: "s3tu3", muncul: "b2-0.3", hilang: "b2.akhir+0.36"}
+      - {properti: koper_roda, posisi: [1170, 1112], skala: 0.95, debu: 1, id: "s3ko4", muncul: "b2-0.3", hilang: "b2.akhir+0.36"}
+      - {karakter: suami_ratih, posisi: [930, 850], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: sedih, mulut: datar, lirik: [-0.5, 0.6], varian: biasa, kaki: tidak, id: "s3su5", muncul: "b2-0.3", hilang: "b2.akhir+0.36"}
+      - {properti: kaki_duduk, posisi: [930, 850], skala: 1.1, warna: "#3B3F52", gelap: "#31354A", id: "s3ka6", muncul: "b2-0.3", hilang: "b2.akhir+0.36"}
+      - {properti: ponsel, posisi: [1044.4, 527.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s3po7", muncul: "b2-0.3", hilang: "b2.akhir+0.36"}
+      - {properti: lengan_panjang, posisi: [930, 850], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "s3le8", muncul: "b2-0.3", hilang: "b2.akhir+0.36"}
+      - {properti: gelap, posisi: [930, 600], kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 520, 1]], id: "s3ge9", muncul: "b2-0.3", hilang: "b2.akhir+0.36"}
+      - {properti: tempat_lain, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "21.00"]], id: "s4te1", muncul: "b2.akhir+0.36", hilang: "b4-0.25"}
+      - {properti: foto_sekolah, posisi: [975, 340], skala: 1, id: "s4fo2", muncul: "b2.akhir+0.36", hilang: "b4-0.25"}
+      - {properti: kursi_plastik, posisi: [790, 850], skala: 1.1, id: "s4ku3", muncul: "b2.akhir+0.36", hilang: "b4-0.25"}
+      - {karakter: ratih, posisi: [790, 850], skala: 1.1, tangan: [[-100, 186], [62, 76]], ekspresi: ragu, mulut: datar, lirik: {"b2.akhir+0.36": [-0.2, 0], "b3": [-0.2, 0], "b3.akhir": [-0.3, 0.3]}, varian: muda, kaki: tidak, id: "s4ra4", muncul: "b2.akhir+0.36", hilang: "b4-0.25"}
+      - {properti: kaki_duduk, posisi: [790, 850], skala: 1.1, warna: "#4B4038", gelap: "#3D342D", id: "s4ka5", muncul: "b2.akhir+0.36", hilang: "b4-0.25"}
+      - {properti: ponsel, posisi: [904.4, 527.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s4po6", muncul: "b2.akhir+0.36", hilang: "b4-0.25"}
+      - {properti: lengan_panjang, posisi: [790, 850], skala: 1.1, tangan: [[-100, 186], [112, -52]], utuh: ya, T: 215, w: 76, warna: "#3F789C", manset: "#3F789C", kulit: "#D99A68", tarik: [0, 0], sisi: kanan, id: "s4le7", muncul: "b2.akhir+0.36", hilang: "b4-0.25"}
+      - {properti: kardus_undangan, posisi: [790, 844], skala: 0.66, tutup: 0, jari: "", id: "s4ka8", muncul: "b2.akhir+0.36", hilang: "b4-0.25"}
+      - {properti: gelap, posisi: [790, 600], kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 520, 1]], id: "s4ge9", muncul: "b2.akhir+0.36", hilang: "b4-0.25"}
+      - {properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, malam], [kasur, tidak], [kalender, tidak]], id: "s5te1", muncul: "b4-0.25", hilang: "b5-0.3"}
+      - {properti: ranjang_kos, posisi: [930, 850], skala: 1.1, id: "s5ra2", muncul: "b4-0.25", hilang: "b5-0.3"}
+      - {properti: tumpukan_kartu, posisi: [705, 1104], skala: 0.75, jumlah: 30, id: "s5tu3", muncul: "b4-0.25", hilang: "b5-0.3"}
+      - {properti: koper_roda, posisi: [1170, 1112], skala: 0.95, debu: 1, id: "s5ko4", muncul: "b4-0.25", hilang: "b5-0.3"}
+      - {karakter: suami_ratih, posisi: [930, 850], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: ragu, mulut: datar, lirik: [0.1, 0.9], varian: biasa, kaki: tidak, id: "s5su5", muncul: "b4-0.25", hilang: "b5-0.3"}
+      - {properti: kaki_duduk, posisi: [930, 850], skala: 1.1, warna: "#3B3F52", gelap: "#31354A", id: "s5ka6", muncul: "b4-0.25", hilang: "b5-0.3"}
+      - {properti: ponsel, posisi: [1044.4, 527.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s5po7", muncul: "b4-0.25", hilang: "b5-0.3"}
+      - {properti: lengan_panjang, posisi: [930, 850], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "s5le8", muncul: "b4-0.25", hilang: "b5-0.3"}
+      - {properti: gelap, posisi: [930, 600], kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 520, 1]], id: "s5ge9", muncul: "b4-0.25", hilang: "b5-0.3"}
+      - {properti: tempat_lain, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "21.00"]], id: "s6te1", muncul: "b5-0.3", hilang: "b5.akhir+0.36"}
+      - {properti: foto_sekolah, posisi: [975, 340], skala: 1, id: "s6fo2", muncul: "b5-0.3", hilang: "b5.akhir+0.36"}
+      - {properti: kursi_plastik, posisi: [790, 850], skala: 1.1, id: "s6ku3", muncul: "b5-0.3", hilang: "b5.akhir+0.36"}
+      - {karakter: ratih, posisi: [790, 850], skala: 1.1, tangan: [[-100, 186], [62, 76]], ekspresi: ragu, mulut: datar, lirik: {"b5-0.3": [-0.2, 0.8], "b5@40%": [-0.2, 0.8], "b5@48%": [-0.2, 0]}, varian: muda, kaki: tidak, id: "s6ra4c", muncul: "b5-0.3", hilang: "b5.akhir+0.36"}
+      - {properti: kaki_duduk, posisi: [790, 850], skala: 1.1, warna: "#4B4038", gelap: "#3D342D", id: "s6ka5", muncul: "b5-0.3", hilang: "b5.akhir+0.36"}
+      - {properti: ponsel, posisi: [904.4, 527.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s6po6", muncul: "b5-0.3", hilang: "b5.akhir+0.36"}
+      - {properti: lengan_panjang, posisi: [790, 850], skala: 1.1, tangan: [[-100, 186], [112, -52]], utuh: ya, T: 215, w: 76, warna: "#3F789C", manset: "#3F789C", kulit: "#D99A68", tarik: [0, 0], sisi: kanan, id: "s6le7", muncul: "b5-0.3", hilang: "b5.akhir+0.36"}
+      - {properti: kardus_undangan, posisi: [790, 844], skala: 0.66, tutup: 0, jari: "", id: "s6ka8", muncul: "b5-0.3", hilang: "b5.akhir+0.36"}
+      - {properti: gelap, posisi: [790, 600], kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 520, 1]], id: "s6ge9", muncul: "b5-0.3", hilang: "b5.akhir+0.36"}
+      - {properti: layar, goyang: 0, isi: [{properti: belah, posisi: [0, 0], skala: 1, sisi: kiri, redup: 0, isi: [{properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, malam], [kasur, tidak], [kalender, tidak]], posisi: [-598, 232], skala: 1, id: "iis7te3"}, {properti: ranjang_kos, posisi: [262, 1082], skala: 1.1, id: "iis7ra4"}, {properti: tumpukan_kartu, posisi: [102, 1336], skala: 0.62, jumlah: 30, id: "iis7tu5"}, {properti: koper_roda, posisi: [437, 1344], skala: 0.8, debu: 1, id: "iis7ko6"}, {karakter: suami_ratih, posisi: [262, 1082], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: sedih, mulut: datar, lirik: [0.1, 0.8], varian: biasa, kaki: tidak, id: "iis7su7"}, {properti: kaki_duduk, posisi: [262, 1082], skala: 1.1, warna: "#3B3F52", gelap: "#31354A", id: "iis7ka8"}, {properti: ponsel, posisi: [376.4, 759.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "iis7po9"}, {properti: lengan_panjang, posisi: [262, 1082], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "iis7le10"}, {properti: gelap, posisi: [262, 882], skala: 1, kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 420, 1]], id: "iis7ge11"}], id: "is7be2"}, {properti: belah, posisi: [0, 0], skala: 1, sisi: kanan, redup: 0, isi: [{properti: tempat_lain, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "21.00"]], posisi: [32, 232], skala: 1, id: "iis7te13"}, {properti: foto_sekolah, posisi: [1007, 572], skala: 1, id: "iis7fo14"}, {properti: kursi_plastik, posisi: [822, 1082], skala: 1.1, id: "iis7ku15"}, {karakter: ratih, posisi: [822, 1082], skala: 1.1, tangan: [[-100, 186], [62, 76]], ekspresi: ragu, mulut: datar, lirik: [-0.2, 0.8], varian: muda, kaki: tidak, id: "iis7ra16"}, {properti: kaki_duduk, posisi: [822, 1082], skala: 1.1, warna: "#4B4038", gelap: "#3D342D", id: "iis7ka17"}, {properti: ponsel, posisi: [936.4, 759.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "iis7po18"}, {properti: lengan_panjang, posisi: [822, 1082], skala: 1.1, tangan: [[-100, 186], [112, -52]], utuh: ya, T: 215, w: 76, warna: "#3F789C", manset: "#3F789C", kulit: "#D99A68", tarik: [0, 0], sisi: kanan, id: "iis7le19"}, {properti: kardus_undangan, posisi: [822, 1076], skala: 0.66, tutup: 0, jari: "", id: "iis7ka20"}, {properti: gelap, posisi: [822, 882], skala: 1, kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 420, 1]], id: "iis7ge21"}], id: "is7be12"}], id: "s7la1", muncul: "b5.akhir+0.36", hilang: "b6-0.2"}
+      - {properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, malam], [kasur, tidak], [kalender, tidak]], id: "s8te1", muncul: "b6-0.2", hilang: "b7-0.3"}
+      - {properti: ranjang_kos, posisi: [930, 850], skala: 1.1, id: "s8ra2", muncul: "b6-0.2", hilang: "b7-0.3"}
+      - {properti: tumpukan_kartu, posisi: [705, 1104], skala: 0.75, jumlah: 30, id: "s8tu3", muncul: "b6-0.2", hilang: "b7-0.3"}
+      - {properti: koper_roda, posisi: [1170, 1112], skala: 0.95, debu: 1, id: "s8ko4", muncul: "b6-0.2", hilang: "b7-0.3"}
+      - {karakter: suami_ratih, posisi: [930, 850], skala: 1.1, tangan: [[-100, 182], [62, 62]], ekspresi: sedih, mulut: datar, lirik: [0.6, 0.8], varian: biasa, kaki: tidak, id: "s8su5a", muncul: "b6-0.2", hilang: "b7-0.3"}
+      - {properti: kaki_duduk, posisi: [930, 850], skala: 1.1, warna: "#3B3F52", gelap: "#31354A", id: "s8ka6", muncul: "b6-0.2", hilang: "b7-0.3"}
+      - {properti: ponsel, posisi: [998.2, 653.1], skala: 0.66, tahun: 2018, layar: mati, id: "s8po7", muncul: "b6-0.2", hilang: "b7-0.3"}
+      - {properti: jari_kecil, posisi: [998.2, 681.7], skala: 1.1, kulit: "#C98A5B", bayang: "#AC7146", id: "s8ja8", muncul: "b6-0.2", hilang: "b7-0.3"}
+      - {properti: gelap, posisi: [930, 600], kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 520, 1]], id: "s8ge9", muncul: "b6-0.2", hilang: "b7-0.3"}
+      - {properti: tempat_lain, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "21.00"]], id: "s9te1", muncul: "b7-0.3", hilang: "b7.akhir+0.4"}
+      - {properti: foto_sekolah, posisi: [975, 340], skala: 1, id: "s9fo2", muncul: "b7-0.3", hilang: "b7.akhir+0.4"}
+      - {properti: kursi_plastik, posisi: [790, 850], skala: 1.1, id: "s9ku3", muncul: "b7-0.3", hilang: "b7.akhir+0.4"}
+      - {karakter: ratih, posisi: [790, 850], skala: 1.1, tangan: [[-100, 186], [62, 76]], ekspresi: haru, mata: basah, mulut: {"b7-0.3": datar, "b7.akhir": senyum}, lirik: [-0.1, 0.2], varian: muda, kaki: tidak, id: "s9ra4", muncul: "b7-0.3", hilang: "b7.akhir+0.4"}
+      - {properti: kaki_duduk, posisi: [790, 850], skala: 1.1, warna: "#4B4038", gelap: "#3D342D", id: "s9ka5", muncul: "b7-0.3", hilang: "b7.akhir+0.4"}
+      - {properti: ponsel, posisi: [904.4, 527.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s9po6", muncul: "b7-0.3", hilang: "b7.akhir+0.4"}
+      - {properti: lengan_panjang, posisi: [790, 850], skala: 1.1, tangan: [[-100, 186], [112, -52]], utuh: ya, T: 215, w: 76, warna: "#3F789C", manset: "#3F789C", kulit: "#D99A68", tarik: [0, 0], sisi: kanan, id: "s9le7", muncul: "b7-0.3", hilang: "b7.akhir+0.4"}
+      - {properti: kardus_undangan, posisi: [790, 844], skala: 0.66, tutup: 0, jari: "", id: "s9ka8", muncul: "b7-0.3", hilang: "b7.akhir+0.4"}
+      - {properti: gelap, posisi: [790, 600], kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 520, 1]], id: "s9ge9", muncul: "b7-0.3", hilang: "b7.akhir+0.4"}
+      - {properti: layar, goyang: 0, isi: [{properti: belah, posisi: [0, 0], skala: 1, sisi: kiri, redup: {"b7.akhir+0.4": 0, "b7.akhir+0.6": 0, "b7.akhir+0.66": 1}, isi: [{properti: tempat_lain, nama: kamar_kos, opsi: [[waktu, malam], [kasur, tidak], [kalender, tidak]], posisi: [-598, 232], skala: 1, id: "iis10te3"}, {properti: ranjang_kos, posisi: [262, 1082], skala: 1.1, id: "iis10ra4"}, {properti: tumpukan_kartu, posisi: [102, 1336], skala: 0.62, jumlah: 30, id: "iis10tu5"}, {properti: koper_roda, posisi: [437, 1344], skala: 0.8, debu: 1, id: "iis10ko6"}, {karakter: suami_ratih, posisi: [262, 1082], skala: 1.1, tangan: [[-100, 182], [62, 76]], ekspresi: sedih, mulut: datar, lirik: [0.1, 0.9], varian: biasa, kaki: tidak, id: "iis10su7"}, {properti: kaki_duduk, posisi: [262, 1082], skala: 1.1, warna: "#3B3F52", gelap: "#31354A", id: "iis10ka8"}, {properti: ponsel, posisi: [376.4, 759.7], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "iis10po9"}, {properti: lengan_panjang, posisi: [262, 1082], skala: 1.1, tangan: [[-100, 182], [112, -52]], utuh: ya, T: 215, w: 86, warna: "#458C58", manset: "#458C58", kulit: "#C98A5B", tarik: [0, 0], sisi: kanan, id: "iis10le10"}, {properti: gelap, posisi: [262, 882], skala: 1, kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 420, 1]], id: "iis10ge11"}], id: "is10be2"}, {properti: belah, posisi: [0, 0], skala: 1, sisi: kanan, redup: 0, isi: [{properti: tempat_lain, nama: rumah_ibu, opsi: [[waktu, malam], [buka, tidak], [jam, "21.00"]], posisi: [32, 232], skala: 1, id: "iis10te13"}, {properti: foto_sekolah, posisi: [1007, 572], skala: 1, id: "iis10fo14"}, {properti: kursi_plastik, posisi: [822, 1082], skala: 1.1, id: "iis10ku15"}, {karakter: ratih, posisi: [822, 1082], skala: 1.1, tangan: [[-100, 186], [100, 186]], ekspresi: sedih, mulut: datar, lirik: [-0.1, 0.9], varian: muda, kaki: tidak, id: "iis10ra16"}, {properti: kaki_duduk, posisi: [822, 1082], skala: 1.1, warna: "#4B4038", gelap: "#3D342D", id: "iis10ka17"}, {properti: kardus_undangan, posisi: [822, 1076], skala: 0.66, tutup: {"b7.akhir+0.4": 0, "b7.akhir+1.2": 0, "akhir-0.2": 1}, jari: "#D99A68", id: "iis10ka18"}, {properti: gelap, posisi: [822, 882], skala: 1, kuat: 0.5, warna: "#10142E", lampu: [[0, 0, 420, 1]], id: "iis10ge19"}], id: "is10be12"}], id: "s10la1", muncul: "b7.akhir+0.4"}
+      - {properti: layar, id: papan, goyang: 0, isi: [{properti: papan_hitung, id: papan_isi, posisi: [770, 186], judul: ALARM NALA, angka: "5 BULAN LAGI", nyala: {0: 0, 0.15: 1, 0.5: 0}}]}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: "3 MAR 2019", jam: "21.00"}
+    efek_suara:
+      - {nama: masak, mulai: 0, sampai: akhir, keras: 0.008}
+      - {nama: kertas_geser, mulai: 0.08, keras: 0.3}
+      - {nama: kertas_geser, mulai: 0.42, keras: 0.3}
+      - {nama: pop, mulai: "b7.akhir+0.62", nada: 130, keras: 0.25}
+      - {nama: kertas_geser, mulai: "b7.akhir+1.25", keras: 0.2}
 
   - id: dicoret
     catatan: >
       Besok paginya, label BESOKNYA. Kantor masih sepi, belum ada orang lain. Ratih berdiri di depan meja Arga; di antara mereka undangan pertama itu, penuh coretan: 21 OKT, 18 NOV, 16 DES, 13 JAN, 10 FEB, 10 MAR: enam coretan, tinggal 14 APR. Musik pelan, tanpa melodi. Di b3 dia menunjuk coretannya, tulisan tangan Arga semua. Sesudah b4 Arga tidak punya jawaban; dia menyambar HP. b6 kalimat yang sama dengan ep 10, waktu itu sambil bercanda, sekarang tidak. Sesudah b6, tanpa kata: Ratih mengambil pulpen Arga dan mencoret 14 APR; tidak menulis tanggal baru. Dia pergi. Lalu sedetik tanpa kata, Arga sendirian; HP-nya: alarm NALA LAHIR, 19 AGU 2019, tombol HAPUS; jempolnya di atas tombol itu, lalu mundur. Foto Nala memudar sampai tinggal garis tepinya. G-11: Arga berdiri di kiri di belakang mejanya, kaki kelihatan di bawah meja; Ratih kanan, badan utuh sampai kaki. Pojok: 4 MAR 2019, 08.00.
     latar: {nama: kantor_startup}
     awal: 0.4
-    akhir: 2.6
+    akhir: 2.95
     musik: pelan
     naskah:
       - dialog: "Aku sama Mas Bayu putus."
@@ -286,6 +681,7 @@ adegan:
         emosi: datar
         jeda: 0.6
       - dialog: "Dulu kamu maksa kami ketemu. Sekarang kamu yang misahin."
+        teks: "Dulu kamu,,,,,, maksa kami ketemu. Sekarang,,,,,,, kamu yang misahin."
         oleh: ratih
         emosi: sedih
         jeda: 0.7
@@ -296,44 +692,171 @@ adegan:
       - dialog: "Jangan ikut campur lagi."
         oleh: ratih
         emosi: tenang
+    kamera:
+      zoom: {0: 1, "b2-0.25001": 1.05, "b2-0.25": 1.45, "b3-0.22001": 1.522, "b3-0.22": 1, "b4-0.28001": 1.05, "b4-0.28": 1.45, "b4@47%-0.00001": 1.522, "b4@47%": 1.1, "b5-0.25001": 1.155, "b5-0.25": 1.45, "b6-0.25001": 1.522, "b6-0.25": 1.5, "b6.akhir+0.35999": 1.575, "b6.akhir+0.36": 1, "b6.akhir+1.14999": 1.05, "b6.akhir+1.15": 1, "b6.akhir+1.69999": 1.05, "b6.akhir+1.7": 1, akhir: 1.05}
+      x: {0: 960, "b2-0.25001": 960, "b2-0.25": 640, "b3-0.22001": 640, "b3-0.22": 960, "b4-0.28001": 960, "b4-0.28": 640, "b4@47%-0.00001": 640, "b4@47%": 940, "b5-0.25001": 940, "b5-0.25": 640, "b6-0.25001": 640, "b6-0.25": 640, "b6.akhir+0.35999": 640, "b6.akhir+0.36": 960, "b6.akhir+1.14999": 960, "b6.akhir+1.15": 960, "b6.akhir+1.69999": 960, "b6.akhir+1.7": 960, akhir: 960}
+      y: {0: 560, "b2-0.25001": 560, "b2-0.25": 695, "b3-0.22001": 695, "b3-0.22": 560, "b4-0.28001": 560, "b4-0.28": 695, "b4@47%-0.00001": 695, "b4@47%": 585, "b5-0.25001": 585, "b5-0.25": 695, "b6-0.25001": 695, "b6-0.25": 690, "b6.akhir+0.35999": 690, "b6.akhir+0.36": 560, "b6.akhir+1.14999": 560, "b6.akhir+1.15": 560, "b6.akhir+1.69999": 560, "b6.akhir+1.7": 560, akhir: 560}
     isi:
-      - {karakter: arga, id: arga, posisi: [650, 930], skala: 1.1}
-      - {karakter: ratih, id: ratih, varian: muda, posisi: [1270, 930], skala: 1.1}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "08.00", id: "s1ja1", hilang: "b2-0.25"}
+      - {properti: bayangan, posisi: [650, 1167.6], skala: 1, lebar: 110, id: "s1ba2", hilang: "b2-0.25"}
+      - {karakter: arga, posisi: [650, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], ekspresi: kaget, mulut: datar, lirik: [0.8, 0], id: "s1ar3", hilang: "b2-0.25"}
+      - {properti: lengan_panjang, posisi: [650, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], id: "s1le4", hilang: "b2-0.25"}
+      - {properti: meja, posisi: [735, 985], skala: 1, lebar: 300, tinggi: 210, papan: 0.35, id: "s1me5", hilang: "b2-0.25"}
+      - {properti: undangan_coret, posisi: [735, 898], skala: 0.22, langkah: 6, id: "s1un6", hilang: "b2-0.25"}
+      - {properti: bayangan, posisi: [1210, 1167.6], skala: 1, lebar: 110, id: "s1ba7", hilang: "b2-0.25"}
+      - {karakter: ratih, posisi: [1210, 930], skala: 1.1, tangan: [[-88, 182], [88, 182]], ekspresi: ragu, mulut: datar, lirik: [-0.8, 0], varian: muda, id: "s1ra8", hilang: "b2-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [540, 345], teks: BESOKNYA, ukuran: 72, warna: "#24304F", cara_muncul: pop, putar: -0.02, id: "is1la10"}], id: "s1la9", hilang: "b2-0.25"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "08.00", id: "s2ja1", muncul: "b2-0.25", hilang: "b3-0.22"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s2ba2", muncul: "b2-0.25", hilang: "b3-0.22"}
+      - {karakter: arga, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], ekspresi: sedih, mulut: datar, lirik: [0.7, 0.1], id: "s2ar3", muncul: "b2-0.25", hilang: "b3-0.22"}
+      - {properti: lengan_panjang, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], id: "s2le4", muncul: "b2-0.25", hilang: "b3-0.22"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#2A1B33", lampu: [], id: "is3ge2"}, {properti: undangan_coret, posisi: [540, 790], skala: 1.12, langkah: 6, id: "is3un3"}, {properti: undangan_coret, posisi: [540, 790], skala: 0.001, langkah: 0, id: "is3un4"}], id: "s3la1", muncul: "b3-0.22", hilang: "b4-0.28"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "08.00", id: "s4ja1", muncul: "b4-0.28", hilang: "b4@47%"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s4ba2", muncul: "b4-0.28", hilang: "b4@47%"}
+      - {karakter: ratih, posisi: [640, 930], skala: 1.1, tangan: [[-88, 182], [88, 182]], ekspresi: sedih, mulut: datar, lirik: [-0.7, 0], varian: muda, id: "s4ra3", muncul: "b4-0.28", hilang: "b4@47%"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "08.00", id: "s5ja1", muncul: "b4@47%", hilang: "b5-0.25"}
+      - {properti: bayangan, posisi: [650, 1167.6], skala: 1, lebar: 110, id: "s5ba2", muncul: "b4@47%", hilang: "b5-0.25"}
+      - {karakter: arga, posisi: [650, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], ekspresi: sedih, mulut: datar, lirik: {"b4@47%": [0.8, 0], "b4.akhir": [0.8, 0], "b4.akhir+0.2": [0.2, 0.9]}, id: "s5ar3", muncul: "b4@47%", hilang: "b5-0.25"}
+      - {properti: lengan_panjang, posisi: [650, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], id: "s5le4", muncul: "b4@47%", hilang: "b5-0.25"}
+      - {properti: meja, posisi: [735, 985], skala: 1, lebar: 300, tinggi: 210, papan: 0.35, id: "s5me5", muncul: "b4@47%", hilang: "b5-0.25"}
+      - {properti: undangan_coret, posisi: [735, 898], skala: 0.22, langkah: 6, id: "s5un6", muncul: "b4@47%", hilang: "b5-0.25"}
+      - {properti: bayangan, posisi: [1210, 1167.6], skala: 1, lebar: 110, id: "s5ba7", muncul: "b4@47%", hilang: "b5-0.25"}
+      - {karakter: ratih, posisi: [1210, 930], skala: 1.1, tangan: [[-160, 60], [88, 182]], ekspresi: sedih, mulut: datar, lirik: [-0.8, 0], varian: muda, id: "s5ra8a", muncul: "b4@47%", hilang: "b5-0.25"}
+      - {properti: telunjuk, posisi: [1034, 759.5], skala: 1.1, arah: kiri, id: "s5te9", muncul: "b4@47%", hilang: "b5-0.25"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "08.00", id: "s6ja1", muncul: "b5-0.25", hilang: "b6-0.25"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s6ba2", muncul: "b5-0.25", hilang: "b6-0.25"}
+      - {karakter: arga, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [96, 60]], ekspresi: kaget, mulut: datar, alis: -0.8, lirik: [0.7, 0], id: "s6ar3", muncul: "b5-0.25", hilang: "b6-0.25"}
+      - {properti: lengan_panjang, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [96, 60]], id: "s6le4", muncul: "b5-0.25", hilang: "b6-0.25"}
+      - {properti: ponsel, posisi: [745.6, 734.2], skala: 0.66, tahun: 2018, sisi: belakang, id: "s6po5", muncul: "b5-0.25", hilang: "b6-0.25"}
+      - {properti: jari_kecil, posisi: [745.6, 762.8], skala: 1.1, kulit: "#D99A68", bayang: "#BC7D4E", id: "s6ja6", muncul: "b5-0.25", hilang: "b6-0.25"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "08.00", id: "s7ja1", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s7ba2", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {karakter: ratih, posisi: [640, 930], skala: 1.1, tangan: [[-88, 182], [88, 182]], ekspresi: ragu, mulut: datar, lirik: [-0.7, 0], varian: muda, id: "s7ra3a", muncul: "b6-0.25", hilang: "b6.akhir+0.36"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#2A1B33", lampu: [], id: "is8ge2"}, {properti: undangan_coret, posisi: [540, 790], skala: 1.12, langkah: {"b6.akhir+0.36": 6, "b6.akhir+0.42": 6, "b6.akhir+0.85": [6.5, lurus]}, tangan: ya, kulit: "#D99A68", lengan: "#3F789C", id: "is8un3"}], id: "s8la1", muncul: "b6.akhir+0.36", hilang: "b6.akhir+1.15"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "08.00", id: "s9ja1", muncul: "b6.akhir+1.15", hilang: "b6.akhir+1.7"}
+      - {properti: bayangan, posisi: [650, 1167.6], skala: 1, lebar: 110, id: "s9ba2", muncul: "b6.akhir+1.15", hilang: "b6.akhir+1.7"}
+      - {karakter: arga, posisi: [650, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], ekspresi: sedih, mulut: datar, lirik: [0.8, 0.1], id: "s9ar3", muncul: "b6.akhir+1.15", hilang: "b6.akhir+1.7"}
+      - {properti: lengan_panjang, posisi: [650, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], id: "s9le4", muncul: "b6.akhir+1.15", hilang: "b6.akhir+1.7"}
+      - {properti: meja, posisi: [735, 985], skala: 1, lebar: 300, tinggi: 210, papan: 0.35, id: "s9me5", muncul: "b6.akhir+1.15", hilang: "b6.akhir+1.7"}
+      - {properti: undangan_coret, posisi: [735, 898], skala: 0.22, langkah: 6.5, id: "s9un6", muncul: "b6.akhir+1.15", hilang: "b6.akhir+1.7"}
+      - {properti: bayangan, posisi: {"b6.akhir+1.15": [1290, 1167.6], "b6.akhir+1.8": [1620, 1167.6]}, skala: 1, lebar: 110, id: "s9ba7", muncul: "b6.akhir+1.15", hilang: "b6.akhir+1.7"}
+      - {karakter: ratih, posisi: {"b6.akhir+1.15": [1290, 930], "b6.akhir+1.8": [1620, 930]}, skala: 1.1, tangan: [[-88, 182], [88, 182]], ekspresi: sedih, mulut: datar, lirik: [0.9, 0.3], gerak: [langkah], varian: muda, id: "s9ra8", muncul: "b6.akhir+1.15", hilang: "b6.akhir+1.7"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#1D2440", lampu: [], id: "is10ge2"}, {properti: tangan, posisi: [300, 870], skala: 1.8, pose: telapak, kulit: "#D99A68", bayang: "#BC7D4E", lengan: "#2F8078", manset: "#276D66", lebar_lengan: 200, id: "is10ta3"}, {properti: hp_alarm, posisi: [300, 850], skala: 3.0, tombol: HAPUS, id: "is10hp4"}, {properti: tangan, posisi: {"b6.akhir+1.7": [430, 1350], "b6.akhir+2.2": [318, 1122], "b6.akhir+2.4": [318, 1122], akhir: [450, 1370]}, skala: 1.25, pose: jempol, lengan: "#2F8078", manset: "#276D66", arah: kiri, id: "is10ta5"}, {properti: foto, posisi: [800, 800], skala: 0.86, lebar: 440, tinggi: 540, warna: "#BFE0DA", isi: [{karakter: nala, posisi: [0, 250], skala: 1.35, varian: biasa, ekspresi: senyum, alfa: {"b6.akhir+1.7": 0.9, "b6.akhir+1.85": 0.9, "akhir-0.2": 0.04}, id: "iis10na7"}], putar: 0.03, id: "is10fo6"}], id: "s10la1", muncul: "b6.akhir+1.7"}
+      - {properti: layar, id: papan, goyang: 0, isi: [{properti: papan_hitung, id: papan_isi, posisi: [770, 186], judul: ALARM NALA, angka: "5 BULAN LAGI"}]}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: "4 MAR 2019", jam: "08.00"}
+    efek_suara:
+      - {nama: kertas_geser, mulai: "b3-0.2", keras: 0.2}
+      - {nama: kertas_geser, mulai: "b6.akhir+0.45", keras: 0.4}
 
   - id: pesta
     catatan: >
       Label LIMA BULAN KEMUDIAN. Kantor penuh: balon, konfeti, layar besar TIKTUK NOMOR SATU DI MANILA. Musik penuh lagi, ceria. Kue besar bertuliskan SELAMAT, satu lilin menyala: mirip kue ulang tahun, tidak ada anak kecilnya. Di b2 Dito menyodorkan kuenya, semua orang menghitung dengan jari; Arga menarik napas, pipinya penuh. Sebelum dia meniup, alarm bunyi dari sakunya, musik mati bersamaan; satu detik cuma bunyi alarm. HP-nya satu layar penuh, sama dengan frame pertama episode ini: NALA LAHIR; papan ALARM NALA: HARI INI. Cuma Arga yang melihat layarnya, Dito tidak. Pipinya kempis pelan-pelan. Di b3 Arga sudah lari ke pintu, konfeti masih jatuh; lilinnya masih menyala. G-11: Arga kiri, Dito kanan, badan utuh sampai kaki. Pojok: 19 AGU 2019, 10.00.
     latar: {nama: kantor_startup}
     awal: 0.15
-    akhir: 0.4
+    akhir: 0.85
     naskah:
       - narasi: "Kantor pesta. TikTuk nomor satu di Manila!"
+        teks: "Kantor pesta. TikTuk nomor satu, di Manila!"
         emosi: semangat
       - dialog: "Ayo, Ga! Tiup lilinnya!"
         oleh: dito
         emosi: semangat
         jeda: 1.8
-      - dialog: "Ga? Mau ke mana?"
+    kamera:
+      zoom: {0: 1, "b1@52%-0.00001": 1.01, "b1@52%": 1, "b2-0.22001": 1.05, "b2-0.22": 1.15, "b2.akhir+0.35999": 1.208, "b2.akhir+0.36": 1.5, akhir: 1.575}
+      x: {0: 960, "b1@52%-0.00001": 960, "b1@52%": 960, "b2-0.22001": 960, "b2-0.22": 925, "b2.akhir+0.35999": 925, "b2.akhir+0.36": 655, akhir: 655}
+      y: {0: 560, "b1@52%-0.00001": 560, "b1@52%": 560, "b2-0.22001": 560, "b2-0.22": 600, "b2.akhir+0.35999": 600, "b2.akhir+0.36": 690, akhir: 690}
+    isi:
+      - {properti: layar_besar, posisi: [960, 880], skala: 0.9, judul: TIKTUK DI MANILA, angka: NOMOR SATU, gantung: ya, id: "s1la1", hilang: "b1@52%"}
+      - {properti: balon_ultah, posisi: [520, 860], skala: 1, id: "s1ba2", hilang: "b1@52%"}
+      - {properti: balon_ultah, posisi: [1410, 860], skala: 1, id: "s1ba3", hilang: "b1@52%"}
+      - {properti: bayangan, posisi: [625, 1150.3], skala: 1, lebar: 102, id: "s1ba4", hilang: "b1@52%"}
+      - {karakter: figuran, posisi: [625, 930], skala: 1.02, tangan: [[-96, 182], [96, 182]], ekspresi: senang, gerak: [sorak], varian: mas, id: "s1fi5", hilang: "b1@52%"}
+      - {properti: bayangan, posisi: [1300, 1150.3], skala: 1, lebar: 102, id: "s1ba6", hilang: "b1@52%"}
+      - {karakter: figuran, posisi: [1300, 930], skala: 1.02, tangan: [[-96, 182], [96, 182]], ekspresi: senang, gerak: [sorak], varian: mbak, id: "s1fi7", hilang: "b1@52%"}
+      - {properti: bayangan, posisi: [960, 1168], skala: 1, lebar: 105, id: "s1ba8", hilang: "b1@52%"}
+      - {karakter: sari, posisi: [960, 1035], skala: 1.05, tangan: [[-96, 182], [96, 182]], ekspresi: senang, gerak: [sorak], varian: kantor, id: "s1sa9a", hilang: "b1@52%"}
+      - {properti: konfeti, posisi: [960, -300], skala: 1, lebar: 1100, tinggi: 1700, id: "s1ko10", hilang: "b1@52%"}
+      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [540, 345], teks: LIMA BULAN KEMUDIAN, ukuran: 64, warna: "#24304F", cara_muncul: pop, putar: -0.02, id: "is1la12"}], id: "s1la11", hilang: "b1@52%"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#2F6F7A", lampu: [], id: "is2ge2"}, {properti: konfeti, posisi: [540, 0], skala: 1, lebar: 1080, tinggi: 1900, id: "is2ko3"}, {properti: kue, posisi: [540, 1190], skala: 2.1, id: "is2ku4"}], id: "s2la1", muncul: "b1@52%", hilang: "b2-0.22"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "10.00", id: "s3ja1", muncul: "b2-0.22", hilang: "b2.akhir+0.36"}
+      - {properti: bayangan, posisi: [700, 1167.6], skala: 1, lebar: 110, id: "s3ba2", muncul: "b2-0.22", hilang: "b2.akhir+0.36"}
+      - {karakter: arga, posisi: [700, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], ekspresi: senang, lirik: [0.8, 0.3], id: "s3ar3", muncul: "b2-0.22", hilang: "b2.akhir+0.36"}
+      - {properti: lengan_panjang, posisi: [700, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], id: "s3le4", muncul: "b2-0.22", hilang: "b2.akhir+0.36"}
+      - {properti: bayangan, posisi: [1140, 1167.6], skala: 1, lebar: 110, id: "s3ba5", muncul: "b2-0.22", hilang: "b2.akhir+0.36"}
+      - {karakter: dito, posisi: [1140, 930], skala: 1.1, tangan: [[-90, 166], [90, 166]], ekspresi: senang, lirik: [-0.8, 0], id: "s3di6", muncul: "b2-0.22", hilang: "b2.akhir+0.36"}
+      - {properti: kue, posisi: [1140, 888.2], skala: 0.5, jari: "#A9714A", id: "s3ku7", muncul: "b2-0.22", hilang: "b2.akhir+0.36"}
+      - {properti: konfeti, posisi: [960, -300], skala: 1, lebar: 1100, tinggi: 1700, id: "s3ko8", muncul: "b2-0.22", hilang: "b2.akhir+0.36"}
+      - {properti: bayangan, posisi: [505, 1167.6], skala: 1, lebar: 110, id: "s4ba1", muncul: "b2.akhir+0.36"}
+      - {karakter: arga, posisi: [505, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], ekspresi: netral, mulut: datar, lirik: [0.8, 0.5], id: "tiup1", muncul: "b2.akhir+0.36"}
+      - {properti: pipi_tiup, posisi: [0, 0], skala: 1.1, nempel: "tiup1.mulut", isi_udara: {"b2.akhir+0.36": 0.2, "b2.akhir+0.7": 1}, id: "s4pi2", muncul: "b2.akhir+0.36"}
+      - {properti: lengan_panjang, posisi: [505, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], id: "s4le3", muncul: "b2.akhir+0.36"}
+      - {properti: bayangan, posisi: [815, 1167.6], skala: 1, lebar: 110, id: "s4ba4", muncul: "b2.akhir+0.36"}
+      - {karakter: dito, posisi: [815, 930], skala: 1.1, tangan: [[-90, 166], [90, 166]], ekspresi: senang, lirik: [-0.8, 0], id: "s4di5", muncul: "b2.akhir+0.36"}
+      - {properti: kue, posisi: [815, 888.2], skala: 0.5, jari: "#A9714A", id: "s4ku6", muncul: "b2.akhir+0.36"}
+      - {properti: konfeti, posisi: [960, -300], skala: 1, lebar: 1100, tinggi: 1700, id: "s4ko7", muncul: "b2.akhir+0.36"}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: "19 AGU 2019", jam: "10.00"}
+    efek_suara:
+      - {nama: pop, mulai: 0.05, keras: 0.3}
+      - {nama: pop, mulai: 0.25, nada: 520, keras: 0.25}
+
+  - id: alarm
+    catatan: >
+      Sambungan langsung dari `pesta`, adegan sendiri supaya musiknya bisa berhenti tepat waktu alarm bunyi. Satu layar penuh alarm NALA LAHIR, sama dengan frame pertama episode ini; papan HARI INI. Cuma Arga yang melihat layarnya. Pipinya kempis, lalu dia lari; lilinnya masih menyala.
+    latar: {nama: kantor_startup}
+    awal: 1.5
+    akhir: 0.45
+    musik: mati
+    naskah:
+      - id: b3
+        dialog: "Ga? Mau ke mana?"
         oleh: dito
         emosi: bingung
+    kamera:
+      zoom: {0: 1, "b3-0.62001": 1.05, "b3-0.62": 1.6, "b3-0.10001": 1.68, "b3-0.1": 1, akhir: 1.05}
+      x: {0: 960, "b3-0.62001": 960, "b3-0.62": 640, "b3-0.10001": 640, "b3-0.1": 960, akhir: 960}
+      y: {0: 560, "b3-0.62001": 560, "b3-0.62": 680, "b3-0.10001": 680, "b3-0.1": 560, akhir: 560}
     isi:
-      - {karakter: arga, id: arga, posisi: [650, 930], skala: 1.1}
-      - {karakter: dito, id: dito, posisi: [1270, 930], skala: 1.1}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#24304F", lampu: [], id: "is1ge2"}, {properti: tangan, posisi: [540, 1157.6], skala: 2.52, pose: telapak, kulit: "#D99A68", bayang: "#BC7D4E", lengan: "#2F8078", manset: "#276D66", lebar_lengan: 200, id: "is1ta3"}, {properti: hp_alarm, posisi: [540, 830], skala: 4.2, bunyi: 1, id: "is1hp4"}, {properti: tangan, posisi: [540, 1157.6], skala: 2.52, pose: jari, kulit: "#D99A68", bayang: "#BC7D4E", lengan: "#2F8078", manset: "#276D66", lebar_lengan: 200, id: "is1ta5"}], id: "s1la1", hilang: "b3-0.62"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "10.00", id: "s2ja1", muncul: "b3-0.62", hilang: "b3-0.1"}
+      - {properti: bayangan, posisi: [640, 1167.6], skala: 1, lebar: 110, id: "s2ba2", muncul: "b3-0.62", hilang: "b3-0.1"}
+      - {karakter: arga, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], ekspresi: {"b3-0.62": kaget}, mulut: datar, lirik: [0.5, 0.9], id: "tiup2", muncul: "b3-0.62", hilang: "b3-0.1"}
+      - {properti: pipi_tiup, posisi: [0, 0], skala: 1.1, nempel: "tiup2.mulut", isi_udara: {"b3-0.62": 1, "b3-0.5": 1, "b3-0.15": 0}, id: "s2pi3", muncul: "b3-0.62", hilang: "b3-0.1"}
+      - {properti: lengan_panjang, posisi: [640, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], id: "s2le4", muncul: "b3-0.62", hilang: "b3-0.1"}
+      - {properti: konfeti, posisi: [960, -300], skala: 1, lebar: 1100, tinggi: 1700, id: "s2ko5", muncul: "b3-0.62", hilang: "b3-0.1"}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: "10.00", id: "s3ja1", muncul: "b3-0.1"}
+      - {properti: bayangan, posisi: {"b3-0.1": [790, 1167.6], "b3.akhir": [360, 1167.6]}, skala: 1, lebar: 110, id: "s3ba2", muncul: "b3-0.1"}
+      - {karakter: arga, posisi: {"b3-0.1": [790, 930], "b3.akhir": [360, 930]}, skala: 1.1, tangan: [[-96, 182], [96, 182]], ekspresi: kaget, mulut: datar, lirik: [-0.9, 0], miring: -0.1, gerak: [langkah], id: "s3ar3", muncul: "b3-0.1"}
+      - {properti: lengan_panjang, posisi: {"b3-0.1": [790, 930], "b3.akhir": [360, 930]}, skala: 1.1, tangan: [[-96, 182], [96, 182]], id: "s3le4", muncul: "b3-0.1"}
+      - {properti: bayangan, posisi: [1130, 1167.6], skala: 1, lebar: 110, id: "s3ba5", muncul: "b3-0.1"}
+      - {karakter: dito, posisi: [1130, 930], skala: 1.1, tangan: [[-90, 166], [90, 166]], ekspresi: kaget, mulut: datar, lirik: [-0.9, 0], id: "s3di6", muncul: "b3-0.1"}
+      - {properti: kue, posisi: [1130, 888.2], skala: 0.5, jari: "#A9714A", id: "s3ku7", muncul: "b3-0.1"}
+      - {properti: konfeti, posisi: [960, -300], skala: 1, lebar: 1100, tinggi: 1700, id: "s3ko8", muncul: "b3-0.1"}
+      - {properti: layar, id: papan, goyang: 0, isi: [{properti: papan_hitung, id: papan_isi, posisi: [770, 186], judul: ALARM NALA, angka: HARI INI, nyala: {0: 0, 0.15: 1, 0.6: 0}}]}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: "19 AGU 2019", jam: "10.00"}
+    efek_suara:
+      - {nama: masak, mulai: 0, sampai: akhir, keras: 0.008}
+      - {nama: ting, mulai: 0.0, keras: 0.4}
+      - {nama: ting, mulai: 0.36, keras: 0.4}
+      - {nama: ting, mulai: 0.72, keras: 0.4}
+      - {nama: ting, mulai: 1.08, keras: 0.4}
 
   - id: telepon
     catatan: >
       Tangga kantor, sepi; pesta terdengar jauh di balik pintu. Tanpa musik. Arga ngos-ngosan, HP di tangan, alarmnya baru dimatikan. Dia tahu tidak ada yang lahir, Ratih dan Mas Bayu sudah putus; dia tetap menelepon. Di b2 gambar satu layar penuh, terang dan hangat, label AGUSTUS 2019, HIDUPKU YANG DULU: rumah sakit, Ratih di ranjang, Mas Bayu di sebelahnya, Arga menggendong bayi dibungkus kain kuning, kaku, takut jatuh. Potong balik ke tangga. Sebelum b3 nada sambung dua kali. Di b3 muka Arga dekat, senyumnya dipaksa. Di b4 Ratih di lingkaran telepon: di rumah Ibu, baju rumah, sedang melipat cucian, biasa saja. Sesudah b4 satu setengah detik: Arga membuka mulut, tidak keluar apa-apa. Papan di pojok kanan masih ALARM NALA: HARI INI, lalu padam. Itu gambar terakhirnya, langsung ke penutup follow dan lonceng. G-11: Arga berdiri di bordes, badan utuh sampai kaki waktu gambarnya lebar. Pojok: 19 AGU 2019, 10.05.
     latar: {nama: tangga_kantor}
     awal: 0.4
-    akhir: 1.3
+    akhir: 1.8
     musik: mati
     naskah:
       - narasi: "Harusnya hari ini Nala lahir."
+        teks: "Harusnya hari ini, Nala lahir."
         emosi: sedih
         jeda: 0.3
       - narasi: "Dulu, aku yang gendong dia."
+        teks: "Dulu,,,,,,,,,, aku yang gendong dia."
         emosi: haru
-        jeda: 1.0
+        jeda: 1.65
       - dialog: "Kak, hari ini ngapain?"
         oleh: arga
         emosi: takut
@@ -341,6 +864,45 @@ adegan:
       - dialog: "Nggak ngapa-ngapain. Kenapa?"
         oleh: ratih
         emosi: datar
+    kamera:
+      zoom: {0: 1, "b2-0.20001": 1.16, "b2-0.2": 1.04, "b3-1.05001": 1.061, "b3-1.05": 1.25, "b3-0.10001": 1.45, "b3-0.1": 1.6, "b4-0.25001": 1.68, "b4-0.25": 1, "b4.akhir+0.35999": 1.05, "b4.akhir+0.36": 1.6, akhir: 1.68}
+      x: {0: 960, "b2-0.20001": 960, "b2-0.2": 985, "b3-1.05001": 985, "b3-1.05": 960, "b3-0.10001": 960, "b3-0.1": 960, "b4-0.25001": 960, "b4-0.25": 960, "b4.akhir+0.35999": 960, "b4.akhir+0.36": 960, akhir: 960}
+      y: {0: 560, "b2-0.20001": 560, "b2-0.2": 580, "b3-1.05001": 580, "b3-1.05": 610, "b3-0.10001": 575, "b3-0.1": 565, "b4-0.25001": 565, "b4-0.25": 560, "b4.akhir+0.35999": 560, "b4.akhir+0.36": 565, akhir: 565}
     isi:
-      - {karakter: arga, id: arga, posisi: [650, 930], skala: 1.1}
-      - {karakter: ratih, id: ratih, varian: muda, posisi: [1270, 930], skala: 1.1}
+      - {properti: bayangan, posisi: [960, 1057.6], skala: 1, lebar: 110, id: "s1ba1", hilang: "b2-0.2"}
+      - {karakter: arga, posisi: [960, 820.0], skala: 1.1, tangan: [[-96, 182], [70, 96]], ekspresi: sedih, mulut: o, lirik: [0.4, 0.8], napas: {0: 0, 0.35: 9, 0.7: 0, 1.05: 9, 1.4: 0, 1.75: 8, 2.1: 0}, id: "s1ar2", hilang: "b2-0.2"}
+      - {properti: lengan_panjang, posisi: [960, 820.0], skala: 1.1, tangan: [[-96, 182], [70, 96]], id: "s1le3", hilang: "b2-0.2"}
+      - {properti: ponsel, posisi: [1037.0, 663.8], skala: 0.66, tahun: 2018, sisi: belakang, id: "s1po4", hilang: "b2-0.2"}
+      - {properti: jari_kecil, posisi: [1037.0, 692.4], skala: 1.1, kulit: "#D99A68", bayang: "#BC7D4E", id: "s1ja5", hilang: "b2-0.2"}
+      - {properti: tempat_lain, nama: kamar_rs, opsi: [], id: "s2te1", muncul: "b2-0.2", hilang: "b3-1.05"}
+      - {properti: bayangan, posisi: [1000, 1131.8], skala: 1, lebar: 105, id: "s2ba2", muncul: "b2-0.2", hilang: "b3-1.05"}
+      - {karakter: suami_ratih, posisi: [1000, 905], skala: 1.05, tangan: [[-100, 182], [100, 182]], ekspresi: senang, lirik: [-0.6, 0.3], varian: biasa, id: "s2su3", muncul: "b2-0.2", hilang: "b3-1.05"}
+      - {properti: ranjang_rs, posisi: [740, 850], skala: 1, id: "s2ra4", muncul: "b2-0.2", hilang: "b3-1.05"}
+      - {karakter: ratih, posisi: [740, 850], skala: 1, tangan: [[-70, 190], [70, 190]], kaki: tidak, ekspresi: senyum, lirik: [0.8, 0], varian: muda, id: "s2ra5", muncul: "b2-0.2", hilang: "b3-1.05"}
+      - {properti: ranjang_rs, posisi: [740, 850], skala: 1, bagian: depan, id: "s2ra6", muncul: "b2-0.2", hilang: "b3-1.05"}
+      - {properti: bayangan, posisi: [1255, 1167.6], skala: 1, lebar: 110, id: "s2ba7", muncul: "b2-0.2", hilang: "b3-1.05"}
+      - {karakter: arga, posisi: [1255, 930], skala: 1.1, tangan: [[-80, 150], [86, 150]], ekspresi: haru, mulut: senyum, lirik: [-0.2, 0.9], varian: kaos, id: "s2ar8", muncul: "b2-0.2", hilang: "b3-1.05"}
+      - {properti: bayi, posisi: [1255, 836], skala: 1.12, jari: "#D99A68", id: "s2ba9", muncul: "b2-0.2", hilang: "b3-1.05"}
+      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [540, 350], teks: "AGUSTUS 2019", ukuran: 70, warna: "#D9432F", cara_muncul: pop, putar: -0.02, id: "is2la11"}, {properti: label, posisi: [540, 455], teks: HIDUPKU YANG DULU, ukuran: 54, warna: "#24304F", cara_muncul: pop, putar: -0.02, id: "is2la12"}], id: "s2la10", muncul: "b2-0.2", hilang: "b3-1.05"}
+      - {properti: tempat_lain, nama: tangga_kantor, opsi: [[lantai, ""]], id: "s3te1", muncul: "b3-1.05", hilang: "b3-0.1"}
+      - {properti: bayangan, posisi: [960, 1057.6], skala: 1, lebar: 110, id: "s3ba2", muncul: "b3-1.05", hilang: "b3-0.1"}
+      - {karakter: arga, posisi: [960, 820.0], skala: 1.1, tangan: [[-96, 182], [62, 76]], ekspresi: sedih, mulut: datar, lirik: [-0.3, 0.5], id: "s3ar3", muncul: "b3-1.05", hilang: "b3-0.1"}
+      - {properti: ponsel, posisi: [1074.4, 501.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s3po4", muncul: "b3-1.05", hilang: "b3-0.1"}
+      - {properti: lengan_panjang, posisi: [960, 820.0], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: "s3le5", muncul: "b3-1.05", hilang: "b3-0.1"}
+      - {properti: tempat_lain, nama: tangga_kantor, opsi: [[lantai, ""]], id: "s4te1", muncul: "b3-0.1", hilang: "b4-0.25"}
+      - {properti: bayangan, posisi: [960, 1057.6], skala: 1, lebar: 110, id: "s4ba2", muncul: "b3-0.1", hilang: "b4-0.25"}
+      - {karakter: arga, posisi: [960, 820.0], skala: 1.1, tangan: [[-96, 182], [62, 76]], ekspresi: ragu, mulut: senyum, lirik: [0.2, -0.1], id: "s4ar3", muncul: "b3-0.1", hilang: "b4-0.25"}
+      - {properti: ponsel, posisi: [1074.4, 501.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s4po4", muncul: "b3-0.1", hilang: "b4-0.25"}
+      - {properti: lengan_panjang, posisi: [960, 820.0], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: "s4le5", muncul: "b3-0.1", hilang: "b4-0.25"}
+      - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: "#26305C", lampu: [], id: "is5ge2"}, {properti: panggilan, posisi: [540, 760], skala: 2.35, nama: KAK RATIH, latar: "#F6E7C4", isi: [{karakter: ratih, posisi: [-8, 168], skala: 0.72, varian: muda, kaki: tidak, ekspresi: netral, lirik: [0.2, 0.6], tangan: {"b4-0.25": [[-88, 150], [88, 150]], "b4@50%": [[-40, 140], [40, 140]], "b4.akhir": [[-88, 150], [88, 150]]}, id: "iis5ra4"}, {properti: cucian, posisi: [10, 150], skala: 0.62, id: "iis5cu5"}], id: "is5pa3"}], id: "s5la1", muncul: "b4-0.25", hilang: "b4.akhir+0.36"}
+      - {properti: tempat_lain, nama: tangga_kantor, opsi: [[lantai, ""]], id: "s6te1", muncul: "b4.akhir+0.36"}
+      - {properti: bayangan, posisi: [960, 1057.6], skala: 1, lebar: 110, id: "s6ba2", muncul: "b4.akhir+0.36"}
+      - {karakter: arga, posisi: [960, 820.0], skala: 1.1, tangan: [[-96, 182], [62, 76]], ekspresi: haru, mulut: {"b4.akhir+0.36": datar, "b4.akhir+0.65": o, "b4.akhir+1.05": datar}, lirik: {"b4.akhir+0.36": [0.2, 0], "b4.akhir+1.05": [0.2, 0], "b4.akhir+1.3": [0, 0.9]}, id: "s6ar3", muncul: "b4.akhir+0.36"}
+      - {properti: ponsel, posisi: [1074.4, 501.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2018, id: "s6po4", muncul: "b4.akhir+0.36"}
+      - {properti: lengan_panjang, posisi: [960, 820.0], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: "s6le5", muncul: "b4.akhir+0.36"}
+      - {properti: layar, id: papan, goyang: 0, isi: [{properti: papan_hitung, id: papan_isi, posisi: [770, 186], judul: ALARM NALA, angka: HARI INI}], hilang: "akhir-0.45"}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: "19 AGU 2019"}, jam: "10.05"}
+    efek_suara:
+      - {nama: masak, mulai: 0, sampai: akhir, keras: 0.008}
+      - {nama: ting, mulai: "b3-0.95", keras: 0.07}
+      - {nama: ting, mulai: "b3-0.5", keras: 0.07}
