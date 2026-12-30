@@ -78,22 +78,23 @@ Perkiraan panjang: 118 detik.
 - `b3` **CAK GPT** (hangat): Sibuk nopo, Mbah?
 - `b4` **MBAH** (datar): Nggawe sampeyan.
 
-## antre · warung · 88-92 dtk
+## antre · warung · 88-93 dtk
 
-*Label TIGA JAM KEMUDIAN. Gambar yang sama; Mbah masih bicara, wortelnya sudah segunung. Di belakang Arga antre dua belas orang tua lain, membawa bangku sendiri. Di b2 Mbah mengangkat satu telunjuk tanpa menoleh. Sesudahnya Arga ikut mengambil bangku. G-11: badan utuh sampai kaki. Pojok: 2 DES 2023, 10.00.*
+*Label TIGA JAM KEMUDIAN. Gambar yang sama; Mbah masih bicara, wortelnya sudah segunung. Di belakang Arga antre dua belas orang tua lain, membawa bangku sendiri. Di b2 Mbah mengangkat satu telunjuk tanpa menoleh; di "tujuh" gelembung foto tujuh cucu, Wulan yang pertama dicentang. Sesudahnya Arga ikut mengambil bangku. G-11: badan utuh sampai kaki. Pojok: 2 DES 2023, 10.00.*
 
 - `b1` **ARGA** (tenang): Mbah, gantian, ya?
-- `b2` **MBAH** (tegas): Sik. Durung tekan mantuku.
+- `b2` **MBAH** (tegas): Sik. Iki lagi siji. Putuku pitu!
 
-## tos · panggung_peluncuran · 92-102 dtk
+## tos · panggung_peluncuran · 93-103 dtk
 
-*Panggung kecil hari peluncuran di kantor GoTong, wartawan dan kamera; belum ada angka pemakai. Spanduk besar: CAK GPT, BIKINAN ARGA SI JENIUS. Pak Wira, label PAK WIRA, BOS BESARKU, menyodorkan mik ke Arga (cuma gambar, tanpa kalimat). Di b1 semua orang tepuk tangan ke Arga; Dito di pinggir panggung berhenti senyum. Di b2 Arga bicara ke mik itu, semua kamera nyala; di "Wulan" dia menarik Wulan ke tengah. Harganya kelihatan: tepuk tangan berhenti, tulisan SI JENIUS dicopot dari spanduk dan diganti WULAN, Pak Wira menutup jasnya, nggak senyum. Jeda b2: Dito di pinggir panggung; kilas ep 16 sekejap, label 2022: dia di depan TV, tangannya naik setengah. Di b3 tangan yang sama naik sampai penuh. Tos beneran, keras, satu layar penuh; dua-duanya mengibas tangan kesakitan. G-11: Arga kiri, Dito kanan, badan utuh sampai kaki. Pojok: 4 DES 2023, 09.00.*
+*Panggung kecil hari peluncuran di kantor GoTong, wartawan dan kamera; belum ada angka pemakai. Spanduk besar: CAK GPT, BIKINAN ARGA SI JENIUS. Di b2 Pak Wira, label PAK WIRA, BOS BESARKU, bicara di mik, tangannya ke Arga; semua orang tepuk tangan ke Arga. Wulan di bawah panggung, tepuk tangannya berhenti; Dito di sebelahnya berhenti senyum. Jeda b2: Arga melihat Wulan. Di b3 Arga bicara ke mik itu, semua kamera nyala; di "Wulan" dia menarik Wulan ke tengah. Harganya kelihatan: tepuk tangan berhenti, tulisan SI JENIUS dicopot dari spanduk dan diganti WULAN, Pak Wira menutup jasnya, nggak senyum. Jeda b3: Dito di pinggir panggung; kilas ep 16 sekejap, label 2022: dia di depan TV, tangannya naik setengah. Di b4 tangan yang sama naik sampai penuh. Tos beneran, keras, satu layar penuh; dua-duanya mengibas tangan kesakitan. G-11: Arga kiri, Dito kanan, badan utuh sampai kaki. Pojok: 4 DES 2023, 09.00.*
 
-- `b1` **NARATOR** (takut): Hari peluncuran. Kata Pak Wira, Cak GPT bikinanku.
-- `b2` **ARGA** (tegas): Saya nggak bisa bikin AI, Pak. Ini punya Wulan.
-- `b3` **DITO** (hangat): Ya udah. Sini, tos.
+- `b1` **NARATOR** (tenang): Hari peluncuran Cak GPT.
+- `b2` **PAK WIRA** (bangga): Ini dia pembuatnya: Arga!
+- `b3` **ARGA** (tegas): Bukan saya, Pak. Yang bikin Wulan.
+- `b4` **DITO** (hangat): Ya udah, gue maafin. Sini, tos.
 
-## garam · warung · 102-112 dtk
+## garam · warung · 103-112 dtk
 
 *(Latar nanti: pasar.) Label SEBULAN KEMUDIAN. Di b1 papan PEMAKAI CAK GPT berputar sampai 1.000.000, tinggal di situ sampai akhir; HP-HP kecil, orang tua dari macam-macam daerah lagi ngobrol. Lalu warung Mbah, penuh orang makan. Arga memegang SATU mangkuk sop biasa, mencicipi, mukanya: hambar; dia menoleh ke HP di sebelah botol kecap. Di b3 muka Cak GPT yakin sekali; label 1 KG, sebungkus garam sekilo jatuh di sebelah mangkuk itu, lebih besar dari mangkuknya. Jeda b3: muka Arga. Di b4 Mbah bertolak pinggang ke HP itu, menabur sejumput ke mangkuk Arga; sewarung ketawa, Arga paling keras. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 31 DES 2023, 08.00.*
 

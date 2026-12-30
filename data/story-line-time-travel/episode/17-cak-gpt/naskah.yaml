@@ -11,7 +11,7 @@
 # "Ya udah" di ep 14 kata Dito waktu pergi; di `tos` jadi kata waktu dia balik.
 # Mbah orang yang paling pinter di `garam`: dia langsung tahu jawabannya ngawur. Nggak ada yang ngetawain Mbah atau bahasanya.
 # Bahasa Jawa: Mbah ngoko, wajar buat orang tua ke yang lebih muda, dengan "sampeyan" yang ramah; Cak GPT krama ke Mbah ("nopo"), Indonesia ke Arga. Subtitlenya bahasa Indonesia (`teks`).
-#   putuku = cucuku · nggawe = bikin · sampeyan = kamu · sik = sebentar · durung tekan = belum sampai · mantuku = menantuku · sak kilo = sekilo · ngawur = asal
+#   putuku = cucuku · nggawe = bikin · sampeyan = kamu · sik = sebentar · iki lagi siji = ini baru satu · pitu = tujuh · sak kilo = sekilo · ngawur = asal
 # Karangan: lombanya, Wulan, jumlah pemakainya. 2023 sesuai timeline.md §5. Pupuk (ep 18) cuma kelihatan sekilas di layar, nggak diucapkan.
 # Wulan, Mbah, Cak GPT di kit baru suaranya, belum bisa digambar. Latar SMK dan pasar belum ada; `latar` di bawah cuma pengganti.
 judul: Cak GPT
@@ -237,7 +237,7 @@ adegan:
 
   - id: antre
     catatan: >
-      Label TIGA JAM KEMUDIAN. Gambar yang sama; Mbah masih bicara, wortelnya sudah segunung. Di belakang Arga antre dua belas orang tua lain, membawa bangku sendiri. Di b2 Mbah mengangkat satu telunjuk tanpa menoleh. Sesudahnya Arga ikut mengambil bangku. G-11: badan utuh sampai kaki. Pojok: 2 DES 2023, 10.00.
+      Label TIGA JAM KEMUDIAN. Gambar yang sama; Mbah masih bicara, wortelnya sudah segunung. Di belakang Arga antre dua belas orang tua lain, membawa bangku sendiri. Di b2 Mbah mengangkat satu telunjuk tanpa menoleh; di "tujuh" gelembung foto tujuh cucu, Wulan yang pertama dicentang. Sesudahnya Arga ikut mengambil bangku. G-11: badan utuh sampai kaki. Pojok: 2 DES 2023, 10.00.
     latar: {nama: warung}
     awal: 0.4
     akhir: 0.3
@@ -247,27 +247,31 @@ adegan:
         oleh: arga
         emosi: tenang
         jeda: 0.3
-      - dialog: "Sik. Durung tekan mantuku."
-        teks: "Sebentar. Belum sampai cerita menantuku."
+      - dialog: "Sik. Iki lagi siji. Putuku pitu!"
+        teks: "Sebentar. Ini baru satu. Cucuku tujuh!"
         oleh: mbah
         emosi: tegas
 
   - id: tos
     catatan: >
-      Panggung kecil hari peluncuran di kantor GoTong, wartawan dan kamera; belum ada angka pemakai. Spanduk besar: CAK GPT, BIKINAN ARGA SI JENIUS. Pak Wira, label PAK WIRA, BOS BESARKU, menyodorkan mik ke Arga (cuma gambar, tanpa kalimat). Di b1 semua orang tepuk tangan ke Arga; Dito di pinggir panggung berhenti senyum. Di b2 Arga bicara ke mik itu, semua kamera nyala; di "Wulan" dia menarik Wulan ke tengah. Harganya kelihatan: tepuk tangan berhenti, tulisan SI JENIUS dicopot dari spanduk dan diganti WULAN, Pak Wira menutup jasnya, nggak senyum. Jeda b2: Dito di pinggir panggung; kilas ep 16 sekejap, label 2022: dia di depan TV, tangannya naik setengah. Di b3 tangan yang sama naik sampai penuh. Tos beneran, keras, satu layar penuh; dua-duanya mengibas tangan kesakitan. G-11: Arga kiri, Dito kanan, badan utuh sampai kaki. Pojok: 4 DES 2023, 09.00.
+      Panggung kecil hari peluncuran di kantor GoTong, wartawan dan kamera; belum ada angka pemakai. Spanduk besar: CAK GPT, BIKINAN ARGA SI JENIUS. Di b2 Pak Wira, label PAK WIRA, BOS BESARKU, bicara di mik, tangannya ke Arga; semua orang tepuk tangan ke Arga. Wulan di bawah panggung, tepuk tangannya berhenti; Dito di sebelahnya berhenti senyum. Jeda b2: Arga melihat Wulan. Di b3 Arga bicara ke mik itu, semua kamera nyala; di "Wulan" dia menarik Wulan ke tengah. Harganya kelihatan: tepuk tangan berhenti, tulisan SI JENIUS dicopot dari spanduk dan diganti WULAN, Pak Wira menutup jasnya, nggak senyum. Jeda b3: Dito di pinggir panggung; kilas ep 16 sekejap, label 2022: dia di depan TV, tangannya naik setengah. Di b4 tangan yang sama naik sampai penuh. Tos beneran, keras, satu layar penuh; dua-duanya mengibas tangan kesakitan. G-11: Arga kiri, Dito kanan, badan utuh sampai kaki. Pojok: 4 DES 2023, 09.00.
     latar: {nama: panggung_peluncuran}
     awal: 0.3
     akhir: 0.4
     naskah:
-      - narasi: "Hari peluncuran. Kata Pak Wira, Cak GPT bikinanku."
-        ucap: "Hari peluncuran. Kata Pak Wira, Cak Ji Pi Ti bikinanku."
-        emosi: takut
-        jeda: 0.2
-      - dialog: "Saya nggak bisa bikin AI, Pak. Ini punya Wulan."
+      - narasi: "Hari peluncuran Cak GPT."
+        ucap: "Hari peluncuran Cak Ji Pi Ti."
+        emosi: tenang
+        jeda: 0.15
+      - dialog: "Ini dia pembuatnya: Arga!"
+        oleh: pak_wira
+        emosi: bangga
+        jeda: 0.5
+      - dialog: "Bukan saya, Pak. Yang bikin Wulan."
         oleh: arga
         emosi: tegas
         jeda: 0.7
-      - dialog: "Ya udah. Sini, tos."
+      - dialog: "Ya udah, gue maafin. Sini, tos."
         oleh: dito
         emosi: hangat
 
