@@ -265,7 +265,7 @@ adegan:
         jeda: 0.15
       - dialog: "Ini dia pembuatnya: Arga!"
         oleh: pak_wira
-        emosi: bangga
+        emosi: senang
         jeda: 0.5
       - dialog: "Bukan saya, Pak. Yang bikin Wulan."
         oleh: arga

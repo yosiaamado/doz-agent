@@ -90,7 +90,7 @@ Perkiraan panjang: 118 detik.
 *Panggung kecil hari peluncuran di kantor GoTong, wartawan dan kamera; belum ada angka pemakai. Spanduk besar: CAK GPT, BIKINAN ARGA SI JENIUS. Di b2 Pak Wira, label PAK WIRA, BOS BESARKU, bicara di mik, tangannya ke Arga; semua orang tepuk tangan ke Arga. Wulan di bawah panggung, tepuk tangannya berhenti; Dito di sebelahnya berhenti senyum. Jeda b2: Arga melihat Wulan. Di b3 Arga bicara ke mik itu, semua kamera nyala; di "Wulan" dia menarik Wulan ke tengah. Harganya kelihatan: tepuk tangan berhenti, tulisan SI JENIUS dicopot dari spanduk dan diganti WULAN, Pak Wira menutup jasnya, nggak senyum. Jeda b3: Dito di pinggir panggung; kilas ep 16 sekejap, label 2022: dia di depan TV, tangannya naik setengah. Di b4 tangan yang sama naik sampai penuh. Tos beneran, keras, satu layar penuh; dua-duanya mengibas tangan kesakitan. G-11: Arga kiri, Dito kanan, badan utuh sampai kaki. Pojok: 4 DES 2023, 09.00.*
 
 - `b1` **NARATOR** (tenang): Hari peluncuran Cak GPT.
-- `b2` **PAK WIRA** (bangga): Ini dia pembuatnya: Arga!
+- `b2` **PAK WIRA** (senang): Ini dia pembuatnya: Arga!
 - `b3` **ARGA** (tegas): Bukan saya, Pak. Yang bikin Wulan.
 - `b4` **DITO** (hangat): Ya udah, gue maafin. Sini, tos.
 
