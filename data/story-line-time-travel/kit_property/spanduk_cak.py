@@ -33,7 +33,7 @@ def gambar(c, t, o):
         k = back(u, .55, .3)
         c.save()
         c.translate(0, 307)
-        c.scale(k, k)
+        c.scale(max(k, .01), max(k, .01))
         box(c, -330, -76, 660, 152, "#FFD84D", 10)
         text(c, "WULAN", 0, 46, 132, "#7A2E1E")
         c.restore()
