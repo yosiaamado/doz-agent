@@ -66,7 +66,7 @@ def gambar(c, t, o):
         box(c, -390, -226, 780, 452, "#FFFFFF", 90, k)
     for i, (rambut, baju, latar) in enumerate(_CUCU):
         u = cl(o["ada"] - i)
-        if u <= 0:
+        if u < .08:  # smaller is a speck, and cairo dies at a scale of 0
             continue
         x, y = (-270 + i * 180, -104) if i < 4 else (-180 + (i - 4) * 180, 104)
         c.save()
@@ -85,10 +85,11 @@ def gambar(c, t, o):
         rangka.tokoh(c, C, p)
         c.restore()
     v = o["centang"]
-    if v > 0:
+    if v > .05:
         c.save()
         c.translate(-206, -44)
-        c.scale(back(v, 0, 1), back(v, 0, 1))
+        k = max(.05, back(v, 0, 1))
+        c.scale(k, k)
         el(c, 0, 0, 42, 42, "#FFFFFF")
         el(c, 0, 0, 36, 36, "#3FA66B")
         line(c, [(-17, 1), (-4, 15), (19, -14)], "#FFFFFF", 11)

@@ -1,6 +1,6 @@
 # Cak GPT
 
-Perkiraan panjang: 132 detik.
+Perkiraan panjang: 129 detik.
 
 ## pembuka · smk · 0-8 dtk
 
@@ -37,7 +37,7 @@ Perkiraan panjang: 132 detik.
 - `b6` **WULAN** (semangat): Cak GPT nggak pernah bilang nggak tahu, Pak!
 - `b7` **DITO** (datar): Kayak teman saya.
 
-## syarat · smk · 42-53 dtk
+## syarat · smk · 42-52 dtk
 
 *Sambungan. Di b1 gambar layar aplikasi GOTONG, di dalamnya CAK GPT, tulisan paling atas dan paling besar: PEMBUAT: WULAN. Di b2 Wulan sendiri yang memutuskan: dia menandatangani kertas izinnya; di "dicolong" kilas ep 5 sekejap: struk bergambar SANGU punya Laras, dibuang. Di b4 Dito mengangkat satu alis; Arga sadar dia keceplosan. Sesudah b4 bel sekolah bunyi, Wulan keluar bareng teman-temannya. G-11: Arga kiri, Wulan tengah, Dito kanan, badan utuh sampai kaki. Papan BOHONG: 8 TAHUN. Pojok: 21 NOV 2023, 10.10.*
 
@@ -46,7 +46,7 @@ Perkiraan panjang: 132 detik.
 - `b3` **ARGA** (datar): Nggak. Kali ini nggak.
 - `b4` **DITO** (penasaran): Kali ini?
 
-## ngaku · smk · 53-69 dtk
+## ngaku · smk · 52-68 dtk
 
 *Kelas kosong, tinggal berdua. Musik mati. Di b1 Dito menghapus papan tulis, nggak lihat Arga. Arga sudah dapat yang dia cari dan sudah di pintu, kertas izin Wulan di tangan; dia berhenti, balik, dan menaruh kertas itu di meja Dito: sesudah ini Dito boleh menyuruh Wulan batal. Nggak ada yang minta dia jujur. Di b3 bukunya disodorkan, sampul JANGAN DIBUKA; Dito membukanya. Di "nyontek" halaman SANGU, KOPI, TIKTUK, di sebelahnya struk Laras. Di b4 garis tepi anak kecil. Di b5 Dito berhenti membalik halaman dan baru sekarang melihat Arga; Pak Wira dulu nggak pernah nanya ini. Sesudah b6 sunyi: label NALA; jari Dito membalik halaman lagi, berhenti di 2020: WABAH, MASKER HABIS; papan BOHONG turun 8, 5, 2, 0. G-11: dua-duanya duduk mulai b3, kaki kelihatan. Pojok: 21 NOV 2023, 10.15.*
 
@@ -57,7 +57,7 @@ Perkiraan panjang: 132 detik.
 - `b5` **DITO** (hangat): Namanya siapa?
 - `b6` **ARGA** (haru): Nala.
 
-## pantesan · smk · 69-85 dtk
+## pantesan · smk · 68-84 dtk
 
 *Sambungan, masih sunyi. b1 pelan, matanya masih di buku. Jeda b1 hampir satu detik; dia menutup bukunya. b2 nggak marah, cuma capek; kilas ep 14 sekejap: kartu karyawannya di atas kardus. Di b4 dia nggak lihat Arga. Di b5 dia mengembalikan bukunya. Kertas izin Wulan masih di meja, nggak dia sobek; sesudah b7 dia yang menyodorkannya balik ke Arga. Jeda b5: telunjuk Arga sudah naik mau ngarang; telunjuknya turun. b6 pelan. Di b7 Dito senyum pertama kali, sedikit, dan berdiri. Musik masuk lagi sesudah b7. G-11: kaki kelihatan. Papan BOHONG: 0. Pojok: 21 NOV 2023, 11.40.*
 
@@ -69,7 +69,7 @@ Perkiraan panjang: 132 detik.
 - `b6` **ARGA** (takut): Nggak tahu.
 - `b7` **DITO** (hangat): Nah. Itu baru jujur.
 
-## pasar · pasar · 85-95 dtk
+## pasar · pasar · 84-93 dtk
 
 *Pasar pagi, musik ceria pelan. Mbah di warung sopnya, sanggul putih, kebaya bunga, celemek, label PASAR dan MBAH, JUALAN SOP; HP disandarkan ke botol kecap, muka Cak GPT di layarnya. Arga dan Dito berdiri menunggu, Wulan di belakang Mbah dengan laptop, mengetik terus. Mbah bicara ke HP itu seperti ke tetangga, sambil memotong wortel. Subtitle bahasa Indonesia, label kecil BAHASA JAWA. Sesudah b4, tanpa kata: jari Wulan berhenti; dia menutup laptopnya, duduk di sebelah Mbah, dan ikut memotong wortel. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 2 DES 2023, 07.00.*
 
@@ -78,14 +78,14 @@ Perkiraan panjang: 132 detik.
 - `b3` **CAK GPT** (hangat): Sibuk nopo, Mbah?
 - `b4` **MBAH** (datar): Nggawe sampeyan.
 
-## antre · pasar · 95-100 dtk
+## antre · pasar · 93-98 dtk
 
 *Label TIGA JAM KEMUDIAN. Gambar yang sama; Mbah masih bicara, wortelnya sudah segunung. Di belakang Arga antre dua belas orang tua lain, membawa bangku sendiri. Di b2 Mbah mengangkat satu telunjuk tanpa menoleh; di "tujuh" gelembung foto tujuh cucu, Wulan yang pertama dicentang. Sesudahnya Arga ikut mengambil bangku. G-11: badan utuh sampai kaki. Pojok: 2 DES 2023, 10.00.*
 
 - `b1` **ARGA** (tenang): Mbah, gantian, ya?
 - `b2` **MBAH** (tegas): Sik. Iki lagi siji. Putuku pitu!
 
-## tos · panggung_peluncuran · 100-114 dtk
+## tos · panggung_peluncuran · 98-112 dtk
 
 *Panggung kecil hari peluncuran di kantor GoTong, wartawan dan kamera; belum ada angka pemakai. Spanduk besar: CAK GPT, BIKINAN ARGA SI JENIUS. Di b2 Pak Wira, label PAK WIRA, BOS BESARKU, bicara di mik, tangannya ke Arga; semua orang tepuk tangan ke Arga. Wulan di bawah panggung, tepuk tangannya berhenti; Dito di sebelahnya berhenti senyum. Jeda b2: Arga melihat Wulan. Di b3 Arga bicara ke mik itu, semua kamera nyala; di "Wulan" dia menarik Wulan ke tengah. Harganya kelihatan: tepuk tangan berhenti, tulisan SI JENIUS dicopot dari spanduk dan diganti WULAN, Pak Wira menutup jasnya, nggak senyum. Jeda b3: Dito di pinggir panggung; kilas ep 16 sekejap, label 2022: dia di depan TV, tangannya naik setengah. Di b4 tangan yang sama naik sampai penuh. Tos beneran, keras, satu layar penuh; dua-duanya mengibas tangan kesakitan. G-11: Arga kiri, Dito kanan, badan utuh sampai kaki. Pojok: 4 DES 2023, 09.00.*
 
@@ -94,7 +94,7 @@ Perkiraan panjang: 132 detik.
 - `b3` **ARGA** (tegas): Bukan saya, Pak. Yang bikin Wulan.
 - `b4` **DITO** (hangat): Ya udah, gue maafin. Sini, tos.
 
-## garam · pasar · 114-125 dtk
+## garam · pasar · 112-122 dtk
 
 *Label SEBULAN KEMUDIAN. Di b1 papan PEMAKAI CAK GPT berputar sampai 1.000.000, tinggal di situ sampai akhir; HP-HP kecil, orang tua dari macam-macam daerah lagi ngobrol. Lalu warung Mbah, penuh orang makan. Arga memegang SATU mangkuk sop biasa, mencicipi, mukanya: hambar; dia menoleh ke HP di sebelah botol kecap. Di b3 muka Cak GPT yakin sekali; label 1 KG, sebungkus garam sekilo jatuh di sebelah mangkuk itu, lebih besar dari mangkuknya. Jeda b3: muka Arga. Di b4 Mbah bertolak pinggang ke HP itu, menabur sejumput ke mangkuk Arga; sewarung ketawa, Arga paling keras. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 31 DES 2023, 08.00.*
 
@@ -103,7 +103,7 @@ Perkiraan panjang: 132 detik.
 - `b3` **CAK GPT** (tenang): Satu kilo, Mas.
 - `b4` **MBAH** (kaget): Sak kilo? Ngawur, Cak!
 
-## ngarang · pasar · 125-132 dtk
+## ngarang · pasar · 122-129 dtk
 
 *Sambungan. Musik menipis, ketawanya di belakang pelan-pelan hilang. Di b1 Dito menaruh mangkuknya; Wulan nggak ikut ketawa; di "yang lain" papan PEMAKAI CAK GPT: 1.000.000 membesar, senyum Arga habis. Jeda b1: HP itu satu layar penuh, muka Cak GPT ramah, sama persis dengan waktu bilang satu kilo; di bawahnya pertanyaan orang masuk beruntun, makin cepat, dan yang terakhir berhenti di tengah: CAK, PUPUK BUAT SAWAH SAYA BERAPA? Di b2 dia tersenyum; titik tiga: CAK GPT SEDANG MENGETIK. Itu gambar terakhirnya, langsung ke penutup follow dan lonceng. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 31 DES 2023, 08.02.*
 
