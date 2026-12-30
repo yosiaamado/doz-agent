@@ -1,0 +1,22 @@
+# Sampul episode 17 (9:16). Gambar: `cerita.py thumbnail thumbnail.yaml`.
+judul: Cak GPT
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: smk, bagian: kelas}
+    durasi: 1.0
+    kamera: {zoom: 1.0, x: 960, y: 560}
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - {properti: gelap, id: t1, kuat: 0.8, warna: "#2A1230", lampu: [[600, 1050, 620, 1]]}
+          - {karakter: dito, id: dito, varian: guru, posisi: [800, 1470], skala: 1.6, kaki: tidak, ekspresi: curiga, lirik: [-0.9, 0.2], tangan: [[-100, 180], [100, 180]]}
+          - {properti: gelap, id: t2, kuat: 0.3, warna: "#2A1230", lampu: [[330, 1100, 480, 1]]}
+          - {karakter: arga, id: arga, varian: bos, posisi: [350, 1590], skala: 2.1, kaki: tidak, ekspresi: ragu, mulut: gemetar, lirik: [0.8, 0], tangan: [[-34, 150], [44, 168]]}
+          - {properti: buku_catatan, id: t3, posisi: [360, 1368], skala: 0.56, sampul: "JANGAN\nDIBUKA"}
+          - {properti: lengan_panjang, id: t4, posisi: [350, 1590], skala: 2.1, tangan: [[-34, 150], [44, 168]], warna: "#222A42", manset: "#FFFFFF", jam: "09.41", jam_atas: ya, tarik: [1, 0.05]}
+          - {properti: tulisan, id: t7, posisi: [540, 370], teks: "8 TAHUN", ukuran: 160, warna: "#FFFFFF", tebal: 36}
+          - {properti: tulisan, id: t8, posisi: [540, 590], teks: "BOHONG", ukuran: 225, warna: "#FFD84D", tebal: 46}
+          - {properti: label, id: t9, posisi: [540, 1500], teks: "NALA BELUM LAHIR", ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}
+          - {properti: label, id: t10, posisi: [540, 1620], teks: "PART 17: CAK GPT", ukuran: 56}

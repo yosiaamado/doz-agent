@@ -70,6 +70,22 @@ def batik(warna=EMAS, dalam="#1C2F50", tengah="#F3E3BE"):
     return motif
 
 
+def kemeja_guru(c, belakang):
+    """The teacher since 2020: a plain pale blue shirt, a pocket with two pens."""
+    if belakang:
+        line(c, [(-60, 30), (60, 30)], "#8FADC4", 5)
+        return
+    poly(c, [(-22, 0), (22, 0), (0, 38)], KULIT)
+    box(c, -8, 40, 16, 260, "#A9C3D6")
+    for y in (70, 112, 154, 196):
+        el(c, 0, y, 5.5, 5.5, "#FFFDF6")
+    for q in (-1, 1):
+        poly(c, [(0, 46), (q * 14, -5), (q * 54, -2), (q * 38, 48)], "#DCE9F2")
+    for x, h in ((34, "#D9432F"), (48, "#24304F")):
+        box(c, x, 70, 8, 34, h, 3)
+    box(c, 26, 88, 40, 44, "#A9C3D6", 6)
+
+
 VARIAN = {
     "biasa": dict(kulit=KULIT, bayang="#8E5A38", baju="#C4515A", baju2="#A53F49", celana="#4B4038",
                   T=205, w=92, kaki=190, dewasa=True, rambut=rambut, motif=flanel),
@@ -77,5 +93,7 @@ VARIAN = {
                     T=205, w=92, kaki=190, dewasa=True, rambut=rambut, motif=_kaus.di_badan()),
     "batik": dict(kulit=KULIT, bayang="#8E5A38", baju=BIRU, baju2=BIRU2, celana="#2B2E3F",
                   T=205, w=92, kaki=190, dewasa=True, rambut=rambut, motif=batik()),
+    "guru": dict(kulit=KULIT, bayang="#8E5A38", baju="#C3D8E6", baju2="#A3BFD3", celana="#4B4038",
+                 T=205, w=92, kaki=190, dewasa=True, rambut=rambut, motif=kemeja_guru),
 }
 SUARA = {"piper": dict(nada=3, tempo=1.12), "gemini": dict(voice="Fenrir")}

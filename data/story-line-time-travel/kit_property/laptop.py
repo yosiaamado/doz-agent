@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(sisi="belakang", layar="kode", warna="#5B6275", teks="")
+OPSI = dict(sisi="belakang", layar="kode", warna="#5B6275", teks="", tutup=0)
 
 
 def _layar(c, o, x, y, w, h):
@@ -38,9 +38,12 @@ def _layar(c, o, x, y, w, h):
 
 def gambar(c, t, o):
     if o["sisi"] == "belakang":
+        c.save()
+        c.scale(1, 1 - .94 * cl(o["tutup"]))  # the lid coming down
         box(c, -150, -205, 300, 205, o["warna"], 14)
         box(c, -150, -14, 300, 14, "#3A3F4E")
         el(c, 0, -106, 20, 20, "#FFFFFF", .85)
+        c.restore()
         box(c, -172, -6, 344, 16, "#454B5B", 8)
         return
     box(c, -190, -250, 380, 250, "#2C303C", 14)
