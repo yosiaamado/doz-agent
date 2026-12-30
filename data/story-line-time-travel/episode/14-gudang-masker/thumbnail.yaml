@@ -14,8 +14,8 @@ adegan:
           - {properti: gelap, id: t2, kuat: 0.74, warna: "#2A1230", lampu: [[400, 1060, 620, 1]]}
           - {karakter: dito, id: dito, posisi: [850, 1450], skala: 1.7, kaki: tidak, ekspresi: curiga, lirik: [-0.9, 0.1], tangan: [[-100, 180], [100, 180]]}
           - {properti: kardus_masker, id: t3, susun: [4, 4], posisi: [990, 1960], skala: 1.45}
-          - {karakter: arga, id: arga, posisi: [350, 1580], skala: 2.1, kaki: tidak, ekspresi: ragu, alis: -0.6, lirik: [0.9, 0], tangan: [[-96, 182], [96, 60]]}
-          - {properti: lengan_panjang, id: t4, posisi: [350, 1580], skala: 2.1, tangan: [[-96, 182], [96, 60]], sisi: kiri}
+          - {karakter: arga, id: arga, posisi: [350, 1580], skala: 2.1, kaki: tidak, ekspresi: ragu, alis: -0.6, lirik: [0.9, 0], tangan: [[-84, 62], [96, 182]]}
+          - {properti: lengan_panjang, id: t4, posisi: [350, 1580], skala: 2.1, tangan: [[-84, 62], [96, 182]], sisi: kanan}
           - {properti: tangan, id: t5, pose: sst, posisi: [372, 1034], skala: 2.1, kulit: "#D99A68", bayang: "#BC7D4E", lengan: "#2F8078", arah: kanan}
           - {properti: tulisan, id: t6, posisi: [540, 360], teks: "JANGAN BILANG", ukuran: 114, warna: "#FFFFFF", tebal: 34}
           - {properti: tulisan, id: t7, posisi: [540, 585], teks: "DITO!", ukuran: 240, warna: "#FFD84D", tebal: 46}

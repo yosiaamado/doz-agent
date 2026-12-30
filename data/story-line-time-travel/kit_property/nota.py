@@ -13,7 +13,7 @@ def gambar(c, t, o):
     text(c, str(o["jumlah"]), 0, -88, 70, "#24304F")
     for i in range(14):
         box(c, -236 + i * 34, -46, 20, 5, "#C9C2B2", 2)
-    text(c, "DIPESAN", 0, 18, 40, "#6E6E7A")
+    text(c, "DIPESAN", 0, 6, 38, "#6E6E7A")
     text(c, str(o["tanggal"]), 0, 108, 86, "#24304F")
     if o["lunas"] > 0:
         c.save()
@@ -25,7 +25,7 @@ def gambar(c, t, o):
         garis(c, "#3FA66B", 9, cl(o["lunas"]))
         text(c, "LUNAS", 0, 21, 58, "#3FA66B", a=cl(o["lunas"]))
         c.restore()
-    lingkaran(c, 0, 78, 256, 66, o["lingkar"])
+    lingkaran(c, 0, 82, 266, 60, o["lingkar"])
 
 
 def lingkaran(c, x, y, a, b, u, warna="#D9432F"):
@@ -33,4 +33,4 @@ def lingkaran(c, x, y, a, b, u, warna="#D9432F"):
     if u <= 0:
         return
     n = max(2, int(46 * cl(u)))
-    line(c, [(x + (a + 5 * sin(i * .5)) * cos(-1.9 + i * 6.6 / 45), y + (b + i * .22) * sin(-1.9 + i * 6.6 / 45)) for i in range(n)], warna, 11)
+    line(c, [(x + (a + 5 * sin(i * .5)) * cos(-1.9 + i * 6.6 / 45), y + (b + i * .08) * sin(-1.9 + i * 6.6 / 45)) for i in range(n)], warna, 11)

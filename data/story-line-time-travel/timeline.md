@@ -230,3 +230,6 @@ Yang sudah pasti di episode yang disetujui. Kalau beda dengan baris di atas, yan
 - ep 13 · Tiap bulan ada tulisan baru, dan nikahnya diundur enam kali. "Mahal kita" = aku cinta kamu. 3 Mar 2019 mereka putus: "Mahal kita, Ratih." "Iya. Kemahalan." Boleh kembali waktu mereka ketemu lagi (18).
 - ep 13 · 4 Mar 2019: Ratih tahu Arga yang menahan Mas Bayu. "Jangan ikut campur lagi." Undangan yang penuh coretan ditinggal di meja Arga.
 - ep 13 · 19 Agu 2019: pesta kantor, alarm "Nala lahir" bunyi, tidak ada yang lahir. Arga menelepon Ratih tanpa menyebut Nala; Ratih belum tahu soal Nala (19). Dito melihat Arga lari dari pesta, tidak melihat alarmnya.
+- ep 14 · 2 Des 2019: Arga mengingatkan orang di internet dari akun tanpa nama, diketawain. Dia pesan 1.000 kardus masker, tabungannya habis, mau dibagikan gratis. Bang Jaka dan grup ojek GOJAG tahu; Dito tidak. Dulu (2020 yang asli) Arga gagal dapat masker buat Ibu (15).
+- ep 14 · 31 Des 2019: berita penyakit baru di luar negeri. Bang Jaka keceplosan, Dito ke gudang: "Kok lu tahu?" Arga: "Feeling aja." Dito keluar: "Lu nggak percaya gue. Ya udah." Kartu karyawannya ditinggal di gudang. Dito belum tahu soal 2025; dijawab jujur di ep 17.
+- ep 14 · 1 Jan 2020, 00.00: Bang Jaka: "Semoga 2020 penumpang rame terus!" Arga tidak menjawab, jadi Bang Jaka belum diperingatkan (15).
