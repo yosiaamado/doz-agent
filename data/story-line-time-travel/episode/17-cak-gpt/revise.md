@@ -12,3 +12,5 @@ User: "di tos kurang jelas / kok tiba tiba mantuku"
 
 1. Tos: yang mengaku-aku sekarang kedengaran. Pak Wira memperkenalkan Arga sebagai pembuatnya, Arga membantah di depan semua orang: "Bukan saya, Pak. Yang bikin Wulan." Lalu Dito menjawab "Belum gue maafin" yang tadi: "Ya udah, gue maafin. Sini, tos."
 2. Menantu dihapus, karena tidak pernah disebut sebelumnya. Mbah tetap cerita cucu, yang memang dibuka di adegan pasar: "Sik. Iki lagi siji. Putuku pitu!" (Sebentar. Ini baru satu. Cucuku tujuh!)
+
+"approve" (naskah sesudah revisi 1).
