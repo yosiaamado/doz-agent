@@ -7,7 +7,7 @@ _s = importlib.util.spec_from_file_location("kit_nota", os.path.join(os.path.dir
 _nota = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(_nota)
 
-OPSI = dict(judul="PENYAKIT BARU\nDITEMUKAN\nDI LUAR NEGERI", tanggal="31 DES 2019", lingkar=0)
+OPSI = dict(judul="PENYAKIT BARU\nDITEMUKAN\nDI LUAR NEGERI", tanggal="31 DES 2019", lingkar=0, foto=True)
 
 
 def gambar(c, t, o):
@@ -20,6 +20,11 @@ def gambar(c, t, o):
     box(c, -52, -102, 104, 38, "#D9432F")
     text(c, "BERITA", 0, -69, 17, "#FFF9EC")
     text(c, str(o["tanggal"]), 0, -44, 15.5, "#24304F")
+    if not o["foto"]:  # headline only, as large as the page allows
+        for i, s in enumerate(str(o["judul"]).split("\n")):
+            text(c, s, 0, -14 + i * 25, min(22, 22 * 94 / lebar_teks(c, s or "-", 22)), "#23233A" if i < 2 else "#C4302B")
+        c.restore()
+        return box(c, -16, -96, 32, 8, "#15151F", 4)
     for i, s in enumerate(str(o["judul"]).split("\n")):
         text(c, s, 0, -18 + i * 17, min(16, 16 * 96 / lebar_teks(c, s or "-", 16)), "#23233A")
     box(c, -46, 26, 92, 70, "#BFD8E6", 6)  # the picture: the world, and nobody knows yet

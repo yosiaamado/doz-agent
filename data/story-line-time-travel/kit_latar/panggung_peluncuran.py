@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(layar="", warna="#E8743B")
+OPSI = dict(layar="", warna="#E8743B", penonton=True)
 
 
 def lapis(o):
@@ -24,6 +24,10 @@ def lapis(o):
     def penonton(c):
         r = random.Random(7)
         box(c, -600, 1090, 3200, 900, "#0C0D1C")
+        if not o["penonton"]:  # everybody has gone home: the backs of empty rows
+            for i in range(-6, 26):
+                box(c, i * 104 - 42, 1062, 84, 60, "#0C0D1C", 14)
+            return
         for i in range(-6, 26):
             x, y = i * 104 + r.random() * 30, 1070 + r.random() * 26
             el(c, x, y, 40, 42, "#0C0D1C")
