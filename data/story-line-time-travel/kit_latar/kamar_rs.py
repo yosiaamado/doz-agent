@@ -1,9 +1,11 @@
 from engine.gambar import *
 
-OPSI = dict()
+OPSI = dict(waktu="pagi")
 
 
 def lapis(o):
+    siang = o["waktu"] == "siang"
+
     def ruang(c):
         penuh(c, "#FCE9D2")
         box(c, -600, 560, 3200, 340, "#BFE0DA")
@@ -14,8 +16,8 @@ def lapis(o):
             line(c, [(i * 150, 892), (i * 150 + (i * 150 - 960) * 1.15, 1900)], "#D3C2A8", 5)
         for y in (950, 1050, 1190, 1380):
             line(c, [(-600, y), (2600, y)], "#D3C2A8", 5)
-        box(c, 1010, 60, 420, 400, "#FFFFFF", 10)  # window, morning sun
-        grad(c, 0, 76, 0, 444, [(0, "#FFD98A"), (1, "#FFF6CF")])
+        box(c, 1010, 60, 420, 400, "#FFFFFF", 10)  # window: morning sun, or blue day
+        grad(c, 0, 76, 0, 444, [(0, "#9AD4EE"), (1, "#DDF2F8")] if siang else [(0, "#FFD98A"), (1, "#FFF6CF")])
         c.rectangle(1026, 76, 388, 368)
         c.fill()
         el(c, 1300, 190, 56, 56, "#FFFFFF", .9)

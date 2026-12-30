@@ -29,7 +29,7 @@ Perkiraan panjang: 126 detik.
 
 ## sakit · kantor_startup · 31-43 dtk
 
-*Kantor, sore, Arga sendirian; kursi-kursi lain kosong. HP-nya bunyi: BANG JAKA. Mulai "Padahal" Bang Jaka sudah kelihatan di lingkaran telepon: duduk tegak di ranjang, nyengir, melambai, helm GOJAG di pangkuannya; nggak ada alat medis, nggak kelihatan lemas. Di b2 perawat di sebelahnya mengangkat lima jari. Di b3 rak di belakang mereka, tulisan MASKER HABIS. Jeda b3 muka Arga. Di b4 dia sudah berdiri, kunci gudang di tangan. G-11: Arga berdiri, kaki kelihatan. Pojok: 20 MAR 2020, 16.00.*
+*Kantor, siang, Arga sendirian; kursi-kursi lain kosong. HP-nya bunyi: BANG JAKA. Mulai "Padahal" Bang Jaka sudah kelihatan di lingkaran telepon: duduk tegak di ranjang, nyengir, melambai, helm GOJAG di pangkuannya; nggak ada alat medis, nggak kelihatan lemas. Di b2 perawat di sebelahnya melambai. Di b3 rak di belakang mereka, tulisan MASKER HABIS. Jeda b3 muka Arga. Di b4 dia sudah berdiri, kunci gudang di tangan. G-11: Arga berdiri, kaki kelihatan. Pojok: 20 MAR 2020, 11.00.*
 
 - `b1` **NARATOR** (sedih): Lalu Bang Jaka sakit. Padahal aku bisa ngingetin.
 - `b2` **BANG JAKA** (semangat): Mas! Saya dikasih perawat bintang lima.
@@ -38,7 +38,7 @@ Perkiraan panjang: 126 detik.
 
 ## buka · gudang · 43-52 dtk
 
-*Gembok dibuka, pintu gudang digulung ke atas, cahaya masuk. Dua puluh sopir berhelm GOJAG mengangkut dua kardus tiap motor, spanduk GRATIS di pintu, label KARDUS TERSISA turun sampai 0. Di b2 seorang perawat bermasker menerima kardus di pintu belakang rumah sakit (tanpa nama); kamera mendekat ke nota pabrik yang menempel di kardusnya, DIPESAN 2 DES 2019; potong ke Arga yang melihat nota itu, ragu, lalu tetap menyerahkan kardusnya. Terakhir: di pintu yang sama, tangan berlengan jas melepas nota itu dari kardus, tanpa muka. G-11: badan utuh sampai kaki, semua sopir juga. Pojok: 20 MAR 2020, 17.30, lalu 18.10 di rumah sakit dan 21.00 waktu notanya diambil.*
+*Gembok dibuka, pintu gudang digulung ke atas, cahaya masuk. Dua puluh sopir berhelm GOJAG mengangkut dua kardus tiap motor, spanduk GRATIS di pintu, label KARDUS TERSISA turun sampai 0. Di b2 seorang perawat bermasker menerima kardus di pintu belakang rumah sakit (tanpa nama); kamera mendekat ke nota pabrik yang menempel di kardusnya, DIPESAN 2 DES 2019; potong ke Arga yang melihat nota itu, ragu, lalu tetap menyerahkan kardusnya. Terakhir: di pintu yang sama, tangan berlengan jas melepas nota itu dari kardus, tanpa muka. G-11: badan utuh sampai kaki, semua sopir juga. Pojok: 20 MAR 2020, 13.00, lalu 14.30 di rumah sakit dan 21.00 (malam) waktu notanya diambil.*
 
 - `b1` **NARATOR** (haru): Grup ojek yang ngantar. Semua gratis.
 - `b2` **NARATOR** (tegas): Tanggal pesannya masih nempel: Desember. Biarin, yang penting sampai.
@@ -55,7 +55,7 @@ Perkiraan panjang: 126 detik.
 
 ## nota · gudang · 68-77 dtk
 
-*Gudang kosong, bergema. Musik turun. Pak Wira berdiri di pintu, label PAK WIRA, BOS BESARKU. Di b2 satu layar penuh: nota pabrik di tangannya, DIPESAN 2 DES 2019 dilingkari, sisa lakban kardus masih menempel. Jeda b3 muka Arga, gambarnya sama dengan waktu Dito bertanya di ep 14. Di b4 Arga menyembunyikan kartu Dito di balik badannya. G-11: Pak Wira kanan dekat pintu, Arga kiri, badan utuh sampai kaki. Pojok: 31 MAR 2020, 17.30.*
+*Gudang kosong, bergema. Musik turun. Pak Wira berdiri di pintu, label PAK WIRA, BOS BESARKU. Di b2 satu layar penuh: nota pabrik di tangannya, DIPESAN 2 DES 2019 dilingkari, sisa lakban kardus masih menempel. Jeda b3 muka Arga, gambarnya sama dengan waktu Dito bertanya di ep 14. Di b4 Arga menyembunyikan kartu Dito ke kantong hoodie-nya; ujung merahnya tetap kelihatan sampai `cerita`, waktu dia mengeluarkannya lagi. G-11: Pak Wira kanan dekat pintu, Arga kiri, badan utuh sampai kaki. Pojok: 31 MAR 2020, 17.30.*
 
 - `b1` **NARATOR** (takut): Yang nelepon Pak Wira, bos besarku.
 - `b2` **PAK WIRA** (datar): Anda pesan ini sebelum ada wabah.

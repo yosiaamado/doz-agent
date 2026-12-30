@@ -43,5 +43,5 @@ def seragam(c, belakang):
 
 
 VARIAN = {"seragam": dict(kulit=KULIT, bayang=BAYANG, baju="#6FC0AE", baju2="#4FA08F", celana="#4FA08F", T=206, w=76, kaki=190,
-                          dewasa=False, bulu_mata=True, rambut=kerudung, motif=seragam)}
+                          dewasa=True, bulu_mata=True, rambut=kerudung, motif=seragam)}
 SUARA = {"piper": dict(nada=2), "gemini": dict(voice="Leda")}

@@ -1,6 +1,6 @@
 # perawat
 
-Nurse at the hospital where Bang Jaka stays: green uniform, white headscarf. No name, no lines so far.
+Nurse at the hospital where Bang Jaka stays: green uniform with long trousers, white headscarf. No name, no lines so far.
 
 - **Personality:** quick and friendly; gives Bang Jaka five stars.
 - **Age:** about 28 in 2020.

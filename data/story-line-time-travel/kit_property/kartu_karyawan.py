@@ -24,7 +24,8 @@ def _kartu(c, o, k):
 
 
 def gambar(c, t, o):
-    """Dito's TIKTUK staff card. `leher`: round his neck, origin his hip; `taruh`: lying down, origin the card."""
+    """Dito's TIKTUK staff card. `leher`: round his neck, origin his hip; `taruh`: lying down, origin the card;
+    `gantung`: on a nail in the wall, `pegang`: in a hand, the lanyard falls down. Origin the card, 122 x 160."""
     if o["bentuk"] == "leher":
         c.translate(0, -o["T"])
         for q in (-1, 1):
@@ -32,6 +33,23 @@ def gambar(c, t, o):
         c.translate(0, 142)
         _kartu(c, o, .46)
         return
+    if o["bentuk"] == "gantung":  # the lanyard's loop over a nail 200 above the card
+        el(c, 5, -198, 15, 15, "#000000", .22)
+        for q in (-1, 1):
+            line(c, [(q * 7, -200), (q * 24, -140), (q * 5, -76)], o["warna"], 13)
+        el(c, 0, -205, 13, 13, "#8A93A5")
+        el(c, -3, -209, 5, 5, "#E4E9EF")
+        return _kartu(c, o, 1)
+    if o["bentuk"] == "pegang":
+        c.new_path()
+        c.move_to(-6, -76)
+        c.curve_to(20, -128, 92, -112, 92, -40)
+        c.curve_to(92, 40, 118, 90, 104, 150)
+        c.curve_to(94, 190, 66, 176, 72, 130)
+        c.curve_to(80, 60, 66, 10, 66, -40)
+        c.curve_to(66, -84, 30, -100, 8, -76)
+        garis(c, o["warna"], 11)
+        return _kartu(c, o, 1)
     c.new_path()
     c.move_to(-8, -78)
     c.curve_to(-60, -190, 190, -170, 150, -60)

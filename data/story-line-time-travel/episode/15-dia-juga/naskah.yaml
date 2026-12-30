@@ -221,10 +221,7 @@ adegan:
       - {karakter: arga, posisi: [640, 722], skala: 1.25, tangan: [[-96, 182], [96, 182]], ekspresi: ragu, mulut: datar, lirik: {b2-0.29: [0.7, 0], b2+0.75: [0.7, 0], b2+0.95: [-0.6, 0.7]}, id: s3ar5, muncul: b2-0.29, hilang: b2.akhir+0.001}
       - {properti: lengan_panjang, posisi: [640, 722], skala: 1.25, tangan: [[-96, 182], [96, 182]], id: s3le6, muncul: b2-0.29, hilang: b2.akhir+0.001}
       - {properti: tempat_lain, nama: gudang_luar, opsi: [[waktu, siang]], id: s4te1, muncul: b2.akhir+0.001, hilang: b3+2.12}
-      - {properti: gelap, posisi: [1080, 480], kuat: 0.45, warna: '#2A1B3D', lampu: [[0, 0, 640, 1]], id: s4ge2, muncul: b2.akhir+0.001, hilang: b3+2.12}
-      - {properti: tulisan, posisi: [1050, 300], teks: 'KOK
-
-    TAHU?', ukuran: 150, warna: '#FFD84D', tebal: 34, putar: -0.05, cara_muncul: pop, muncul: b3+1.0, id: s4tu3, hilang: b3+2.12}
+      - {properti: gelap, posisi: [1080, 480], kuat: 0.12, warna: '#2A1B3D', lampu: [[0, 0, 640, 1]], id: s4ge2, muncul: b2.akhir+0.001, hilang: b3+2.12}
       - {properti: tempat_lain, nama: gudang, opsi: [[waktu, malam]], id: s5te1, muncul: b3+2.12}
       - {properti: pintu_gudang, posisi: [1290, 860], buka: 1, bagian: semua, id: s5pi2, muncul: b3+2.12}
       - {properti: kardus_masker, susun: [5, 5], posisi: [1000, 880], skala: 0.95, id: s5ka3, muncul: b3+2.12}
@@ -232,17 +229,18 @@ adegan:
       - {properti: bayangan, posisi: [1290, 1116], lebar: 100, skala: 1, id: s5ba5, muncul: b3+2.12}
       - {karakter: dito, posisi: {b3+2.12: [1290, 905], akhir: [1290, 882]}, skala: 1, tangan: [[-100, 180], [100, 180]], hadap: belakang, gerak: [{nama: langkah, tinggi: 8}], id: s5di6, muncul: b3+2.12}
       - {properti: gelap, posisi: [1290, 660], kuat: 0.42, warna: '#2A1B3D', lampu: [[0, 40, 420, 1]], id: s5ge7, muncul: b3+2.12}
+      - {properti: layar, goyang: 0, isi: [{properti: tulisan, posisi: [540, 480], teks: 'KOK TAHU?', ukuran: 150, warna: '#FFD84D', tebal: 36, putar: -0.03, cara_muncul: pop, muncul: b3+1.43, id: is5tu9}], muncul: b3+1.43, id: s5la8}
       - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 17 MAR 2020, b1+0.75: 1 JAN 2020, b2-0.29: 17 MAR 2020, b3+2.12: 31 DES 2019}, jam: {0: '13.05', b1+0.75: '00.00', b2-0.29: '13.05', b3+2.12: '23.55'}}
     efek_suara:
       - {nama: whoosh, mulai: b1+0.7, keras: 0.12}
       - {nama: pop, mulai: b1+0.8, keras: 0.12}
       - {nama: detak, mulai: b2.akhir+0.02, keras: 0.6}
-      - {nama: pop, mulai: b3+1.0, nada: 130, keras: 0.25}
+      - {nama: pop, mulai: b3+1.43, nada: 130, keras: 0.25}
       - {nama: detak, mulai: b3+2.2, keras: 0.4}
 
   - id: sakit
     catatan: >
-      Kantor, sore, Arga sendirian; kursi-kursi lain kosong. HP-nya bunyi: BANG JAKA. Mulai "Padahal" Bang Jaka sudah kelihatan di lingkaran telepon: duduk tegak di ranjang, nyengir, melambai, helm GOJAG di pangkuannya; nggak ada alat medis, nggak kelihatan lemas. Di b2 perawat di sebelahnya mengangkat lima jari. Di b3 rak di belakang mereka, tulisan MASKER HABIS. Jeda b3 muka Arga. Di b4 dia sudah berdiri, kunci gudang di tangan. G-11: Arga berdiri, kaki kelihatan. Pojok: 20 MAR 2020, 16.00.
+      Kantor, siang, Arga sendirian; kursi-kursi lain kosong. HP-nya bunyi: BANG JAKA. Mulai "Padahal" Bang Jaka sudah kelihatan di lingkaran telepon: duduk tegak di ranjang, nyengir, melambai, helm GOJAG di pangkuannya; nggak ada alat medis, nggak kelihatan lemas. Di b2 perawat di sebelahnya melambai. Di b3 rak di belakang mereka, tulisan MASKER HABIS. Jeda b3 muka Arga. Di b4 dia sudah berdiri, kunci gudang di tangan. G-11: Arga berdiri, kaki kelihatan. Pojok: 20 MAR 2020, 11.00.
     latar: {nama: kantor_startup, waktu: siang}
     awal: 0.2
     akhir: 0.2
@@ -264,7 +262,7 @@ adegan:
       x: {0: 960, b1.akhir+0.00099: 960, b1.akhir+0.001: 920, b2.akhir+0.00099: 920, b2.akhir+0.001: 1030, b4-0.29001: 1030, b4-0.29: 750, akhir: 750}
       y: {0: 560, b1.akhir+0.00099: 560, b1.akhir+0.001: 640, b2.akhir+0.00099: 640, b2.akhir+0.001: 600, b4-0.29001: 600, b4-0.29: 640, akhir: 640}
     isi:
-      - {properti: jam_kantor, posisi: [1130, 150], jam: '16.00', id: s1ja1, hilang: b1.akhir+0.001}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: '11.00', id: s1ja1, hilang: b1.akhir+0.001}
       - {properti: bayangan, posisi: [1110, 1130], lebar: 140, id: s1ba2, hilang: b1.akhir+0.001}
       - {properti: kursi_kantor, posisi: [1110, 900], skala: 1, id: s1ku3, hilang: b1.akhir+0.001}
       - {properti: meja, posisi: [1110, 916], skala: 1, lebar: 300, tinggi: 210, papan: 0.35, id: s1me4, hilang: b1.akhir+0.001}
@@ -278,17 +276,16 @@ adegan:
       - {properti: ponsel, posisi: [834.4, 611.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2019, id: s1po12, hilang: b1.akhir+0.001}
       - {properti: lengan_panjang, posisi: [720, 930], skala: 1.1, tangan: [[-96, 182], [112, -52]], utuh: ya, id: s1le13, hilang: b1.akhir+0.001}
       - {properti: panggilan, posisi: [1200, 560], skala: 1.0, nama: BANG JAKA, latar: '#DCEFE6', cara_muncul: pop, muncul: b1+1.38, isi: [{properti: ranjang_rs, posisi: [0, 196], skala: 0.72, bagian: belakang, klip: [-150, -150, 300, 300, 150], id: is1ra15}, {karakter: bang_jaka, varian: biasa, posisi: [0, 206], skala: 0.8, kaki: tidak, ekspresi: senang, tangan: [[-70, 190], [70, 190]], id: is1ba16}], id: s1pa14, hilang: b1.akhir+0.001}
-      - {properti: tempat_lain, nama: kamar_rs, id: s2te1, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
+      - {properti: tempat_lain, nama: kamar_rs, opsi: [[waktu, siang]], id: s2te1, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
       - {properti: rak_masker, posisi: [1340, 1010], skala: 0.95, id: s2ra2, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
       - {properti: ranjang_rs, posisi: [755, 850], skala: 1.0, bagian: belakang, id: s2ra3, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
       - {karakter: bang_jaka, posisi: [755, 850], skala: 1.0, tangan: {b1.akhir+0.001: [[-150, 20], [70, 190]], b2+0.3: [[-150, 20], [70, 190]], b2+0.45: [[-128, 40], [70, 190]], b2+0.6: [[-150, 20], [70, 190]], b2+0.75: [[-128, 40], [70, 190]], b2+0.95: [[-70, 190], [70, 190]]}, ekspresi: senyum, varian: biasa, kaki: tidak, lirik: {b1.akhir+0.001: [0, 0], b2+0.8: [0, 0], b2+0.95: [0.8, -0.1]}, id: s2ba4a, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
       - {properti: ranjang_rs, posisi: [755, 850], skala: 1.0, bagian: depan, id: s2ra5, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
       - {properti: helm, posisi: [755, 985], skala: 0.72, tulisan: GOJAG, warna: '#E8743B', gelap: '#C95A26', warna_tulisan: '#FFFFFF', id: s2he6, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
       - {properti: bayangan, posisi: [1130, 1130], lebar: 105, id: s2ba7, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
-      - {karakter: perawat, posisi: [1130, 922], skala: 1.05, tangan: [[-178, 10], [92, 180]], ekspresi: senang, lirik: [0, 0], id: s2pe8a, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
+      - {karakter: perawat, posisi: [1130, 922], skala: 1.05, tangan: [[-150, 20], [92, 180]], ekspresi: senang, lirik: [0, 0], id: s2pe8a, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
       - {properti: masker_muka, skala: 1.05, nempel: s2pe8a.mulut, id: s2ma9, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
-      - {properti: tangan, skala: 0.5, klip: [840, 480, 220, 262], pose: punggung, dalam: ya, nempel: s2pe8a.tangan_kiri, kulit: '#D9A074', bayang: '#BC8258', id: s2ta10, muncul: b1.akhir+0.001, hilang: b2.akhir+0.001}
-      - {properti: tempat_lain, nama: kamar_rs, id: s3te1, muncul: b2.akhir+0.001, hilang: b4-0.29}
+      - {properti: tempat_lain, nama: kamar_rs, opsi: [[waktu, siang]], id: s3te1, muncul: b2.akhir+0.001, hilang: b4-0.29}
       - {properti: rak_masker, posisi: [1340, 1010], skala: 0.95, id: s3ra2, muncul: b2.akhir+0.001, hilang: b4-0.29}
       - {properti: ranjang_rs, posisi: [755, 850], skala: 1.0, bagian: belakang, id: s3ra3, muncul: b2.akhir+0.001, hilang: b4-0.29}
       - {karakter: bang_jaka, posisi: [755, 850], skala: 1.0, tangan: [[-70, 190], [70, 190]], ekspresi: ragu, varian: biasa, kaki: tidak, lirik: {b2.akhir+0.001: [0.9, 0], b3+1.3: [0.9, 0], b3+1.45: [0, 0]}, id: s3ba4e, muncul: b2.akhir+0.001, hilang: b4-0.29}
@@ -297,7 +294,7 @@ adegan:
       - {properti: bayangan, posisi: [1130, 1130], lebar: 105, id: s3ba7, muncul: b2.akhir+0.001, hilang: b4-0.29}
       - {karakter: perawat, posisi: [1130, 922], skala: 1.05, tangan: [[-92, 180], [130, 120]], ekspresi: sedih, lirik: [0.9, 0.1], id: s3pe8, muncul: b2.akhir+0.001, hilang: b4-0.29}
       - {properti: masker_muka, skala: 1.05, nempel: s3pe8.mulut, id: s3ma9, muncul: b2.akhir+0.001, hilang: b4-0.29}
-      - {properti: jam_kantor, posisi: [1130, 150], jam: '16.00', id: s4ja1, muncul: b4-0.29}
+      - {properti: jam_kantor, posisi: [1130, 150], jam: '11.00', id: s4ja1, muncul: b4-0.29}
       - {properti: bayangan, posisi: [1110, 1130], lebar: 140, id: s4ba2, muncul: b4-0.29}
       - {properti: kursi_kantor, posisi: [1110, 900], skala: 1, id: s4ku3, muncul: b4-0.29}
       - {properti: meja, posisi: [1110, 916], skala: 1, lebar: 300, tinggi: 210, papan: 0.35, id: s4me4, muncul: b4-0.29}
@@ -307,7 +304,7 @@ adegan:
       - {properti: ponsel, posisi: [854.4, 611.0], skala: 0.682, sisi: belakang, putar: -0.12, tahun: 2019, id: s4po8, muncul: b4-0.29}
       - {properti: lengan_panjang, posisi: [740, 930], skala: 1.1, tangan: [[-132, 70], [112, -52]], utuh: ya, id: s4le9, muncul: b4-0.29}
       - {properti: kunci_gudang, posisi: [-4, 8], skala: 0.85, nempel: s4ar7.tangan_kiri, id: s4ku10, muncul: b4-0.29}
-      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 20 MAR 2020}, jam: {0: '16.00'}}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 20 MAR 2020}, jam: {0: '11.00'}}
     efek_suara:
       - {nama: pop, mulai: b1+1.38, keras: 0.16}
       - {nama: pop, mulai: b2+0.1, keras: 0.08}
@@ -315,7 +312,7 @@ adegan:
 
   - id: buka
     catatan: >
-      Gembok dibuka, pintu gudang digulung ke atas, cahaya masuk. Dua puluh sopir berhelm GOJAG mengangkut dua kardus tiap motor, spanduk GRATIS di pintu, label KARDUS TERSISA turun sampai 0. Di b2 seorang perawat bermasker menerima kardus di pintu belakang rumah sakit (tanpa nama); kamera mendekat ke nota pabrik yang menempel di kardusnya, DIPESAN 2 DES 2019; potong ke Arga yang melihat nota itu, ragu, lalu tetap menyerahkan kardusnya. Terakhir: di pintu yang sama, tangan berlengan jas melepas nota itu dari kardus, tanpa muka. G-11: badan utuh sampai kaki, semua sopir juga. Pojok: 20 MAR 2020, 17.30, lalu 18.10 di rumah sakit dan 21.00 waktu notanya diambil.
+      Gembok dibuka, pintu gudang digulung ke atas, cahaya masuk. Dua puluh sopir berhelm GOJAG mengangkut dua kardus tiap motor, spanduk GRATIS di pintu, label KARDUS TERSISA turun sampai 0. Di b2 seorang perawat bermasker menerima kardus di pintu belakang rumah sakit (tanpa nama); kamera mendekat ke nota pabrik yang menempel di kardusnya, DIPESAN 2 DES 2019; potong ke Arga yang melihat nota itu, ragu, lalu tetap menyerahkan kardusnya. Terakhir: di pintu yang sama, tangan berlengan jas melepas nota itu dari kardus, tanpa muka. G-11: badan utuh sampai kaki, semua sopir juga. Pojok: 20 MAR 2020, 13.00, lalu 14.30 di rumah sakit dan 21.00 (malam) waktu notanya diambil.
     latar: {nama: gudang, waktu: siang, pintu: buka}
     awal: 0.2
     akhir: 1.55
@@ -371,7 +368,7 @@ adegan:
       - {properti: gelap, posisi: [960, 560], kuat: 0.3, warna: '#141833', lampu: [], id: s6ge2, muncul: b2.akhir+0.36}
       - {properti: layar, goyang: 0, isi: [{properti: kardus_masker, posisi: [540, 1130], skala: 4.6, id: is6ka4}, {properti: nota, posisi: {b2.akhir+0.36: [400, 1080], b2.akhir+0.7: [400, 1080], akhir-0.25: [470, 900]}, skala: 0.72, tanggal: 2 DES 2019, lunas: 0, lakban: 1, putar: {b2.akhir+0.36: 0, b2.akhir+0.7: 0, akhir-0.25: 0.16}, id: is6no5}, {properti: tangan, posisi: {b2.akhir+0.36: [760, 1010], b2.akhir+0.6: [585, 905], b2.akhir+0.7: [585, 905], akhir-0.25: [690, 745]}, skala: 1.15, pose: cubit, lengan: '#474D5E', manset: '#FFFFFF', lebar_lengan: 190, kulit: '#D8A47C', bayang: '#BA8560', id: is6ta6}], id: s6la3, muncul: b2.akhir+0.36}
       - {properti: layar, goyang: 0, isi: [{properti: papan_hitung, posisi: [770, 186], judul: KARDUS TERSISA, angka: {0: '1.000', b1+0.85: '760', b1+1.1: '520', b1+1.35: '310', b1+1.6: '140', b1+1.85: '0'}, id: papan_isi}], id: papan, hilang: b1.akhir+0.001}
-      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 20 MAR 2020}, jam: {0: '17.30', b1.akhir+0.001: '18.10', b2.akhir+0.36: '21.00'}}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 20 MAR 2020}, jam: {0: '13.00', b1.akhir+0.001: '14.30', b2.akhir+0.36: '21.00'}}
     efek_suara:
       - {nama: whoosh, mulai: 0.1, keras: 0.2}
       - {nama: whoosh, mulai: b1+0.8, keras: 0.14}
@@ -389,6 +386,8 @@ adegan:
         oleh: bang_jaka
         emosi: semangat
         jeda: 0.4
+        teks: "Saya udah sembuh Mas! Kita ke rumah Mas Dito, yuk. Balikin kartunya."
+        potong: [1.48, 2.88]
       - dialog: "Nanti aja, Bang."
         oleh: arga
         emosi: sedih
@@ -403,33 +402,33 @@ adegan:
         oleh: bang_jaka
         emosi: senang
     kamera:
-      zoom: {0: 1.0, b1+1.45999: 1.02, b1+1.46: 1.25, b1+2.84999: 1.312, b1+2.85: 1.0, b2-0.29001: 1.0, b2-0.29: 1.5, b2.akhir+0.00099: 1.575, b2.akhir+0.001: 1.45, b3+2.39999: 1.522, b3+2.4: 1.12, b4.akhir+0.00099: 1.176, b4.akhir+0.001: 1.45, b5.akhir+0.35999: 1.522, b5.akhir+0.36: 1.15, akhir: 1.219}
-      x: {0: 1125, b1+1.45999: 1125, b1+1.46: 1360, b1+2.84999: 1360, b1+2.85: 960, b2-0.29001: 960, b2-0.29: 790, b2.akhir+0.00099: 790, b2.akhir+0.001: 1130, b3+2.39999: 1130, b3+2.4: 850, b4.akhir+0.00099: 850, b4.akhir+0.001: 1130, b5.akhir+0.35999: 1130, b5.akhir+0.36: 900, akhir: 900}
-      y: {0: 560, b1+1.45999: 560, b1+1.46: 610, b1+2.84999: 610, b1+2.85: 560, b2-0.29001: 560, b2-0.29: 640, b2.akhir+0.00099: 640, b2.akhir+0.001: 640, b3+2.39999: 640, b3+2.4: 560, b4.akhir+0.00099: 560, b4.akhir+0.001: 640, b5.akhir+0.35999: 640, b5.akhir+0.36: 600, akhir: 600}
+      zoom: {0: 1.0, b1+1.47999: 1.02, b1+1.48: 1.25, b1+2.87999: 1.312, b1+2.88: 1.0, b2-0.29001: 1.0, b2-0.29: 1.5, b2.akhir+0.00099: 1.575, b2.akhir+0.001: 1.45, b3+2.39999: 1.522, b3+2.4: 1.12, b4.akhir+0.00099: 1.176, b4.akhir+0.001: 1.45, b5.akhir+0.35999: 1.522, b5.akhir+0.36: 1.15, akhir: 1.219}
+      x: {0: 1125, b1+1.47999: 1125, b1+1.48: 1360, b1+2.87999: 1360, b1+2.88: 960, b2-0.29001: 960, b2-0.29: 790, b2.akhir+0.00099: 790, b2.akhir+0.001: 1130, b3+2.39999: 1130, b3+2.4: 850, b4.akhir+0.00099: 850, b4.akhir+0.001: 1130, b5.akhir+0.35999: 1130, b5.akhir+0.36: 900, akhir: 900}
+      y: {0: 560, b1+1.47999: 560, b1+1.48: 610, b1+2.87999: 610, b1+2.88: 560, b2-0.29001: 560, b2-0.29: 640, b2.akhir+0.00099: 640, b2.akhir+0.001: 640, b3+2.39999: 640, b3+2.4: 560, b4.akhir+0.00099: 560, b4.akhir+0.001: 640, b5.akhir+0.35999: 640, b5.akhir+0.36: 600, akhir: 600}
     isi:
-      - {properti: motor, posisi: [1010, 862], skala: 0.72, klip: [460, 150, 1000, 760], hadap: kanan, id: s1mo1, hilang: b1+1.46}
-      - {properti: kartu_karyawan, posisi: [1560, 560], skala: 0.62, bentuk: taruh, id: s1ka2, hilang: b1+1.46}
-      - {properti: bayangan, posisi: [785, 1167.6], lebar: 110, id: s1ba3, hilang: b1+1.46}
-      - {karakter: arga, posisi: [785, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], ekspresi: netral, lirik: [0.8, 0], id: s1ar4, hilang: b1+1.46}
-      - {properti: lengan_panjang, posisi: [785, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], id: s1le5, hilang: b1+1.46}
-      - {properti: bayangan, posisi: [1130, 1167.6], lebar: 110, id: s1ba6, hilang: b1+1.46}
-      - {karakter: bang_jaka, posisi: {0: [1190, 930], 0.12: [1175, 872], 0.26: [1160, 930], 0.4: [1145, 880], 0.54: [1130, 930]}, skala: 1.1, tangan: {0: [[-150, 20], [150, 20]], 0.54: [[-150, 20], [150, 20]], 0.75: [[-104, 176], [104, 176]]}, ekspresi: senang, varian: gojag, lirik: [-0.7, 0], id: s1ba7, hilang: b1+1.46}
-      - {properti: kartu_karyawan, posisi: [1560, 560], skala: 0.62, bentuk: taruh, id: s2ka1, muncul: b1+1.46, hilang: b1+2.85}
-      - {properti: bayangan, posisi: [1345, 1167.6], lebar: 110, id: s2ba2, muncul: b1+1.46, hilang: b1+2.85}
-      - {karakter: bang_jaka, posisi: [1345, 930], skala: 1.1, tangan: {b1+1.46: [[-104, 176], [60, 120]], b1+1.9: [[-104, 176], [172, -34]]}, ekspresi: senyum, lirik: [0.8, -0.4], varian: gojag, id: s2ba3e, muncul: b1+1.46, hilang: b1+2.85}
-      - {properti: layar, goyang: 3, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: is3ge2}, {properti: tangan, posisi: [540, 1105], skala: 1.9, pose: telapak, lengan: '#E8743B', manset: '#C95A26', lebar_lengan: 200, kulit: '#9A6542', bayang: '#7E4F31', id: is3ta3}, {properti: kartu_karyawan, posisi: [540, 800], skala: 3.4, bentuk: taruh, putar: -0.04, id: is3ka4}, {properti: tangan, posisi: [540, 1105], skala: 1.9, pose: jari, kulit: '#9A6542', bayang: '#7E4F31', id: is3ta5}], id: s3la1, muncul: b1+2.85, hilang: b2-0.29}
+      - {properti: motor, posisi: [1010, 862], skala: 0.72, klip: [460, 150, 1000, 760], hadap: kanan, id: s1mo1, hilang: b1+1.48}
+      - {properti: kartu_karyawan, posisi: [1560, 560], skala: 0.62, bentuk: gantung, id: s1ka2, hilang: b1+1.48}
+      - {properti: bayangan, posisi: [785, 1167.6], lebar: 110, id: s1ba3, hilang: b1+1.48}
+      - {karakter: arga, posisi: [785, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], ekspresi: netral, lirik: [0.8, 0], id: s1ar4, hilang: b1+1.48}
+      - {properti: lengan_panjang, posisi: [785, 930], skala: 1.1, tangan: [[-96, 182], [96, 182]], jam: '09.41', tarik: [1, 0.05], id: s1le5, hilang: b1+1.48}
+      - {properti: bayangan, posisi: [1130, 1167.6], lebar: 110, id: s1ba6, hilang: b1+1.48}
+      - {karakter: bang_jaka, posisi: {0: [1190, 930], 0.12: [1175, 872], 0.26: [1160, 930], 0.4: [1145, 880], 0.54: [1130, 930]}, skala: 1.1, tangan: {0: [[-150, 20], [150, 20]], 0.54: [[-150, 20], [150, 20]], 0.75: [[-104, 176], [104, 176]]}, ekspresi: senang, varian: gojag, lirik: [-0.7, 0], id: s1ba7, hilang: b1+1.48}
+      - {properti: kartu_karyawan, posisi: [1560, 560], skala: 0.62, bentuk: gantung, id: s2ka1, muncul: b1+1.48, hilang: b1+2.88}
+      - {properti: bayangan, posisi: [1345, 1167.6], lebar: 110, id: s2ba2, muncul: b1+1.48, hilang: b1+2.88}
+      - {karakter: bang_jaka, posisi: [1345, 930], skala: 1.1, tangan: {b1+1.48: [[-104, 176], [60, 120]], b1+1.9: [[-104, 176], [172, -34]]}, ekspresi: senyum, lirik: [0.8, -0.4], varian: gojag, id: s2ba3e, muncul: b1+1.48, hilang: b1+2.88}
+      - {properti: layar, goyang: 3, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: is3ge2}, {properti: tangan, posisi: [540, 1105], skala: 1.9, pose: telapak, lengan: '#E8743B', manset: '#C95A26', lebar_lengan: 200, kulit: '#9A6542', bayang: '#7E4F31', id: is3ta3}, {properti: kartu_karyawan, posisi: [540, 800], skala: 3.4, bentuk: pegang, putar: -0.04, id: is3ka4}, {properti: tangan, posisi: [540, 1105], skala: 1.9, pose: jari, kulit: '#9A6542', bayang: '#7E4F31', id: is3ta5}], id: s3la1, muncul: b1+2.88, hilang: b2-0.29}
       - {properti: bayangan, posisi: [780, 1167.6], lebar: 110, id: s4ba1, muncul: b2-0.29, hilang: b2.akhir+0.001}
       - {karakter: arga, posisi: [780, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], ekspresi: sedih, mulut: datar, lirik: {b2-0.29: [-0.3, 0.9], b2+0.3: [-0.3, 0.9], b2+0.45: [0.7, 0]}, id: s4ar2, muncul: b2-0.29, hilang: b2.akhir+0.001}
-      - {properti: lengan_panjang, posisi: [780, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], id: s4le3, muncul: b2-0.29, hilang: b2.akhir+0.001}
-      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: taruh, nempel: s4ar2.tangan_kiri, id: s4ka4, muncul: b2-0.29, hilang: b2.akhir+0.001}
+      - {properti: lengan_panjang, posisi: [780, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], jam: '09.41', tarik: [1, 0.05], id: s4le3, muncul: b2-0.29, hilang: b2.akhir+0.001}
+      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: pegang, nempel: s4ar2.tangan_kiri, id: s4ka4, muncul: b2-0.29, hilang: b2.akhir+0.001}
       - {properti: motor, posisi: [1010, 862], skala: 0.72, klip: [460, 150, 1000, 760], hadap: kanan, id: s5mo1, muncul: b2.akhir+0.001, hilang: b3+2.4}
       - {properti: bayangan, posisi: [1130, 1167.6], lebar: 110, id: s5ba2, muncul: b2.akhir+0.001, hilang: b3+2.4}
       - {karakter: bang_jaka, posisi: [1130, 930], skala: 1.1, tangan: {b2.akhir+0.001: [[-104, 176], [104, 176]], b3+0.2: [[-104, 176], [104, 176]], b3+0.45: [[-104, 176], [110, 60]]}, ekspresi: ragu, alis: 0, lirik: [-0.7, 0], varian: gojag, id: s5ba3a, muncul: b2.akhir+0.001, hilang: b3+2.4}
       - {properti: motor, posisi: [1010, 862], skala: 0.72, klip: [460, 150, 1000, 760], hadap: kanan, id: s6mo1, muncul: b3+2.4, hilang: b4.akhir+0.001}
       - {properti: bayangan, posisi: [760, 1167.6], lebar: 110, id: s6ba2, muncul: b3+2.4, hilang: b4.akhir+0.001}
       - {karakter: arga, posisi: [760, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], ekspresi: kaget, mulut: datar, lirik: {b3+2.4: [-0.3, 0.9], b3+2.6: [-0.3, 0.9], b3+2.75: [0.8, 0]}, id: s6ar3, muncul: b3+2.4, hilang: b4.akhir+0.001}
-      - {properti: lengan_panjang, posisi: [760, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], id: s6le4, muncul: b3+2.4, hilang: b4.akhir+0.001}
-      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: taruh, nempel: s6ar3.tangan_kiri, id: s6ka5, muncul: b3+2.4, hilang: b4.akhir+0.001}
+      - {properti: lengan_panjang, posisi: [760, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], jam: '09.41', tarik: [1, 0.05], id: s6le4, muncul: b3+2.4, hilang: b4.akhir+0.001}
+      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: pegang, nempel: s6ar3.tangan_kiri, id: s6ka5, muncul: b3+2.4, hilang: b4.akhir+0.001}
       - {properti: bayangan, posisi: [1130, 1167.6], lebar: 110, id: s6ba6, muncul: b3+2.4, hilang: b4.akhir+0.001}
       - {karakter: bang_jaka, posisi: [1130, 930], skala: 1.1, tangan: [[-104, 176], [104, 176]], ekspresi: netral, lirik: [-0.7, 0], varian: gojag, id: s6ba7a, muncul: b3+2.4, hilang: b4.akhir+0.001}
       - {properti: gelembung_pikir, posisi: [800, 262], skala: 0.86, jari: 200, ekor: [-40, 200], cara_muncul: pop, isi: [{properti: nota, posisi: [0, 4], skala: 0.46, tanggal: 2 DES 2019, lunas: 0, lingkar: 0, id: is6no9}], muncul: b3+2.8, id: s6ge8, hilang: b4.akhir+0.001}
@@ -442,8 +441,8 @@ adegan:
       - {properti: motor, posisi: {b5.akhir+0.36: [1006, 866], akhir-0.1: [1606, 866]}, skala: 0.77, jalan: 1, penunggang: '#3A3F52', klip: [460, 150, 1000, 780], id: s8mo2, muncul: b5.akhir+0.36}
       - {properti: bayangan, posisi: [720, 1167.6], lebar: 110, id: s8ba3, muncul: b5.akhir+0.36}
       - {karakter: arga, posisi: [720, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], ekspresi: kaget, mulut: datar, lirik: {b5.akhir+0.36: [0, 0], akhir-0.45: [0, 0], akhir-0.3: [0.9, -0.1]}, id: s8ar4c, muncul: b5.akhir+0.36}
-      - {properti: lengan_panjang, posisi: [720, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], id: s8le5, muncul: b5.akhir+0.36}
-      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: taruh, nempel: s8ar4c.tangan_kiri, id: s8ka6, muncul: b5.akhir+0.36}
+      - {properti: lengan_panjang, posisi: [720, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], jam: '09.41', tarik: [1, 0.05], id: s8le5, muncul: b5.akhir+0.36}
+      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: pegang, nempel: s8ar4c.tangan_kiri, id: s8ka6, muncul: b5.akhir+0.36}
       - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 31 MAR 2020}, jam: {0: '17.20'}}
     efek_suara:
       - {nama: pop, mulai: 0.26, nada: 160, keras: 0.08}
@@ -451,12 +450,12 @@ adegan:
       - {nama: kertas_geser, mulai: b1+1.95, keras: 0.3}
       - {nama: pop, mulai: b3+2.8, nada: 130, keras: 0.16}
       - {nama: whoosh, mulai: b5.akhir+0.36, keras: 0.1}
-      - {nama: detak, mulai: akhir-0.62, keras: 0.5}
-      - {nama: detak, mulai: akhir-0.18, keras: 0.6}
+      - {nama: detak, mulai: akhir-0.62, keras: 0.22}
+      - {nama: detak, mulai: akhir-0.18, keras: 0.26}
 
   - id: nota
     catatan: >
-      Gudang kosong, bergema. Musik turun. Pak Wira berdiri di pintu, label PAK WIRA, BOS BESARKU. Di b2 satu layar penuh: nota pabrik di tangannya, DIPESAN 2 DES 2019 dilingkari, sisa lakban kardus masih menempel. Jeda b3 muka Arga, gambarnya sama dengan waktu Dito bertanya di ep 14. Di b4 Arga menyembunyikan kartu Dito di balik badannya. G-11: Pak Wira kanan dekat pintu, Arga kiri, badan utuh sampai kaki. Pojok: 31 MAR 2020, 17.30.
+      Gudang kosong, bergema. Musik turun. Pak Wira berdiri di pintu, label PAK WIRA, BOS BESARKU. Di b2 satu layar penuh: nota pabrik di tangannya, DIPESAN 2 DES 2019 dilingkari, sisa lakban kardus masih menempel. Jeda b3 muka Arga, gambarnya sama dengan waktu Dito bertanya di ep 14. Di b4 Arga menyembunyikan kartu Dito ke kantong hoodie-nya; ujung merahnya tetap kelihatan sampai `cerita`, waktu dia mengeluarkannya lagi. G-11: Pak Wira kanan dekat pintu, Arga kiri, badan utuh sampai kaki. Pojok: 31 MAR 2020, 17.30.
     latar: {nama: gudang, waktu: sore, pintu: buka, lampu: 0.6}
     musik: pelan
     awal: 0.3
@@ -482,15 +481,17 @@ adegan:
       y: {0: 600, b1.akhir+0.00099: 600, b1.akhir+0.001: 630, b2+1.29999: 630, b2+1.3: 560, b3-0.29001: 560, b3-0.29: 610, b4-0.29001: 610, b4-0.29: 650, akhir: 650}
     isi:
       - {properti: bayangan_panjang, posisi: [1090, 866], panjang: {0: 430, b1.akhir: 520}, lebar: 130, geser: -40, id: s1ba1, hilang: b1.akhir+0.001}
-      - {karakter: pak_wira, posisi: {0: [1090, 700], b1.akhir: [1090, 712]}, skala: 0.79, tangan: [[-112, 193], [112, 193]], ekspresi: netral, gerak: [{nama: langkah, sampai: b1.akhir-0.3, tinggi: 8}], id: s1pa2, hilang: b1.akhir+0.001}
-      - {properti: gelap, posisi: [1090, 560], kuat: 0.32, warna: '#1B1030', lampu: [], id: s1ge3, hilang: b1.akhir+0.001}
-      - {properti: bayangan, posisi: [680, 1269], lebar: 120, id: s1ba4, hilang: b1.akhir+0.001}
-      - {karakter: arga, posisi: [680, 1010], skala: 1.2, tangan: [[-72, 104], [96, 182]], ekspresi: kaget, mulut: datar, lirik: [0.9, -0.2], id: s1ar5, hilang: b1.akhir+0.001}
-      - {properti: lengan_panjang, posisi: [680, 1010], skala: 1.2, tangan: [[-72, 104], [96, 182]], id: s1le6, hilang: b1.akhir+0.001}
-      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: taruh, nempel: s1ar5.tangan_kiri, id: s1ka7, hilang: b1.akhir+0.001}
-      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [540, 400], teks: 'PAK WIRA, BOS BESARKU', ukuran: 66, warna: '#24304F', cara_muncul: pop, putar: -0.02, muncul: b1+1.2, id: is1la9}], id: s1la8, hilang: b1.akhir+0.001}
+      - {karakter: pak_wira, posisi: {0: [1090, 700], b1.akhir: [1090, 712]}, skala: 0.79, tangan: [[-128, 120], [112, 193]], ekspresi: netral, gerak: [{nama: langkah, sampai: b1.akhir-0.3, tinggi: 8}], id: s1pa2, hilang: b1.akhir+0.001}
+      - {properti: nota, posisi: [0, -26], skala: 0.187, nempel: s1pa2.tangan_kiri, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: s1no3, hilang: b1.akhir+0.001}
+      - {properti: tangan, skala: 0.43, pose: jari, nempel: s1pa2.tangan_kiri, kulit: '#D8A47C', bayang: '#BA8560', id: s1ta4, hilang: b1.akhir+0.001}
+      - {properti: gelap, posisi: [1090, 560], kuat: 0.32, warna: '#1B1030', lampu: [], id: s1ge5, hilang: b1.akhir+0.001}
+      - {properti: bayangan, posisi: [680, 1269], lebar: 120, id: s1ba6, hilang: b1.akhir+0.001}
+      - {karakter: arga, posisi: [680, 1010], skala: 1.2, tangan: [[-72, 104], [96, 182]], ekspresi: kaget, mulut: datar, lirik: [0.9, -0.2], id: s1ar7, hilang: b1.akhir+0.001}
+      - {properti: lengan_panjang, posisi: [680, 1010], skala: 1.2, tangan: [[-72, 104], [96, 182]], jam: '09.41', tarik: [1, 0.05], id: s1le8, hilang: b1.akhir+0.001}
+      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: pegang, nempel: s1ar7.tangan_kiri, id: s1ka9, hilang: b1.akhir+0.001}
+      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [540, 400], teks: 'PAK WIRA, BOS BESARKU', ukuran: 66, warna: '#24304F', cara_muncul: pop, putar: -0.02, muncul: b1+0.6, id: is1la11}], id: s1la10, hilang: b1.akhir+0.001}
       - {properti: bayangan, posisi: [1200, 1167.6], lebar: 110, id: s2ba1, muncul: b1.akhir+0.001, hilang: b2+1.3}
-      - {karakter: pak_wira, posisi: [1200, 930], skala: 1.1, tangan: {b1.akhir+0.001: [[-112, 193], [112, 193]], b2+0.1: [[-112, 193], [112, 193]], b2+0.45: [[-128, 120], [112, 193]]}, ekspresi: netral, lirik: [-0.7, 0.1], id: s2pa2, muncul: b1.akhir+0.001, hilang: b2+1.3}
+      - {karakter: pak_wira, posisi: [1200, 930], skala: 1.1, tangan: {b1.akhir+0.001: [[-128, 150], [112, 193]], b2+0.1: [[-128, 150], [112, 193]], b2+0.45: [[-128, 120], [112, 193]]}, ekspresi: netral, lirik: [-0.7, 0.1], id: s2pa2, muncul: b1.akhir+0.001, hilang: b2+1.3}
       - {properti: nota, posisi: [0, -36], skala: 0.26, nempel: s2pa2.tangan_kiri, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: s2no3, muncul: b1.akhir+0.001, hilang: b2+1.3}
       - {properti: tangan, skala: 0.6, pose: jari, nempel: s2pa2.tangan_kiri, kulit: '#D8A47C', bayang: '#BA8560', id: s2ta4, muncul: b1.akhir+0.001, hilang: b2+1.3}
       - {properti: layar, goyang: 3, isi: [{properti: gelap, kuat: 1, warna: '#5A3550', lampu: [], id: is3ge2}, {properti: tangan, posisi: [540, 1130], skala: 2.3, pose: telapak, lengan: '#474D5E', manset: '#FFFFFF', lebar_lengan: 200, kulit: '#D8A47C', bayang: '#BA8560', id: is3ta3}, {properti: nota, posisi: [540, 760], skala: 1.3, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: is3no4}, {properti: tangan, posisi: [540, 1130], skala: 2.3, pose: jari, kulit: '#D8A47C', bayang: '#BA8560', id: is3ta5}], id: s3la1, muncul: b2+1.3, hilang: b3-0.29}
@@ -498,16 +499,16 @@ adegan:
       - {karakter: pak_wira, posisi: [1200, 930], skala: 1.1, tangan: [[-128, 120], [112, 193]], ekspresi: curiga, alis: 0.35, lirik: [-0.7, 0.05], id: s4pa2, muncul: b3-0.29, hilang: b4-0.29}
       - {properti: nota, posisi: [0, -36], skala: 0.26, nempel: s4pa2.tangan_kiri, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: s4no3, muncul: b3-0.29, hilang: b4-0.29}
       - {properti: tangan, skala: 0.6, pose: jari, nempel: s4pa2.tangan_kiri, kulit: '#D8A47C', bayang: '#BA8560', id: s4ta4, muncul: b3-0.29, hilang: b4-0.29}
-      - {properti: kartu_karyawan, posisi: {b4-0.29: [701, 841], b4+0.15: [701, 841], b4+0.55: [745, 890]}, skala: 0.55, bentuk: taruh, hilang: b4+0.55, id: s5ka1, muncul: b4-0.29}
-      - {properti: bayangan, posisi: [780, 1167.6], lebar: 110, id: s5ba2, muncul: b4-0.29}
-      - {karakter: arga, posisi: [780, 930], skala: 1.1, tangan: {b4-0.29: [[-72, 104], [96, 182]], b4+0.15: [[-72, 104], [96, 182]], b4+0.55: [[-70, 196], [96, 182]]}, ekspresi: ragu, lirik: {b4-0.29: [0.8, 0], b4+0.3: [0.8, 0], b4+0.45: [0.2, 0.6]}, id: s5ar3b, muncul: b4-0.29}
-      - {properti: lengan_panjang, posisi: [780, 930], skala: 1.1, tangan: {b4-0.29: [[-72, 104], [96, 182]], b4+0.15: [[-72, 104], [96, 182]], b4+0.55: [[-70, 196], [96, 182]]}, id: s5le4, muncul: b4-0.29}
+      - {properti: bayangan, posisi: [780, 1167.6], lebar: 110, id: s5ba1, muncul: b4-0.29}
+      - {karakter: arga, posisi: [780, 930], skala: 1.1, tangan: {b4-0.29: [[-72, 104], [96, 182]], b4+0.1: [[-72, 104], [96, 182]], b4+0.35: [[-16, 88], [96, 182]], b4+0.6: [[-20, 164], [96, 182]]}, ekspresi: ragu, lirik: {b4-0.29: [0.8, 0], b4+0.3: [0.8, 0], b4+0.45: [0.2, 0.6]}, id: s5ar2c, muncul: b4-0.29}
+      - {properti: kartu_karyawan, posisi: {b4-0.29: [701, 841], b4+0.1: [701, 841], b4+0.35: [766, 822], b4+0.6: [780, 889]}, skala: 0.55, bentuk: pegang, putar: {b4+0.1: 0, b4+0.35: 0.12, b4+0.6: 0}, klip: [300, 600, 1300, 272.8], id: s5ka3, muncul: b4-0.29}
+      - {properti: lengan_panjang, posisi: [780, 930], skala: 1.1, tangan: {b4-0.29: [[-72, 104], [96, 182]], b4+0.1: [[-72, 104], [96, 182]], b4+0.35: [[-16, 88], [96, 182]], b4+0.6: [[-20, 164], [96, 182]]}, jam: '09.41', tarik: [1, 0.05], id: s5le4, muncul: b4-0.29}
       - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 31 MAR 2020}, jam: {0: '17.30'}}
     efek_suara:
       - {nama: detak, mulai: 0.12, keras: 0.5}
       - {nama: detak, mulai: 0.62, keras: 0.5}
       - {nama: detak, mulai: 1.12, keras: 0.5}
-      - {nama: pop, mulai: b1+1.2, keras: 0.12}
+      - {nama: pop, mulai: b1+0.6, keras: 0.12}
       - {nama: kertas_geser, mulai: b2+0.3, keras: 0.3}
       - {nama: kertas_geser, mulai: b4+0.3, keras: 0.22}
       - {nama: masak, mulai: 0, sampai: akhir, keras: 0.006}
@@ -531,12 +532,13 @@ adegan:
       y: {0: 560, b1+0.89999: 560, b1+0.9: 560, b1+1.97999: 560, b1+1.98: 745, b1.akhir+0.00099: 745, b1.akhir+0.001: 640, b2+1.39999: 640, b2+1.4: 700, akhir: 700}
     isi:
       - {properti: bayangan, posisi: [740, 1167.6], lebar: 110, id: s1ba1, hilang: b1+0.9}
-      - {karakter: arga, posisi: [740, 930], skala: 1.1, tangan: [[-74, 196], [96, 182]], ekspresi: ragu, lirik: [0.8, 0], id: s1ar2h, hilang: b1+0.9}
-      - {properti: lengan_panjang, posisi: [740, 930], skala: 1.1, tangan: [[-74, 196], [96, 182]], jam: '09.41', tarik: [1, 0.05], id: s1le3, hilang: b1+0.9}
-      - {properti: bayangan, posisi: [1190, 1167.6], lebar: 110, id: s1ba4, hilang: b1+0.9}
-      - {karakter: pak_wira, posisi: [1190, 930], skala: 1.1, tangan: [[-128, 120], [112, 193]], ekspresi: netral, lirik: {0: [-0.8, 0], 0.3: [-0.8, 0], 0.5: [-0.8, 0.8]}, id: s1pa5g, hilang: b1+0.9}
-      - {properti: nota, posisi: [0, -36], skala: 0.26, nempel: s1pa5g.tangan_kiri, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: s1no6, hilang: b1+0.9}
-      - {properti: tangan, skala: 0.6, pose: jari, nempel: s1pa5g.tangan_kiri, kulit: '#D8A47C', bayang: '#BA8560', id: s1ta7, hilang: b1+0.9}
+      - {karakter: arga, posisi: [740, 930], skala: 1.1, tangan: [[-26, 166], [96, 182]], ekspresi: ragu, lirik: [0.8, 0], id: s1ar2h, hilang: b1+0.9}
+      - {properti: kartu_karyawan, posisi: [740, 888.8], skala: 0.5, bentuk: pegang, klip: [300, 672.8, 1300, 200], id: s1ka3, hilang: b1+0.9}
+      - {properti: lengan_panjang, posisi: [740, 930], skala: 1.1, tangan: [[-26, 166], [96, 182]], jam: '09.41', tarik: [1, 0.05], id: s1le4, hilang: b1+0.9}
+      - {properti: bayangan, posisi: [1190, 1167.6], lebar: 110, id: s1ba5, hilang: b1+0.9}
+      - {karakter: pak_wira, posisi: [1190, 930], skala: 1.1, tangan: [[-128, 120], [112, 193]], ekspresi: netral, lirik: {0: [-0.8, 0], 0.3: [-0.8, 0], 0.5: [-0.8, 0.8]}, id: s1pa6f, hilang: b1+0.9}
+      - {properti: nota, posisi: [0, -36], skala: 0.26, nempel: s1pa6f.tangan_kiri, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: s1no7, hilang: b1+0.9}
+      - {properti: tangan, skala: 0.6, pose: jari, nempel: s1pa6f.tangan_kiri, kulit: '#D8A47C', bayang: '#BA8560', id: s1ta8, hilang: b1+0.9}
       - {properti: layar, goyang: 4, isi: [{properti: gelap, kuat: 0.9, warna: '#2A2118', lampu: [[560, 980, 900, 1]], id: is2ge2}, {properti: tangan, posisi: [560, 1090], skala: 2.35, pose: punggung, putar: 0.12, tekuk: 0.05, tali: ya, id: is2ta3}, {properti: arloji, posisi: [560, 1090], skala: {b1+0.9: 1.12, b1+1.98: 1.24}, jam: '09.41', tahun: '', gores: ya, tali: tidak, id: is2ar4}, {properti: lengan_baju, posisi: [512, 1487], skala: 2.35, putar: 0.12, id: is2le5}], id: s2la1, muncul: b1+0.9, hilang: b1+1.98}
       - {properti: tempat_lain, nama: lift, id: s3te1, muncul: b1+1.98, hilang: b1.akhir+0.001}
       - {properti: pintu_lift, posisi: [960, 1060], id: s3pi2, muncul: b1+1.98, hilang: b1.akhir+0.001}
@@ -596,11 +598,12 @@ adegan:
       y: {0: 600, b4-0.29001: 600, b4-0.29: 560, akhir: 560}
     isi:
       - {properti: bayangan, posisi: [740, 1167.6], lebar: 110, id: s1ba1, hilang: b4-0.29}
-      - {karakter: arga, posisi: [740, 930], skala: 1.1, tangan: {0: [[-96, 182], [96, 182]], b3+0.45: [[-96, 182], [96, 182]], b3+0.85: [[58, 170], [88, 186]]}, ekspresi: kaget, mulut: datar, lirik: {0: [0.8, 0], b3+0.45: [0.8, 0], b3+0.6: [0.4, 0.8], b3+1.1: [0.4, 0.8], b3+1.3: [0.8, 0]}, id: s1ar2, hilang: b4-0.29}
-      - {properti: lengan_panjang, posisi: [740, 930], skala: 1.1, tangan: {0: [[-96, 182], [96, 182]], b3+0.45: [[-96, 182], [96, 182]], b3+0.85: [[58, 170], [88, 186]]}, jam: '09.41', tarik: [1, 0.05], id: s1le3, hilang: b4-0.29}
-      - {karakter: pak_wira, posisi: {0: [1190, 930], b3-0.05: [1190, 930], b3+0.5: [1120, 930]}, skala: 1.1, tangan: [[-128, 120], [112, 193]], ekspresi: netral, lirik: [-0.8, 0.1], gerak: [{nama: langkah, mulai: 0.08, sampai: b3+0.5, tinggi: 8}], id: s1pa4, hilang: b4-0.29}
-      - {properti: nota, posisi: [0, -36], skala: 0.26, nempel: s1pa4.tangan_kiri, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: s1no5, hilang: b4-0.29}
-      - {properti: tangan, skala: 0.6, pose: jari, nempel: s1pa4.tangan_kiri, kulit: '#D8A47C', bayang: '#BA8560', id: s1ta6, hilang: b4-0.29}
+      - {karakter: arga, posisi: [740, 930], skala: 1.1, tangan: {0: [[-26, 166], [96, 182]], b3+0.45: [[-26, 166], [96, 182]], b3+0.85: [[58, 170], [88, 186]]}, ekspresi: kaget, mulut: datar, lirik: {0: [0.8, 0], b3+0.45: [0.8, 0], b3+0.6: [0.4, 0.8], b3+1.1: [0.4, 0.8], b3+1.3: [0.8, 0]}, id: s1ar2, hilang: b4-0.29}
+      - {properti: kartu_karyawan, posisi: [740, 888.8], skala: 0.5, bentuk: pegang, klip: [300, 672.8, 1300, 200], id: s1ka3, hilang: b4-0.29}
+      - {properti: lengan_panjang, posisi: [740, 930], skala: 1.1, tangan: {0: [[-26, 166], [96, 182]], b3+0.45: [[-26, 166], [96, 182]], b3+0.85: [[58, 170], [88, 186]]}, jam: '09.41', tarik: [1, 0.05], id: s1le4, hilang: b4-0.29}
+      - {karakter: pak_wira, posisi: {0: [1190, 930], b3-0.05: [1190, 930], b3+0.5: [1120, 930]}, skala: 1.1, tangan: [[-128, 120], [112, 193]], ekspresi: netral, lirik: [-0.8, 0.1], gerak: [{nama: langkah, mulai: 0.08, sampai: b3+0.5, tinggi: 8}], id: s1pa5, hilang: b4-0.29}
+      - {properti: nota, posisi: [0, -36], skala: 0.26, nempel: s1pa5.tangan_kiri, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: s1no6, hilang: b4-0.29}
+      - {properti: tangan, skala: 0.6, pose: jari, nempel: s1pa5.tangan_kiri, kulit: '#D8A47C', bayang: '#BA8560', id: s1ta7, hilang: b4-0.29}
       - {properti: layar, goyang: 2, isi: [{properti: gelap, kuat: 0.92, warna: '#1E1626', lampu: [[560, 980, 820, 1]], id: is2ge2}, {properti: tangan, posisi: [560, 1090], skala: 2.35, pose: punggung, putar: 0.12, tekuk: 0.05, tali: ya, id: is2ta3}, {properti: arloji, posisi: [560, 1090], skala: {b4-0.29: 1.12, akhir: 1.3}, jam: '09.41', tahun: '', gores: ya, tali: tidak, id: is2ar4}, {properti: lengan_baju, posisi: [512, 1487], skala: 2.35, putar: 0.12, id: is2le5}, {properti: lengan_baju, posisi: {b4-0.29: [1200, 1050], b4+0.15: [950, 1103]}, skala: 1.0, putar: -1.75, warna: '#474D5E', manset: '#FFFFFF', lebar: 190, id: is2le6}, {properti: telunjuk, posisi: {b4-0.29: [1150, 1060], b4+0.15: [900, 1112]}, skala: 2.6, arah: kiri, putar: -0.18, kulit: '#D8A47C', bayang: '#BA8560', id: is2te7}], id: s2la1, muncul: b4-0.29}
       - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 31 MAR 2020}, jam: {0: '17.33'}}
     efek_suara:
@@ -627,37 +630,44 @@ adegan:
         oleh: pak_wira
         emosi: tenang
     kamera:
-      zoom: {0: 2.3, b1+0.81999: 2.438, b1+0.82: 1.3, b1+1.52999: 1.404, b1+1.53: 2.45, b1.akhir+0.35999: 2.573, b1.akhir+0.36: 1.5, b3-0.29001: 1.62, b3-0.29: 1.1, b3+1.69999: 1.155, b3+1.7: 1.0, akhir: 1.0}
-      x: {0: 1115, b1+0.81999: 1115, b1+0.82: 960, b1+1.52999: 960, b1+1.53: 1115, b1.akhir+0.35999: 1115, b1.akhir+0.36: 765, b3-0.29001: 765, b3-0.29: 940, b3+1.69999: 940, b3+1.7: 960, akhir: 960}
-      y: {0: 575, b1+0.81999: 575, b1+0.82: 660, b1+1.52999: 660, b1+1.53: 575, b1.akhir+0.35999: 575, b1.akhir+0.36: 640, b3-0.29001: 640, b3-0.29: 600, b3+1.69999: 600, b3+1.7: 560, akhir: 560}
+      zoom: {0: 2.3, b1+0.49999: 2.438, b1+0.5: 1.3, b1+1.52999: 1.404, b1+1.53: 2.45, b1.akhir+0.35999: 2.573, b1.akhir+0.36: 1.5, b3-0.29001: 1.62, b3-0.29: 1.1, b3+1.69999: 1.155, b3+1.7: 1.0, akhir: 1.0}
+      x: {0: 1115, b1+0.49999: 1115, b1+0.5: 960, b1+1.52999: 960, b1+1.53: 1115, b1.akhir+0.35999: 1115, b1.akhir+0.36: 765, b3-0.29001: 765, b3-0.29: 940, b3+1.69999: 940, b3+1.7: 960, akhir: 960}
+      y: {0: 575, b1+0.49999: 575, b1+0.5: 660, b1+1.52999: 660, b1+1.53: 575, b1.akhir+0.35999: 575, b1.akhir+0.36: 640, b3-0.29001: 640, b3-0.29: 600, b3+1.69999: 600, b3+1.7: 560, akhir: 560}
     isi:
-      - {properti: bayangan, posisi: [1120, 1167.6], lebar: 110, id: s1ba1, hilang: b1+0.82}
-      - {karakter: pak_wira, posisi: [1120, 930], skala: 1.1, tangan: [[-92, 193], [112, 193]], ekspresi: netral, lirik: [-0.35, 0], id: s1pa2, hilang: b1+0.82}
-      - {properti: gelap, posisi: [0, 0], kuat: 0.6, warna: '#1B1030', lampu: [[960, 560, 430, 1]], id: s1ge3, hilang: b1+0.82}
-      - {properti: tempat_lain, nama: lift, opsi: [[luar, ungu]], id: s2te1, muncul: b1+0.82, hilang: b1+1.53}
-      - {properti: cahaya, posisi: [960, 520], jari: 620, warna: '#A98BFF', kuat: 0.28, id: s2ca2, muncul: b1+0.82, hilang: b1+1.53}
-      - {karakter: pak_wira, posisi: [960, 860], skala: 1.15, tangan: [[-112, 193], [-10, 120]], ekspresi: netral, lirik: [0, 0], id: s2pa3a, muncul: b1+0.82, hilang: b1+1.53}
-      - {properti: bayangan, posisi: [960, 1106], lebar: 120, id: s2ba4, muncul: b1+0.82, hilang: b1+1.53}
-      - {properti: arloji, posisi: [0, 0], skala: 0.3, nempel: s2pa3a.tangan_kanan, jam: '09.41', tahun: '', nyala: 1, tali: tidak, id: s2ar5, muncul: b1+0.82, hilang: b1+1.53}
-      - {properti: tangan, skala: 0.36, pose: jari, nempel: s2pa3a.tangan_kanan, kulit: '#D8A47C', bayang: '#BA8560', id: s2ta6, muncul: b1+0.82, hilang: b1+1.53}
-      - {properti: gelap, posisi: [960, 560], kuat: 0.55, warna: '#140C2E', lampu: [[0, 20, 560, 1]], id: s2ge7, muncul: b1+0.82, hilang: b1+1.53}
+      - {properti: bayangan, posisi: [1120, 1167.6], lebar: 110, id: s1ba1, hilang: b1+0.5}
+      - {karakter: pak_wira, posisi: [1120, 930], skala: 1.1, tangan: [[-128, 120], [112, 193]], ekspresi: netral, lirik: [-0.35, 0], id: s1pa2, hilang: b1+0.5}
+      - {properti: nota, posisi: [0, -36], skala: 0.26, nempel: s1pa2.tangan_kiri, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: s1pa2no, hilang: b1+0.5}
+      - {properti: tangan, skala: 0.6, pose: jari, nempel: s1pa2.tangan_kiri, kulit: '#D8A47C', bayang: '#BA8560', id: s1pa2ta, hilang: b1+0.5}
+      - {properti: gelap, posisi: [0, 0], kuat: 0.6, warna: '#1B1030', lampu: [[960, 560, 430, 1]], id: s1ge3, hilang: b1+0.5}
+      - {properti: tempat_lain, nama: lift, opsi: [[luar, ungu]], id: s2te1, muncul: b1+0.5, hilang: b1+1.53}
+      - {properti: cahaya, posisi: [960, 520], jari: 620, warna: '#A98BFF', kuat: 0.28, id: s2ca2, muncul: b1+0.5, hilang: b1+1.53}
+      - {karakter: pak_wira, posisi: [960, 860], skala: 1.15, tangan: [[-112, 193], [-10, 120]], ekspresi: netral, lirik: [0, 0], id: s2pa3b, muncul: b1+0.5, hilang: b1+1.53}
+      - {properti: bayangan, posisi: [960, 1106], lebar: 120, id: s2ba4, muncul: b1+0.5, hilang: b1+1.53}
+      - {properti: arloji, posisi: [0, 0], skala: 0.3, nempel: s2pa3b.tangan_kanan, jam: '09.41', tahun: '', nyala: 1, tali: tidak, id: s2ar5, muncul: b1+0.5, hilang: b1+1.53}
+      - {properti: tangan, skala: 0.36, pose: jari, nempel: s2pa3b.tangan_kanan, kulit: '#D8A47C', bayang: '#BA8560', id: s2ta6, muncul: b1+0.5, hilang: b1+1.53}
+      - {properti: gelap, posisi: [960, 560], kuat: 0.55, warna: '#140C2E', lampu: [[0, 20, 560, 1]], id: s2ge7, muncul: b1+0.5, hilang: b1+1.53}
+      - {properti: layar, goyang: 0, isi: [{properti: tulisan, posisi: [540, 400], teks: DIA JUGA, ukuran: 130, warna: '#FFD84D', tebal: 34, id: is2tu9}], id: s2la8, muncul: b1+0.5, hilang: b1+1.53}
       - {properti: bayangan, posisi: [1120, 1167.6], lebar: 110, id: s3ba1, muncul: b1+1.53, hilang: b1.akhir+0.36}
-      - {karakter: pak_wira, posisi: [1120, 930], skala: 1.1, tangan: [[-92, 193], [112, 193]], ekspresi: netral, lirik: {b1+1.53: [-0.35, 0], b1.akhir: [-0.35, 0]}, id: s3pa2, muncul: b1+1.53, hilang: b1.akhir+0.36}
+      - {karakter: pak_wira, posisi: [1120, 930], skala: 1.1, tangan: [[-128, 120], [112, 193]], ekspresi: netral, lirik: {b1+1.53: [-0.35, 0], b1.akhir: [-0.35, 0]}, id: s3pa2, muncul: b1+1.53, hilang: b1.akhir+0.36}
+      - {properti: nota, posisi: [0, -36], skala: 0.26, nempel: s3pa2.tangan_kiri, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: s3pa2no, muncul: b1+1.53, hilang: b1.akhir+0.36}
+      - {properti: tangan, skala: 0.6, pose: jari, nempel: s3pa2.tangan_kiri, kulit: '#D8A47C', bayang: '#BA8560', id: s3pa2ta, muncul: b1+1.53, hilang: b1.akhir+0.36}
       - {properti: gelap, posisi: [0, 0], kuat: 0.6, warna: '#1B1030', lampu: [[960, 560, 430, 1]], id: s3ge3, muncul: b1+1.53, hilang: b1.akhir+0.36}
       - {properti: bayangan, posisi: {b1.akhir+0.36: [800, 1167.6], b1.akhir+0.9: [800, 1167.6], b1.akhir+1.25: [752, 1167.6]}, lebar: 110, id: s4ba1, muncul: b1.akhir+0.36, hilang: b3-0.29}
       - {karakter: arga, posisi: {b1.akhir+0.36: [800, 930], b1.akhir+0.9: [800, 930], b1.akhir+1.25: [752, 930]}, skala: 1.1, tangan: [[58, 170], [88, 186]], ekspresi: kaget, mulut: {b1.akhir+0.36: datar, b1.akhir+0.8: o, b2-0.1: datar}, lirik: [0.7, 0], id: s4ar2, muncul: b1.akhir+0.36, hilang: b3-0.29}
-      - {properti: lengan_panjang, posisi: {b1.akhir+0.36: [800, 930], b1.akhir+0.9: [800, 930], b1.akhir+1.25: [752, 930]}, skala: 1.1, tangan: [[58, 170], [88, 186]], id: s4le3, muncul: b1.akhir+0.36, hilang: b3-0.29}
+      - {properti: kartu_karyawan, posisi: {b1.akhir+0.36: [800, 888.8], b1.akhir+0.9: [800, 888.8], b1.akhir+1.25: [752, 888.8]}, skala: 0.5, bentuk: pegang, klip: [300, 672.8, 1300, 200], id: s4ka3, muncul: b1.akhir+0.36, hilang: b3-0.29}
+      - {properti: lengan_panjang, posisi: {b1.akhir+0.36: [800, 930], b1.akhir+0.9: [800, 930], b1.akhir+1.25: [752, 930]}, skala: 1.1, tangan: [[58, 170], [88, 186]], jam: '09.41', tarik: [1, 0.05], id: s4le4, muncul: b1.akhir+0.36, hilang: b3-0.29}
       - {properti: bayangan, posisi: [700, 1167.6], lebar: 110, id: s5ba1, muncul: b3-0.29, hilang: b3+1.7}
       - {karakter: arga, posisi: [700, 930], skala: 1.1, tangan: [[58, 170], [88, 186]], ekspresi: kaget, mulut: datar, lirik: [0.8, 0], id: s5ar2a, muncul: b3-0.29, hilang: b3+1.7}
-      - {properti: lengan_panjang, posisi: [700, 930], skala: 1.1, tangan: [[58, 170], [88, 186]], id: s5le3, muncul: b3-0.29, hilang: b3+1.7}
-      - {properti: bayangan, posisi: [1120, 1167.6], lebar: 110, id: s5ba4, muncul: b3-0.29, hilang: b3+1.7}
-      - {karakter: pak_wira, posisi: [1120, 930], skala: 1.1, tangan: {b3-0.29: [[-128, 120], [112, 193]], b3+1.25: [[-128, 120], [112, 193]], b3+1.6: [[-140, 40], [112, 193]]}, ekspresi: netral, lirik: [-0.8, 0], id: s5pa5a, muncul: b3-0.29, hilang: b3+1.7}
-      - {properti: nota, posisi: [0, -36], skala: 0.26, nempel: s5pa5a.tangan_kiri, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: s5no6, muncul: b3-0.29, hilang: b3+1.7}
-      - {properti: tangan, skala: 0.6, pose: jari, nempel: s5pa5a.tangan_kiri, kulit: '#D8A47C', bayang: '#BA8560', id: s5ta7, muncul: b3-0.29, hilang: b3+1.7}
+      - {properti: kartu_karyawan, posisi: [700, 888.8], skala: 0.5, bentuk: pegang, klip: [300, 672.8, 1300, 200], id: s5ka3, muncul: b3-0.29, hilang: b3+1.7}
+      - {properti: lengan_panjang, posisi: [700, 930], skala: 1.1, tangan: [[58, 170], [88, 186]], jam: '09.41', tarik: [1, 0.05], id: s5le4, muncul: b3-0.29, hilang: b3+1.7}
+      - {properti: bayangan, posisi: [1120, 1167.6], lebar: 110, id: s5ba5, muncul: b3-0.29, hilang: b3+1.7}
+      - {karakter: pak_wira, posisi: [1120, 930], skala: 1.1, tangan: {b3-0.29: [[-128, 120], [112, 193]], b3+1.25: [[-128, 120], [112, 193]], b3+1.6: [[-140, 40], [112, 193]]}, ekspresi: netral, lirik: [-0.8, 0], id: s5pa6a, muncul: b3-0.29, hilang: b3+1.7}
+      - {properti: nota, posisi: [0, -36], skala: 0.26, nempel: s5pa6a.tangan_kiri, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: s5no7, muncul: b3-0.29, hilang: b3+1.7}
+      - {properti: tangan, skala: 0.6, pose: jari, nempel: s5pa6a.tangan_kiri, kulit: '#D8A47C', bayang: '#BA8560', id: s5ta8, muncul: b3-0.29, hilang: b3+1.7}
       - {properti: layar, goyang: 2, isi: [{properti: gelap, kuat: 1, warna: '#3A2342', lampu: [], id: is6ge2}, {properti: tangan, posisi: [540, 1130], skala: 2.3, pose: telapak, lengan: '#474D5E', manset: '#FFFFFF', lebar_lengan: 200, kulit: '#D8A47C', bayang: '#BA8560', id: is6ta3}, {properti: nota, posisi: [540, 760], skala: {b3+1.7: 1.3, akhir: 1.38}, tanggal: 2 DES 2019, lunas: 0, lakban: 1, lingkar: 1, id: is6no4}, {properti: tangan, posisi: [540, 1130], skala: 2.3, pose: jari, kulit: '#D8A47C', bayang: '#BA8560', id: is6ta5}], id: s6la1, muncul: b3+1.7}
-      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 31 MAR 2020, b1+0.82: '', b1+1.53: 31 MAR 2020}, jam: {0: '17.33', b1+0.82: '', b1+1.53: '17.33'}}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 31 MAR 2020, b1+0.5: '', b1+1.53: 31 MAR 2020}, jam: {0: '17.33', b1+0.5: '', b1+1.53: '17.33'}}
     efek_suara:
-      - {nama: whoosh, mulai: b1+0.78, keras: 0.08}
+      - {nama: whoosh, mulai: b1+0.46, keras: 0.08}
       - {nama: whoosh, mulai: b1+1.58, keras: 0.06}
       - {nama: detak, mulai: b1.akhir+1.0, keras: 0.4}
       - {nama: kertas_geser, mulai: b3+1.35, keras: 0.35}
@@ -696,48 +706,48 @@ adegan:
       - {properti: pintu_gudang, posisi: [1290, 860], buka: 0, id: s1pi1, hilang: b1-0.29}
       - {properti: bayangan, posisi: [745, 984], lebar: 170, id: s1ba2, hilang: b1-0.29}
       - {karakter: pak_wira, posisi: [745, 900], skala: 1.05, tangan: [[-104, 204], [104, 204]], ekspresi: netral, kaki: tidak, lirik: [0.8, 0], id: s1pa3, hilang: b1-0.29}
-      - {properti: kaki_sila, posisi: [745, 900], skala: 1.05, warna: '#474D5E', gelap: '#3B4150', kulit: '#2B2F3B', id: s1ka4, hilang: b1-0.29}
+      - {properti: kaki_sila, posisi: [745, 900], skala: 1.05, warna: '#474D5E', gelap: '#3B4150', kulit: '#3B2A2A', id: s1ka4, hilang: b1-0.29}
       - {properti: bayangan, posisi: [1170, 984], lebar: 160, id: s1ba5, hilang: b1-0.29}
-      - {karakter: arga, posisi: [1170, 900], skala: 1.05, tangan: [[-74, 122], [84, 186]], ekspresi: ragu, kaki: tidak, mulut: datar, lirik: [-0.4, 0.8], id: s1ar6d, hilang: b1-0.29}
-      - {properti: lengan_panjang, posisi: [1170, 900], skala: 1.05, tangan: [[-74, 122], [84, 186]], id: s1le7, hilang: b1-0.29}
-      - {properti: kaki_sila, posisi: [1170, 900], skala: 1.05, warna: '#3E5077', gelap: '#33436A', id: s1ka8, hilang: b1-0.29}
-      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: taruh, nempel: s1ar6d.tangan_kiri, id: s1ka9, hilang: b1-0.29}
+      - {karakter: arga, posisi: [1170, 900], skala: 1.05, tangan: {0: [[-18, 150], [84, 186]], 0.08: [[-18, 150], [84, 186]], 0.45: [[-74, 122], [84, 186]]}, ekspresi: ragu, kaki: tidak, mulut: datar, lirik: [-0.4, 0.8], id: s1ar6d, hilang: b1-0.29}
+      - {properti: kartu_karyawan, posisi: {0: [1170, 862], 0.08: [1170, 862], 0.45: [1092, 835.5]}, skala: 0.55, bentuk: pegang, id: s1ka7, hilang: b1-0.29}
+      - {properti: lengan_panjang, posisi: [1170, 900], skala: 1.05, tangan: {0: [[-18, 150], [84, 186]], 0.08: [[-18, 150], [84, 186]], 0.45: [[-74, 122], [84, 186]]}, jam: '09.41', tarik: [1, 0.05], id: s1le8, hilang: b1-0.29}
+      - {properti: kaki_sila, posisi: [1170, 900], skala: 1.05, warna: '#3E5077', gelap: '#33436A', kulit: '#3B2A2A', id: s1ka9, hilang: b1-0.29}
       - {properti: gelembung_pikir, posisi: [1150, 230], skala: 1.02, jari: 200, ekor: [0, 186.3], isi: [{properti: tulisan, posisi: [0, -36], teks: AKU DARI, ukuran: 72, warna: '#24304F', tepi: '#FFFFFF', tebal: 6, id: is1tu11}, {properti: tulisan, posisi: [0, 82], teks: '2025', ukuran: 112, warna: '#D9432F', tepi: '#FFFFFF', tebal: 6, id: is1tu12}], cara_muncul: pop, muncul: 0.08, id: s1ge10, hilang: b1-0.29}
       - {properti: pintu_gudang, posisi: [1290, 860], buka: 0, id: s2pi1, muncul: b1-0.29, hilang: b2-0.29}
       - {properti: bayangan, posisi: [1170, 984], lebar: 160, id: s2ba2, muncul: b1-0.29, hilang: b2-0.29}
       - {karakter: arga, posisi: [1170, 900], skala: 1.05, tangan: [[-74, 122], [84, 186]], ekspresi: ragu, kaki: tidak, lirik: {b1-0.29: [-0.2, 0.8], b1-0.1: [-0.2, 0.8], b1+0.1: [-0.8, 0]}, id: s2ar3a, muncul: b1-0.29, hilang: b2-0.29}
-      - {properti: lengan_panjang, posisi: [1170, 900], skala: 1.05, tangan: [[-74, 122], [84, 186]], id: s2le4, muncul: b1-0.29, hilang: b2-0.29}
-      - {properti: kaki_sila, posisi: [1170, 900], skala: 1.05, warna: '#3E5077', gelap: '#33436A', id: s2ka5, muncul: b1-0.29, hilang: b2-0.29}
-      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: taruh, nempel: s2ar3a.tangan_kiri, id: s2ka6, muncul: b1-0.29, hilang: b2-0.29}
+      - {properti: lengan_panjang, posisi: [1170, 900], skala: 1.05, tangan: [[-74, 122], [84, 186]], jam: '09.41', tarik: [1, 0.05], id: s2le4, muncul: b1-0.29, hilang: b2-0.29}
+      - {properti: kaki_sila, posisi: [1170, 900], skala: 1.05, warna: '#3E5077', gelap: '#33436A', kulit: '#3B2A2A', id: s2ka5, muncul: b1-0.29, hilang: b2-0.29}
+      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: pegang, nempel: s2ar3a.tangan_kiri, id: s2ka6, muncul: b1-0.29, hilang: b2-0.29}
       - {properti: gelembung_pikir, posisi: [1150, 230], skala: 1.02, jari: 200, ekor: [0, 186.3], isi: [{properti: tulisan, posisi: [0, -36], teks: AKU DARI, ukuran: 72, warna: '#24304F', tepi: '#FFFFFF', tebal: 6, id: is2tu8}, {properti: tulisan, posisi: [0, 82], teks: '2025', ukuran: 112, warna: '#D9432F', tepi: '#FFFFFF', tebal: 6, id: is2tu9}], hilang: b1+0.5, cara_hilang: meletus, id: s2ge7, muncul: b1-0.29}
       - {properti: pintu_gudang, posisi: [1290, 860], buka: 0, id: s3pi1, muncul: b2-0.29, hilang: b2.akhir+0.001}
       - {properti: bayangan, posisi: [745, 984], lebar: 170, id: s3ba2, muncul: b2-0.29, hilang: b2.akhir+0.001}
       - {karakter: pak_wira, posisi: [745, 900], skala: 1.05, tangan: [[-104, 204], [104, 204]], ekspresi: netral, kaki: tidak, lirik: [0.8, 0], id: s3pa3, muncul: b2-0.29, hilang: b2.akhir+0.001}
-      - {properti: kaki_sila, posisi: [745, 900], skala: 1.05, warna: '#474D5E', gelap: '#3B4150', kulit: '#2B2F3B', id: s3ka4, muncul: b2-0.29, hilang: b2.akhir+0.001}
+      - {properti: kaki_sila, posisi: [745, 900], skala: 1.05, warna: '#474D5E', gelap: '#3B4150', kulit: '#3B2A2A', id: s3ka4, muncul: b2-0.29, hilang: b2.akhir+0.001}
       - {properti: bayangan, posisi: [1170, 984], lebar: 160, id: s3ba5, muncul: b2-0.29, hilang: b2.akhir+0.001}
       - {karakter: arga, posisi: [1170, 900], skala: 1.05, tangan: {b2-0.29: [[-74, 122], [84, 186]], b2+0.1: [[-74, 122], [120, 70]], b2+0.5: [[-74, 122], [70, 110]], b2+0.9: [[-74, 122], [128, 60]], b2+1.3: [[-74, 122], [80, 120]], b2+1.6: [[-74, 122], [84, 186]]}, ekspresi: senang, kaki: tidak, lirik: [-0.8, 0], mulut: senyum, gerak: [{nama: cerita, tangan: tidak}], id: s3ar6, muncul: b2-0.29, hilang: b2.akhir+0.001}
-      - {properti: lengan_panjang, posisi: [1170, 900], skala: 1.05, tangan: {b2-0.29: [[-74, 122], [84, 186]], b2+0.1: [[-74, 122], [120, 70]], b2+0.5: [[-74, 122], [70, 110]], b2+0.9: [[-74, 122], [128, 60]], b2+1.3: [[-74, 122], [80, 120]], b2+1.6: [[-74, 122], [84, 186]]}, id: s3le7, muncul: b2-0.29, hilang: b2.akhir+0.001}
-      - {properti: kaki_sila, posisi: [1170, 900], skala: 1.05, warna: '#3E5077', gelap: '#33436A', id: s3ka8, muncul: b2-0.29, hilang: b2.akhir+0.001}
-      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: taruh, nempel: s3ar6.tangan_kiri, id: s3ka9, muncul: b2-0.29, hilang: b2.akhir+0.001}
+      - {properti: lengan_panjang, posisi: [1170, 900], skala: 1.05, tangan: {b2-0.29: [[-74, 122], [84, 186]], b2+0.1: [[-74, 122], [120, 70]], b2+0.5: [[-74, 122], [70, 110]], b2+0.9: [[-74, 122], [128, 60]], b2+1.3: [[-74, 122], [80, 120]], b2+1.6: [[-74, 122], [84, 186]]}, jam: '09.41', tarik: [1, 0.05], id: s3le7, muncul: b2-0.29, hilang: b2.akhir+0.001}
+      - {properti: kaki_sila, posisi: [1170, 900], skala: 1.05, warna: '#3E5077', gelap: '#33436A', kulit: '#3B2A2A', id: s3ka8, muncul: b2-0.29, hilang: b2.akhir+0.001}
+      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: pegang, nempel: s3ar6.tangan_kiri, id: s3ka9, muncul: b2-0.29, hilang: b2.akhir+0.001}
       - {properti: pintu_gudang, posisi: [1290, 860], buka: 0, id: s4pi1, muncul: b2.akhir+0.001, hilang: b3.akhir+0.001}
       - {properti: bayangan, posisi: [745, 984], lebar: 170, id: s4ba2, muncul: b2.akhir+0.001, hilang: b3.akhir+0.001}
       - {karakter: pak_wira, posisi: [745, 900], skala: 1.05, tangan: [[-104, 204], [104, 204]], ekspresi: netral, kaki: tidak, lirik: {b2.akhir+0.001: [0.8, 0], b2.akhir+0.1: [0.8, 0], b3-0.02: [0.7, 0.75]}, id: s4pa3, muncul: b2.akhir+0.001, hilang: b3.akhir+0.001}
-      - {properti: kaki_sila, posisi: [745, 900], skala: 1.05, warna: '#474D5E', gelap: '#3B4150', kulit: '#2B2F3B', id: s4ka4, muncul: b2.akhir+0.001, hilang: b3.akhir+0.001}
+      - {properti: kaki_sila, posisi: [745, 900], skala: 1.05, warna: '#474D5E', gelap: '#3B4150', kulit: '#3B2A2A', id: s4ka4, muncul: b2.akhir+0.001, hilang: b3.akhir+0.001}
       - {properti: pintu_gudang, posisi: [1290, 860], buka: 0, id: s5pi1, muncul: b3.akhir+0.001, hilang: b5-0.29}
       - {properti: bayangan, posisi: [1170, 984], lebar: 160, id: s5ba2, muncul: b3.akhir+0.001, hilang: b5-0.29}
       - {karakter: arga, posisi: [1170, 900], skala: 1.05, tangan: [[-74, 122], [84, 186]], ekspresi: sedih, kaki: tidak, lirik: {b3.akhir+0.001: [-0.8, 0], b4+0.3: [-0.8, 0], b4+0.55: [-0.3, 0.9], b4+0.75: [-0.8, 0]}, id: s5ar3a, muncul: b3.akhir+0.001, hilang: b5-0.29}
-      - {properti: lengan_panjang, posisi: [1170, 900], skala: 1.05, tangan: [[-74, 122], [84, 186]], id: s5le4, muncul: b3.akhir+0.001, hilang: b5-0.29}
-      - {properti: kaki_sila, posisi: [1170, 900], skala: 1.05, warna: '#3E5077', gelap: '#33436A', id: s5ka5, muncul: b3.akhir+0.001, hilang: b5-0.29}
-      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: taruh, nempel: s5ar3a.tangan_kiri, id: s5ka6, muncul: b3.akhir+0.001, hilang: b5-0.29}
+      - {properti: lengan_panjang, posisi: [1170, 900], skala: 1.05, tangan: [[-74, 122], [84, 186]], jam: '09.41', tarik: [1, 0.05], id: s5le4, muncul: b3.akhir+0.001, hilang: b5-0.29}
+      - {properti: kaki_sila, posisi: [1170, 900], skala: 1.05, warna: '#3E5077', gelap: '#33436A', kulit: '#3B2A2A', id: s5ka5, muncul: b3.akhir+0.001, hilang: b5-0.29}
+      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: pegang, nempel: s5ar3a.tangan_kiri, id: s5ka6, muncul: b3.akhir+0.001, hilang: b5-0.29}
       - {properti: pintu_gudang, posisi: [1290, 860], buka: 0, id: s6pi1, muncul: b5-0.29}
       - {properti: bayangan, posisi: [745, 984], lebar: 170, id: s6ba2, muncul: b5-0.29}
       - {karakter: pak_wira, posisi: [745, 900], skala: 1.05, tangan: [[-104, 204], [104, 204]], ekspresi: netral, kaki: tidak, mulut: {b5-0.29: datar, b5-0.05: senyum}, lirik: [0.8, 0], alis: 0, id: s6pa3, muncul: b5-0.29}
-      - {properti: kaki_sila, posisi: [745, 900], skala: 1.05, warna: '#474D5E', gelap: '#3B4150', kulit: '#2B2F3B', id: s6ka4, muncul: b5-0.29}
+      - {properti: kaki_sila, posisi: [745, 900], skala: 1.05, warna: '#474D5E', gelap: '#3B4150', kulit: '#3B2A2A', id: s6ka4, muncul: b5-0.29}
       - {properti: bayangan, posisi: [1170, 984], lebar: 160, id: s6ba5, muncul: b5-0.29}
       - {karakter: arga, posisi: [1170, 900], skala: 1.05, tangan: [[-74, 122], [84, 186]], ekspresi: sedih, kaki: tidak, mulut: datar, lirik: [-0.2, 0.95], id: s6ar6, muncul: b5-0.29}
-      - {properti: lengan_panjang, posisi: [1170, 900], skala: 1.05, tangan: [[-74, 122], [84, 186]], id: s6le7, muncul: b5-0.29}
-      - {properti: kaki_sila, posisi: [1170, 900], skala: 1.05, warna: '#3E5077', gelap: '#33436A', id: s6ka8, muncul: b5-0.29}
-      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: taruh, nempel: s6ar6.tangan_kiri, id: s6ka9, muncul: b5-0.29}
+      - {properti: lengan_panjang, posisi: [1170, 900], skala: 1.05, tangan: [[-74, 122], [84, 186]], jam: '09.41', tarik: [1, 0.05], id: s6le7, muncul: b5-0.29}
+      - {properti: kaki_sila, posisi: [1170, 900], skala: 1.05, warna: '#3E5077', gelap: '#33436A', kulit: '#3B2A2A', id: s6ka8, muncul: b5-0.29}
+      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: pegang, nempel: s6ar6.tangan_kiri, id: s6ka9, muncul: b5-0.29}
       - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 31 MAR 2020}, jam: {0: '17.45'}}
     efek_suara:
       - {nama: pop, mulai: 0.08, keras: 0.12}
@@ -777,16 +787,16 @@ adegan:
       - {properti: pintu_gudang, posisi: [1290, 860], buka: 0, id: s1pi1, hilang: b1.akhir+0.001}
       - {properti: bayangan, posisi: [780, 1167.6], lebar: 110, id: s1ba2, hilang: b1.akhir+0.001}
       - {karakter: arga, posisi: [780, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], ekspresi: sedih, lirik: {0: [0.6, 0], b1+1.0: [0.6, 0], b1+1.2: [0.7, -0.5]}, id: s1ar3, hilang: b1.akhir+0.001}
-      - {properti: lengan_panjang, posisi: [780, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], id: s1le4, hilang: b1.akhir+0.001}
-      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: taruh, nempel: s1ar3.tangan_kiri, id: s1ka5, hilang: b1.akhir+0.001}
+      - {properti: lengan_panjang, posisi: [780, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], jam: '09.41', tarik: [1, 0.05], id: s1le4, hilang: b1.akhir+0.001}
+      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: pegang, nempel: s1ar3.tangan_kiri, id: s1ka5, hilang: b1.akhir+0.001}
       - {properti: foto, posisi: [1190, 560], skala: 0.62, lebar: 440, tinggi: 540, warna: '#BFE0DA', isi: [{karakter: nala, posisi: [0, 250], skala: 1.35, ekspresi: senyum, alfa: 0.13, id: is1na7a}], cara_muncul: pop, muncul: b1+0.95, putar: 0.03, id: s1fo6, hilang: b1.akhir+0.001}
       - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [560, 440], teks: 'NALA, KEPONAKANKU', ukuran: 64, warna: '#24304F', cara_muncul: pop, putar: -0.02, muncul: b1+1.0, id: is1la9}], id: s1la8, hilang: b1.akhir+0.001}
       - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#221A33', lampu: [], id: is2ge2}, {properti: gelap, kuat: 0.0, warna: '#221A33', lampu: [], id: is2ge3}, {properti: tangan, posisi: [540, 1160], skala: 1.85, pose: punggung, putar: 0.12, tekuk: 1, tali: ya, id: is2ta4}, {properti: arloji, posisi: [540, 1160], skala: 0.9, jam: '09.41', tahun: '', gores: ya, tali: tidak, id: is2ar5}, {properti: lengan_baju, posisi: [502, 1473], skala: 1.85, putar: 0.12, id: is2le6}, {properti: tulisan, posisi: [270, 385], teks: NYALA, ukuran: 76, warna: '#FFFFFF', tebal: 20, muncul: b2-0.05, id: is2tu7}, {properti: tulisan, posisi: [270, 520], teks: '2015', ukuran: 140, warna: '#6FE3FF', tebal: 26, muncul: b2-0.05, cara_muncul: pop, id: is2tu8}, {properti: panah, posisi: [532, 475], skala: 0.95, muncul: b2+0.75, cara_muncul: pop, id: is2pa9}, {properti: tulisan, posisi: [540, 680], teks: +10 TAHUN, ukuran: 84, warna: '#FFD84D', tebal: 22, muncul: b2+0.75, cara_muncul: pop, id: is2tu10}, {properti: tulisan, posisi: [810, 385], teks: NYALA LAGI, ukuran: 66, warna: '#FFFFFF', tebal: 20, muncul: b2+1.35, id: is2tu11}, {properti: tulisan, posisi: [810, 520], teks: '2025', ukuran: 140, warna: '#6FE3FF', tebal: 26, muncul: b2+1.35, cara_muncul: pop, id: is2tu12}], id: s2la1, muncul: b1.akhir+0.001, hilang: b3-0.29}
       - {properti: pintu_gudang, posisi: [1290, 860], buka: 0, id: s3pi1, muncul: b3-0.29, hilang: b3+1.55}
       - {properti: bayangan, posisi: [780, 1167.6], lebar: 110, id: s3ba2, muncul: b3-0.29, hilang: b3+1.55}
       - {karakter: arga, posisi: [780, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], ekspresi: ragu, mulut: datar, lirik: [0.7, 0], id: s3ar3, muncul: b3-0.29, hilang: b3+1.55}
-      - {properti: lengan_panjang, posisi: [780, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], id: s3le4, muncul: b3-0.29, hilang: b3+1.55}
-      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: taruh, nempel: s3ar3.tangan_kiri, id: s3ka5, muncul: b3-0.29, hilang: b3+1.55}
+      - {properti: lengan_panjang, posisi: [780, 930], skala: 1.1, tangan: [[-72, 104], [96, 182]], jam: '09.41', tarik: [1, 0.05], id: s3le4, muncul: b3-0.29, hilang: b3+1.55}
+      - {properti: kartu_karyawan, posisi: [0, 30], skala: 0.55, bentuk: pegang, nempel: s3ar3.tangan_kiri, id: s3ka5, muncul: b3-0.29, hilang: b3+1.55}
       - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#221A33', lampu: [], id: is4ge2}, {properti: tulisan, posisi: [270, 470], teks: '2015', ukuran: 140, warna: '#FFD84D', tebal: 28, id: is4tu3}, {properti: tulisan, posisi: [810, 470], teks: '2025', ukuran: 140, warna: '#6FE3FF', tebal: 28, id: is4tu4}, {properti: panah, posisi: [540, 425], skala: 0.9, putar: 3.14159, id: is4pa5}, {properti: foto, posisi: [540, 930], skala: 1.02, lebar: 440, tinggi: 540, warna: '#BFE0DA', isi: [{karakter: nala, posisi: [0, 250], skala: 1.35, ekspresi: senyum, alfa: {b3+1.55: 0.13, b3+2.8: 0.13, b3+3.3: 1}, id: iis4na7a}], putar: -0.02, id: is4fo6}], id: s4la1, muncul: b3+1.55, hilang: b4-0.29}
       - {properti: pintu_gudang, posisi: [1290, 860], buka: 0, id: s5pi1, muncul: b4-0.29, hilang: b4+2.76}
       - {properti: bayangan, posisi: [1160, 1167.6], lebar: 110, id: s5ba2, muncul: b4-0.29, hilang: b4+2.76}
@@ -794,9 +804,10 @@ adegan:
       - {properti: pintu_gudang, posisi: [1290, 860], buka: 0, id: s6pi1, muncul: b4+2.76}
       - {properti: bayangan, posisi: [790, 1167.6], lebar: 110, id: s6ba2, muncul: b4+2.76}
       - {karakter: arga, posisi: [790, 930], skala: 1.1, tangan: {b4+2.76: [[-72, 104], [96, 182]], akhir: [[-72, 104], [96, 182]]}, ekspresi: haru, mulut: datar, lirik: {b4+2.76: [0.6, -0.3], b4+3.5: [0.6, -0.3], b4+3.8: [0.5, 0]}, id: s6ar3b, muncul: b4+2.76}
-      - {properti: lengan_panjang, posisi: [790, 930], skala: 1.1, tangan: {b4+2.76: [[-72, 104], [96, 182]], akhir: [[-72, 104], [96, 182]]}, id: s6le4, muncul: b4+2.76}
+      - {properti: lengan_panjang, posisi: [790, 930], skala: 1.1, tangan: {b4+2.76: [[-72, 104], [96, 182]], akhir: [[-72, 104], [96, 182]]}, jam: '09.41', tarik: [1, 0.05], id: s6le4, muncul: b4+2.76}
       - {karakter: pak_wira, posisi: [1060, 930], skala: 1.1, tangan: {b4+2.76: [[-112, 193], [112, 193]], b4+3.0: [[-112, 193], [112, 193]], b4+3.35: [[-186, 14], [112, 193]]}, ekspresi: netral, lirik: [-0.8, 0.1], id: s6pa5b, muncul: b4+2.76}
-      - {properti: kartu_karyawan, posisi: {b4+2.76: [715, 850], b4.akhir-0.35: [715, 850], b4.akhir+0.05: [690, 1175]}, skala: {b4+2.76: 0.55, b4.akhir-0.35: 0.55, b4.akhir+0.05: 0.62}, bentuk: taruh, putar: {b4+2.76: 0, b4.akhir-0.35: 0, b4.akhir+0.05: 0.5}, id: s6ka6, muncul: b4+2.76}
+      - {properti: kartu_karyawan, posisi: [715, 850], skala: 0.55, bentuk: pegang, hilang: b4.akhir-0.35, id: s6ka6, muncul: b4+2.76}
+      - {properti: kartu_karyawan, posisi: {b4.akhir-0.35: [715, 850], b4.akhir+0.05: [690, 1175]}, skala: {b4.akhir-0.35: 0.55, b4.akhir+0.05: 0.62}, bentuk: taruh, muncul: b4.akhir-0.35, putar: {b4.akhir-0.35: 0, b4.akhir+0.05: 0.5}, id: s6ka7}
       - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 31 MAR 2020}, jam: {0: '19.00'}}
     efek_suara:
       - {nama: pop, mulai: b1+0.95, keras: 0.12}
