@@ -8,3 +8,7 @@
 ## Naskah (30 Des 2026)
 
 "approve". Tidak ada revisi dari user.
+
+## Video (30 Des 2026)
+
+"Approve ep 13, push main". Tidak ada revisi dari user.
