@@ -1,0 +1,312 @@
+# Cak GPT · episode 17 dari 20 · lega, lalu lucu · pola naskah.md §11 dan §12
+# Satu garis: Arga jujur ke Dito waktu nggak ada untungnya lagi, dan itu yang bikin temannya balik; AI yang mereka rilis malah nggak bisa bilang "nggak tahu".
+# Siapa: Arga di depan kelas Dito, sebelum ngaku.
+# Aturannya: siapa yang berani bilang "nggak tahu", dia jujur. Arga selalu ngarang tiap ditanya "kok lu tahu?"; Cak GPT juga nggak pernah bilang nggak tahu.
+# Yang dikira: Dito luluh karena permintaan maaf yang bagus. Yang ternyata: yang bikin dia balik justru "Nggak tahu."
+# Yang tersisa: Cak GPT belum bisa bilang itu, dan sejuta orang lagi nanya.
+# Sebab akibat: contekan habis, AI Manila duluan (ep 16) > lomba > Dito mendaftarkan Wulan > Wulan sendiri yang setuju > Arga keceplosan "Kali ini nggak" > sudah dapat izinnya, tapi balik lagi dan ngaku > Mbah nyoba > peluncuran: Arga bilang dia nggak bisa bikin AI, namanya dicopot > tos > sejuta orang > Arga nanya garam buat semangkuk sop > satu kilo.
+# Kenapa Dito mendaftarkan Wulan ke lomba Arga: di ep 16 tangannya udah naik setengah. Kelihatan lagi di kilas `tos`.
+# Bedanya sama ide Laras: Sangu dan kopi diambil Arga dari ingatan, tanpa bilang. Cak GPT nggak ada di ingatannya, yang punya ditanya dulu, dan namanya ditulis paling atas.
+# Papan di pojok kanan: BOHONG: 8 TAHUN sampai Arga ngaku, lalu jadi 0. Dari `garam`: PEMAKAI CAK GPT. Tos sengaja sebelum ada angka pemakai.
+# "Ya udah" di ep 14 kata Dito waktu pergi; di `tos` jadi kata waktu dia balik.
+# Mbah orang yang paling pinter di `garam`: dia langsung tahu jawabannya ngawur. Nggak ada yang ngetawain Mbah atau bahasanya.
+# Bahasa Jawa: Mbah ngoko, wajar buat orang tua ke yang lebih muda, dengan "sampeyan" yang ramah; Cak GPT krama ke Mbah ("nopo"), Indonesia ke Arga. Subtitlenya bahasa Indonesia (`teks`).
+#   putuku = cucuku · nggawe = bikin · sampeyan = kamu · sik = sebentar · durung tekan = belum sampai · mantuku = menantuku · sak kilo = sekilo · ngawur = asal
+# Karangan: lombanya, Wulan, jumlah pemakainya. 2023 sesuai timeline.md §5. Pupuk (ep 18) cuma kelihatan sekilas di layar, nggak diucapkan.
+# Wulan, Mbah, Cak GPT di kit baru suaranya, belum bisa digambar. Latar SMK dan pasar belum ada; `latar` di bawah cuma pengganti.
+judul: Cak GPT
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: hangat, tempo: 100, geser: 2}
+penutup: ../../penutup/naskah.yaml
+
+adegan:
+
+  - id: pembuka
+    catatan: >
+      (Latar nanti: SMK.) Tulisan "EPISODE 17 · CAK GPT" sejak detik nol. Frame pertama jadi sampul: lorong sekolah, Arga berjas mengintip dari jendela kelas, keringatan, buku catatan bersampul JANGAN DIBUKA dipeluk di dada; di dalam, Dito berkemeja guru menulis di papan tulis, belum lihat dia, label DITO, SAHABATKU. Papan BOHONG: 8 TAHUN muncul di pojok kanan di "delapan tahun", tinggal di situ sampai `ngaku`. Di b2 label DARI 2025, kilas satu gambar: Arga keluar dari pintu lift ke 2015, jam emas di tangannya, karung uang jatuh di belakangnya. G-11: badan utuh sampai kaki. Pojok: 21 NOV 2023, 10.00.
+    latar: {nama: kantor_startup}
+    awal: 0.1
+    akhir: 0.1
+    musik: pembuka
+    naskah:
+      - narasi: "Delapan tahun aku bohong ke Dito, sahabatku."
+        emosi: takut
+        jeda: 0.12
+      - narasi: "Aku dari 2025, kaya dari nyontek masa depan."
+        ucap: "Aku dari dua ribu dua lima, kaya dari nyontek masa depan."
+        emosi: tenang
+
+  - id: feeling
+    catatan: >
+      Kilas ep 14, label 2019, SEBELUM WABAH, warnanya lebih gelap. Dito kecil di depan dinding kardus MASKER, Arga di belakangnya. b2 dan b3 kata yang sama dengan ep 14, gambarnya sama juga. Di b4 pintunya menutup, tinggal kartu karyawan Dito di atas kardus. G-11: badan utuh sampai kaki. Papan BOHONG: 8 TAHUN. Pojok: 31 DES 2019, 23.40.
+    latar: {nama: gudang}
+    awal: 0.1
+    akhir: 0.15
+    musik: pelan
+    naskah:
+      - narasi: "Aku beli masker segudang, sebelum ada wabah."
+        emosi: tenang
+        jeda: 0.12
+      - dialog: "Kok lu tahu?"
+        oleh: dito
+        emosi: penasaran
+        jeda: 0.3
+      - dialog: "Feeling aja."
+        oleh: arga
+        emosi: datar
+        jeda: 0.3
+      - narasi: "Dito pergi."
+        emosi: sedih
+
+  - id: lomba
+    catatan: >
+      Balik ke 2023. Di b1 Arga membalik halaman terakhir buku contekannya: kosong; di "AI-ku" dua HP berjajar, label MANILA dikerubungi orang (muka robot AI dari ep 16), label PUNYAKU sendirian, berdebu. Di b2 poster LOMBA AI ANTAR SMK; di "Juaranya" satu layar penuh, kertas juara: JUARA 1: CAK GPT, PEMBUAT: WULAN, GURU: DITO; nama Dito dilingkari. Papan BOHONG: 8 TAHUN. Pojok: 13 NOV 2023.
+    latar: {nama: kantor_startup}
+    awal: 0.1
+    akhir: 0.1
+    naskah:
+      - narasi: "Sekarang contekanku habis. AI-ku keduluan Manila."
+        emosi: sedih
+        jeda: 0.12
+      - narasi: "Jadi aku nyari ide lewat lomba. Juaranya murid Dito."
+        emosi: kaget
+
+  - id: kelas
+    catatan: >
+      (Latar nanti: SMK, kelas komputer.) Arga masuk, tangannya sudah mau naik buat tos, lalu turun lagi; Dito nggak marah, nggak senyum juga. Di b1 Wulan, seragam SMK, menyalami Arga, label WULAN, KELAS 11; Dito buang muka. Di b2 HP-nya satu layar penuh: muka Cak GPT, bulat, ramah, berkumis kecil (gambar sendiri, tanpa merek), label CAK = ABANG, DI JAWA TIMUR. Di b3 kiri: robot AI Manila dengan anak muda joget, label BELAJAR DARI TIKTUK. Di b4 kanan: foto Mbah, sanggul putih, senyum, label MBAH-NYA WULAN. Di b5 Arga membolak-balik buku contekannya: nggak ada Mbah di halaman mana pun. Di b6 Wulan bangga, dua jempol. Di b7 Dito bicara ke Wulan, matanya ke Arga. Jeda b7 muka Arga. G-11: Arga kiri, Wulan tengah, Dito kanan, badan utuh sampai kaki. Papan BOHONG: 8 TAHUN. Pojok: 21 NOV 2023, 10.05.
+    latar: {nama: kantor_startup}
+    awal: 0.1
+    akhir: 0.2
+    musik: pelan
+    naskah:
+      - dialog: "Saya Wulan. Pak Dito saya paksa ikut!"
+        oleh: wulan
+        emosi: semangat
+        jeda: 0.12
+      - dialog: "Ini Cak GPT. 'Cak' itu artinya abang."
+        ucap: "Ini Cak Ji Pi Ti. Cak itu artinya abang."
+        oleh: wulan
+        emosi: semangat
+        jeda: 0.12
+      - dialog: "AI Manila cuma ngerti bahasa anak TikTuk."
+        oleh: wulan
+        emosi: tenang
+        jeda: 0.12
+      - dialog: "Cak GPT ngerti bahasa Jawa, buat Mbah saya."
+        ucap: "Cak Ji Pi Ti ngerti bahasa Jawa, buat Mbah saya."
+        oleh: wulan
+        emosi: hangat
+        jeda: 0.2
+      - dialog: "Aku nggak kepikiran."
+        oleh: arga
+        emosi: bingung
+        jeda: 0.12
+      - dialog: "Cak GPT nggak pernah bilang nggak tahu, Pak!"
+        ucap: "Cak Ji Pi Ti nggak pernah bilang nggak tahu, Pak!"
+        oleh: wulan
+        emosi: semangat
+        jeda: 0.4
+      - dialog: "Kayak teman saya."
+        oleh: dito
+        emosi: datar
+        jeda: 0.3
+
+  - id: syarat
+    catatan: >
+      Sambungan. Di b1 gambar layar aplikasi GOTONG, di dalamnya CAK GPT, tulisan paling atas dan paling besar: PEMBUAT: WULAN. Di b2 Wulan sendiri yang memutuskan: dia menandatangani kertas izinnya; di "dicolong" kilas ep 5 sekejap: struk bergambar SANGU punya Laras, dibuang. Di b4 Dito mengangkat satu alis; Arga sadar dia keceplosan. Sesudah b4 bel sekolah bunyi, Wulan keluar bareng teman-temannya. G-11: Arga kiri, Wulan tengah, Dito kanan, badan utuh sampai kaki. Papan BOHONG: 8 TAHUN. Pojok: 21 NOV 2023, 10.10.
+    latar: {nama: kantor_startup}
+    awal: 0.15
+    akhir: 0.3
+    musik: pelan
+    naskah:
+      - dialog: "Boleh dipasang di aplikasiku? Pakai namamu."
+        oleh: arga
+        emosi: semangat
+        jeda: 0.12
+      - dialog: "Boleh. Asal nggak dicolong, ya, Pak."
+        oleh: wulan
+        emosi: senang
+        jeda: 0.3
+      - dialog: "Nggak. Kali ini nggak."
+        oleh: arga
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Kali ini?"
+        oleh: dito
+        emosi: penasaran
+
+  - id: ngaku
+    catatan: >
+      Kelas kosong, tinggal berdua. Musik mati. Di b1 Dito menghapus papan tulis, nggak lihat Arga. Arga sudah dapat yang dia cari dan sudah di pintu, kertas izin Wulan di tangan; dia berhenti, balik, dan menaruh kertas itu di meja Dito: sesudah ini Dito boleh menyuruh Wulan batal. Nggak ada yang minta dia jujur. Di b3 bukunya disodorkan, sampul JANGAN DIBUKA; Dito membukanya. Di "nyontek" halaman SANGU, KOPI, TIKTUK, di sebelahnya struk Laras. Di b4 garis tepi anak kecil. Di b5 Dito berhenti membalik halaman dan baru sekarang melihat Arga; Pak Wira dulu nggak pernah nanya ini. Sesudah b6 sunyi: label NALA; jari Dito membalik halaman lagi, berhenti di 2020: WABAH, MASKER HABIS; papan BOHONG turun 8, 5, 2, 0. G-11: dua-duanya duduk mulai b3, kaki kelihatan. Pojok: 21 NOV 2023, 10.15.
+    latar: {nama: kantor_startup}
+    awal: 0.15
+    akhir: 0.1
+    musik: mati
+    naskah:
+      - dialog: "Wulan udah setuju. Sana, pulang."
+        oleh: dito
+        emosi: datar
+        jeda: 0.5
+      - dialog: "Masker itu bukan feeling, Dit."
+        oleh: arga
+        emosi: takut
+        jeda: 0.3
+      - dialog: "Aku dari 2025. Semua ideku nyontek."
+        ucap: "Aku dari dua ribu dua lima. Semua ideku nyontek."
+        oleh: arga
+        emosi: takut
+        jeda: 0.3
+      - dialog: "Gara-gara itu, keponakanku nggak jadi lahir."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.4
+      - dialog: "Namanya siapa?"
+        oleh: dito
+        emosi: hangat
+        jeda: 0.3
+      - dialog: "Nala."
+        oleh: arga
+        emosi: haru
+        jeda: 1.4
+
+  - id: pantesan
+    catatan: >
+      Sambungan, masih sunyi. b1 pelan, matanya masih di buku. Jeda b1 hampir satu detik; dia menutup bukunya. b2 nggak marah, cuma capek; kilas ep 14 sekejap: kartu karyawannya di atas kardus. Di b4 dia nggak lihat Arga. Di b5 dia mengembalikan bukunya. Kertas izin Wulan masih di meja, nggak dia sobek; sesudah b7 dia yang menyodorkannya balik ke Arga. Jeda b5: telunjuk Arga sudah naik mau ngarang; telunjuknya turun. b6 pelan. Di b7 Dito senyum pertama kali, sedikit, dan berdiri. Musik masuk lagi sesudah b7. G-11: kaki kelihatan. Papan BOHONG: 0. Pojok: 21 NOV 2023, 11.40.
+    latar: {nama: kantor_startup}
+    awal: 0.1
+    akhir: 0.3
+    musik: mati
+    naskah:
+      - dialog: "Pantesan. Gudang masker."
+        oleh: dito
+        emosi: datar
+        jeda: 0.8
+      - dialog: "Bertahun-tahun gue mikir, salah gue apa."
+        oleh: dito
+        emosi: sedih
+        jeda: 0.4
+      - dialog: "Aku yang salah. Maaf."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.4
+      - dialog: "Belum gue maafin."
+        oleh: dito
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Cak GPT bakal laku, nggak?"
+        ucap: "Cak Ji Pi Ti bakal laku, nggak?"
+        oleh: dito
+        emosi: penasaran
+        jeda: 0.7
+      - dialog: "Nggak tahu."
+        oleh: arga
+        emosi: takut
+        jeda: 0.4
+      - dialog: "Nah. Itu baru jujur."
+        oleh: dito
+        emosi: hangat
+
+  - id: pasar
+    catatan: >
+      (Latar nanti: pasar.) Pasar pagi, musik ceria pelan. Mbah di warung sopnya, sanggul putih, kebaya bunga, celemek, label PASAR dan MBAH, JUALAN SOP; HP disandarkan ke botol kecap, muka Cak GPT di layarnya. Arga dan Dito berdiri menunggu, Wulan di belakang Mbah dengan laptop, mengetik terus. Mbah bicara ke HP itu seperti ke tetangga, sambil memotong wortel. Subtitle bahasa Indonesia, label kecil BAHASA JAWA. Sesudah b4, tanpa kata: jari Wulan berhenti; dia menutup laptopnya, duduk di sebelah Mbah, dan ikut memotong wortel. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 2 DES 2023, 07.00.
+    latar: {nama: warung}
+    awal: 0.2
+    akhir: 0.7
+    subtitle: polos
+    naskah:
+      - narasi: "Yang nyoba duluan, Mbah-nya Wulan."
+        emosi: semangat
+        jeda: 0.12
+      - dialog: "Putuku sibuk terus, Cak."
+        teks: "Cucuku sibuk terus, Cak."
+        oleh: mbah
+        emosi: sedih
+        jeda: 0.12
+      - dialog: "Sibuk nopo, Mbah?"
+        teks: "Sibuk apa, Mbah?"
+        oleh: cak_gpt
+        emosi: hangat
+        jeda: 0.4
+      - dialog: "Nggawe sampeyan."
+        teks: "Bikin kamu."
+        oleh: mbah
+        emosi: datar
+
+  - id: antre
+    catatan: >
+      Label TIGA JAM KEMUDIAN. Gambar yang sama; Mbah masih bicara, wortelnya sudah segunung. Di belakang Arga antre dua belas orang tua lain, membawa bangku sendiri. Di b2 Mbah mengangkat satu telunjuk tanpa menoleh. Sesudahnya Arga ikut mengambil bangku. G-11: badan utuh sampai kaki. Pojok: 2 DES 2023, 10.00.
+    latar: {nama: warung}
+    awal: 0.4
+    akhir: 0.3
+    subtitle: polos
+    naskah:
+      - dialog: "Mbah, gantian, ya?"
+        oleh: arga
+        emosi: tenang
+        jeda: 0.3
+      - dialog: "Sik. Durung tekan mantuku."
+        teks: "Sebentar. Belum sampai cerita menantuku."
+        oleh: mbah
+        emosi: tegas
+
+  - id: tos
+    catatan: >
+      Panggung kecil hari peluncuran di kantor GoTong, wartawan dan kamera; belum ada angka pemakai. Spanduk besar: CAK GPT, BIKINAN ARGA SI JENIUS. Pak Wira, label PAK WIRA, BOS BESARKU, menyodorkan mik ke Arga (cuma gambar, tanpa kalimat). Di b1 semua orang tepuk tangan ke Arga; Dito di pinggir panggung berhenti senyum. Di b2 Arga bicara ke mik itu, semua kamera nyala; di "Wulan" dia menarik Wulan ke tengah. Harganya kelihatan: tepuk tangan berhenti, tulisan SI JENIUS dicopot dari spanduk dan diganti WULAN, Pak Wira menutup jasnya, nggak senyum. Jeda b2: Dito di pinggir panggung; kilas ep 16 sekejap, label 2022: dia di depan TV, tangannya naik setengah. Di b3 tangan yang sama naik sampai penuh. Tos beneran, keras, satu layar penuh; dua-duanya mengibas tangan kesakitan. G-11: Arga kiri, Dito kanan, badan utuh sampai kaki. Pojok: 4 DES 2023, 09.00.
+    latar: {nama: panggung_peluncuran}
+    awal: 0.3
+    akhir: 0.4
+    naskah:
+      - narasi: "Hari peluncuran. Kata Pak Wira, Cak GPT bikinanku."
+        ucap: "Hari peluncuran. Kata Pak Wira, Cak Ji Pi Ti bikinanku."
+        emosi: takut
+        jeda: 0.2
+      - dialog: "Saya nggak bisa bikin AI, Pak. Ini punya Wulan."
+        oleh: arga
+        emosi: tegas
+        jeda: 0.7
+      - dialog: "Ya udah. Sini, tos."
+        oleh: dito
+        emosi: hangat
+
+  - id: garam
+    catatan: >
+      (Latar nanti: pasar.) Label SEBULAN KEMUDIAN. Di b1 papan PEMAKAI CAK GPT berputar sampai 1.000.000, tinggal di situ sampai akhir; HP-HP kecil, orang tua dari macam-macam daerah lagi ngobrol. Lalu warung Mbah, penuh orang makan. Arga memegang SATU mangkuk sop biasa, mencicipi, mukanya: hambar; dia menoleh ke HP di sebelah botol kecap. Di b3 muka Cak GPT yakin sekali; label 1 KG, sebungkus garam sekilo jatuh di sebelah mangkuk itu, lebih besar dari mangkuknya. Jeda b3: muka Arga. Di b4 Mbah bertolak pinggang ke HP itu, menabur sejumput ke mangkuk Arga; sewarung ketawa, Arga paling keras. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 31 DES 2023, 08.00.
+    latar: {nama: warung}
+    awal: 0.1
+    akhir: 0.3
+    subtitle: polos
+    naskah:
+      - narasi: "Sebulan kemudian, sejuta orang pakai."
+        emosi: semangat
+        jeda: 0.3
+      - dialog: "Cak, garam buat semangkuk sop berapa?"
+        oleh: arga
+        emosi: penasaran
+        jeda: 0.2
+      - dialog: "Satu kilo, Mas."
+        oleh: cak_gpt
+        emosi: tenang
+        jeda: 0.5
+      - dialog: "Sak kilo? Ngawur, Cak!"
+        teks: "Sekilo? Ngawur, Cak!"
+        oleh: mbah
+        emosi: kaget
+
+  - id: ngarang
+    catatan: >
+      Sambungan. Musik menipis, ketawanya di belakang pelan-pelan hilang. Di b1 Dito menaruh mangkuknya; Wulan nggak ikut ketawa; di "yang lain" papan PEMAKAI CAK GPT: 1.000.000 membesar, senyum Arga habis. Jeda b1: HP itu satu layar penuh, muka Cak GPT ramah, sama persis dengan waktu bilang satu kilo; di bawahnya pertanyaan orang masuk beruntun, makin cepat, dan yang terakhir berhenti di tengah: CAK, PUPUK BUAT SAWAH SAYA BERAPA? Di b2 dia tersenyum; titik tiga: CAK GPT SEDANG MENGETIK. Itu gambar terakhirnya, langsung ke penutup follow dan lonceng. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 31 DES 2023, 08.02.
+    latar: {nama: warung}
+    awal: 0.1
+    akhir: 0.2
+    musik: pelan
+    naskah:
+      - dialog: "Mbah tahu itu salah. Kalau yang lain percaya?"
+        oleh: dito
+        emosi: datar
+        jeda: 0.7
+      - dialog: "Ada yang mau nanya lagi?"
+        oleh: cak_gpt
+        emosi: senang
