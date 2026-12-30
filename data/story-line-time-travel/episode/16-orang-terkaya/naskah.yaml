@@ -42,14 +42,14 @@ adegan:
 
   - id: menang
     catatan: >
-      Label besar SETAHUN SEBELUMNYA. Kantor, siang, musik ceria. Di b2 layar besar kantor: peta Filipina, TIKTUK NOMOR 1 DI MANILA; Arga lompat dengan tangan di atas. Di b3 Sari nggak menoleh dari laptopnya; tangannya saja yang naik, tos-nya tepat dan kering, lalu balik mengetik. Di b4 label SARI, NGATUR UANG; kilas 1 DES 2015: Arga dan Dito tos di antara paket, label DITO, SAHABATKU, dua-duanya mengibas tangan kesakitan; sosok Dito memudar, Arga tinggal dengan tangan di atas. G-11: Arga kiri, Sari kanan di mejanya, kaki kelihatan. Papan CONTEKAN: SISA 1. Pojok: 7 JUN 2021, 10.00.
+      Label besar SETAHUN SEBELUMNYA. Kantor, siang, musik ceria. Di b2 layar besar kantor: peta Filipina, TIKTUK DI MANILA: 1.000.000 ORANG; Arga lompat dengan tangan di atas. Di b3 Sari nggak menoleh dari laptopnya; tangannya saja yang naik, tos-nya tepat dan kering, lalu balik mengetik. Di b4 label SARI, NGATUR UANG; kilas 1 DES 2015: Arga dan Dito tos di antara paket, label DITO, SAHABATKU, dua-duanya mengibas tangan kesakitan; sosok Dito memudar, Arga tinggal dengan tangan di atas. G-11: Arga kiri, Sari kanan di mejanya, kaki kelihatan. Papan CONTEKAN: SISA 1. Pojok: 7 JUN 2021, 10.00.
     latar: {nama: kantor_startup}
     awal: 0.15
     akhir: 0.15
     naskah:
       - narasi: "Setahun sebelumnya."
         emosi: tenang
-      - dialog: "TikTuk kita nomor satu di Manila! Tos!"
+      - dialog: "Di Manila, TikTuk tembus sejuta orang! Tos!"
         oleh: arga
         emosi: semangat
         jeda: 0.3
@@ -109,21 +109,20 @@ adegan:
 
   - id: suara
     catatan: >
-      Label BESOKNYA. Ruang rapat, belasan karyawan berdiri di pinggir. Sesudah b1 tangan Sari langsung naik, sendirian; papan SUARA dari ep 8: PAK WIRA 6, KAMI 4. Di b2 muka Sari dekat, tangannya masih di atas. Sesudahnya tangan Arga naik sedikit dari meja, dan Pak Wira melirik ke jam di tangan itu. Di b3 garis tepi Nala, label NALA, KEPONAKANKU, dan tulisan 2025. Jeda b3: tangan Arga turun lagi ke meja; Sari melihatnya. G-11: Sari kiri, Arga tengah, Pak Wira kanan di ujung meja, kaki kelihatan di bawah meja. Papan CONTEKAN: SISA 1. Pojok: 15 JUN 2021, 09.00.
+      Label BESOKNYA. Ruang rapat, cuma bertiga di meja; di balik kaca belasan karyawan menunggu, tidak ikut rapat. Sesudah b1 tangan Sari langsung naik; papan SUARA dari ep 8: PAK WIRA 6, KAMI 4. Di b2 muka Sari dekat, tangannya masih di atas. Sesudahnya tangan Arga naik sedikit dari meja, dan Pak Wira melirik ke jam di tangan itu. Di b3 garis tepi Nala, label NALA, NGGAK JADI LAHIR; di "ngulangnya" jam emas Arga, panah 2025 balik ke 2015. Jeda b3: tangan Arga turun lagi ke meja; Sari melihatnya. G-11: Sari kiri, Arga tengah, Pak Wira kanan di ujung meja, kaki kelihatan di bawah meja. Papan CONTEKAN: SISA 1. Pojok: 15 JUN 2021, 09.00.
     latar: {nama: ruang_rapat}
     awal: 0.15
     akhir: 0.1
     musik: pelan
     naskah:
-      - dialog: "Seratus orang dipecat. Yang tidak setuju, angkat tangan."
+      - dialog: "Seratus orang dipecat. Anda berdua, ada yang keberatan?"
         oleh: pak_wira
         emosi: tenang
       - dialog: "Kita pasti kalah. Tapi kamu janji, Ga."
         oleh: sari
         emosi: bisik
         jeda: 0.3
-      - narasi: "Tanpa Pak Wira, 2025 nanti keponakanku, Nala, batal lahir."
-        ucap: "Tanpa Pak Wira, dua ribu dua lima nanti keponakanku, Nala, batal lahir."
+      - narasi: "Gara-gara aku, keponakanku nggak jadi lahir. Cuma Pak Wira yang tahu cara ngulangnya."
         emosi: takut
         jeda: 0.6
     isi:
@@ -169,7 +168,7 @@ adegan:
       - dialog: "Siapa aja boleh beli sepotong GoTong. Kayak martabak."
         oleh: arga
         emosi: semangat
-      - dialog: "Kalau saya beli, saya bos Mas?"
+      - dialog: "Kalau saya beli, berarti saya bosnya Mas?"
         oleh: bang_jaka
         emosi: penasaran
         jeda: 0.4
@@ -226,7 +225,7 @@ adegan:
 
   - id: ai
     catatan: >
-      Belakang panggung, sepi. Di b1 Pak Wira menyodorkan HP; satu layar penuh, berita: AI YANG BISA NGOBROL, KELUAR HARI INI, BUATAN MANILA; di sebelahnya poster GOTONG, SEPTEMBER 2022. Di b2 Arga bicara ke HP itu, di layarnya muka AI, bulat dan sederhana; buku catatannya: NOV 2022, AMERIKA. Di b3 yang menjawab AI-nya, bukan orang (di naskah ini sementara ditulis FIGURAN): gayanya persis kreator TikTuk, joget kecil, menunjuk tombol follow. Di b4 kilas `menang`: layar TIKTUK NOMOR 1 DI MANILA, panah dari situ ke muka AI itu. b5 Arga pelan. G-11: Arga kiri, Pak Wira kanan, badan utuh sampai kaki. Papan CONTEKAN: SISA 1. Pojok: 10 JUN 2022, 09.10.
+      Belakang panggung, sepi. Di b1 Pak Wira menyodorkan HP; satu layar penuh, berita: AI YANG BISA NGOBROL, KELUAR HARI INI, BUATAN MANILA; di sebelahnya poster GOTONG, SEPTEMBER 2022. Di b2 Arga bicara ke HP itu, di layarnya muka AI, bulat dan sederhana; buku catatannya: NOV 2022, AMERIKA. Di b3 yang menjawab AI-nya, bukan orang (di naskah ini sementara ditulis FIGURAN): gayanya persis kreator TikTuk, joget kecil, menunjuk tombol follow. Di b4 kilas `menang`: layar TIKTUK DI MANILA: 1.000.000 ORANG, panah dari situ ke muka AI itu. b5 Arga pelan. G-11: Arga kiri, Pak Wira kanan, badan utuh sampai kaki. Papan CONTEKAN: SISA 1. Pojok: 10 JUN 2022, 09.10.
     latar: {nama: ruang_rapat}
     awal: 0.15
     akhir: 0.3
