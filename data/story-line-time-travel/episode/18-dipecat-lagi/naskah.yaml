@@ -1,0 +1,312 @@
+# Dipecat Lagi · episode 18 dari 20 · marah, lalu hangat · pola naskah.md §11 dan §12
+# Satu garis: Arga dipecat dengan kalimat yang sama, kali ini karena dia mengakui salahnya; dan salah yang nggak disengaja malah mempertemukan kakaknya lagi.
+# Siapa: Arga di pinggir sawah yang mati, sebelum masuk ruang rapat.
+# Aturannya: salah itu diakui, bukan didiamkan. Cak GPT yakin walau salah, Pak Wira menyuruh diam, Arga ngaku.
+# Yang dikira: dipecat dan jatuh miskin itu akhirnya. Yang ternyata: kesalahan kecil sesudahnya berhasil, padahal semua rencananya dulu gagal.
+# Yang tersisa: Ratih dan Mas Bayu balikan nggak?
+# Sebab akibat: pertanyaan pupuk (ep 17) > dosisnya ngawur > padi mati > Arga ke sawah dan janji ganti > Pak Wira nyuruh diam > Arga matiin sendiri > ingatannya habis, jadi nggak ada gunanya lagi > dipecat > minta maaf di TV > ternyata puluhan ribu sawah > kuganti semua sampai habis, yang terakhir pakai mobil > butuh kerja > Bang Jaka ngajak ke Rantang > dengar Mas Bayu udah pulang, jadi takut dan gemetar > rantangnya ketuker > Mas Bayu nganter sendiri, karena pengen > ketemu.
+# Kalimat pemecatan sama kata per kata dengan ep 1. Di ep 1 yang mengucapkan STAF HRD, bukan Pak Wira; jadi narator cuma bilang "dari bos yang sama".
+# "Saya kira Bapak ngasih jam ini karena kasihan" memetik "Kayaknya dia kasihan" (ep 1). Bahwa Pak Wira tahu sejak pertama lihat jamnya (setengah bohong di ep 15) tidak diucapkan di sini.
+# "Panggil saya Pak" memetik "berarti saya bosnya Mas?" (ep 16). "Masih ingat masa depan?" menyambung "Anda ingat apa lagi?" (ep 16).
+# Takarannya sengaja tanpa luas sawah, jenis, atau berat, jadi nggak bisa ditiru. Nggak ada merek. Pak Slamet curiga, dan benar; yang salah mesinnya.
+# Fakta: pupuk kebanyakan bisa bikin daun kering seperti terbakar (en.wikipedia.org/wiki/Fertilizer_burn, cuma ringkasan hasil pencarian) dan padi gampang rebah (cuma dari ringkasan hasil pencarian: lembar IRRI di rkbassam.aau.ac.in, dan dpi.nsw.gov.au "Lodging in rice"). Karangan: Pak Slamet, sepuluh karung, dua miliar, puluhan ribu sawah.
+# Disimpan buat ep 19: Sari, dua ide Laras yang diambil Arga, Rantang yang nggak ada di ingatannya, jam yang nyala lagi 2025, nasib Pak Wira, Cak GPT sesudah dibetulkan.
+# Laras kelihatan dan disebut namanya, tapi nggak bersuara: suara keenam dipakai Mas Bayu (SUAMI RATIH).
+judul: Dipecat Lagi
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: tegang, tempo: 92, geser: -1}
+penutup: ../../penutup/naskah.yaml
+
+adegan:
+
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 18 · DIPECAT LAGI" sejak detik nol. Frame pertama jadi sampul: Arga berjas memegang dua surat berstempel DIPECAT, label 2025 dan 2024, mukanya di antara keduanya; di belakangnya Pak Wira membelakangi kita. Di b1 kalimat itu satu layar penuh di surat 2025. Di b2 Pak Wira menoleh, label PAK WIRA, BOS BESARKU. Di b3 kilas ep 1, label 2025: Pak Wira menyodorkan jam emas di lift, lalu pintunya terbuka ke 2015. Di b4 buku CONTEKAN di tangan Arga, karung uang jatuh di belakang dia dan di belakang Pak Wira; di akhir muka Cak GPT menyala di HP Arga. G-11: badan utuh sampai kaki. Pojok: 8 MAR 2024, 09.00.
+    latar: ruang_rapat
+    musik: pembuka
+    awal: 0.0
+    akhir: 0.1
+    naskah:
+      - narasi: "Per hari ini, Anda kami pecat."
+        emosi: datar
+        jeda: 0.2
+      - narasi: "Aku dipecat dua kali, sama bos yang sama."
+        emosi: tenang
+        jeda: 0.15
+      - narasi: "Pertama di 2025, terus jam dari dia bawa aku ke masa lalu."
+        ucap: "Pertama di dua ribu dua lima, terus jam dari dia bawa aku ke masa lalu."
+        emosi: bingung
+        jeda: 0.1
+      - narasi: "Di sana kami kaya bareng, karena aku ingat masa depan."
+        emosi: semangat
+        jeda: 0.1
+    isi:
+      - {karakter: arga, posisi: [715, 925], skala: 1.4, varian: bos}
+      - {karakter: pak_wira, posisi: [1215, 925], skala: 1.4}
+
+  - id: sawah
+    catatan: >
+      Latar baru `sawah` (sementara jalan_kota), siang. Di b1 satu layar penuh, HP: muka Cak GPT, senyum sama seperti di ep 17, pertanyaan CAK, PUPUK BUAT SAWAH SAYA BERAPA?, jawabannya SEPULUH KARUNG! PASTI!; HP itu di tangan Pak Slamet. Mulai b2 Pak Slamet dan Arga di pematang; padinya baru kelihatan di b5: satu petak padi cokelat kering dan rebah, petak tetangganya di kiri kanan tetap hijau; label PAK SLAMET, PETANI (tokoh baru; di naskah ini sementara ditulis FIGURAN), caping, umur lima puluhan. Sembilan karung kosong berserakan, polos, tanpa merek. Mobil Arga yang mengilap parkir di pematang, kelihatan jelas (dipakai lagi di `ganti`). Jeda b4 kamera mundur pelan dari muka Pak Slamet ke sawahnya. Pak Slamet nggak ditertawakan; dia benar waktu curiga. G-11: Arga kiri, Pak Slamet kanan, badan utuh sampai kaki. Pojok: 7 MAR 2024, 10.00.
+    latar: {nama: jalan_kota}
+    musik: pelan
+    awal: 0.0
+    akhir: 0.1
+    naskah:
+      - narasi: "Petani ini nanya pupuk ke AI kami, Cak GPT."
+        emosi: tenang
+        jeda: 0.1
+      - dialog: "Biasanya satu karung. Kata dia, sepuluh."
+        oleh: figuran
+        emosi: sedih
+        jeda: 0.15
+      - dialog: "Bapak nggak curiga?"
+        oleh: arga
+        emosi: bingung
+        jeda: 0.2
+      - dialog: "Curiga. Tapi dia yakin banget."
+        oleh: figuran
+        emosi: datar
+        jeda: 0.35
+      - dialog: "Saya turutin. Padinya mati, kebanyakan pupuk."
+        oleh: figuran
+        emosi: sedih
+        jeda: 0.2
+      - dialog: "Saya ganti, Pak."
+        oleh: arga
+        emosi: tegas
+        jeda: 0
+    isi:
+      - {karakter: figuran, posisi: [715, 925], skala: 1.4, varian: penjual_sayur}
+      - {karakter: arga, posisi: [1215, 925], skala: 1.4, varian: bos}
+
+  - id: rapat
+    catatan: >
+      Label BESOKNYA. Ruang rapat, berdua, foto sawah cokelat Pak Slamet di layar. Label PAK WIRA, BOS BESARKU. Di b2 papan RUGI: 2 MILIAR SEHARI. Di b3 Arga berdiri, tangannya di meja. Jeda b4: Arga mengeluarkan HP, tombol besar MATIKAN CAK GPT, jempolnya menekan; muka Cak GPT di layar besar merem, lampunya padam. Di b5 dia menaruh HP itu di meja; di layarnya pesan WULAN: SETUJU, PAK. MATIIN DULU. G-11: Arga kiri, Pak Wira kanan, kaki kelihatan di bawah meja. Pojok: 8 MAR 2024, 08.50.
+    latar: ruang_rapat
+    musik: normal
+    awal: 0.0
+    akhir: 0.2
+    naskah:
+      - dialog: "Pak Wira, Cak GPT matiin dulu. Kita minta maaf."
+        oleh: arga
+        emosi: tegas
+        jeda: 0.1
+      - dialog: "Sehari mati, rugi dua miliar."
+        oleh: pak_wira
+        emosi: datar
+        jeda: 0.1
+      - dialog: "Panen orang hancur, Pak!"
+        oleh: arga
+        emosi: marah
+        jeda: 0.1
+      - dialog: "Cuma satu sawah. Diam saja."
+        oleh: pak_wira
+        emosi: tenang
+        jeda: 0.5
+      - dialog: "Udah saya matiin."
+        oleh: arga
+        emosi: tegas
+        jeda: 0
+    isi:
+      - {karakter: arga, posisi: [715, 925], skala: 1.4, varian: bos}
+      - {karakter: pak_wira, posisi: [1215, 925], skala: 1.4}
+
+  - id: pecat
+    catatan: >
+      Sambungan, musik mati. Pak Wira menutup jasnya, duduk, tenang. Di b1 matanya ke jam di pergelangan Arga, bukan ke mukanya. Di b2 Arga membuka buku CONTEKAN di meja: halamannya kosong. Di b3 dia menutup buku itu, seperti menutup berkas. Di b4 susunan gambarnya sama persis dengan ep 1: surat berstempel DIPECAT digeser di atas meja, tangan Arga mengepal di dekatnya; label 2025 dan 2024 berdampingan. Jeda b4 hampir satu detik, sunyi. Di b5 kilas ep 1, label 2025: Pak Wira menyodorkan jam itu di lift. Di b6 muka Pak Wira dekat, nggak marah. Jamnya tetap di tangan Arga; Pak Wira nggak memintanya. G-11: Arga kiri, Pak Wira kanan, kaki kelihatan. Pojok: 8 MAR 2024, 09.00.
+    latar: ruang_rapat
+    musik: mati
+    awal: 0.1
+    akhir: 0.3
+    naskah:
+      - dialog: "Masih ingat masa depan?"
+        oleh: pak_wira
+        emosi: penasaran
+        jeda: 0.2
+      - dialog: "Udah nggak, Pak."
+        oleh: arga
+        emosi: datar
+        jeda: 0.25
+      - dialog: "Berarti Anda tidak berguna."
+        oleh: pak_wira
+        emosi: datar
+        jeda: 0.25
+      - dialog: "Per hari ini, Anda kami pecat."
+        oleh: pak_wira
+        emosi: datar
+        jeda: 0.8
+      - dialog: "Saya kira Bapak ngasih jam ini karena kasihan."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.3
+      - dialog: "Saya tidak pernah kasihan. Saya butuh ingatan Anda."
+        oleh: pak_wira
+        emosi: tenang
+        jeda: 0
+    isi:
+      - {karakter: pak_wira, posisi: [715, 925], skala: 1.4}
+      - {karakter: arga, posisi: [1215, 925], skala: 1.4, varian: bos}
+
+  - id: ganti
+    catatan: >
+      Di b1 Arga sendirian di depan kamera-kamera, membungkuk, kertas tulisan tangan CAK GPT SALAH. MAAF. Di b2 peta Jawa, titik sawah cokelat muncul makin banyak; tiap titik jadi hijau satu karung uang Arga kempis, sampai habis; grafik GOTONG ikut jatuh di belakangnya. Label ENAM BULAN KEMUDIAN, `sawah` lagi, sore; Pak Slamet yang terakhir. Di b3 Arga menyerahkan amplop tebal ke Pak Slamet, label GANTI PANEN. Pak Slamet melihat ke pematang: tempat mobil itu parkir kosong, tinggal bekas bannya. Jeda b4: dua-duanya melihat amplop itu. Sesudah b5 Pak Slamet memegang amplopnya dengan dua tangan. G-11: Arga kiri, Pak Slamet kanan, badan utuh sampai kaki. Pojok: 9 MAR 2024, lalu 7 SEP 2024, 16.00.
+    latar: {nama: jalan_kota}
+    musik: pelan
+    awal: 0.0
+    akhir: 0.3
+    naskah:
+      - narasi: "Aku tetap minta maaf, di TV."
+        emosi: tegas
+        jeda: 0.1
+      - narasi: "Ternyata puluhan ribu sawah rusak. Kuganti, sampai uangku habis."
+        emosi: sedih
+        jeda: 0.15
+      - dialog: "Ini gantinya, Pak."
+        oleh: arga
+        emosi: hangat
+        jeda: 0.15
+      - dialog: "Lho, mobil Mas mana?"
+        oleh: figuran
+        emosi: penasaran
+        jeda: 0.35
+      - dialog: "Itu yang Bapak pegang."
+        oleh: arga
+        emosi: datar
+        jeda: 0
+    isi:
+      - {karakter: arga, posisi: [715, 925], skala: 1.4, varian: bos}
+      - {karakter: figuran, posisi: [1215, 925], skala: 1.4, varian: penjual_sayur}
+
+  - id: jemput
+    catatan: >
+      Jalan pulang, matahari mau terbenam, musik hangat masuk. Arga jalan kaki, jasnya disampirkan di bahu. Bang Jaka berhenti di sebelahnya, label BANG JAKA, TUKANG OJEK LANGGANANKU; di jok belakangnya dua rantang. Di b2 gambar: tiga dapur tetangga berasap, tiga ibu-ibu mengisi rantang, satu motor membawanya ke rumah-rumah. Di b3 foto Laras di spanduk RANTANG di motor itu, label LARAS, YANG PUNYA RANTANG; sesudahnya muka Arga, nggak enak hati, tanpa penjelasan (ep 19). G-11: Arga kiri, Bang Jaka kanan, badan utuh sampai kaki. Pojok: 7 SEP 2024, 17.30.
+    latar: jalan_kota
+    musik: normal
+    awal: 0.0
+    akhir: 0.25
+    naskah:
+      - dialog: "Aku butuh kerja, Bang."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.15
+      - dialog: "Ikut saya di Rantang. Tetangga yang masak, kita yang antar."
+        oleh: bang_jaka
+        emosi: hangat
+        jeda: 0.15
+      - dialog: "Punya Mbak Laras, barista Mas dulu."
+        oleh: bang_jaka
+        emosi: tenang
+        jeda: 0.2
+    isi:
+      - {karakter: arga, posisi: [715, 925], skala: 1.4, varian: bos}
+      - {karakter: bang_jaka, posisi: [1215, 925], skala: 1.4}
+
+  - id: antar
+    catatan: >
+      Latar baru dapur Rantang (sementara rumah_ibu), pagi; papan RANTANG, rak penuh rantang yang bentuknya sama semua. Laras di belakang meja menutup rantang, celemek, jepit rambut kuning, label LARAS; dia melirik Arga sekali, nggak bicara. Bang Jaka bertolak pinggang, gambar yang sama dengan ep 16; Arga, jaket kurir, menunduk hormat. Di b2 dua rantang kembar ditaruh di tangan Arga satu-satu, kertas nama di bawahnya: RATIH, BAYU; label KAK RATIH, KAKAKKU. Di b4 kilas ep 13, koper Mas Bayu; panah MANILA ke JAKARTA, label MAS BAYU. Di b5 undangan RATIH & BAYU penuh coretan, lalu garis tepi anak kecil, label NALA. Sesudah b7 tangan Arga gemetar; dua rantang itu bertukar tangan waktu dia naik motor, dan dia nggak sadar. G-11: Laras kiri di belakang meja, Arga tengah, Bang Jaka kanan, kaki kelihatan. Pojok: 9 SEP 2024, 11.00.
+    latar: rumah_ibu
+    musik: normal
+    awal: 0.0
+    akhir: 0.25
+    naskah:
+      - dialog: "Saya senior. Panggil saya Pak."
+        oleh: bang_jaka
+        emosi: tegas
+        jeda: 0.15
+      - dialog: "Satu buat kakak Mas, satu buat Mas Bayu."
+        oleh: bang_jaka
+        emosi: tenang
+        jeda: 0.15
+      - dialog: "Mas Bayu? Kok dia di sini?"
+        oleh: arga
+        emosi: takut
+        jeda: 0.1
+      - dialog: "Udah pulang dari Manila."
+        oleh: bang_jaka
+        emosi: datar
+        jeda: 0.15
+      - narasi: "Mantan kakakku. Batal nikah gara-gara aku. Anak mereka, Nala, nggak jadi lahir."
+        emosi: sedih
+        jeda: 0.15
+      - dialog: "Rantangnya sama. Jangan ketuker."
+        oleh: bang_jaka
+        emosi: tegas
+        jeda: 0.1
+      - dialog: "Gampang, Pak."
+        oleh: arga
+        emosi: takut
+        jeda: 0
+    isi:
+      - {karakter: bang_jaka, posisi: [715, 925], skala: 1.4}
+      - {karakter: arga, posisi: [1215, 925], skala: 1.4, varian: bos}
+
+  - id: telepon
+    catatan: >
+      Arga di motor di pinggir jalan, Ratih di lingkaran telepon, label KAK RATIH, KAKAKKU. Di b1 dia membalik rantangnya: kertas BAYU, satu layar penuh. Di b2 Arga sudah menyalakan motor, panik. Mulai b3 pindah ke pagar rumah Ratih: Mas Bayu di luar pagar, rantang satunya dipeluk, kertas RATIH menghadap ke kita. Teleponnya belum ditutup; Arga di lingkaran telepon, mendengar semuanya. Di b4 Mas Bayu bicara ke sepatunya, seperti di ep 10. Jeda b4 dan b6 yang lama: dua-duanya nggak tahu mau ngomong apa, Ratih memegang pagar, belum membuka. Di b7 pagarnya dia buka. Jeda b7: Arga membuka mulut, mau teriak seperti di ep 4, lalu menutupnya. Di b8 jempolnya menekan tombol merah. G-11: Ratih kiri, Mas Bayu kanan, badan utuh sampai kaki waktu gambarnya lebar. Pojok: 9 SEP 2024, 12.00.
+    latar: taman_kota
+    musik: pelan
+    awal: 0.1
+    akhir: 0.3
+    naskah:
+      - dialog: "Ga, rantangku ketuker sama Mas Bayu!"
+        oleh: ratih
+        emosi: kaget
+        jeda: 0.1
+      - dialog: "Maaf, Kak! Aku ke situ!"
+        oleh: arga
+        emosi: takut
+        jeda: 0.1
+      - dialog: "Telat. Dia di depan, bawa rantangku."
+        oleh: ratih
+        emosi: datar
+        jeda: 0.3
+      - dialog: "Saya harusnya nelepon kurirnya, ya."
+        oleh: suami_ratih
+        emosi: takut
+        jeda: 0.4
+      - dialog: "Terus?"
+        oleh: ratih
+        emosi: datar
+        jeda: 0.4
+      - dialog: "Pengen ke sini."
+        oleh: suami_ratih
+        emosi: hangat
+        jeda: 0.5
+      - dialog: "Udah makan?"
+        oleh: ratih
+        emosi: hangat
+        jeda: 0.35
+      - narasi: "Kali ini aku nggak ikut campur."
+        emosi: haru
+        jeda: 0
+    isi:
+      - {karakter: ratih, posisi: [715, 925], skala: 1.4}
+      - {karakter: arga, posisi: [1215, 925], skala: 1.4, varian: bos}
+      - {karakter: suami_ratih, posisi: [960, 925], skala: 1.4}
+
+  - id: salah
+    catatan: >
+      Label BESOKNYA. Pagar rumah Ratih, siang, terang. Arga menyerahkan rantang; di bawahnya kertas RATIH, kali ini sudah dia cek dan tunjukkan. Jeda b2 HP Ratih bunyi, satu layar penuh: MAS BAYU, 1 PESAN. Di b3 Ratih senyum ke HP-nya, nggak melihat Arga. Arga membuka mulut, telunjuknya naik, lalu dia menutup mulutnya sendiri. Gambar terakhir: Ratih senyum ke HP-nya, Arga di belakang pagar, diam. Langsung ke penutup follow dan lonceng. G-11: Ratih kiri, Arga kanan, badan utuh sampai kaki. Pojok: 10 SEP 2024, 12.00.
+    latar: taman_kota
+    musik: normal
+    awal: 0.0
+    akhir: 0.5
+    naskah:
+      - dialog: "Kamu sengaja, ya?"
+        oleh: ratih
+        emosi: penasaran
+        jeda: 0.15
+      - dialog: "Nggak, Kak. Beneran salah."
+        oleh: arga
+        emosi: datar
+        jeda: 0.6
+      - dialog: "Ya udah. Besok salah lagi, ya."
+        oleh: ratih
+        emosi: senang
+        jeda: 0
+    isi:
+      - {karakter: ratih, posisi: [715, 925], skala: 1.4}
+      - {karakter: arga, posisi: [1215, 925], skala: 1.4, varian: bos}
