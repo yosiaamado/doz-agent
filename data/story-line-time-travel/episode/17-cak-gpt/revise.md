@@ -14,3 +14,7 @@ User: "di tos kurang jelas / kok tiba tiba mantuku"
 2. Menantu dihapus, karena tidak pernah disebut sebelumnya. Mbah tetap cerita cucu, yang memang dibuka di adegan pasar: "Sik. Iki lagi siji. Putuku pitu!" (Sebentar. Ini baru satu. Cucuku tujuh!)
 
 "approve" (naskah sesudah revisi 1).
+
+## Video (31 Des 2026)
+
+"approve, push dan lanjut". Tidak ada revisi dari user.
