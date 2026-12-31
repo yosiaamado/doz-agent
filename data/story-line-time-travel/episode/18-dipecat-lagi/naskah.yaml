@@ -580,7 +580,7 @@ adegan:
       - {properti: rantang, posisi: [545, 824], skala: 0.5, id: s8ra2, muncul: b6.akhir+0.02, hilang: b7.akhir+0.36}
       - {properti: rantang, posisi: [700, 824], skala: 0.5, id: s8ra3, muncul: b6.akhir+0.02, hilang: b7.akhir+0.36}
       - {properti: bayangan, posisi: [935, 1167.6], lebar: 110, id: s8ba4, muncul: b6.akhir+0.02, hilang: b7.akhir+0.36}
-      - {karakter: arga, posisi: [935, 930], skala: 1.1, tangan: [[-124, 172], [124, 172]], ekspresi: ragu, varian: kurir, mulut: gemetar, lirik: [0.8, 0], miring: {b7: 0, b7+0.2: 0.03, b7+0.4: -0.03, b7+0.6: 0.03, b7.akhir: 0}, id: s8ar5k, muncul: b6.akhir+0.02, hilang: b7.akhir+0.36}
+      - {karakter: arga, posisi: [935, 930], skala: 1.1, tangan: [[-124, 172], [124, 172]], ekspresi: ragu, varian: kurir, mulut: gemetar, lirik: [0.8, 0], miring: {b7: 0, b7@25%: 0.03, b7@50%: -0.03, b7@75%: 0.03, b7.akhir: 0}, id: s8ar5k, muncul: b6.akhir+0.02, hilang: b7.akhir+0.36}
       - {properti: lengan_panjang, posisi: [935, 930], skala: 1.1, tangan: [[-124, 172], [124, 172]], jam: '09.41', jam_atas: true, tarik: [1, 0.05], warna: '#CF901C', manset: '#FFF3DB', id: s8le6, muncul: b6.akhir+0.02, hilang: b7.akhir+0.36}
       - {properti: rantang, posisi: [799, 1051], skala: 0.55, kertas: RATIH, id: s8ra7, muncul: b6.akhir+0.02, hilang: b7.akhir+0.36}
       - {properti: rantang, posisi: [1071, 1051], skala: 0.55, kertas: BAYU, id: s8ra8, muncul: b6.akhir+0.02, hilang: b7.akhir+0.36}
