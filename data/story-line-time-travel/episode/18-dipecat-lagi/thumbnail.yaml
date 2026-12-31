@@ -1,0 +1,25 @@
+# Sampul episode 18 (9:16). Gambar: `cerita.py thumbnail thumbnail.yaml`.
+judul: Dipecat Lagi
+format: "9:16"
+adegan:
+  - id: sampul
+    latar: {nama: ruang_rapat}
+    durasi: 1.0
+    kamera: {zoom: 1.0, x: 960, y: 560}
+    isi:
+      - properti: layar
+        goyang: 0
+        isi:
+          - {properti: gelap, id: t1, kuat: 0.8, warna: "#2A1230", lampu: [[540, 1050, 640, 1]]}
+          - {karakter: arga, id: arga, varian: bos, posisi: [540, 1570], skala: 1.95, kaki: tidak, ekspresi: sedih, mulut: gemetar, lirik: [0.5, 0.3], tangan: [[-168, 118], [168, 118]]}
+          - {properti: lengan_panjang, id: t2, posisi: [540, 1570], skala: 1.95, tangan: [[-168, 118], [168, 118]], warna: "#222A42", manset: "#FFFFFF", jam: "09.41", jam_atas: ya, tarik: [1, 0.05]}
+          - {properti: surat, id: t3, posisi: [178, 1120], skala: 0.8, judul: PEMBERITAHUAN, cap: DIPECAT, capnya: 1, putar: -0.05}
+          - {properti: surat, id: t4, posisi: [902, 1120], skala: 0.8, judul: PEMBERITAHUAN, cap: DIPECAT, capnya: 1, putar: 0.05}
+          - {properti: pegang, id: t5, posisi: [214, 1386], skala: 1.9, kulit: "#D99A68", bayang: "#BC7D4E", arah: kiri}
+          - {properti: pegang, id: t6, posisi: [866, 1386], skala: 1.9, kulit: "#D99A68", bayang: "#BC7D4E", arah: kanan}
+          - {properti: label, id: t11, posisi: [178, 870], teks: "2025", ukuran: 74, warna: "#D9432F"}
+          - {properti: label, id: t12, posisi: [902, 870], teks: "2024", ukuran: 74, warna: "#D9432F"}
+          - {properti: tulisan, id: t7, posisi: [540, 430], teks: "DIPECAT", ukuran: 200, warna: "#FFD84D", tebal: 46}
+          - {properti: tulisan, id: t8, posisi: [540, 625], teks: "DUA KALI", ukuran: 150, warna: "#FFFFFF", tebal: 36}
+          - {properti: label, id: t9, posisi: [540, 1500], teks: "NALA BELUM LAHIR", ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}
+          - {properti: label, id: t10, posisi: [540, 1620], teks: "PART 18: DIPECAT LAGI", ukuran: 56}

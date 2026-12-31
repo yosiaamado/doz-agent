@@ -12,3 +12,4 @@ The one who had the idea first: founder of Sangu in 2025, cashier at a phone-cre
 | `pendiri` (default) | dark green blazer: the photo in `lobi` |
 | `kasir` | orange polo with the name tag LARAS (episode 5); behind the counter of `konter_pulsa`. Never `hadap: kiri`, the tag would be mirrored |
 | `barista` | cream shirt, brown apron with the name tag LARAS: Kopi Kenalan, from June 2017 (episode 9); behind the counter of `gerai_kopi`. Never `hadap: kiri` |
+| `rantang` | cream shirt, green apron with a small rantang and RANTANG: her own business, 2024 (episode 18); behind the counter of `dapur_rantang`. Never `hadap: kiri` |

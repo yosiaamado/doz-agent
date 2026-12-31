@@ -69,10 +69,30 @@ def barista(c, belakang):
     text(c, "LARAS", 0, 89, 20, "#2B3450")
 
 
+def rantang(c, belakang):
+    """2024: her own business. A green apron with a small rantang on the bib over a cream shirt."""
+    if belakang:
+        line(c, [(-46, 0), (40, 200)], "#2F8078", 13)
+        line(c, [(46, 0), (-40, 200)], "#2F8078", 13)
+        return
+    for q in (-1, 1):
+        poly(c, [(q * 6, 6), (q * 40, 0), (q * 32, 34)], "#FFFFFF")
+        line(c, [(q * 48, 0), (q * 42, 60)], "#23655F", 13)
+    box(c, -56, 50, 112, 92, "#2F8078", 10)
+    box(c, -76, 128, 152, 110, "#2F8078", 8)
+    for i in range(3):
+        box(c, -22, 114 - i * 17, 44, 14, "#FFF3DB", 4)
+    c.new_path()
+    c.arc(0, 84, 28, pi, 2 * pi)
+    garis(c, "#F6C945", 6)
+    text(c, "RANTANG", 0, 172, 27, "#FFF3DB")
+
+
 _D = dict(kulit=KULIT, bayang=BAYANG, w=76, T=205, kaki=185, dewasa=True, bulu_mata=True, rambut=rambut, sanggul=rambut_belakang)
 VARIAN = {
     "pendiri": dict(_D, baju="#23655F", baju2="#1C534E", celana="#23303A", motif=blazer),
     "kasir": dict(_D, baju="#E8743B", baju2="#CB5F2B", celana="#3E5077", motif=polo),
     "barista": dict(_D, baju="#F6E7C8", baju2="#DCC69B", celana="#3B3F52", motif=barista),
+    "rantang": dict(_D, baju="#F6E7C8", baju2="#DCC69B", celana="#3B3F52", motif=rantang),
 }
 SUARA = {"piper": dict(nada=4, tempo=1.0), "gemini": dict(voice="Kore")}
