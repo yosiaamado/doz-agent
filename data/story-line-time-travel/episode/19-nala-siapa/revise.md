@@ -14,3 +14,5 @@
 "1. semuanya kok ga bingung waktu arga bilang dari masa depan?"
 
 Jawaban: Ratih dan Laras sekarang nggak percaya dulu. Ratih: "Hah? Masa lalu? Kamu demam?", lalu percaya karena teriakan Arga di warkop (ep 4), waktu dia dan Mas Bayu baru kenal. Laras: "Masa lalu? Jangan ngarang, Mas.", lalu percaya karena nama Sangu nggak pernah dia ceritakan ke siapa-siapa (ep 5).
+
+"gas" (naskah disetujui, 1 Jan 2027).
