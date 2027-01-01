@@ -8,3 +8,9 @@
 
 (menunggu jawaban user)
 - Ronde 2: disetujui dengan empat catatan kecil, semuanya dibetulkan sesudahnya: Nala disebut "dia ada" sebelum Arga balik, Laras disebut "bosku", baris "Aku harus ngaku ke Laras, malam ini." ditambah supaya terdengar kenapa sekarang, dan Laras menolak dengan "Simpan jamnya."
+
+## Naskah, revisi user (1 Jan 2027)
+
+"1. semuanya kok ga bingung waktu arga bilang dari masa depan?"
+
+Jawaban: Ratih dan Laras sekarang nggak percaya dulu. Ratih: "Hah? Masa lalu? Kamu demam?", lalu percaya karena teriakan Arga di warkop (ep 4), waktu dia dan Mas Bayu baru kenal. Laras: "Masa lalu? Jangan ngarang, Mas.", lalu percaya karena nama Sangu nggak pernah dia ceritakan ke siapa-siapa (ep 5).
