@@ -6,9 +6,9 @@ from engine.gambar import *
 _s = importlib.util.spec_from_file_location("kit_pelaminan2", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "kit_latar", "pelaminan.py"))
 _p = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(_p)
-OPSI = dict(nama="RATIH & BAYU", tanggal=["21 OKT", "18 NOV", "16 DES", "13 JAN", "10 FEB", "10 MAR", "14 APR"], langkah=0, tangan="",
+OPSI = dict(nama="RATIH & BAYU", tanggal=["21 OKT", "18 NOV", "16 DES", "13 JAN", "10 FEB", "10 MAR", "14 APR"], langkah=0, lingkar=0, tangan="",
             kulit="#D99A68", lengan="#276D66", jari="")
-_POS = [(0, -40)] + [(-145, 74), (145, 74), (-145, 166), (145, 166), (-145, 258), (145, 258)]
+_POS = [(0, -40)] + [(-145, 74), (145, 74), (-145, 166), (145, 166), (-145, 258), (145, 258), (0, 348)]
 
 
 def _tulis(c, s, x, y, uk, warna, u):
@@ -55,6 +55,17 @@ def gambar(c, t, o):
             line(c, [a, e], "#D9432F", 13)
             if coret < 1:
                 ujung = e
+    if o["lingkar"] > 0:  # the last one is kept: a green ring
+        x, y = _POS[len(tgl) - 1]
+        c.save()
+        c.translate(x, y - 22)
+        c.new_path()
+        c.save()
+        c.scale(1, .3)
+        c.arc(0, 0, lebar_teks(c, tgl[-1], 66) / 2 + 42, -2.2, -2.2 + 2 * pi * 1.03 * o["lingkar"])
+        c.restore()
+        garis(c, "#2E8453", 11)
+        c.restore()
     if o["tangan"]:  # the hand that holds the pen; it rests below the last stroke
         n = int(k + 1e-6)
         diam = _POS[min(n if k - n < .5 else n + 1, len(tgl) - 1)]

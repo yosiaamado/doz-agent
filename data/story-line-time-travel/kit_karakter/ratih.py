@@ -64,6 +64,55 @@ def kaus(c, belakang):
             box(c, -140, 50 + i * 44, 280, 16, "#FFF3DB", 0, .8)
 
 
+def _baju_hamil(c, rx, ry, cy, badan=True):
+    """Her long striped shirt over a round belly, clipped to both together."""
+    w, T = 76, 215
+    c.new_path()
+    if badan:
+        c.move_to(-w * .5, 2)
+        c.curve_to(-w * 1.05, 6, -w * 1.12, 30, -w * 1.1, 60)
+        c.line_to(-w * 1.12, T + 34)
+        c.curve_to(-w * .6, T + 52, w * .6, T + 52, w * 1.12, T + 34)
+        c.line_to(w * 1.1, 60)
+        c.curve_to(w * 1.12, 30, w * 1.05, 6, w * .5, 2)
+        c.curve_to(w * .25, 22, -w * .25, 22, -w * .5, 2)
+        c.close_path()
+    c.new_sub_path()
+    c.save()
+    c.translate(0, cy)
+    c.scale(rx, ry)
+    c.arc_negative(0, 0, 1, 2 * pi, 0)  # the same way round as the body, or the overlap would be a hole
+    c.restore()
+    c.clip()
+    box(c, -200, 0, 400, 340, "#4E8FB8")
+    for i in range(7):
+        y = 40 + i * 38
+        v = (y - cy) / ry
+        b = 34 * (1 - v * v) ** .5 if abs(v) < 1 else 0
+        c.new_path()
+        c.move_to(-rx - 30, y)
+        c.curve_to(-rx * .6, y + b * 1.5, rx * .6, y + b * 1.5, rx + 30, y)
+        garis(c, "#FFF3DB", 15, .8)
+    el(c, -rx * .3, cy - ry * .4, rx * .4, ry * .3, "#FFFFFF", .16)
+    for k in range(9):  # soft shade where the belly turns under
+        c.new_path()
+        c.save()
+        c.translate(0, cy)
+        c.scale(rx - 2 - k * 4, ry - 2 - k * 4)
+        c.arc(0, 0, 1, pi * (.06 + k * .01), pi * (.94 - k * .01))
+        c.restore()
+        garis(c, "#1F4560", 9, .1)
+
+
+def _hamil(rx, ry, cy):
+    """Expecting: a round belly that reaches past the waist. It widens the clip of the body, so arms and hands still lie on top of it.
+    Not inside a `foto` or a call circle, which would have to cut the belly: there `muda` with the property `perut`."""
+    def motif(c, belakang):
+        c.reset_clip()
+        _baju_hamil(c, rx, ry, cy)
+    return motif
+
+
 def seragam(c, belakang):
     if belakang:
         return
@@ -77,6 +126,8 @@ _D = dict(kulit=KULIT, bayang=BAYANG, w=76, T=215, kaki=185, dewasa=True, bulu_m
 VARIAN = {
     "ibu_nala": dict(_D, baju="#C46A86", baju2="#A8536F", rambut=ikat, sanggul=kuncir, motif=kardigan),
     "sekolah": dict(_D, baju="#FFFFFF", baju2="#D5DDE6", celana="#7B8494", rambut=gerai, sanggul=gerai_belakang, motif=seragam),
+    "hamil": dict(_D, baju="#4E8FB8", baju2="#3F789C", rambut=gerai, sanggul=gerai_belakang, motif=_hamil(103, 82, 150)),
+    "hamil_tua": dict(_D, baju="#4E8FB8", baju2="#3F789C", rambut=gerai, sanggul=gerai_belakang, motif=_hamil(128, 104, 152)),
     "muda": dict(_D, baju="#4E8FB8", baju2="#3F789C", rambut=gerai, sanggul=gerai_belakang, motif=kaus),
 }
 SUARA = {"piper": dict(nada=4, tempo=1.02), "gemini": dict(voice="Aoede"),

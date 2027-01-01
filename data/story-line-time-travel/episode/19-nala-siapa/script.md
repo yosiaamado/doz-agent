@@ -1,6 +1,6 @@
 # Nala Siapa
 
-Perkiraan panjang: 134 detik.
+Perkiraan panjang: 158 detik.
 
 ## pembuka · rumah_ratih · 0-12 dtk
 
@@ -10,7 +10,7 @@ Perkiraan panjang: 134 detik.
 - `b2` **NARATOR** (hangat): Jam ini pernah bawa aku balik sepuluh tahun. Dulu, bayi itu Nala.
 - `b3` **NARATOR** (senang): Orang tuanya sama, pasti Nala lagi.
 
-## spanduk · rumah_ratih · 12-19 dtk
+## spanduk · rumah_ratih · 12-23 dtk
 
 *Ratih (hamil, perutnya kelihatan, label KAK RATIH, KAKAKKU) dan Mas Bayu pulang dari dokter, dua-duanya ketawa senang; Mas Bayu mengangkat foto USG seperti piala, nggak bicara. Di "laki-laki" foto itu satu layar penuh, gambar bayi sederhana, label LAKI-LAKI. Jeda b1: Arga ikut angkat dua tangan, lalu melihat spanduknya sendiri. Di b2 tangannya turun, spanduk NALA di belakang kepalanya. Di b3 Ratih menoleh dari spanduk ke Arga; jeda b3 sunyi, kilas ep 1 sekejap, label 2015: Ratih muda di telepon, kalimat yang sama. Mas Bayu masuk rumah membawa fotonya. G-11: Ratih kiri, Mas Bayu tengah, Arga kanan, badan utuh sampai kaki. Pojok: 12 JUL 2025, 11.00. Kit: belum ada Ratih hamil dan foto USG.*
 
@@ -18,7 +18,7 @@ Perkiraan panjang: 134 detik.
 - `b2` **NARATOR** (kaget): Nala perempuan. Berarti bukan dia.
 - `b3` **RATIH** (bingung): Kok tulisannya Nala? Nala siapa?
 
-## jawab · rumah_ratih · 19-51 dtk
+## jawab · rumah_ratih · 23-57 dtk
 
 *Berdua di depan pagar, spanduknya sudah dilepas dan dipeluk Arga. Di b1 foto Nala, jamnya di pergelangan Arga, label 2025 ke 2015. Di b2 Ratih nggak percaya: tangannya ke dahi Arga. Di b3 kilas ep 4, warkop, label 2016: Arga teriak, Ratih muda dan Mas Bayu melongo. Jeda b3 Ratih mau ketawa, lalu berhenti. Di b4 dia sendiri yang melanjutkan, matanya ke spanduk; baru di situ dia percaya. Di b5 undangan penuh coretan, 2018 ke 2025. Jeda b5 panjang: tangan Ratih ke perutnya; dia nggak marah, dia membayangkan. Di b7 gambar Nala dari ep 1, orang bermahkota, OM TERKEREN. Di b8 Ratih ketawa, matanya basah; Arga juga. Di b9 Arga jongkok, mukanya sejajar perut Ratih, melambai kecil; jeda b9 dua-duanya kaget senang, bayinya nendang. Di b10 Ratih nggak ketawa lagi, nggak marah juga: dia rugi tahu belakangan. Arga baru sadar masih ada yang belum tahu. Di b11 foto Laras, label LARAS, BOSKU, dan struk SANGU-nya. G-11: Ratih kiri, Arga kanan, badan utuh sampai kaki. Pojok: 12 JUL 2025, 11.05. Kit: `gambar_anak`, `kaki_jongkok`, `foto`, `koper`, `tempat_lain` warkop.*
 
@@ -34,7 +34,7 @@ Perkiraan panjang: 134 detik.
 - `b10` **RATIH** (sedih): Harusnya kamu bilang dari dulu.
 - `b11` **ARGA** (takut): Laras, bosku, juga belum tahu. Idenya aku curi.
 
-## hitung · dapur_rantang · 51-62 dtk
+## hitung · dapur_rantang · 57-70 dtk
 
 *Label EMPAT BULAN KEMUDIAN. Dapur Rantang, siang, papan RANTANG di atas rak; tetangga membawa masakan masuk. Di b1 Arga berjaket kurir, Sari bercelemek Rantang di meja kasir, label SARI, NGATUR UANG RANTANG; di "Laras" dia di belakang meja, label LARAS, YANG PUNYA RANTANG. Di b2 Arga membuka mulut, telunjuknya naik, lalu pindah ke antaran; gambar yang sama berulang cepat, tanggal di pojok loncat dari Juli ke November. Jeda b2: Laras menyodorkan antarannya tanpa menoleh. Di b3 Sari menengok dari buku kasnya yang penuh turus, papan BATAL NGOMONG: 87. G-11: Laras kiri di belakang meja, Arga tengah, Sari kanan, kaki kelihatan. Pojok: 14 JUL 2025, lalu 19 NOV 2025, 11.00. Kit: `dapur_rantang`, `buku_kas`, `papan_hitung`; Sari varian 2025 (celemek Rantang) belum ada, cadangannya `kantor`.*
 
@@ -42,7 +42,7 @@ Perkiraan panjang: 134 detik.
 - `b2` **ARGA** (takut): Mbak Laras, aku mau... ambil antaran.
 - `b3` **SARI** (datar): Delapan puluh tujuh kali kamu batal ngomong.
 
-## jalan · jalan_kota · 62-75 dtk
+## jalan · jalan_kota · 70-86 dtk
 
 *Label BESOKNYA. Jalan kota, pagi; Bang Jaka di motornya menyerahkan antaran, label BANG JAKA, KURIR SENIOR, lalu matanya ke pergelangan Arga. Di "kok jalan" satu layar penuh: jam emas yang berhenti di 09.41 sejak ep 1, jarumnya bergerak; musik mati, cuma detaknya. Di b2 label 2015 dan 2025, lalu kalender, 21 NOV 2025 dilingkari. Di b3 garis tepi Nala di kiri jam; di "nggak bisa pulang" pintu lift ep 1 menutup. Sesudahnya mata Arga ke papan RANTANG di jaketnya. G-11: Arga kiri, Bang Jaka kanan, badan utuh sampai kaki. Pojok: 20 NOV 2025, 09.41. Kit: `jalan_kota`, `motor`, `arloji`, `kalender_tanggal`.*
 
@@ -51,7 +51,7 @@ Perkiraan panjang: 134 detik.
 - `b3` **NARATOR** (haru): Nala bisa lahir! Tapi sekali balik, nggak bisa pulang.
 - `b4` **NARATOR** (tegas): Aku harus ngaku ke Laras, malam ini.
 
-## ngaku · dapur_rantang · 75-97 dtk
+## ngaku · dapur_rantang · 86-112 dtk
 
 *Dapur Rantang, malam, sudah tutup, satu lampu, cuma berdua. Laras sudah menyodorkan antaran sebelum Arga bicara; Arga nggak mengambilnya. Jeda b1 lama, lap Laras berhenti. Di b2 label 2025, SEBELUM BALIK: foto Laras berblazer hijau di bawah tulisan SANGU, Arga kecil di pojok dengan kartu karyawan. Di b3 Laras nggak percaya, balik mengelap meja. Di b5 struk SANGU dari ep 5, label 2016: nama itu cuma ada di struknya sendiri. Jeda b5 lama, dia baru percaya, lapnya jatuh. Di b6 tangannya memegang celemek RANTANG. Di b7 buku contekan Arga: SANGU, KOPI, TIKTUK, nggak ada RANTANG. Di b8 Laras senyum pertama kali, sedikit, ke rak rantangnya, bukan ke Arga. G-11: Laras kiri di belakang meja, Arga kanan, kaki kelihatan. Pojok: 20 NOV 2025, 20.00. Kit: `dapur_rantang` belum punya pilihan malam; `struk_laras`, `buku_catatan`, `foto`.*
 
@@ -64,7 +64,7 @@ Perkiraan panjang: 134 detik.
 - `b7` **ARGA** (hangat): Nggak. Dulu Rantang nggak ada. Murni punya Mbak.
 - `b8` **LARAS** (haru): Berarti yang ini, aku duluan.
 
-## nolak · dapur_rantang · 97-122 dtk
+## nolak · dapur_rantang · 112-141 dtk
 
 *Sambungan. Di b1 Arga melepas jamnya, pertama kali sejak ep 1, bekasnya pucat di pergelangan; jam itu disodorkan, jarumnya jalan. Di b2 Laras memegang talinya dan Arga belum melepas, jam itu ketarik dua arah. Di b3 matanya di jam itu; jeda b3 jarinya lepas satu-satu. Di b4 Laras menimbang jam itu. Di b5 rak rantang memudar satu-satu; sebelum "Ya ampun" Arga berhenti, lalu foto USG ikut memudar. Dia baru sadar waktu mengucapkannya: sepuluh tahun yang dia pikirkan cuma Nala. Di b6 raknya penuh lagi, tiap rantang ada kertas nama tetangga; jamnya ditaruh balik di tangan Arga. Di b7 Laras menatap dia langsung, datar. Jeda b7 lama, Arga mengangguk. Di b8 Laras sudah balik mengelap meja, lalu dagunya menunjuk jam itu. G-11: Laras kiri di belakang meja, Arga kanan, kaki kelihatan. Pojok: 20 NOV 2025, 20.05. Kit: `arloji` (`putaran`), `tangan`; rak yang memudar belum ada.*
 
@@ -77,7 +77,7 @@ Perkiraan panjang: 134 detik.
 - `b7` **LARAS** (datar): Dan aku nggak maafin kamu.
 - `b8` **LARAS** (penasaran): Kamu sendiri, mau balik?
 
-## besok · jalan_kota · 122-134 dtk
+## besok · jalan_kota · 141-158 dtk
 
 *Trotoar kosong, malam, satu lampu jalan. Arga duduk di motornya, jamnya di telapak tangan. Di b1 garis tepi Nala berseragam di sebelah kirinya, label NALA; di "yang ini" foto USG di sebelah kanan, memudar. Sesudah b1 HP bunyi: Ratih di lingkaran telepon, di kasur, perutnya besar, label KAK RATIH; dia nggak tahu jamnya jalan lagi. Jeda b3: muka Arga, kalimat yang di `jawab` lucu. Sesudah b4 Arga membuka mulut dan nggak menjawab. Pojok berganti ke 21 NOV 2025, 00.00; jamnya menyala biru, satu layar penuh. Gambar terakhir: muka Arga kena cahaya jam, HP di telinga, diam. Langsung ke penutup follow dan lonceng. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 20 NOV 2025, 23.59. Kit: `jalan_kota` malam, `panggilan`, `arloji` (`nyala`), `motor`.*
 

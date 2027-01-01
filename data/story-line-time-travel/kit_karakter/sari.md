@@ -11,4 +11,5 @@ Co-founder who runs the business side: hijab, long tunic, always one step ahead.
 |---|---|
 | `kampus` (default) | purple hijab, yellow tunic |
 | `kantor` | coral hijab, navy blazer: the company has grown |
+| `rantang` | coral hijab, cream tunic, the green RANTANG apron: she keeps the money of Laras's kitchen, 2025 (episode 19). Never `hadap: kiri` |
 | `kambing` | `kantor` with the yellow goat T-shirt over it (`kaus_kambing`, episode 11) |
