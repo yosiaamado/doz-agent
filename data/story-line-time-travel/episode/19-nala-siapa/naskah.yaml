@@ -151,8 +151,6 @@ adegan:
       - narasi: "Nala bisa lahir! Tapi sekali balik, nggak bisa pulang."
         emosi: haru
         jeda: 0.2
-
-  - id: ngaku
       - narasi: "Aku harus ngaku ke Laras, malam ini."
         emosi: tegas
         jeda: 0.2
