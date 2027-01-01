@@ -262,7 +262,7 @@ adegan:
     efek_suara:
       - {nama: kertas_geser, mulai: b5+0.1, keras: 0.12}
       - {nama: detak, mulai: b9.akhir+0.1, keras: 0.35}
-      - {nama: detak, mulai: b9.akhir+0.5, keras: 0.35}
+      - {nama: detak, mulai: b9.akhir+0.26, keras: 0.3}
       - {nama: pop, mulai: b11@17%, keras: 0.08}
 
   - id: hitung
