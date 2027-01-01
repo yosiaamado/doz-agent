@@ -80,7 +80,7 @@ Work in priority order and stop to fix at each level; a polished chart on an ina
 
 ## 7a. Code-level details (web)
 
-Run `python <this skill>/scripts/ui_lint.py <changed files or src/>` first: it finds `transition: all`, removed outlines with no focus replacement, disabled zoom, blocked paste, clickable divs, `href="#"`, `100vw`/`100vh`, `autoFocus`, unsized `<img>` and `...` in copy. Then check what a regex can't (from Vercel's Web Interface Guidelines, MIT):
+Run `python <this skill>/scripts/ui_lint.py <changed files or src/>` first: it finds `transition: all`, removed outlines with no focus replacement, disabled zoom, blocked paste, clickable divs, `href="#"`, `100vw`/`100vh`, `autoFocus`, unsized `<img>`, `...` in copy, px spacing off the 4px scale, gradient text, emoji as icons, fractional font sizes and a `hidden` attribute that CSS overrides, a Cancel button that takes Enter, and a top-level `const top` that stops the whole script. Then check what a regex can't (from Vercel's Web Interface Guidelines, MIT):
 
 - **Motion:** `transform-origin` set where an element grows from a point; SVG transforms on a `<g>` with `transform-box: fill-box`; animations interruptible by new input; autoplay over 5 s has pause.
 - **Typography:** curly quotes; `&nbsp;` between a number and its unit (`10&nbsp;MB`) and in shortcuts (`⌘&nbsp;K`); "Loading…"/"Saving…" end with the ellipsis; `text-wrap: balance` on headings.
