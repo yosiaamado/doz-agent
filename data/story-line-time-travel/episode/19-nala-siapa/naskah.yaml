@@ -20,7 +20,7 @@ format: "9:16"
 percakapan: subtitle
 suara:
   layanan: rekaman
-musik: {gaya: hangat, tempo: 98.8, geser: -2}
+musik: {gaya: hangat, tempo: 92.8, geser: -2}
 penutup: ../../penutup/naskah.yaml
 
 adegan:
@@ -30,7 +30,7 @@ adegan:
       Tulisan "EPISODE 19 · NALA SIAPA?" sejak detik nol. Frame pertama jadi sampul: siang terang, Arga (jaket kurir) di depan pagar rumah Ratih memegang ujung spanduk kuning SELAMAT DATANG, NALA, mukanya ke kita, senyum lebar. Di b1 kilas berlabel HIDUP PERTAMA, 2019: Arga menggendong bayi berkain kuning. Di b2 jam emas di pergelangannya satu layar penuh, jarumnya berputar mundur, label 2025 ke 2015; di "Nala" foto dia berseragam SD, label NALA, KEPONAKANKU, 6 TAHUN. Di b3 foto nikah Ratih dan Mas Bayu, label MAS BAYU, SUAMI KAK RATIH, di sebelahnya undangan ep 13 yang penuh coretan, tanggal terakhirnya 12 JAN 2025 dilingkari; lalu Arga mengikat spanduknya. G-11: badan utuh sampai kaki. Pojok: 12 JUL 2025, 10.00.
       Kit: `rumah_ratih`, `spanduk`, `bayi`, `foto`, `arloji`; `undangan_coret` perlu tanggal baru.
     latar: {nama: rumah_ratih}
-    kamera: {zoom: {0: 1.0, b1@52%-0.00001: 1.05, b1@52%: 1.25, b2-0.05001: 1.35, b2-0.05: 1, b2@65%-0.00001: 1, b2@65%: 1, b3-0.10001: 1, b3-0.1: 1, b3@60%-0.00001: 1, b3@60%: 1.0, akhir: 1.06}, x: {0: 960, b1@52%-0.00001: 960, b1@52%: 1230, b2-0.05001: 1230, b2-0.05: 960, b2@65%-0.00001: 960, b2@65%: 960, b3-0.10001: 960, b3-0.1: 960, b3@60%-0.00001: 960, b3@60%: 960, akhir: 960}, y: {0: 650, b1@52%-0.00001: 640, b1@52%: 800, b2-0.05001: 790, b2-0.05: 540, b2@65%-0.00001: 540, b2@65%: 540, b3-0.10001: 540, b3-0.1: 540, b3@60%-0.00001: 540, b3@60%: 650, akhir: 640}}
+    kamera: {zoom: {0: 1.0, b1@42%-0.00001: 1.05, b1@42%: 1.25, b2-0.05001: 1.35, b2-0.05: 1, b2@65%-0.00001: 1, b2@65%: 1, b3-0.10001: 1, b3-0.1: 1, b3@60%-0.00001: 1, b3@60%: 1.0, akhir: 1.06}, x: {0: 960, b1@42%-0.00001: 960, b1@42%: 1230, b2-0.05001: 1230, b2-0.05: 960, b2@65%-0.00001: 960, b2@65%: 960, b3-0.10001: 960, b3-0.1: 960, b3@60%-0.00001: 960, b3@60%: 960, akhir: 960}, y: {0: 650, b1@42%-0.00001: 640, b1@42%: 800, b2-0.05001: 790, b2-0.05: 540, b2@65%-0.00001: 540, b2@65%: 540, b3-0.10001: 540, b3-0.1: 540, b3@60%-0.00001: 540, b3@60%: 650, akhir: 640}}
     musik: pembuka
     awal: 0.0
     akhir: 0.6
@@ -45,17 +45,17 @@ adegan:
         emosi: senang
         jeda: 0.1
     isi:
-      - {properti: spanduk_nala, posisi: [820, 318], lebar: 600, tinggi: 200, tali: 62, turun: 1, lepas: true, id: s1spa1, hilang: b1@52%}
-      - {properti: bayangan, posisi: [1262, 1195], lebar: 115, id: s1bay2, hilang: b1@52%}
-      - {karakter: arga, varian: kurir, posisi: [1262, 968.2], skala: 1.05, tangan: [[-133, -112], [96, 182]], ekspresi: tawa, id: s1ag, hilang: b1@52%}
-      - {properti: lengan_panjang, posisi: [1262, 968.2], skala: 1.05, tangan: [[-133, -112], [96, 182]], tarik: [1, 0.05], warna: '#CF901C', manset: '#FFF3DB', jam: '09.41', jam_atas: true, id: s1len4, hilang: b1@52%}
-      - {properti: pegang, nempel: s1ag.tangan_kiri, skala: 1.0, kulit: '#D99A68', bayang: '#BC7D4E', arah: kanan, id: s1peg5, hilang: b1@52%}
-      - {properti: layar, goyang: 0, isi: [{properti: tulisan, posisi: [540, 338], teks: EPISODE 19, ukuran: 60, warna: '#FFFFFF', tebal: 18, id: i16tu0}, {properti: tulisan, posisi: [540, 470], teks: 'NALA SIAPA?', ukuran: 112, warna: '#FFD84D', tebal: 24, id: i16tu1}], id: s1lay6, hilang: b1@52%}
-      - {properti: tempat_lain, nama: kamar_rs, id: s2tem7, muncul: b1@52%, hilang: b2-0.05}
-      - {properti: bayangan, posisi: [1230, 1167], lebar: 110, id: s2bay8, muncul: b1@52%, hilang: b2-0.05}
-      - {karakter: arga, varian: kaos, posisi: [1230, 930], skala: 1.1, tangan: [[-80, 150], [86, 150]], ekspresi: senyum, lirik: [-0.2, 0.9], id: s2arg9, muncul: b1@52%, hilang: b2-0.05}
-      - {properti: bayi, posisi: [1230, 836], skala: 1.12, jari: '#D99A68', id: s2bay10, muncul: b1@52%, hilang: b2-0.05}
-      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [540, 340], teks: 'HIDUP PERTAMA, 2019', ukuran: 76, warna: '#D9432F', putar: -0.02, id: i211la0}], id: s2lay11, muncul: b1@52%, hilang: b2-0.05}
+      - {properti: spanduk_nala, posisi: [820, 318], lebar: 600, tinggi: 200, tali: 62, turun: 1, lepas: true, id: s1spa1, hilang: b1@42%}
+      - {properti: bayangan, posisi: [1262, 1195], lebar: 115, id: s1bay2, hilang: b1@42%}
+      - {karakter: arga, varian: kurir, posisi: [1262, 968.2], skala: 1.05, tangan: [[-133, -112], [96, 182]], ekspresi: tawa, id: s1ag, hilang: b1@42%}
+      - {properti: lengan_panjang, posisi: [1262, 968.2], skala: 1.05, tangan: [[-133, -112], [96, 182]], tarik: [1, 0.05], warna: '#CF901C', manset: '#FFF3DB', jam: '09.41', jam_atas: true, id: s1len4, hilang: b1@42%}
+      - {properti: pegang, nempel: s1ag.tangan_kiri, skala: 1.0, kulit: '#D99A68', bayang: '#BC7D4E', arah: kanan, id: s1peg5, hilang: b1@42%}
+      - {properti: layar, goyang: 0, isi: [{properti: tulisan, posisi: [540, 338], teks: EPISODE 19, ukuran: 60, warna: '#FFFFFF', tebal: 18, id: i16tu0}, {properti: tulisan, posisi: [540, 470], teks: 'NALA SIAPA?', ukuran: 112, warna: '#FFD84D', tebal: 24, id: i16tu1}], id: s1lay6, hilang: b1@42%}
+      - {properti: tempat_lain, nama: kamar_rs, id: s2tem7, muncul: b1@42%, hilang: b2-0.05}
+      - {properti: bayangan, posisi: [1230, 1167], lebar: 110, id: s2bay8, muncul: b1@42%, hilang: b2-0.05}
+      - {karakter: arga, varian: kaos, posisi: [1230, 930], skala: 1.1, tangan: [[-80, 150], [86, 150]], ekspresi: senyum, lirik: [-0.2, 0.9], id: s2arg9, muncul: b1@42%, hilang: b2-0.05}
+      - {properti: bayi, posisi: [1230, 836], skala: 1.12, jari: '#D99A68', id: s2bay10, muncul: b1@42%, hilang: b2-0.05}
+      - {properti: layar, goyang: 0, isi: [{properti: label, posisi: [540, 340], teks: 'HIDUP PERTAMA, 2019', ukuran: 76, warna: '#D9432F', putar: -0.02, id: i211la0}], id: s2lay11, muncul: b1@42%, hilang: b2-0.05}
       - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#4A2F55', lampu: [], id: i312ge0}, {properti: tangan, pose: pergelangan, posisi: [520, 930], skala: 1.35, lengan: '#CF901C', manset: '#FFF3DB', id: i312ta1}, {properti: arloji, posisi: [520, 930], skala: 1.35, tali: false, gores: true, jam: '09.41', tahun: '', putaran: {b2: 0, b2@62%: [-9, lurus]}, id: i312ar2}, {properti: label, posisi: [270, 400], teks: '2025', ukuran: 120, warna: '#D9432F', putar: -0.02, id: i312la3}, {properti: label, posisi: [810, 400], teks: '2015', ukuran: 120, warna: '#D9432F', putar: -0.02, muncul: b2@25%, id: i312la4}], id: s3lay12, muncul: b2-0.05, hilang: b2@65%}
       - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: i413ge0}, {properti: foto, posisi: [540, 740], lebar: 520, tinggi: 640, warna: '#F6B8C8', putar: -0.02, skala: {b2@65%: 1, b3: 1.04}, isi: [{karakter: nala, varian: sekolah, posisi: [0, 268], skala: 1.5, kaki: false, ekspresi: tawa, tangan: [[-80, 110], [108, -20]], id: i413fo1na0}], id: i413fo1}, {properti: label, posisi: [540, 1190], teks: 'NALA, KEPONAKANKU, 6 TAHUN', ukuran: 58, warna: '#24304F', cara_muncul: pop, muncul: b2@65%, id: i413la2}], id: s4lay13, muncul: b2@65%, hilang: b3-0.1}
       - {properti: layar, goyang: 0, isi: [{properti: gelap, kuat: 1, warna: '#3B2747', lampu: [], id: i514ge0}, {properti: foto, posisi: [290, 700], lebar: 430, tinggi: 560, warna: '#F3C9B5', hati: 1, putar: -0.03, isi: [{karakter: ratih, varian: muda, posisi: [-92, 212], skala: 1.02, kaki: false, ekspresi: senang, id: i514fo1ra0}, {karakter: suami_ratih, posisi: [104, 218], skala: 1.02, kaki: false, ekspresi: senang, id: i514fo1su1}], id: i514fo1}, {properti: undangan_coret, posisi: [800, 720], skala: 0.78, langkah: 7, lingkar: {b3-0.1: 0, b3+0.35: 1}, tanggal: [21 OKT, 18 NOV, 16 DES, 13 JAN, 10 FEB, 10 MAR, 14 APR, 12 JAN 2025], id: i514un2}, {properti: label, posisi: [540, 1190], teks: 'MAS BAYU, SUAMI KAK RATIH', ukuran: 60, warna: '#24304F', cara_muncul: pop, muncul: b3-0.1, id: i514la3}], id: s5lay14, muncul: b3-0.1, hilang: b3@60%}
@@ -64,9 +64,9 @@ adegan:
       - {karakter: arga, varian: kurir, posisi: [1262, 968.2], skala: 1.05, tangan: {b3@60%: [[-133, -112], [96, 182]], b3@70%: [[-133, -112], [96, 182]], b3@92%: [[-133, -196], [96, 182]], b3.akhir+0.1: [[-133, -196], [96, 182]], b3.akhir+0.35: [[-156, 24], [150, 24]]}, ekspresi: {0: senyum, b3.akhir+0.1: tawa}, id: s6ag, muncul: b3@60%}
       - {properti: lengan_panjang, posisi: [1262, 968.2], skala: 1.05, tangan: {b3@60%: [[-133, -112], [96, 182]], b3@70%: [[-133, -112], [96, 182]], b3@92%: [[-133, -196], [96, 182]], b3.akhir+0.1: [[-133, -196], [96, 182]], b3.akhir+0.35: [[-156, 24], [150, 24]]}, tarik: [1, 0.05], warna: '#CF901C', manset: '#FFF3DB', jam: '09.41', jam_atas: true, id: s6len18, muncul: b3@60%}
       - {properti: pegang, nempel: s6ag.tangan_kiri, skala: 1.0, kulit: '#D99A68', bayang: '#BC7D4E', arah: kanan, hilang: b3.akhir+0.1, id: s6peg19, muncul: b3@60%}
-      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 12 JUL 2025, b1@52%: 19 AGU 2019, b2-0.05: 12 JUL 2025}, jam: {0: '10.00', b1@52%: '', b2-0.05: '10.00'}}
+      - {properti: pojok, id: pojok, alas: 0.7, tanggal: {0: 12 JUL 2025, b1@42%: 19 AGU 2019, b2-0.05: 12 JUL 2025}, jam: {0: '10.00', b1@42%: '', b2-0.05: '10.00'}}
     efek_suara:
-      - {nama: whoosh, mulai: b1@52%-0.1, keras: 0.07}
+      - {nama: whoosh, mulai: b1@42%-0.1, keras: 0.07}
       - {nama: whoosh, mulai: b2@15%, keras: 0.06}
       - {nama: pop, mulai: b3.akhir+0.1, keras: 0.14}
 
@@ -752,7 +752,7 @@ adegan:
       - dialog: "Om-nya kan cuma kamu."
         oleh: ratih
         emosi: bercanda
-        jeda: 0.9
+        jeda: 1.15
       - dialog: "Besok kamu ke sini, kan?"
         oleh: ratih
         emosi: penasaran

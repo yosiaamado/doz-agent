@@ -1,6 +1,6 @@
 # Nala Siapa
 
-Perkiraan panjang: 148 detik.
+Perkiraan panjang: 149 detik.
 
 ## pembuka · rumah_ratih · 0-12 dtk
 
@@ -77,7 +77,7 @@ Perkiraan panjang: 148 detik.
 - `b7` **LARAS** (datar): Dan aku nggak maafin kamu.
 - `b8` **LARAS** (penasaran): Kamu sendiri, mau balik?
 
-## besok · jalan_kota · 134-148 dtk
+## besok · jalan_kota · 134-149 dtk
 
 *Trotoar kosong, malam, satu lampu jalan. Arga duduk di motornya, jamnya di telapak tangan. Di b1 garis tepi Nala berseragam di sebelah kirinya, label NALA; di "yang ini" foto USG di sebelah kanan, memudar. Sesudah b1 HP bunyi: Ratih di lingkaran telepon, di kasur, perutnya besar, label KAK RATIH; dia nggak tahu jamnya jalan lagi. Jeda b3: muka Arga, kalimat yang di `jawab` lucu. Sesudah b4 Arga membuka mulut dan nggak menjawab. Pojok berganti ke 21 NOV 2025, 00.00; jamnya menyala biru, satu layar penuh. Gambar terakhir: muka Arga kena cahaya jam, HP di telinga, diam. Langsung ke penutup follow dan lonceng. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 20 NOV 2025, 23.59. Kit: `jalan_kota` malam, `panggilan`, `arloji` (`nyala`), `motor`.*
 
