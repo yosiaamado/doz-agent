@@ -8,7 +8,7 @@ _arloji = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(_arloji)
 
 OPSI = dict(lepas=0, geser=0, kulit="#C88A5C", bayang="#A66C42", lengan="#F6E7C8", kulit2="#D99A68", bayang2="#BC7D4E", lengan2="#CF901C",
-            manset2="#FFF3DB", jam="20.05", putaran=0)
+            manset2="#FFF3DB", jam="20.05", putaran=0, detik=-1)
 
 
 def _tangan(c, k, b, lengan, manset, lepas):
@@ -36,7 +36,7 @@ def gambar(c, t, o):
         box(c, -330 if q < 0 else 60, 20, 270, 18, "#5A3525", 8)
     c.save()
     c.scale(.95, .95)
-    _arloji.gambar(c, t, {**_arloji.OPSI, "tali": False, "gores": True, "tahun": "", "jam": o["jam"], "putaran": o["putaran"], "_t": t})
+    _arloji.gambar(c, t, {**_arloji.OPSI, "tali": False, "gores": True, "tahun": "", "jam": o["jam"], "putaran": o["putaran"], "detik": o["detik"], "_t": t})
     c.restore()
     _tangan(c, o["kulit"], o["bayang"], o["lengan"], "", 0)
     c.save()

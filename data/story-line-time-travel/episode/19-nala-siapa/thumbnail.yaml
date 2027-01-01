@@ -11,13 +11,13 @@ adegan:
         goyang: 0
         isi:
           - {properti: gelap, id: t1, kuat: 0.72, warna: "#2A1230", lampu: [[540, 1050, 640, 1]]}
-          - {karakter: arga, id: arga, varian: kurir, posisi: [540, 1570], skala: 1.95, kaki: tidak, ekspresi: kaget, lirik: [0.9, 0.1], tangan: [[-198, 59], [198, 59]]}
-          - {properti: lengan_panjang, id: t2, posisi: [540, 1570], skala: 1.95, tangan: [[-198, 59], [198, 59]], warna: "#CF901C", manset: "#FFF3DB", tarik: [1, 0.05]}
+          - {karakter: arga, id: arga, varian: kurir, posisi: [540, 1570], skala: 1.95, kaki: tidak, ekspresi: kaget, lirik: [0.9, 0.1], tangan: [[-198, 59], [228, 64]]}
+          - {properti: lengan_panjang, id: t2, posisi: [540, 1570], skala: 1.95, tangan: [[-198, 59], [228, 64]], warna: "#CF901C", manset: "#FFF3DB", tarik: [1, 0.05]}
           - {properti: spanduk_lipat, id: t3, posisi: [190, 1130], skala: 1.62, putar: -0.06}
-          - {properti: foto_usg, id: t4, posisi: [884, 1010], skala: 0.78, putar: 0.05}
-          - {properti: arloji, id: t13, posisi: [800, 1262], skala: 0.42, jam: "09.41", tahun: "", tali: tidak, gores: ya}
+          - {properti: foto_usg, id: t4, posisi: [880, 980], skala: 0.78, putar: 0.05}
           - {properti: pegang, id: t5, posisi: [154, 1272], skala: 1.9, kulit: "#D99A68", bayang: "#BC7D4E", arah: kiri}
-          - {properti: pegang, id: t6, posisi: [926, 1272], skala: 1.9, kulit: "#D99A68", bayang: "#BC7D4E", arah: kanan}
+          - {properti: arloji, id: t13, posisi: [922, 1252], skala: 0.32, tali: false, gores: true, jam: "09.41", tahun: ""}
+          - {properti: pegang, id: t6, posisi: [996, 1262], skala: 1.9, kulit: "#D99A68", bayang: "#BC7D4E", arah: kanan}
           - {properti: tulisan, id: t7, posisi: [540, 430], teks: "BUKAN", ukuran: 200, warna: "#FFFFFF", tebal: 46}
           - {properti: tulisan, id: t8, posisi: [540, 645], teks: "NALA?", ukuran: 210, warna: "#FFD84D", tebal: 46}
           - {properti: label, id: t9, posisi: [540, 1500], teks: "NALA BELUM LAHIR", ukuran: 82, warna: "#3B2747", warna2: "#FFD84D"}

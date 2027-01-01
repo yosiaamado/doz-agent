@@ -1,6 +1,6 @@
 from engine.gambar import *
 
-OPSI = dict(putaran=0, tahun="2025", nyala=0, gores=False, balik=0, tali=True, jam="")
+OPSI = dict(putaran=0, tahun="2025", nyala=0, gores=False, balik=0, tali=True, jam="", detik=-1)
 
 
 def _belakang(c):
@@ -54,6 +54,9 @@ def gambar(c, t, o):
     for panjang, tebal, laju, mula in ((56, 12, 1 / 12, j), (84, 8, 1, m)):
         a = mula + o["putaran"] * laju * 2 * pi
         line(c, [(0, 0), (panjang * sin(a), -panjang * cos(a))], "#D9432F" if laju == 1 else TINTA, tebal)
+    if o["detik"] >= 0:  # a thin second hand: the watch runs, the time stays the same
+        a = o["detik"] * pi / 30
+        line(c, [(-30 * sin(a), 30 * cos(a)), (100 * sin(a), -100 * cos(a))], TINTA, 4)
     if o["jam"]:  # the year stays readable whatever the time
         layar_tahun()
     el(c, 0, 0, 11, 11, TINTA)
