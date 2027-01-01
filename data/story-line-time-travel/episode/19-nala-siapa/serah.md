@@ -17,7 +17,7 @@ Part 19: Nala Siapa?
 Komentar yang disematkan:
 
 ```
-Besok part terakhir. Menurut kamu Arga balik demi Nala, atau tinggal demi bayi ini? 👇
+Tinggal satu part lagi. Menurut kamu Arga balik demi Nala, atau tinggal demi bayi ini? 👇
 ```
 
 ## Suara
