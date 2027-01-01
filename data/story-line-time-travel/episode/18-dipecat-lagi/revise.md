@@ -8,3 +8,7 @@
 ## Naskah (31 Des 2026)
 
 "gas". Tidak ada revisi dari user.
+
+## Video (1 Jan 2027)
+
+"gas" (disetujui, push ke main, lanjut naskah ep 19). Tidak ada revisi dari user.
