@@ -9,6 +9,16 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.29.0] - 2027-01-01
+
+Source: six UI reels the user saved (`docs/fe-study-2027-01-01.md`). A full guide for rearrangeable boards was written first and missed its pass rule, because the old text already did most of it; it was cut to the gaps the runs showed. Before/after with the short text, two blind-judged samples each: planner extra checks 1.0 → 5.0 of 5, original checks 7.0 → 8.0 of 8; board 7.5 → 8.0 of 8, extra checks unchanged at 2 of 2; the read-only control stayed at 4 of 4. Details: `evals/fe-editable-board/`.
+
+- `skills/design/fe-dashboard/SKILL.md`: §5 has what gets missed when users rearrange cards or schedule blocks: an agenda with a time field on narrow screens, Undo after a refused move, an honest message, edge scrolling. The stop at the board's end and the step snap in the time field were added after the last run and are not measured. The description names the trigger.
+- `evals/fe-editable-board/`: new; cases, pass rules and results of both rounds.
+- `docs/fe-study-2027-01-01.md`: new; the study and the remaining ideas.
+- `tests/context_budget.json`: descriptions raised by 56 characters for that trigger.
+- `README.md`, `plugin.json` (3.29.0).
+
 ## [3.28.0] - 2026-12-29
 
 Source: the user: "di akhirnya gausah black screen dengan tulisan part tapi langsung ke follow dan klik notification", with its voice and picture kept so that they are not rendered again for every episode. A preference, so there is no before/after.
