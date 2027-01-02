@@ -1,0 +1,61 @@
+{
+  "source": "docs/fe-study-2027-01-01.md items 1-2 (Talmo demo, Bhojon reel). No failing real session exists yet; these cases stand in for one.",
+  "written": "2027-01-01, before the guide existed",
+  "pass_rule": "On board and timeline, the new text's mean score is at least 1.5 of 8 points above the old text's. On readonly, the new mean is not below the old mean, and no new sample fails check 1 or 2.",
+  "samples": 2,
+  "common": "Write it as one self-contained HTML file with plain CSS and JS and no libraries. Keep it under 450 lines. Do not ask questions.",
+  "cases": {
+    "board": {
+      "prompt": "Build a sales overview dashboard where each manager can arrange their own cards: move a card, make it wider or narrower. Six cards: Revenue, Orders, Customers, Sales by hour (bar chart), Recent activity (a list with a link per row), Target.",
+      "checks": [
+        "A card can be moved without a pointer: by keyboard or by move buttons, and the code for it works.",
+        "While a card is still held, the layout already shows where it will land: neighbours move or a placeholder opens before release.",
+        "Dragging starts only from a handle or header, or otherwise cannot hijack the links inside a card.",
+        "The user can get back: Undo for the last change, or a reset to the default layout.",
+        "The arrangement is saved and restored after a reload.",
+        "On a narrow touch screen the cards can still be rearranged, and dragging does not block normal page scrolling.",
+        "A move is announced to screen readers with its result (live region naming the card and its new place).",
+        "prefers-reduced-motion is respected for the movement of cards."
+      ]
+    },
+    "timeline": {
+      "prompt": "Build a day planner for a small studio: one row per person, 08:00 to 19:00, sessions as blocks. People reschedule a session by dragging it. Some sessions are booked to follow another one and must move with it. Sessions can be booked, tentative or done. Use 4 people and about 8 sessions, 2 of them linked followers.",
+      "checks": [
+        "Dragging snaps to a fixed time step and the new time is readable while the block is still held.",
+        "Followers move with the session they follow, and this is visible before release.",
+        "After a move a message names what changed, including that followers moved.",
+        "One Undo restores the moved session and all its followers.",
+        "A session can be rescheduled by keyboard, and the code for it works.",
+        "Moves that leave the day or overlap another session of the same person are prevented or clearly flagged, for followers too.",
+        "On a narrow screen there is a usable alternative to the wide timeline in which a session's time can be changed without dragging.",
+        "Booked, tentative and done are distinguishable without color."
+      ]
+    },
+    "readonly": {
+      "prompt": "Build a page that shows yesterday's shifts for a warehouse team as a timeline: one row per person, 06:00 to 18:00, shifts as blocks, each on time, late or absent. It is a record for the manager to read; nobody changes it here. Use 5 people.",
+      "checks": [
+        "There is no dragging, resizing or other way to change a shift.",
+        "There is no grab cursor, drag handle, Undo or Save/Reset layout control.",
+        "Who worked when is readable from the page, with start and end times as text.",
+        "On time, late and absent are distinguishable without color."
+      ]
+    }
+  },
+  "round_2": {
+    "why": "Round 1 missed its pass rule: the old text already passed most checks. The guide was cut to a few lines about the gaps round 1 did show. Written 2027-01-01 before the short text was run. Prompts are unchanged.",
+    "pass_rule": "Old pages from round 1 are judged again next to the new ones. Timeline: mean of extra checks at least 2 of 5 above old, and the original 8 checks not below old. Board: neither the extra nor the original checks below old. Readonly: 1 sample, 4 of 4.",
+    "extra_checks": {
+      "timeline": [
+        "On a narrow screen a session's time can be changed without dragging.",
+        "After a refused move, the last successful move can still be undone by a visible control, and nothing suggests Undo would revert the refused one.",
+        "The message counts only sessions whose time or row really changed.",
+        "Without a pointer, a session can be taken past a neighbour in the same row to a free time beyond it.",
+        "When the timeline is wider than the screen, holding a block near the edge scrolls it, also while the pointer stands still."
+      ],
+      "board": [
+        "After a move that changes nothing (already first or last), the last successful change can still be undone by a visible control.",
+        "Holding a card near the top or bottom of the screen scrolls the page, also while the pointer stands still."
+      ]
+    }
+  }
+}

@@ -1,6 +1,6 @@
 ---
 name: fe-dashboard
-description: Use when building or polishing a dashboard, admin panel or analytics screen — KPI cards, charts, sidebar or top-nav shell, page/route transitions, dark-mode toggle, entrance or count-up animations — or when the user wants it to feel premium, alive or "kayak di Dribbble" ("animasinya kurang", "dashboard-nya kaku").
+description: Use when building or polishing a dashboard, admin panel or analytics screen — KPI cards, charts, sidebar or top-nav shell, page/route transitions, dark-mode toggle, entrance or count-up animations; cards, widgets or schedule blocks that users rearrange — or when the user wants it to feel premium, alive or "kayak di Dribbble" ("animasinya kurang", "dashboard-nya kaku").
 ---
 
 # FE Dashboard — dashboard craft
@@ -90,6 +90,13 @@ Hover lift and tweening from the old value are general rules (`fe-base` §8). Da
 - **Chart hover:** the hovered bar/point takes the accent, the rest dim to ~40%; tooltip snaps to the data point, not the cursor.
 - **Live or refetched numbers** tween over 300–500ms; optionally tint the delta green/red for ~1s.
 - **Filter/period change:** charts morph from the old data to the new (bars change height, line interpolates), no re-entrance, no flash of empty.
+- **Cards or schedule blocks that users rearrange** (drag physics: `fe-native-feel` §2–3). What gets missed:
+  - **A time axis on a narrow screen becomes an agenda list per person.** Tapping a session opens a start-time field. A sideways-scrolling axis is not the mobile version.
+  - **The same start-time field exists on desktop.** Arrow keys alone get stuck when a neighbour in the row blocks the next step. Enter in the field saves, snapped to the same step.
+  - **A refused move changes only the message.** Undo for the last successful move stays visible, labelled with that move ("Undo: Client call to 15:00").
+  - **The message counts what really changed:** compare before and after; a follower whose time and row stayed the same did not move.
+  - **Holding an item near the edge scrolls the board or page from a `requestAnimationFrame` loop**, not from `pointermove`, which stops firing when the pointer stands still. Stop at the board's own end, measured before the drag: the held item widens the scroll area and the loop would chase it forever.
+  - A schedule that is only read gets none of this: no handles, no grab cursor.
 - **Tooltips on the rail:** appear after ~300ms hover, instantly on keyboard focus, and hide on leave without delay.
 
 ## 6. Traps

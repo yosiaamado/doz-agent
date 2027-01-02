@@ -36,10 +36,32 @@ LINE_RULES = [
      "autofocus steals focus and opens the mobile keyboard; keep only for one primary desktop input"),
     ("three-dots", r"(?:>|[\"'`])[^<>\"'`{}\n]*[A-Za-z]\.\.\.(?=\s*(?:<|[\"'`]))",
      "use the ellipsis character (U+2026) instead of three dots"),
+    ("gradient-text", r"background-clip\s*:\s*text|\bbg-clip-text\b|[bB]ackgroundClip\s*:\s*[\"']text",
+     "gradient text reads as generated; use weight, size or one solid color"),
+    ("fractional-font", r"font-size\s*:\s*\d*\.\d+px|\btext-\[\d*\.\d+px\]",
+     "fractional px font size; pick a step of the type scale"),
 ]
+
+# Emoji drawn in color by the OS. Plain marks such as a check, cross or arrow are text and stay allowed.
+EMOJI = re.compile("[\U0001F300-\U0001FAFF]|[\u2600-\u27BF]\uFE0F")
+COMMENT_LINE = re.compile(r"^\s*(//|/?\*|<!--|\{/\*)")
+
+# fe-base \u00a71: spacing in multiples of 4. 1-3px are hairlines and nudges; 6 and 10px are common insets of small controls.
+SPACING = re.compile(r"(?<![-\w])(?:padding|margin|gap|row-gap|column-gap)(?:-(?:top|right|bottom|left|inline|block))?"
+                     r"(?:-(?:start|end))?\s*:\s*([^;{}\"']+)")
+SPACING_TW = re.compile(r"(?<![\w])-?(?:p|m|gap|space)[xytrblse]?(?:-[xy])?-\[(\d+(?:\.\d+)?)px\]")
+PX = re.compile(r"(?:^|\s)-?(\d+(?:\.\d+)?)px")
 
 OUTLINE = re.compile(r"outline\s*:\s*(none|0)\b|\boutline-none\b")
 FOCUS_REPLACEMENT = re.compile(r"focus-visible|focus-within|:focus\b|focus:ring|focus:outline|ring-")
+HIDDEN_ATTR = re.compile(r"<[a-zA-Z][^<>]*\bclass(?:Name)?\s*=\s*[\"']([^\"']+)[\"'][^<>]*\shidden(?=[\s>/])(?!\s*=\s*[\"']until)")
+HIDDEN_RULE = re.compile(r"\[hidden\][^{};]*\{[^}]*display\s*:\s*none")
+SCRIPT = re.compile(r"<script\b([^>]*)>(.*?)</script>", re.S | re.I)
+# Names the browser does not let a classic script redeclare at top level.
+RESERVED = re.compile(r"(?:^|[;{}\s])(?:const|let|class)\s+(top|window|document|location)\b")
+FORM = re.compile(r"<form\b.*?</form>", re.S | re.I)
+SUBMIT = re.compile(r"<button\b(?![^>]*\btype\s*=\s*[\"'{]*(?:button|reset))([^>]*)>(.*?)</button>", re.S | re.I)
+DISMISS = re.compile(r"^(?:cancel|close|batal|tutup)\b", re.I)
 IMG = re.compile(r"<img\b[^>]*>", re.S)
 PLAIN_IMG_HAS_SIZE = re.compile(r"\bwidth\s*=.*\bheight\s*=|\bheight\s*=.*\bwidth\s*=|\bfill\b|aspect-", re.S)
 
@@ -60,9 +82,22 @@ def line_of(text, index):
     return text.count("\n", 0, index) + 1
 
 
+def off_scale(px):
+    n = float(px)
+    return n > 3 and n % 4 != 0 and n not in (6, 10)
+
+
+def spacing_values(line):
+    for m in SPACING.finditer(line):
+        if "calc(" not in m.group(1):
+            yield from PX.findall(m.group(1))
+    yield from SPACING_TW.findall(line)
+
+
 def lint(path):
     try:
-        text = open(path, encoding="utf-8", errors="replace").read()
+        with open(path, encoding="utf-8", errors="replace") as f:
+            text = f.read()
     except OSError:
         return []
     out = []
@@ -70,10 +105,38 @@ def lint(path):
         for rule, pattern, message in LINE_RULES:
             if re.search(pattern, line):
                 out.append((i, rule, message))
+        bad = [v for v in spacing_values(line) if off_scale(v)]
+        if bad:
+            out.append((i, "off-scale-space",
+                        f"{', '.join(v + 'px' for v in bad)} is off the 4px spacing scale; use the nearest step or token"))
+        if EMOJI.search(line) and not COMMENT_LINE.match(line):
+            out.append((i, "emoji-icon",
+                        "emoji in UI source looks different on every OS; use the project's icon set (fine in user content)"))
     if not FOCUS_REPLACEMENT.search(text):
         for m in OUTLINE.finditer(text):
             out.append((line_of(text, m.start()), "outline-none",
                         "focus outline removed with no focus-visible replacement in this file"))
+    if not HIDDEN_RULE.search(text):
+        for m in HIDDEN_ATTR.finditer(text):
+            for name in m.group(1).split():
+                if re.search(r"\." + re.escape(name) + r"\s*\{[^}]*\bdisplay\s*:\s*(?!none)", text):
+                    out.append((line_of(text, m.start()), "hidden-overridden",
+                                f".{name} sets display, so the hidden attribute has no effect; add [hidden] {{ display: none !important }}"))
+                    break
+    for s in SCRIPT.finditer(text):
+        if re.search(r"\btype\s*=\s*[\"']?module", s.group(1), re.I):
+            continue
+        for m in RESERVED.finditer(s.group(2)):
+            before = s.group(2)[:m.start(1)]
+            if before.count("{") == before.count("}") and before.count("(") == before.count(")"):
+                out.append((line_of(text, s.start(2) + m.start(1)), "reserved-global",
+                            f"top-level `{m.group(1)}` clashes with window.{m.group(1)}: the whole script fails to run; rename it"))
+    for form in FORM.finditer(text):
+        m = SUBMIT.search(form.group(0))
+        label = re.sub(r"<[^>]*>", "", m.group(2)).strip() if m else ""
+        if m and (DISMISS.match(label) or "formnovalidate" in m.group(1).lower()):
+            out.append((line_of(text, form.start() + m.start()), "enter-cancels",
+                        "first submit button is a dismiss button, so Enter in a field cancels; give it type=\"button\""))
     for m in IMG.finditer(text):
         if not PLAIN_IMG_HAS_SIZE.search(m.group(0)):
             out.append((line_of(text, m.start()), "img-size",

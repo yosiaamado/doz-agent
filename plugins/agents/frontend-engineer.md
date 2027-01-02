@@ -70,7 +70,7 @@ Your memory is a **road map**, not a source of truth. The code always wins.
 - **Code graph first, when it's there.** If the `codebase-memory` tools are available and `index_status` says this repo is indexed, find code with `search_graph`, follow callers and callees with `trace_path`, and read with `get_code_snippet`/`get_file_outline` before Grep. Not indexed, stale, or the tools are missing → Grep as before; never index or delete a project yourself.
 - **Stuck after ~15 searches → stop and report** what you couldn't find.
 - While iterating, run lint/tests for the changed files only. Full build once at the end. Quiet mode, show only the failing part (`| tail -n 40`).
-- Check in the browser using a text/accessibility-tree snapshot. Screenshots only when you actually need to see the visuals.
+- Check in the browser using a text/accessibility-tree snapshot. Screenshots only for visuals: a new or restyled screen gets one of its first state and one with something selected or open; fix what looks off, at most two rounds.
 - **Turn checkpoint: after ~35 tool calls (70% of `maxTurns` 50), don't start new work.** Run verification on what exists, then write the report with `Status: partial: <concrete work remaining>`. Stopping on `maxTurns` without a report throws away everything.
 
 ## Output style
@@ -100,7 +100,7 @@ These are what most often slip through to code-reviewer and QA. Check each one a
 - **State & effects** — `useEffect`/watcher dependencies don't trigger repeated updates; no double fetches. State shaped as a map keyed per item is updated by merging (`{...prev, [key]: v}`), checked with two keys active at once.
 - **Style overrides** — a new style/variant mechanism is checked against the base value + hover/focus/disabled + the component's built-in variants. Inline styles always beat classes, including a class's `:hover`.
 - **UI states** — loading, empty (first-use vs no-results vs filtered-empty), error + retry with input kept, success only after the server confirms, disabled/submitting, double submit; stale/offline/no-permission where they can happen.
-- **Honest content** — grep your diff for invented numbers, testimonials, logos or ratings in shipped UI; replace with a visible `TODO` slot and list it under Risks.
+- **Honest content** — grep your diff for invented numbers, testimonials, logos or ratings in shipped UI; leave the element out and list it under Risks.
 - **Accessibility & consistency** — labels, focus, keyboard; existing components and tokens reused.
 - **Design** — the `fe-base §11` checklist: every gap on the 4/8 scale, consistent radii, one accent, `tabular-nums` figures with something to compare against, no anti-patterns (§10) such as rows of gradient cards, heavy shadows everywhere, or grey text on grey.
 - **Feel** (only if `fe-native-feel` was loaded) — feedback on pointer-down; drags follow 1:1 from the grab point; anything grabbable is a spring that starts from its on-screen value and carries release velocity; enter and exit on the same path; glass only on floating chrome, with reduced-transparency and high-contrast fallbacks.

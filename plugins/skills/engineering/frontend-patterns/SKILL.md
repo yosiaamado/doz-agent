@@ -52,7 +52,7 @@ Derived values are computed, not stored. One source of truth per piece of data.
 
 ## 5. Forms
 
-React Hook Form + zod (or equivalent), with the schema shared with the backend wherever possible. The server remains the source of truth, and its errors are shown per field. Visible labels (not just a placeholder), focus moves to the first errored field on submit, the submit button is disabled while submitting, destructive actions are confirmed, and input `type`/`autocomplete` are correct (`email`, `tel`, `one-time-code`, `current-password`).
+React Hook Form + zod (or equivalent), with the schema shared with the backend wherever possible. The server remains the source of truth, and its errors are shown per field. Visible labels (not just a placeholder), focus moves to the first errored field on submit, the submit button is disabled while submitting, destructive actions are confirmed, Cancel is `type="button"` (as the form's first submit button it takes Enter and silently discards), and input `type`/`autocomplete` are correct (`email`, `tel`, `one-time-code`, `current-password`).
 
 ## 6. Responsiveness
 

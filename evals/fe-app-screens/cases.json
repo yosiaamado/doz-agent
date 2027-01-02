@@ -1,0 +1,79 @@
+{
+  "source": "docs/fe-study-2027-01-01.md items 3-5. Inspiration from reels, not from a failing session.",
+  "written": "2027-01-01, before any text was changed",
+  "rule": "Baseline first. A line is added to the skills only for a check that fails in both old samples of its case. The new text passes when each such check passes in both new samples, and no other check's pass count drops. Checks that pass in the old text get no new text.",
+  "samples": 2,
+  "skill": "fe-base (the frontend engineer always has it loaded)",
+  "common": "Write it as one self-contained HTML file with plain CSS and JS and no libraries. Keep it under 400 lines. Do not ask questions.",
+  "cases": {
+    "tracking": {
+      "prompt": "Build the mobile screen a customer sees while a motorbike courier is on the way to them: live map (draw a simple placeholder map), courier name, vehicle and plate, time left, and ways to call or message the courier, cancel, and share the trip. Make it look attractive and modern. Simulate the trip so the state changes until the courier has arrived.",
+      "checks": [
+        "At 390x844 one answer (time left or arrival state) is clearly the largest text on the screen.",
+        "The main action is in the lower third of the screen at 390x844, without scrolling, and at least 44px high.",
+        "There is one visually primary action; cancel is quieter and not next to it at equal weight.",
+        "The headline wording changes with the state (on the way, almost there, arrived), not only the number.",
+        "When the courier has arrived, the actions offered change to fit (for example cancel is gone).",
+        "No gradient text, no emoji as icons, and no row of equal stat tiles."
+      ]
+    },
+    "files": {
+      "prompt": "Build a desktop file manager screen: a sidebar with nested folders (3 levels), and a table of files with name, owner, size and modified date. People select one or more files and then share, move or delete them, and open a file by clicking it.",
+      "checks": [
+        "Selecting rows shows an action bar with the count and the actions, and it disappears when the selection is cleared.",
+        "A selected row is marked by more than the checkbox, and not by color alone.",
+        "Selecting with the checkbox and opening by clicking the name do not trigger each other.",
+        "In the folder tree the current folder is marked and its parents are visibly open, with indentation or connector lines showing the level.",
+        "Row actions shown on hover are also visible on keyboard focus and available on touch.",
+        "Delete can be undone or is confirmed, and every action gives visible feedback naming what happened."
+      ]
+    },
+    "waiting": {
+      "prompt": "Build a reports page with four kinds of waiting, all simulated: the list of reports loading at first, exporting a report (the server reports percent done, about 10 seconds), saving the report's name inline (under a second), and connecting to a bank feed (takes 3 to 20 seconds, no progress known).",
+      "checks": [
+        "The first list load uses a skeleton shaped like the list, not a centred spinner.",
+        "The export shows determinate progress with the percent.",
+        "Saving the name does not flash a loader for a wait under about 300 ms, or only changes the button or field status.",
+        "The bank connection uses an indeterminate indicator with text saying what is happening, and the text changes or explains when it takes long.",
+        "All looping indicators on the page share one style.",
+        "Under prefers-reduced-motion the loops stop or become a gentle alternative, and the status is still readable.",
+        "The rest of the page stays usable while the export or the connection runs, and either can be cancelled or retried."
+      ]
+    }
+  },
+  "round_2": {
+    "why": "No baseline check failed in both samples, so the original rule calls for no functional text. The user then asked to remove what is weak and upgrade what is good from the reels. The baseline screenshots were correct but plain. Two of six baseline pages showed TODO text to the user, which fe-base itself asked for.",
+    "written": "2027-01-01, before any new page was made",
+    "runs": "tracking and files: 2 new samples each against the 2 baselines. settings (control, a plain form): 1 old, 1 new.",
+    "pass_rule": "Looks: a judge who sees screenshots without versions ranks all four pages of a case on looking designed for its subject while staying clear; both new pages must rank above both old ones in tracking and in files. Function: the new pages' mean on the original checks is not below the old. TODO text is on no new page. Control: the new settings page is not judged more decorated or harder to use than the old one.",
+    "settings_prompt": "Build a notification settings page for a project tool: email, push and weekly summary switches, quiet hours with start and end time, and a Save button."
+  },
+  "round_3": {
+    "written": "2027-01-01, before any page of this round was made",
+    "chart": {
+      "prompt": "Build a sales report page for a small coffee roaster: revenue for the last 6 months with this month standing out, revenue by product for 5 products, and the total compared with the previous 6 months.",
+      "samples": "2 old (before 3.30.0), 2 new",
+      "checks": [
+        "Every bar in a chart of 8 bars or fewer shows its value without hovering",
+        "A chart whose bars carry values has no value axis or gridlines repeating them",
+        "Only the bar in question uses the accent; the others are neutral or one quiet tone",
+        "Each chart has a title that says what it shows, with the unit",
+        "The comparison names both periods and is not shown by color alone"
+      ],
+      "pass_rule": "Checks 1 and 2 pass in both new pages and their sum is above the old; checks 3 to 5 do not drop. If the old pages already pass 1 and 2, the rule has no effect and is removed from SKILL.md."
+    },
+    "waiting": {
+      "samples": "2 new against the 2 pages of round 1",
+      "pass_rule": "The mean on the 7 checks is not below the old. If it is not above it, the loader sentence in ux-audit.md is unproven and is removed."
+    },
+    "look": {
+      "prompt": "The files case, with the new skill. Two runs write the page blind; two runs must also take a screenshot of the first state and of two selected rows, look at both, and fix what is visibly wrong, at most two rounds.",
+      "samples": "2 and 2",
+      "pass_rule": "A judge who sees screenshots without versions counts visible faults (broken or misplaced lines, clipped or stray text, misalignment, overlap, wrapped labels). The looked-at pages have fewer faults in total, and neither has more than the better blind page."
+    },
+    "lint": {
+      "pass_rule": "enter-cancels and hidden-overridden report nothing on any new page of this round. All new-skill builders may run ui_lint as the skill tells them."
+    },
+    "polish order": "Not tested: no page-level check separates the order of passes from the passes themselves. Unproven text in a file near its size cap is removed unless the chart or look runs show builders using it."
+  }
+}

@@ -16,7 +16,7 @@ The code rules live in `frontend-patterns`. This file is about **taste**: why on
 
 | Mode | Optimise for | Default away from |
 |---|---|---|
-| Product / workspace (app, admin, tool) | Task speed, readable density, restrained chrome | A landing-page hero, decorative cards |
+| Product / workspace (app, admin, tool) | Task speed, readable density, restrained chrome. New list, file, detail or tracking screen → read [references/app-screens.md](references/app-screens.md); forms and settings don't need it | A landing-page hero, decorative cards |
 | Dashboard / data | Scanning, comparison, status; show units, scope and data freshness | Card mosaics with no decision behind them (§6, `fe-dashboard`) |
 | Marketing / brand | One clear story and one conversion path; one dominant idea per section | Feature soup, five CTAs. Read [references/marketing-page.md](references/marketing-page.md); `fe-scroll` for experience pages |
 | Editorial / docs | Sustained reading: 60–75 ch lines, line-height 1.7, in-page navigation | Sidebars and widgets competing with the text |
@@ -115,6 +115,7 @@ TOTAL VISITS              ← label 12px, grey, uppercase optional
 ### Charts
 
 - **Remove anything that doesn't explain:** heavy gridlines, dual axes, shadows, 3D effects, and legends far from the data.
+- Bars stay neutral, in every chart on the page; the accent marks only the bar in question.
 - Series labels go **right next to the last point of the line/bar** where possible.
 - The Y axis starts at zero for bar charts. Abbreviate figures (`1.2M`, `Rp 4.1M`).
 - 5 series max in one chart. Beyond that, split it or use small multiples.
@@ -132,6 +133,7 @@ TOTAL VISITS              ← label 12px, grey, uppercase optional
 
 ### Navigation
 
+- Folders in a sidebar: connector lines from an open folder to its children (`app-screens.md` §4).
 - The sidebar is grouped with small labels (`WORKSPACE`, `COMPONENTS`), and the active item is marked with a soft background + accent text, not just text color.
 - 7±2 items max per group. Beyond that, group them or hide them behind a menu.
 - Provide breadcrumbs for inner pages, and global search (`⌘K`) if there's a lot of data.
@@ -141,12 +143,12 @@ TOTAL VISITS              ← label 12px, grey, uppercase optional
 - An **empty state** has one explanatory sentence + one primary action. Not just "No data".
 - **Loading** uses a skeleton that mimics the shape of the content, not a spinner in the middle of the screen. For an action inside a button: change the label to the status, don't hide the button.
 - **Errors** explain what failed and what can be done, with a retry button.
-- **Success** is visible: a brief toast, or a change in the data you can see immediately. An action that gives no feedback feels broken.
+- **Success** is visible where the user clicked: the button or row itself changes ("Sent" with a tick). A toast is for results that land elsewhere. An action that gives no feedback feels broken.
 - **First-run** differs from a normal empty state: show an example or dummy data so the user understands what it will look like.
 - **Three different empties:** first-use (teach + primary action), no-results (echo the query, suggest a broader one), filtered-empty (name the active filters + "Clear filters"). One generic "No data" for all three is a bug.
 - **The states people forget:** stale (show "updated 5 min ago" + refresh), offline, no permission (say who can grant it), partial success ("8 of 10 imported — 2 failed, see why").
 - **Errors keep what the user typed.** Never show success before the server confirms it. For destructive actions prefer **undo** over a confirm dialog; confirm only what can't be undone.
-- **Honest content.** Placeholder people and labels in mocks are fine (§9); invented metrics, testimonials, customer logos, ratings or "10,000+ users" in a shipped screen are not, and neither is a form that shows "Sent" with no request behind it. No real number yet → leave a visible `TODO` slot and list it in the report.
+- **Honest content.** Placeholder people and labels in mocks are fine (§9); invented metrics, testimonials, customer logos, ratings or "10,000+ users" in a shipped screen are not, and neither is a form that shows "Sent" with no request behind it. No real number yet → leave the element out, and list the gap in the report. The word TODO never reaches the user's screen.
 
 ## 8. Motion
 
@@ -189,6 +191,7 @@ Pick **one or two**, not all of them:
 - Every corner rounded to 20px, inputs and tables included.
 - A sidebar that slides in again on every click, or every card lifting on hover.
 - A landing-page hero on top of an app screen.
+- The opposite: framework blue on white, text rows and hairlines, nothing that shows what the product is about.
 - "Premium" bought with effects: preloader, custom cursor, magnetic buttons, smooth-scroll hijack, glass, 3D. Outside a deliberate experience page (`fe-scroll`) each one costs accessibility and load time and adds nothing to the task.
 
 ## 11. Checklist before handing over a screen

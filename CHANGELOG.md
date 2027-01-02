@@ -9,6 +9,31 @@ Rules for humans and AI changing this repo:
 - A change triggered by a usage audit names the file in `agent-usage/`, so its impact can be compared against the next audit.
 - History before 1.15.0: see `git log`.
 
+## [3.30.0] - 2027-01-01
+
+Source: the rest of the same six reels; the user asked to drop what is weak and upgrade what is good from them. Baseline pages were correct but plain, and two of six showed the word TODO to the user because `fe-base` asked for a visible slot. Before/after on a courier tracking screen and a file manager, two samples each: a blind judge of screenshots ranked both new pages above both old ones in both cases; function checks went from 4.5 to 6.0 of 6 and from 5.0 to 6.0 of 6; no TODO on the new pages. Control (a settings form): the first version was judged slightly harder to use, so the pointer was narrowed; the rerun came out even (old ranked 1 and 4, new 2 and 3). A third round tested the rest and decided what stays: rules the old text already followed were taken out again; pages whose builder looked at two screenshots had 0 major visible faults against 4 on two pages built blind. Details: `evals/fe-app-screens/`.
+
+- `skills/design/fe-base/references/app-screens.md`: new; accent from the subject, drawn objects instead of text rows, the mobile task screen, trees and selection, controls that confirm in place.
+- `skills/design/fe-base/SKILL.md`: points to it for list, file, detail and tracking screens only. **Removed:** the visible `TODO` slot (leave the element out, list the gap in the report) and the toast as the default sign of success. Added: bars stay neutral except the one in question (old 0 of 2 pages, new 2 of 2), and the "plain framework blue" tell (not measured on its own).
+- `skills/design/fe-base/references/ux-audit.md`: lists the new lint checks.
+- `skills/design/fe-base/scripts/ui_lint.py`: seven new checks: `off-scale-space`, `gradient-text`, `emoji-icon`, `fractional-font`, `hidden-overridden`, `enter-cancels`, `reserved-global`. The last three come from real bugs in the generated pages; `reserved-global` is a top-level `const top`, which left 3 of 4 chart pages blank.
+- `agents/frontend-engineer.md`: same replacement for the `TODO` slot; a new or restyled screen gets two screenshots and at most two rounds of fixes (before: only when needed). Measured with general-purpose subagents, not yet in a real feature run; compare its cost with `token-audit`.
+- `skills/engineering/frontend-patterns/SKILL.md`: Cancel is `type="button"`.
+- `tests/context_budget.json`: agent bodies raised by 91 characters for the screenshot step.
+- `tests/test_ui_lint.py`: new; hits and clean cases for each new check.
+- `evals/fe-app-screens/`: new; cases, pass rules, results.
+- `docs/fe-study-2027-01-01.md`, `README.md`, `plugin.json` (3.30.0).
+
+## [3.29.0] - 2027-01-01
+
+Source: six UI reels the user saved (`docs/fe-study-2027-01-01.md`). A full guide for rearrangeable boards was written first and missed its pass rule, because the old text already did most of it; it was cut to the gaps the runs showed. Before/after with the short text, two blind-judged samples each: planner extra checks 1.0 → 5.0 of 5, original checks 7.0 → 8.0 of 8; board 7.5 → 8.0 of 8, extra checks unchanged at 2 of 2; the read-only control stayed at 4 of 4. Details: `evals/fe-editable-board/`.
+
+- `skills/design/fe-dashboard/SKILL.md`: §5 has what gets missed when users rearrange cards or schedule blocks: an agenda with a time field on narrow screens, Undo after a refused move, an honest message, edge scrolling. The stop at the board's end and the step snap in the time field were added after the last run and are not measured. The description names the trigger.
+- `evals/fe-editable-board/`: new; cases, pass rules and results of both rounds.
+- `docs/fe-study-2027-01-01.md`: new; the study and the remaining ideas.
+- `tests/context_budget.json`: descriptions raised by 56 characters for that trigger.
+- `README.md`, `plugin.json` (3.29.0).
+
 ## [3.28.0] - 2026-12-29
 
 Source: the user: "di akhirnya gausah black screen dengan tulisan part tapi langsung ke follow dan klik notification", with its voice and picture kept so that they are not rendered again for every episode. A preference, so there is no before/after.
