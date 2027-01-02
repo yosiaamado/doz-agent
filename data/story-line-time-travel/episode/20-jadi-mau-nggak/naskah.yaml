@@ -1,0 +1,302 @@
+# Jadi, Mau Nggak? · episode 20 dari 20, tamat · deg-degan, lalu lega · pola naskah.md §11 dan §12
+# Satu garis: pertanyaan Dito di ep 1 ("Jadi, mau nggak?") datang lagi lewat pintu yang sama, dan kali ini jawabannya nggak.
+# Siapa: Arga, kurir, semalam sebelum pintu ke 2015 kebuka sekali lagi.
+# Aturannya: masuk berarti Nala lahir, dan sepuluh tahun ini, bayi kakaknya juga, nggak pernah ada. Tinggal berarti sebaliknya. Nggak ada jalan ketiga.
+# Yang dikira: dia ke lift itu buat memperbaiki kesalahannya. Yang ternyata: masuk itu kesalahan yang sama sekali lagi. Dia sudah tahu harganya dari awal; baru kerasa waktu suara kakaknya putus di tengah kata.
+# Yang tersisa: "Kalau kamu, masuk nggak?"
+# Kenapa Nala lahir kalau dia masuk: masuk, dan nggak ngubah apa-apa, jadi semuanya jalan kayak dulu (ep 1).
+# Kenapa dia nggak masuk: "Dulu aku masuk, Nala yang hilang. Masa aku hilangin satu lagi?" Bukan soal siapa yang lebih pantas lahir, tapi siapa yang menghapus: dia, dua kali.
+# Sebab akibat: Ratih nanya (ep 19) > dia nggak bisa jawab > Laras takut dapurnya hilang, nggak minta, cuma nitip rantang yang harus dibalikin besok > lift yang sama, 09.40 > Ratih nelepon, "Di lift" dikira lift rumah sakit, telepon nggak ditutup > selangkah masuk, suaranya putus > mundur, suaranya balik > "Kakakku udah nungguin." > pamit ke Nala, Ratih dengar dari HP > jam dibuang > Ratih nanya kenapa dia ngomong sama Nala > ngaku > takut, marah, baru "Sini. Gendong."
+# Judul seri: "belum" itu kata Arga sejak ep 1 ("Di sini, Nala belum lahir"). Di `gendong` kata itu keluar sekali lagi, dan dia membetulkannya sendiri: "Nggak bakal lahir."
+# Gema: "Arga! Bikin perusahaan, yuk. Berdua." dan "Jadi, mau nggak?" kata per kata dari ep 1. "Tiap pagi aku antar Nala sekolah" (ep 1). "Nanti Om urus." (ep 2) > "Nanti Om ceritain."
+# 22 Nov 2025: hidup pertamanya berhenti di 21 Nov 2025, 09.40. Jadi besok itu hari yang belum pernah dia lihat, di hidup mana pun.
+# Yang tahu dia pernah balik: Dito (ep 17), Ratih dan Laras (ep 19). Sari dan Bang Jaka nggak tahu, jadi di depan mereka dia nggak menjelaskan. Mas Bayu juga belum tahu.
+# Nala nggak kembali: bayi itu adiknya, disebut begitu, dan "Nggak bakal lahir." Jangan ada tanda lahir, baju, atau warna yang sama. Kain bayinya hijau, bukan kuning.
+# Hari: 21 Nov 2025 Jumat, 22 Nov 2025 Sabtu. Karangan semuanya; nggak ada perusahaan atau orang asli, nggak ada klaim medis. Lahirannya nggak kelihatan: lorong, tangisan, pintu.
+judul: Jadi Mau Nggak
+format: "9:16"
+percakapan: subtitle
+suara:
+  layanan: rekaman
+musik: {gaya: hangat, tempo: 88, geser: 1}
+penutup: ../../penutup/naskah.yaml
+
+adegan:
+
+  - id: pembuka
+    catatan: >
+      Tulisan "EPISODE 20 · JADI, MAU NGGAK?" dan kecil "TAMAT" sejak detik nol. Frame pertama jadi sampul: trotoar malam dari akhir ep 19, muka Arga (jaket kurir) kena cahaya biru jam emas di telapak tangannya; di kiri garis tepi Nala berseragam, di kanan foto USG. Di b2 kilas ep 1, label HIDUPKU YANG DULU: Arga mengantar Nala sekolah, tangan kecilnya digandeng, ransel biru, label NALA, KEPONAKANKU. Di b3 jam satu layar penuh, nyala biru, label 2025 ke 2015; lalu gambar yang tadi, tangan Arga menggandeng nggak ada siapa-siapa. Di b4 Ratih di lingkaran telepon, di kasur, perut besar, label KAK RATIH; sambungan langsung dari ep 19, dia mengulang karena tadi nggak dijawab. Jeda b4: muka Arga; dia masih nggak menjawab, lalu lingkarannya padam. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 21 NOV 2025, 00.00.
+      Kit: `jalan_kota` malam, `arloji` (`nyala`), `motor`, `nala` `sekolah`, `foto_usg`, `panggilan`.
+    latar: {nama: jalan_kota, waktu: malam}
+    musik: pembuka
+    awal: 0.0
+    akhir: 0.2
+    naskah:
+      - narasi: "Besok aku harus milih, keponakanku yang mana yang lahir."
+        emosi: takut
+        jeda: 0.25
+      - narasi: "Dulu ada Nala. Tiap pagi aku antar sekolah."
+        emosi: hangat
+        jeda: 0.2
+      - narasi: "Terus jam ini bawa aku ke masa lalu. Kuubah semuanya, dia nggak lahir."
+        emosi: sedih
+        jeda: 0.25
+      - dialog: "Bayinya bentar lagi, Ga. Besok kamu ke sini, kan?"
+        oleh: ratih
+        emosi: hangat
+        jeda: 0.6
+
+  - id: pamit
+    catatan: >
+      Dapur Rantang, pagi, baru buka, tetangga membawa masakan masuk. Label LARAS, BOSKU; Sari di luar, di balik kaca pintu, menerima masakan tetangga, label SARI; dia nggak dengar. Jam di tangan Arga menyala biru. Di b2 Laras berhenti mengelap, matanya ke jam itu, lalu ke rak rantangnya; dia takut, dan nggak minta. Jeda b2 Arga nggak bisa menjawab. Di b3 dia menyodorkan satu rantang, kertas RATIH: cara dia menyuruh Arga masih ada besok. b5 datar sekali, lalu dia balik mengelap meja; dia melihat Arga pergi. Rantang ini dipegang Arga sampai akhir episode. G-11: Laras kiri di belakang meja, Arga kanan, kaki kelihatan. Pojok: 21 NOV 2025, 08.30.
+      Kit: `dapur_rantang`, `rantang` (`kertas`), `buku_kas`.
+    latar: {nama: dapur_rantang}
+    musik: normal
+    awal: 0.1
+    akhir: 0.2
+    naskah:
+      - narasi: "Paginya, di dapur Laras, bosku."
+        emosi: tenang
+        jeda: 0.15
+      - dialog: "Kalau kamu pakai jam itu, dapur ini hilang."
+        oleh: laras
+        emosi: takut
+        jeda: 0.5
+      - dialog: "Ini buat kakakmu. Rantangnya balikin besok."
+        oleh: laras
+        emosi: tenang
+        jeda: 0.35
+      - dialog: "Aku dimaafin, Mbak?"
+        oleh: arga
+        emosi: penasaran
+        jeda: 0.35
+      - dialog: "Nggak. Rantangnya mahal."
+        oleh: laras
+        emosi: datar
+        jeda: 0.25
+
+  - id: gedung
+    catatan: >
+      Depan gedung kantor, pagi. Arga turun dari motor Bang Jaka, rantang RATIH di tangan. Di b1 kilas ep 1, label HIDUPKU YANG DULU, 21 NOV 2025: surat berstempel DIPECAT, lalu 09.40 di atas pintu lift, pintunya kebuka, silau. Di b2 label BANG JAKA, KURIR SENIOR; HP-nya satu layar penuh, berita: PAK WIRA DIPECAT, KETAHUAN NUTUPIN KASUS PUPUK, label PAK WIRA, BOSKU DULU. Di b1 panelnya juga 09.40. Di b3 Arga setengah bercanda; cuma penonton yang tahu itu beneran. Di b4 Bang Jaka serius, duduk menyamping di motornya. Arga masuk, menoleh sekali. G-11: Arga kiri, Bang Jaka kanan, badan utuh sampai kaki. Pojok: 21 NOV 2025, 09.30.
+      Kit: `jalan_kota` (`ruko`), `gedung`, `motor`, `hp_berita`, `surat`.
+    latar: {nama: jalan_kota, waktu: siang, tahun: 2025}
+    musik: normal
+    awal: 0.1
+    akhir: 0.2
+    naskah:
+      - narasi: "Ini kantor yang dulu mecat aku. Jam 09.40, lift-nya kebuka lagi ke 2015."
+        ucap: "Ini kantor yang dulu mecat aku. Jam sembilan empat puluh, lift-nya kebuka lagi ke dua ribu lima belas."
+        emosi: tenang
+        jeda: 0.2
+      - dialog: "Nyari Pak Wira, bos Mas dulu? Dia dipecat juga."
+        oleh: bang_jaka
+        emosi: penasaran
+        jeda: 0.25
+      - dialog: "Cuma butuh lift-nya, Bang. Semenit, atau sepuluh tahun."
+        oleh: arga
+        emosi: datar
+        jeda: 0.4
+      - dialog: "Argonya jalan, ya."
+        oleh: bang_jaka
+        emosi: datar
+        jeda: 0.2
+
+  - id: lift
+    catatan: >
+      Lift yang sama dengan ep 1, Arga sendirian, rantang di tangan kiri, jam menyala di pergelangannya. Panel di atas pintu: 09.38. Di b1 gambar Nala berseragam terisi warna; di b2 foto USG memudar, lalu rantang, dapur Laras, dan pintu lift yang menutup, label SEPULUH TAHUN. HP bunyi: Ratih di lingkaran telepon, cuma muka dan bahunya di bantal, label KAK RATIH, capek tapi senyum; di belakangnya Mas Bayu mondar-mandir panik; nggak ada alat medis. Jeda b3: muka Arga, lalu panelnya, 09.39. b4 jujur, tapi cuma setengahnya. Di b5 Ratih lega: dia kira lift rumah sakit. Teleponnya NGGAK ditutup; lingkarannya tetap di gambar sampai pintunya kebuka. Musik mati sesudah b5; cuma detak jam. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 21 NOV 2025, 09.38.
+      Kit: `lift`, `pintu_lift`, `panel_lift`, `panggilan`, `arloji` (`nyala`), `rantang`.
+    latar: {nama: lift}
+    musik: pelan
+    awal: 0.1
+    akhir: 0.3
+    naskah:
+      - narasi: "Kalau aku masuk ke 2015, nggak ngubah apa-apa, Nala lahir."
+        ucap: "Kalau aku masuk ke dua ribu lima belas, nggak ngubah apa-apa, Nala lahir."
+        emosi: haru
+        jeda: 0.2
+      - narasi: "Tapi nggak bisa pulang. Sepuluh tahun ini hilang, bayi kakakku juga."
+        emosi: takut
+        jeda: 0.3
+      - dialog: "Ga, aku di rumah sakit! Kamu di mana?"
+        oleh: ratih
+        emosi: semangat
+        jeda: 0.7
+      - dialog: "Di lift, Kak."
+        oleh: arga
+        emosi: takut
+        jeda: 0.15
+      - dialog: "Oh, udah sampai! Cepat naik!"
+        oleh: ratih
+        emosi: senang
+        jeda: 0.3
+
+  - id: pintu
+    catatan: >
+      Panel: 09.40. "Ting", pintunya kebuka, silau, susunan gambarnya sama dengan `pintu` ep 1. Di baliknya aula wisuda ep 1, terang, spanduk WISUDA SARJANA 2015. Dito muda melompat dengan tangan di atas, lalu tangannya terulur; label DITO, SAHABATKU. Di b2 garis tepi Nala berseragam di ambang pintu, di tengah cahaya, terisi warna, tangannya menunggu digandeng; cuma bayangan, dia nggak pernah ada di aula. Jeda b2, tanpa kata: Arga beneran melangkah, satu kaki lewat ambang; yang di seberang garis jadi lengan toga dan sepatu wisudanya, umur 22. HP masih di telinganya, lingkaran Ratih masih nyala. b3 suaranya putus di "udah" (kata itu masih kedengaran), tepat waktu badan Arga lewat garis: krek, lalu sunyi, lingkarannya jadi abu-abu kosong. Rantang RATIH di tangannya ikut tembus pandang. Di b5 tangan Dito masih terulur, gambarnya sama persis dengan akhir ep 1. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 21 NOV 2025, 09.40.
+      Kit: `lift` (`luar` belum bisa aula wisuda), `pintu_lift`, `aula_wisuda`, `dito`, `nala` garis tepi, `panggilan`, `rantang` (`alfa`), `arga` `wisuda` dipotong `klip`. Suara Ratih di b3 dipotong waktu mencampur.
+    latar: {nama: lift, luar: silau}
+    musik: pelan
+    awal: 0.6
+    akhir: 0.1
+    naskah:
+      - dialog: "Arga! Bikin perusahaan, yuk. Berdua."
+        oleh: dito
+        emosi: semangat
+        jeda: 0.25
+      - narasi: "Aku bisa antar Nala sekolah lagi."
+        emosi: haru
+        jeda: 0.6
+      - dialog: "Buruan, Ga! Bayinya udah..."
+        oleh: ratih
+        emosi: semangat
+        jeda: 0.7
+      - dialog: "Kak?"
+        oleh: arga
+        emosi: takut
+        jeda: 0.6
+      - dialog: "Jadi, mau nggak?"
+        oleh: dito
+        emosi: bercanda
+        jeda: 0.2
+
+  - id: nggak
+    catatan: >
+      Sambungan, sunyi, cuma detak jam. Di b1 Arga masih satu kaki di seberang; matanya ke bayangan Nala, lalu ke lingkaran Ratih yang kosong. Jeda b1 yang paling panjang di episode ini: kakinya ditarik balik, pelan; itu keputusannya, tanpa kata. Baru sesudah kakinya di lift, krek, lingkarannya nyala lagi dan b2 terdengar; rantangnya penuh lagi. Di b3 HP-nya diturunkan, nggak ditutup; dia senyum ke Dito muda, yang menurunkan tangannya dan senyum juga. Pintunya mulai menutup. Di b4 tinggal celah, bayangan Nala di dalamnya, Arga jongkok, sejajar dengannya; di HP di tangannya Ratih diam mendengar, alisnya naik (dipakai di `gendong`). Di b5 dia melambai kecil, seperti di gerbang sekolah; bayangan itu membetulkan ranselnya dan balik badan ke arah cahaya, bukan ke kita. Pintu tertutup. Gelap, satu lampu. Nyala birunya padam, jarumnya berhenti di 09.41. Lalu "ting" yang biasa: pintunya kebuka ke lobi biasa, dan Arga lari. Jangan ada musik sebelum dia lari. G-11: badan utuh sampai kaki waktu gambarnya lebar. Pojok: 21 NOV 2025, 09.40, lalu 09.41.
+      Kit: sama dengan `pintu`; `kaki_jongkok`, `arloji` (`nyala` 1 ke 0), `lobi`.
+    latar: {nama: lift, luar: silau}
+    musik: mati
+    awal: 0.5
+    akhir: 1.5
+    naskah:
+      - narasi: "Dulu aku masuk, Nala yang hilang. Masa aku hilangin satu lagi?"
+        emosi: sedih
+        jeda: 1.5
+      - dialog: "Ga? Kok putus?"
+        oleh: ratih
+        emosi: bingung
+        jeda: 0.4
+      - dialog: "Nggak, Dit. Kakakku udah nungguin."
+        oleh: arga
+        emosi: hangat
+        jeda: 0.6
+      - dialog: "Maaf, Nala. Ini salah Om."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.4
+      - dialog: "Om nggak bisa antar kamu sekolah lagi."
+        oleh: arga
+        emosi: haru
+        jeda: 0.4
+
+  - id: lari
+    catatan: >
+      Musik penuh. Di b1 Bang Jaka masih duduk menyamping di motornya, baru membuka bungkus gorengan; papan ARGO: 3 MENIT; Arga sudah di jok belakang. Ngebut. Jeda b1, di jembatan: Arga melepas jam emas itu, melihatnya sekali, dan melemparnya ke sungai; satu layar penuh, plung. Di b2 Bang Jaka mengerem, motornya sudah setengah memutar. Di b3 Arga senyum, pergelangannya kosong, bekasnya pucat; Bang Jaka nggak tahu kenapa itu lucu. Lalu depan rumah sakit, ramai: dua-duanya jalan kaki cepat, rantang dipeluk; di b4 orang-orang minggir dan menatap perut Arga. Jeda b4: muka Arga, mulutnya kebuka; seorang ibu menepuk bahunya, kasihan. G-11: badan utuh sampai kaki; di motor pakai posisi `motor.md`. Pojok: 21 NOV 2025, 09.43, lalu 09.55, 10.10.
+      Kit: `motor` (`boncengan`, `penumpang`), `arloji`, `kerumun`, `pintu_rs`. Belum ada: jembatan dan sungai.
+    latar: {nama: jalan_kota, waktu: siang, tahun: 2025}
+    musik: normal
+    awal: 0.1
+    akhir: 0.2
+    naskah:
+      - dialog: "Ke rumah sakit, Bang! Kakakku lahiran!"
+        oleh: arga
+        emosi: semangat
+        jeda: 0.7
+      - dialog: "Jamnya dibuang? Itu emas! Puter balik, ya?"
+        oleh: bang_jaka
+        emosi: kaget
+        jeda: 0.2
+      - dialog: "Nggak usah balik, Bang."
+        oleh: arga
+        emosi: hangat
+        jeda: 0.4
+      - dialog: "Minggir, minggir! Mas ini mau lahiran!"
+        oleh: bang_jaka
+        emosi: semangat
+        jeda: 0.3
+
+  - id: lorong
+    catatan: >
+      Lorong rumah sakit, bangku panjang, pintu tertutup bertulisan RUANG BERSALIN. Di bangku cuma Dito yang sekarang (kemeja guru, label DITO, 2025), di HP-nya MAS BAYU, 12 PANGGILAN. Sari (celemek Rantang) dan Ibu jauh di ujung lorong, di depan mesin minuman, membelakangi kita: mereka nggak dengar. Arga datang ngos-ngosan, rantang dipeluk. Di b1 mata Dito ke pergelangan Arga yang kosong; dia tahu soal jam dan Nala sejak ep 17. Jeda b2: Dito nggak bercanda. Di b3 dia menggeser duduknya, Arga duduk di sebelahnya. Musik berhenti; satu detik kosong; lalu TANGIS BAYI dari balik pintu. Tanpa kata: Dito mengangkat tangannya, tos pelan. Pintunya kebuka: Mas Bayu keluar, mengacungkan dua jempol, lututnya lemas, merosot ke bangku; Ibu dan Sari lari dari ujung lorong dan mengipasinya. Itu sebabnya di `gendong` cuma ada Ratih. G-11: duduk dan berdiri, kaki kelihatan. Pojok: 21 NOV 2025, 10.20, lalu 11.00.
+      Kit: `dito` `guru`, `sari` `rantang`, `ibu` `rumah_berdiri`, `suami_ratih` `tua`, `lengan_tos`, `bangku`. Belum ada: latar lorong rumah sakit dan bunyi bayi menangis.
+    latar: {nama: kamar_rs, waktu: siang}
+    musik: pelan
+    awal: 0.1
+    akhir: 1.9
+    naskah:
+      - dialog: "Jam lu mana?"
+        oleh: dito
+        emosi: penasaran
+        jeda: 0.25
+      - dialog: "Kubuang. Aku udah pamit sama Nala."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.6
+      - dialog: "Sini. Gue temenin."
+        oleh: dito
+        emosi: hangat
+        jeda: 0.3
+
+  - id: gendong
+    catatan: >
+      Kamar rumah sakit, siang, terang. Cuma Ratih di ranjang, bayi berkain hijau di pelukannya, dan Arga; pintunya tertutup. Rantang RATIH ditaruh di meja samping ranjang. Di b1 Ratih capek dan jahil dulu, lalu penasaran: dia mendengar Arga pamit ke Nala dari HP. Di b2 Arga bisa ngarang; dia nggak. Jeda b2: senyum Ratih hilang. Di b3 pelukannya mengencang, badannya sedikit menjauh dari Arga. Di b4 Arga menunjukkan pergelangannya yang kosong. Di b5 Ratih marah karena takut, suaranya pecah. Jeda b5 panjang, tanpa kata: dia mencium kening bayinya, melihat Arga lama, lalu tangannya melonggar. Di b6 bayinya pindah ke tangan Arga; gambarnya sama dengan kilas ep 13 (kaku, takut jatuh), tapi kainnya hijau. Di b7 dia bicara ke bayinya. Di b8 "belum" itu kata yang dia pakai sejak ep 1, keluar sendiri. Jeda b8: dia mendengar dirinya sendiri. b9 pelan, seperti meralat, baru kali ini dia bilang begitu; gambar OM TERKEREN dari ep 1, satu layar, diam. G-11: Arga berdiri di kanan ranjang, badan utuh sampai kaki waktu gambarnya lebar. Pojok: 21 NOV 2025, 11.10.
+      Kit: `kamar_rs`, `ranjang_rs`, `ratih` `muda`, `bayi` (`kain` hijau), `gambar_anak`, `rantang`.
+    latar: {nama: kamar_rs, waktu: siang}
+    musik: pelan
+    awal: 0.2
+    akhir: 0.4
+    naskah:
+      - dialog: "Lama banget lift-nya. Tadi ngomong sama Nala?"
+        oleh: ratih
+        emosi: bercanda
+        jeda: 0.3
+      - dialog: "Aku hampir balik, Kak. Biar dia lahir."
+        oleh: arga
+        emosi: sedih
+        jeda: 0.6
+      - dialog: "Terus bayiku hilang?"
+        oleh: ratih
+        emosi: takut
+        jeda: 0.5
+      - dialog: "Makanya aku di sini."
+        oleh: arga
+        emosi: haru
+        jeda: 0.5
+      - dialog: "Jangan pernah lagi."
+        oleh: ratih
+        emosi: marah
+        jeda: 1.3
+      - dialog: "Sini. Gendong."
+        oleh: ratih
+        emosi: haru
+        jeda: 0.7
+      - dialog: "Halo. Kamu punya kakak, namanya Nala."
+        oleh: arga
+        emosi: hangat
+        jeda: 0.5
+      - dialog: "Dia belum lahir."
+        oleh: arga
+        emosi: hangat
+        jeda: 0.8
+      - dialog: "Nggak bakal lahir. Nanti Om ceritain."
+        oleh: arga
+        emosi: haru
+        jeda: 0.3
+
+  - id: besok
+    catatan: >
+      Malam, kamar yang sama, satu lampu; semua tidur. Arga di kursi dekat jendela, bayi itu di pelukannya, rantang kosong di ambang jendela dengan kertas BESOK BALIKIN. Di b1 pojok kiri atas berganti: 21 NOV 2025, 23.59 jadi 22 NOV 2025, 00.00. Di b2 gambar pertama ep 1 dibalik: lorong waktu, tahunnya maju, 2025, 2026, 2027, lalu tanda tanya; di tengah, tempat foto Nala dulu, tangan kecil bayi itu menggenggam satu jari Arga. Sejak kata pertama b3 pintu lift yang kebuka memenuhi layar, silau, tulisan 2015 di dalamnya, dilihat dari mata kita, supaya "masuk" jelas ke mana; lalu gambar terakhir: Arga menggendong bayinya, menatap kita, senyum, menunggu jawaban. Langsung ke penutup. G-11: duduk, kaki kelihatan. Pojok: 21 NOV 2025, 23.59, lalu 22 NOV 2025, 00.00.
+      Kit: `kamar_rs` (belum ada `malam`), `bayi`, `lorong_waktu` (`tahun`), `lift`, `tangan`. Belum ada: tangan bayi menggenggam jari.
+    latar: {nama: kamar_rs, waktu: siang}
+    musik: pembuka
+    awal: 0.2
+    akhir: 0.6
+    naskah:
+      - narasi: "Hidupku yang dulu cuma sampai hari ini. Besok, aku belum pernah lihat."
+        emosi: tenang
+        jeda: 0.3
+      - narasi: "Dia bakal jadi apa? Aku nggak tahu."
+        emosi: hangat
+        jeda: 0.5
+      - narasi: "Kalau kamu, masuk nggak?"
+        emosi: penasaran
+        jeda: 0.2
